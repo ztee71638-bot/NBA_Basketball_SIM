@@ -578,7 +578,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7058826\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Nuggets vs. Raptors\"}]"
+    },
+    {
+      "captured_at": "2026-11-28T23:54:57.399871+00:00",
+      "markets": [
+        {
+          "market_id": "7058826",
+          "market_type": "moneyline",
+          "question": "Nuggets vs. Raptors",
+          "slug": "nba-den-tor-2026-11-29",
+          "outcomes": "[\"Nuggets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.615\", \"0.385\"]",
+          "volume_24h": 2485.769501,
+          "liquidity": "36210.5532",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429692",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-7.5)",
+          "slug": "nba-den-tor-2026-11-29-spread-away-7pt5",
+          "outcomes": "[\"Nuggets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.34\", \"0.66\"]",
+          "volume_24h": 12,
+          "liquidity": "2501.78",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7058826\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Nuggets vs. Raptors\"},{\"market_id\":\"7429692\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.34\\\", \\\"0.66\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-7.5)\"}]"
     }
   ],
-  "last_updated": "2026-11-28T22:15:04.175259+00:00"
+  "last_updated": "2026-11-28T23:54:57.399871+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T23:02:16.005807+00:00",
+  "last_updated": "2026-11-28T23:54:57.399600+00:00",
   "source": "ESPN game summaries",
   "games": [
     {
@@ -79,9 +79,71 @@
       "date": "2026-11-28T23:00Z",
       "home_team": "CHA",
       "away_team": "BKN",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "4433287",
+          "name": "Brandon Miller",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4396971",
+          "name": "Naz Reid",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "4576060",
+          "name": "Ryan Kalkbrenner",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "4395651",
+          "name": "Coby White",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4602025",
+          "name": "Sion James",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "3064514",
+          "name": "Julius Randle",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4278104",
+          "name": "Michael Porter Jr.",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "5107173",
+          "name": "Danny Wolf",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4432194",
+          "name": "Day'Ron Sharpe",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "5101761",
+          "name": "Mikel Brown Jr.",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {
