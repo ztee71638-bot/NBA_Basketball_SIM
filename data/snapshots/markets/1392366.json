@@ -674,7 +674,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7058811\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.655\\\", \\\"0.345\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Jazz\\\"]\",\"question\":\"Suns vs. Jazz\"},{\"market_id\":\"7429660\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Suns (-8.5)\"}]"
+    },
+    {
+      "captured_at": "2026-11-28T23:02:16.006103+00:00",
+      "markets": [
+        {
+          "market_id": "7058811",
+          "market_type": "moneyline",
+          "question": "Suns vs. Jazz",
+          "slug": "nba-phx-uta-2026-11-29",
+          "outcomes": "[\"Suns\", \"Jazz\"]",
+          "outcome_prices": "[\"0.655\", \"0.345\"]",
+          "volume_24h": 2987.342723,
+          "liquidity": "37966.8749",
+          "end_date": "2026-11-29T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-uta-2026-11-29"
+        },
+        {
+          "market_id": "7429660",
+          "market_type": "spread",
+          "question": "Spread: Suns (-8.5)",
+          "slug": "nba-phx-uta-2026-11-29-spread-away-8pt5",
+          "outcomes": "[\"Suns\", \"Jazz\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 20,
+          "liquidity": "2841.3358",
+          "end_date": "2026-11-29T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-uta-2026-11-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7058811\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.655\\\", \\\"0.345\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Jazz\\\"]\",\"question\":\"Suns vs. Jazz\"},{\"market_id\":\"7429660\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Suns (-8.5)\"}]"
     }
   ],
-  "last_updated": "2026-11-28T22:15:04.175259+00:00"
+  "last_updated": "2026-11-28T23:02:16.006103+00:00"
 }
