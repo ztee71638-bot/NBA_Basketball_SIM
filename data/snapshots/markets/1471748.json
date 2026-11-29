@@ -242,7 +242,61 @@
         }
       ],
       "signature": "[{\"market_id\":\"7413116\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Grizzlies vs. Trail Blazers\"}]"
+    },
+    {
+      "captured_at": "2026-11-29T02:08:03.029021+00:00",
+      "markets": [
+        {
+          "market_id": "7413116",
+          "market_type": "moneyline",
+          "question": "Grizzlies vs. Trail Blazers",
+          "slug": "nba-mem-por-2026-12-05",
+          "outcomes": "[\"Grizzlies\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.33\", \"0.67\"]",
+          "volume_24h": 14.989999999999998,
+          "liquidity": "23207.1267",
+          "end_date": "2026-12-06T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-mem-por-2026-12-05"
+        },
+        {
+          "market_id": "7413974",
+          "market_type": "spread",
+          "question": "Spread: Trail Blazers (-6.5)",
+          "slug": "nba-mem-por-2026-12-05-spread-home-6pt5",
+          "outcomes": "[\"Trail Blazers\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": null,
+          "liquidity": "19021.4476",
+          "end_date": "2026-12-06T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-mem-por-2026-12-05"
+        },
+        {
+          "market_id": "7424437",
+          "market_type": "spread",
+          "question": "Spread: Trail Blazers (-5.5)",
+          "slug": "nba-mem-por-2026-12-05-spread-home-5pt5",
+          "outcomes": "[\"Trail Blazers\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.51\", \"0.49\"]",
+          "volume_24h": null,
+          "liquidity": "2947.6275",
+          "end_date": "2026-12-06T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-mem-por-2026-12-05"
+        },
+        {
+          "market_id": "7413975",
+          "market_type": "total",
+          "question": "Grizzlies vs. Trail Blazers: O/U 226.5",
+          "slug": "nba-mem-por-2026-12-05-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.51\", \"0.49\"]",
+          "volume_24h": null,
+          "liquidity": "207.65",
+          "end_date": "2026-12-06T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-mem-por-2026-12-05"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7413116\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Grizzlies vs. Trail Blazers\"},{\"market_id\":\"7413974\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Trail Blazers (-6.5)\"},{\"market_id\":\"7424437\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.51\\\", \\\"0.49\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Trail Blazers (-5.5)\"},{\"market_id\":\"7413975\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.51\\\", \\\"0.49\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Grizzlies vs. Trail Blazers: O/U 226.5\"}]"
     }
   ],
-  "last_updated": "2026-11-28T23:02:16.006103+00:00"
+  "last_updated": "2026-11-29T02:08:03.029021+00:00"
 }
