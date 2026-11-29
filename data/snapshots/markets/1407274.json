@@ -488,7 +488,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7110987\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers\"}]"
+    },
+    {
+      "captured_at": "2026-11-29T20:19:50.324522+00:00",
+      "markets": [
+        {
+          "market_id": "7110987",
+          "market_type": "moneyline",
+          "question": "Timberwolves vs. Trail Blazers",
+          "slug": "nba-min-por-2026-12-01",
+          "outcomes": "[\"Timberwolves\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 48.278689,
+          "liquidity": "34799.1514",
+          "end_date": "2026-12-02T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7110987\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers\"}]"
     }
   ],
-  "last_updated": "2026-11-29T17:22:00.712135+00:00"
+  "last_updated": "2026-11-29T20:19:50.324522+00:00"
 }
