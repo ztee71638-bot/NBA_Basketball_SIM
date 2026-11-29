@@ -362,7 +362,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7086124\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.77\\\", \\\"0.23\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Thunder vs. Nets\"}]"
+    },
+    {
+      "captured_at": "2026-11-29T00:52:20.469217+00:00",
+      "markets": [
+        {
+          "market_id": "7086124",
+          "market_type": "moneyline",
+          "question": "Thunder vs. Nets",
+          "slug": "nba-okc-bkn-2026-11-30",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.76\", \"0.24\"]",
+          "volume_24h": 25.5341,
+          "liquidity": "30599.195",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7086124\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.76\\\", \\\"0.24\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Thunder vs. Nets\"}]"
     }
   ],
-  "last_updated": "2026-11-28T23:54:57.399871+00:00"
+  "last_updated": "2026-11-29T00:52:20.469217+00:00"
 }

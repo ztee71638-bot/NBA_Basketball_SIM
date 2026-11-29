@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T23:54:57.398192+00:00",
+  "last_updated": "2026-11-29T00:52:20.467643+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -348,21 +348,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4432166",
-      "name": "Cade Cunningham",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-11-28T16:14Z",
-      "return_date": "2026-11-29",
-      "short_comment": "Cunningham (knee) is out for Friday's game against the Bucks.",
-      "long_comment": "Cunningham won't suit up Friday and will miss a second straight game, and the third of his last five, while dealing with right knee tendinopathy. This means Daniss Jenkins should run the point for Detroit on Friday, while Isaiah Joe could be in line for another start at shooting guard. Cunningham's next chance to return will come Sunday against the Magic.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "3157465",
       "name": "Duncan Robinson",
       "team": "DET",
@@ -371,10 +356,25 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-11-26T22:26Z",
+      "date": "2026-11-29T00:31Z",
       "return_date": "2026-11-29",
-      "short_comment": "Robinson (quadriceps) is out for Friday's game against the Bucks.",
-      "long_comment": "Robinson is carrying a day-to-day tag due to a left quadriceps strain, but the veteran sharpshooter is not ready to play yet and will miss a sixth consecutive game Friday. This means Kevin Huerter will likely continue seeing increased playing time for as long as Robinson is sidelined.",
+      "short_comment": "Robinson (quadriceps) is listed as doubtful for Sunday's game against Orlando.",
+      "long_comment": "Robinson has been sidelined by a quad issue since the 137-117 loss to Miami on Nov. 14. Although the doubtful designation is somewhat encouraging, it doesn't appear he will be back on the floor Sunday versus the Magic. Without Robinson, Kevin Huerter remains in line for more minutes.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4432166",
+      "name": "Cade Cunningham",
+      "team": "DET",
+      "team_name": "Detroit Pistons",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-11-29T00:27Z",
+      "return_date": "2026-11-30",
+      "short_comment": "Cunningham (knee) has been ruled out for Sunday's game against Orlando, Eric Vincent of ClutchPoints.com reports.",
+      "long_comment": "Cunningham will miss a third straight game due to a knee injury. Daniss Jenkins should continue to start in Cunningham's place, while Isaiah Joe and Elijah Harkless will keep getting increased burn off Detroit's bench. It's the first night of a back-to-back set for the Pistons, so we'll have to wait and see what Cunningham's status will be for Monday versus the Nuggets.",
       "source": "ESPN"
     },
     {
@@ -1173,21 +1173,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "2581018",
-      "name": "Kentavious Caldwell-Pope",
-      "team": "PHI",
-      "team_name": "Philadelphia 76ers",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-11-28T19:21Z",
-      "return_date": "2026-11-28",
-      "short_comment": "Caldwell-Pope (hand) is listed as questionable for Saturday's game against the Rockets.",
-      "long_comment": "Caldwell-Pope may have picked up the injury during the 76ers' 111-87 win over the Pacers on Friday, when he played 21 minutes and finished with eight points (3-3 FG, 2-2 3PT) and one assist. The 76ers are already without Jaylen Brown (hamstring), LeBron James (back), Joel Embiid (foot) and Dean Wade (hamstring), so Caldwell-Pope's absence would result in more minutes being available for Anfernee Simons, Jabari Walker and Labaron Philon.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "4870562",
       "name": "Dominick Barlow",
       "team": "PHI",
@@ -1443,6 +1428,36 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4395724",
+      "name": "Immanuel Quickley",
+      "team": "TOR",
+      "team_name": "Toronto Raptors",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Right",
+      "date": "2026-11-29T00:36Z",
+      "return_date": "2026-11-29",
+      "short_comment": "Quickley (foot) is questionable to play Sunday's game against Denver, Josh Lewenberg of TSN.ca reports.",
+      "long_comment": "Quickley appeared on Saturday's injury report due to a sore right foot. He's coming off posting the third triple-double of his seven-year career during Friday's 124-100 win over the Nets. Quickley racked up 24 points, 10 rebounds, 14 assists and one steal to go along with four triples in 38 minutes.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "5093267",
+      "name": "Collin Murray-Boyles",
+      "team": "TOR",
+      "team_name": "Toronto Raptors",
+      "position": "F",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-11-29T00:32Z",
+      "return_date": "2026-11-29",
+      "short_comment": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.",
+      "long_comment": "Murray-Boyles posted an impressive stat line against the Nets on Friday, delivering 19 points (4-9 FG, 1-2 3Pt, 10-11 FT), seven rebounds, one assist and two steals over 25 minutes. He's competing with Jakob Poeltl for the starting role, but even if he comes off the bench, he should see steady playing time. If he doesn't suit up Sunday, Jamison Battle and Trayce Jackson-Davis would be in line to see more minutes in the frontcourt.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4684272",
       "name": "Ja'Kobe Walter",
       "team": "TOR",
@@ -1451,10 +1466,10 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": "Right",
-      "date": "2026-11-28T13:57Z",
+      "date": "2026-11-29T00:31Z",
       "return_date": "2026-11-29",
-      "short_comment": "Walter won't return to Friday's game against Brooklyn due to a right quad contusion, Josh Lewenberg of TSN.ca reports.",
-      "long_comment": "Walter put up three points (0-6 FG, 0-5 3Pt, 3-4 FT), three rebounds and three assists over 24 minutes before being ruled out for the night. His next opportunity to play will come Sunday against the Nuggets, though it's unclear if he'll be ready to play by then.",
+      "short_comment": "Walter (quadriceps) is questionable to play Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports.",
+      "long_comment": "Walter was forced to leave Friday's 124-100 win over Brooklyn due to a right quad contusion, so it's not too surprising to see him listed as questionable with just one day off in between games. Walter has been a bright spot for the Raptors in his third season, averaging career highs across the board with 11.6 points, 4.0 rebounds, 2.2 assists, 1.2 steals and 2.3 three-pointers in 31.3 minutes over 18 contests (16 starts).",
       "source": "ESPN"
     },
     {
@@ -1496,10 +1511,25 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": null,
-      "date": "2026-11-28T16:11Z",
+      "date": "2026-11-29T00:00Z",
       "return_date": "2026-11-29",
-      "short_comment": "Bamba (illness) has been ruled out for Friday's game against the Nuggets.",
-      "long_comment": "Bamba will officially sit out Friday's contest after waking up feeling under the weather. Jaxson Hayes (knee) and Jusuf Nurkic (foot) are both available to face Denver and figure to absorb Bamba's playing time.",
+      "short_comment": "Bamba (illness) is listed as questionable for Sunday's game against Phoenix.",
+      "long_comment": "Bamba didn't play in Friday's 120-107 loss to Denver. If he remains sidelined versus the Suns, Jusuf Nurkic and Jaxson Hayes should handle most of the work underneath the basket. Kyle Filipowski could also see more minutes.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "3133602",
+      "name": "Svi Mykhailiuk",
+      "team": "UTAH",
+      "team_name": "Utah Jazz",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-11-28T23:59Z",
+      "return_date": "2026-11-29",
+      "short_comment": "Mykhailiuk (calf) is questionable for Sunday's game against Phoenix.",
+      "long_comment": "Mykhailiuk is dealing with a left calf strain, putting his status for Sunday's home tilt up in the air. He's yet to miss a game in 2026-27, so if he were forced to sit out, Brice Sensabaugh and Josh Okogie would likely see an increase in minutes off the bench.",
       "source": "ESPN"
     },
     {

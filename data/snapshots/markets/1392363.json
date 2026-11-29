@@ -644,7 +644,73 @@
         }
       ],
       "signature": "[{\"market_id\":\"7058801\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Grizzlies\\\"]\",\"question\":\"Lakers vs. Grizzlies\"},{\"market_id\":\"7429599\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Lakers (-3.5)\"}]"
+    },
+    {
+      "captured_at": "2026-11-29T00:52:20.469217+00:00",
+      "markets": [
+        {
+          "market_id": "7058801",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Grizzlies",
+          "slug": "nba-lal-mem-2026-11-29",
+          "outcomes": "[\"Lakers\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.615\", \"0.385\"]",
+          "volume_24h": 8251.220938,
+          "liquidity": "53711.2426",
+          "end_date": "2026-11-29T21:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-mem-2026-11-29"
+        },
+        {
+          "market_id": "7429599",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-3.5)",
+          "slug": "nba-lal-mem-2026-11-29-spread-away-3pt5",
+          "outcomes": "[\"Lakers\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.52\", \"0.48\"]",
+          "volume_24h": 8,
+          "liquidity": "16049.0045",
+          "end_date": "2026-11-29T21:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-mem-2026-11-29"
+        },
+        {
+          "market_id": "7429607",
+          "market_type": "total",
+          "question": "Lakers vs. Grizzlies: O/U 225.5",
+          "slug": "nba-lal-mem-2026-11-29-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.585\", \"0.415\"]",
+          "volume_24h": 1075.327738,
+          "liquidity": "13424.8517",
+          "end_date": "2026-11-29T21:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-mem-2026-11-29"
+        },
+        {
+          "market_id": "7429636",
+          "market_type": "total",
+          "question": "Lakers vs. Grizzlies: O/U 223.5",
+          "slug": "nba-lal-mem-2026-11-29-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.64\", \"0.36\"]",
+          "volume_24h": 12,
+          "liquidity": "13381.0088",
+          "end_date": "2026-11-29T21:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-mem-2026-11-29"
+        },
+        {
+          "market_id": "7429651",
+          "market_type": "total",
+          "question": "Lakers vs. Grizzlies: O/U 231.5",
+          "slug": "nba-lal-mem-2026-11-29-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 2240.279764,
+          "liquidity": "15195.3164",
+          "end_date": "2026-11-29T21:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-mem-2026-11-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7058801\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Grizzlies\\\"]\",\"question\":\"Lakers vs. Grizzlies\"},{\"market_id\":\"7429599\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Lakers (-3.5)\"},{\"market_id\":\"7429607\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Grizzlies: O/U 225.5\"},{\"market_id\":\"7429636\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.64\\\", \\\"0.36\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Grizzlies: O/U 223.5\"},{\"market_id\":\"7429651\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Grizzlies: O/U 231.5\"}]"
     }
   ],
-  "last_updated": "2026-11-28T23:54:57.399871+00:00"
+  "last_updated": "2026-11-29T00:52:20.469217+00:00"
 }
