@@ -5468,7 +5468,253 @@
         }
       ],
       "signature": "[{\"market_id\":\"7058826\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Nuggets vs. Raptors\"},{\"market_id\":\"7429587\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-2.5)\"},{\"market_id\":\"7429604\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-3.5)\"},{\"market_id\":\"7429619\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-1.5)\"},{\"market_id\":\"7429648\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-5.5)\"},{\"market_id\":\"7429678\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Nuggets\\\"]\",\"question\":\"Spread: Raptors (-1.5)\"},{\"market_id\":\"7429692\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-7.5)\"},{\"market_id\":\"7429722\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-8.5)\"},{\"market_id\":\"7429596\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 227.5\"},{\"market_id\":\"7429612\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 225.5\"},{\"market_id\":\"7429626\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 229.5\"},{\"market_id\":\"7429641\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 223.5\"},{\"market_id\":\"7429656\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 231.5\"},{\"market_id\":\"7429700\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 219.5\"},{\"market_id\":\"7429714\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 235.5\"},{\"market_id\":\"7429729\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.63\\\", \\\"0.37\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 217.5\"},{\"market_id\":\"7433918\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 224.5\"},{\"market_id\":\"7437290\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 222.5\"}]"
+    },
+    {
+      "captured_at": "2026-11-29T11:45:57.421138+00:00",
+      "markets": [
+        {
+          "market_id": "7058826",
+          "market_type": "moneyline",
+          "question": "Nuggets vs. Raptors",
+          "slug": "nba-den-tor-2026-11-29",
+          "outcomes": "[\"Nuggets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.605\", \"0.395\"]",
+          "volume_24h": 13035.411446,
+          "liquidity": "99129.8329",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429587",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-2.5)",
+          "slug": "nba-den-tor-2026-11-29-spread-away-2pt5",
+          "outcomes": "[\"Nuggets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 663.311306,
+          "liquidity": "32042.9959",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429604",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-3.5)",
+          "slug": "nba-den-tor-2026-11-29-spread-away-3pt5",
+          "outcomes": "[\"Nuggets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 4082.935884,
+          "liquidity": "82096.7374",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429619",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-1.5)",
+          "slug": "nba-den-tor-2026-11-29-spread-away-1pt5",
+          "outcomes": "[\"Nuggets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 764.221555,
+          "liquidity": "34099.3882",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429648",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-5.5)",
+          "slug": "nba-den-tor-2026-11-29-spread-away-5pt5",
+          "outcomes": "[\"Nuggets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.44\", \"0.56\"]",
+          "volume_24h": 49.91228100000001,
+          "liquidity": "30780.6321",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429678",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-1.5)",
+          "slug": "nba-den-tor-2026-11-29-spread-home-1pt5",
+          "outcomes": "[\"Raptors\", \"Nuggets\"]",
+          "outcome_prices": "[\"0.37\", \"0.63\"]",
+          "volume_24h": 5,
+          "liquidity": "20791.2069",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429692",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-7.5)",
+          "slug": "nba-den-tor-2026-11-29-spread-away-7pt5",
+          "outcomes": "[\"Nuggets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 42,
+          "liquidity": "22005.8285",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429722",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-8.5)",
+          "slug": "nba-den-tor-2026-11-29-spread-away-8pt5",
+          "outcomes": "[\"Nuggets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.335\", \"0.665\"]",
+          "volume_24h": 5,
+          "liquidity": "20372.7239",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429596",
+          "market_type": "total",
+          "question": "Nuggets vs. Raptors: O/U 227.5",
+          "slug": "nba-den-tor-2026-11-29-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 8.14516,
+          "liquidity": "20102.3548",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429612",
+          "market_type": "total",
+          "question": "Nuggets vs. Raptors: O/U 225.5",
+          "slug": "nba-den-tor-2026-11-29-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 776.2727299999999,
+          "liquidity": "30438.9303",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429626",
+          "market_type": "total",
+          "question": "Nuggets vs. Raptors: O/U 229.5",
+          "slug": "nba-den-tor-2026-11-29-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.365\", \"0.635\"]",
+          "volume_24h": 5,
+          "liquidity": "17990.1368",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429641",
+          "market_type": "total",
+          "question": "Nuggets vs. Raptors: O/U 223.5",
+          "slug": "nba-den-tor-2026-11-29-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 348.117648,
+          "liquidity": "42571.7947",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429656",
+          "market_type": "total",
+          "question": "Nuggets vs. Raptors: O/U 231.5",
+          "slug": "nba-den-tor-2026-11-29-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.315\", \"0.685\"]",
+          "volume_24h": 5,
+          "liquidity": "18227.543",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429700",
+          "market_type": "total",
+          "question": "Nuggets vs. Raptors: O/U 219.5",
+          "slug": "nba-den-tor-2026-11-29-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.59\", \"0.41\"]",
+          "volume_24h": 12,
+          "liquidity": "20170.5144",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429714",
+          "market_type": "total",
+          "question": "Nuggets vs. Raptors: O/U 235.5",
+          "slug": "nba-den-tor-2026-11-29-total-235pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.245\", \"0.755\"]",
+          "volume_24h": 5,
+          "liquidity": "18752.7457",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429729",
+          "market_type": "total",
+          "question": "Nuggets vs. Raptors: O/U 217.5",
+          "slug": "nba-den-tor-2026-11-29-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.63\", \"0.37\"]",
+          "volume_24h": 1.5625,
+          "liquidity": "18233.4637",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429744",
+          "market_type": "total",
+          "question": "Nuggets vs. Raptors: O/U 237.5",
+          "slug": "nba-den-tor-2026-11-29-total-237pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.22\", \"0.78\"]",
+          "volume_24h": 5,
+          "liquidity": "18169.2007",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7429931",
+          "market_type": "total",
+          "question": "Nuggets vs. Raptors: O/U 203.5",
+          "slug": "nba-den-tor-2026-11-29-total-203pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.87\", \"0.13\"]",
+          "volume_24h": 1.136358,
+          "liquidity": "15962.7641",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7433918",
+          "market_type": "total",
+          "question": "Nuggets vs. Raptors: O/U 224.5",
+          "slug": "nba-den-tor-2026-11-29-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 395.637364,
+          "liquidity": "32103.8518",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        },
+        {
+          "market_id": "7437290",
+          "market_type": "total",
+          "question": "Nuggets vs. Raptors: O/U 222.5",
+          "slug": "nba-den-tor-2026-11-29-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 3994.556542,
+          "liquidity": "32308.4634",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-tor-2026-11-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7058826\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Nuggets vs. Raptors\"},{\"market_id\":\"7429587\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-2.5)\"},{\"market_id\":\"7429604\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-3.5)\"},{\"market_id\":\"7429619\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-1.5)\"},{\"market_id\":\"7429648\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-5.5)\"},{\"market_id\":\"7429678\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Nuggets\\\"]\",\"question\":\"Spread: Raptors (-1.5)\"},{\"market_id\":\"7429692\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-7.5)\"},{\"market_id\":\"7429722\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Nuggets (-8.5)\"},{\"market_id\":\"7429596\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 227.5\"},{\"market_id\":\"7429612\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 225.5\"},{\"market_id\":\"7429626\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 229.5\"},{\"market_id\":\"7429641\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 223.5\"},{\"market_id\":\"7429656\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 231.5\"},{\"market_id\":\"7429700\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 219.5\"},{\"market_id\":\"7429714\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 235.5\"},{\"market_id\":\"7429729\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.63\\\", \\\"0.37\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 217.5\"},{\"market_id\":\"7429744\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.22\\\", \\\"0.78\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 237.5\"},{\"market_id\":\"7429931\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.87\\\", \\\"0.13\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 203.5\"},{\"market_id\":\"7433918\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 224.5\"},{\"market_id\":\"7437290\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Raptors: O/U 222.5\"}]"
     }
   ],
-  "last_updated": "2026-11-29T10:49:01.374270+00:00"
+  "last_updated": "2026-11-29T11:45:57.421138+00:00"
 }
