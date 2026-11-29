@@ -5288,7 +5288,277 @@
         }
       ],
       "signature": "[{\"market_id\":\"7058825\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Knicks\\\"]\",\"question\":\"Hawks vs. Knicks\"},{\"market_id\":\"7436069\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-6.5)\"},{\"market_id\":\"7436074\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-5.5)\"},{\"market_id\":\"7436080\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-7.5)\"},{\"market_id\":\"7436086\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-4.5)\"},{\"market_id\":\"7436092\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-8.5)\"},{\"market_id\":\"7436098\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-3.5)\"},{\"market_id\":\"7436104\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-9.5)\"},{\"market_id\":\"7436118\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-12.5)\"},{\"market_id\":\"7436126\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-16.5)\"},{\"market_id\":\"7436144\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.085\\\", \\\"0.915\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Hawks (-13.5)\"},{\"market_id\":\"7436148\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Hawks (-15.5)\"},{\"market_id\":\"7436070\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 217.5\"},{\"market_id\":\"7436077\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 215.5\"},{\"market_id\":\"7436083\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 219.5\"},{\"market_id\":\"7436089\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 213.5\"},{\"market_id\":\"7436095\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 221.5\"},{\"market_id\":\"7436101\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.635\\\", \\\"0.365\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 211.5\"},{\"market_id\":\"7436107\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 223.5\"},{\"market_id\":\"7436113\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 225.5\"},{\"market_id\":\"7436117\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.28\\\", \\\"0.72\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 227.5\"},{\"market_id\":\"7436121\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 229.5\"}]"
+    },
+    {
+      "captured_at": "2026-11-29T09:48:45.014212+00:00",
+      "markets": [
+        {
+          "market_id": "7058825",
+          "market_type": "moneyline",
+          "question": "Hawks vs. Knicks",
+          "slug": "nba-atl-nyk-2026-11-29",
+          "outcomes": "[\"Hawks\", \"Knicks\"]",
+          "outcome_prices": "[\"0.335\", \"0.665\"]",
+          "volume_24h": 11690.619911,
+          "liquidity": "76713.4673",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436069",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-6.5)",
+          "slug": "nba-atl-nyk-2026-11-29-spread-home-6pt5",
+          "outcomes": "[\"Knicks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 1009.876809,
+          "liquidity": "31163.3956",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436074",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-5.5)",
+          "slug": "nba-atl-nyk-2026-11-29-spread-home-5pt5",
+          "outcomes": "[\"Knicks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 256.376929,
+          "liquidity": "35510.5469",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436080",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-7.5)",
+          "slug": "nba-atl-nyk-2026-11-29-spread-home-7pt5",
+          "outcomes": "[\"Knicks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 4200.581291,
+          "liquidity": "25210.4779",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436086",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-4.5)",
+          "slug": "nba-atl-nyk-2026-11-29-spread-home-4pt5",
+          "outcomes": "[\"Knicks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 168.907408,
+          "liquidity": "29588.5001",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436092",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-8.5)",
+          "slug": "nba-atl-nyk-2026-11-29-spread-home-8pt5",
+          "outcomes": "[\"Knicks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.4\", \"0.6\"]",
+          "volume_24h": 17.007751,
+          "liquidity": "25255.3132",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436098",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-3.5)",
+          "slug": "nba-atl-nyk-2026-11-29-spread-home-3pt5",
+          "outcomes": "[\"Knicks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 59.230000000000004,
+          "liquidity": "27524.8648",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436104",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-9.5)",
+          "slug": "nba-atl-nyk-2026-11-29-spread-home-9pt5",
+          "outcomes": "[\"Knicks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.365\", \"0.635\"]",
+          "volume_24h": 31.71875,
+          "liquidity": "14239.4326",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436118",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-12.5)",
+          "slug": "nba-atl-nyk-2026-11-29-spread-home-12pt5",
+          "outcomes": "[\"Knicks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.275\", \"0.725\"]",
+          "volume_24h": 5,
+          "liquidity": "15226.2509",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436126",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-16.5)",
+          "slug": "nba-atl-nyk-2026-11-29-spread-home-16pt5",
+          "outcomes": "[\"Knicks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.185\", \"0.815\"]",
+          "volume_24h": 154.8,
+          "liquidity": "12464.2625",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436144",
+          "market_type": "spread",
+          "question": "Spread: Hawks (-13.5)",
+          "slug": "nba-atl-nyk-2026-11-29-spread-away-13pt5",
+          "outcomes": "[\"Hawks\", \"Knicks\"]",
+          "outcome_prices": "[\"0.085\", \"0.915\"]",
+          "volume_24h": 21.276583,
+          "liquidity": "8823.2851",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436148",
+          "market_type": "spread",
+          "question": "Spread: Hawks (-15.5)",
+          "slug": "nba-atl-nyk-2026-11-29-spread-away-15pt5",
+          "outcomes": "[\"Hawks\", \"Knicks\"]",
+          "outcome_prices": "[\"0.055\", \"0.945\"]",
+          "volume_24h": 31.25,
+          "liquidity": "9496.287",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436070",
+          "market_type": "total",
+          "question": "Hawks vs. Knicks: O/U 217.5",
+          "slug": "nba-atl-nyk-2026-11-29-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 940.026152,
+          "liquidity": "31864.1554",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436077",
+          "market_type": "total",
+          "question": "Hawks vs. Knicks: O/U 215.5",
+          "slug": "nba-atl-nyk-2026-11-29-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 450.855186,
+          "liquidity": "22997.602",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436083",
+          "market_type": "total",
+          "question": "Hawks vs. Knicks: O/U 219.5",
+          "slug": "nba-atl-nyk-2026-11-29-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 114.98,
+          "liquidity": "27646.8983",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436089",
+          "market_type": "total",
+          "question": "Hawks vs. Knicks: O/U 213.5",
+          "slug": "nba-atl-nyk-2026-11-29-total-213pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.59\", \"0.41\"]",
+          "volume_24h": 375.160715,
+          "liquidity": "13410.934",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436095",
+          "market_type": "total",
+          "question": "Hawks vs. Knicks: O/U 221.5",
+          "slug": "nba-atl-nyk-2026-11-29-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 8.19672,
+          "liquidity": "12220.1888",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436101",
+          "market_type": "total",
+          "question": "Hawks vs. Knicks: O/U 211.5",
+          "slug": "nba-atl-nyk-2026-11-29-total-211pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.63\", \"0.37\"]",
+          "volume_24h": 385.42623,
+          "liquidity": "14002.4349",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436107",
+          "market_type": "total",
+          "question": "Hawks vs. Knicks: O/U 223.5",
+          "slug": "nba-atl-nyk-2026-11-29-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.355\", \"0.645\"]",
+          "volume_24h": 88,
+          "liquidity": "10479.1947",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436113",
+          "market_type": "total",
+          "question": "Hawks vs. Knicks: O/U 225.5",
+          "slug": "nba-atl-nyk-2026-11-29-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.32\", \"0.68\"]",
+          "volume_24h": 11,
+          "liquidity": "11395.5168",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436117",
+          "market_type": "total",
+          "question": "Hawks vs. Knicks: O/U 227.5",
+          "slug": "nba-atl-nyk-2026-11-29-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.28\", \"0.72\"]",
+          "volume_24h": 11,
+          "liquidity": "11096.33",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        },
+        {
+          "market_id": "7436121",
+          "market_type": "total",
+          "question": "Hawks vs. Knicks: O/U 229.5",
+          "slug": "nba-atl-nyk-2026-11-29-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.24\", \"0.76\"]",
+          "volume_24h": 10,
+          "liquidity": "10442.4706",
+          "end_date": "2026-11-29T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-nyk-2026-11-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7058825\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Knicks\\\"]\",\"question\":\"Hawks vs. Knicks\"},{\"market_id\":\"7436069\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-6.5)\"},{\"market_id\":\"7436074\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-5.5)\"},{\"market_id\":\"7436080\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-7.5)\"},{\"market_id\":\"7436086\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-4.5)\"},{\"market_id\":\"7436092\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-8.5)\"},{\"market_id\":\"7436098\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-3.5)\"},{\"market_id\":\"7436104\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-9.5)\"},{\"market_id\":\"7436118\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-12.5)\"},{\"market_id\":\"7436126\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Knicks (-16.5)\"},{\"market_id\":\"7436144\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.085\\\", \\\"0.915\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Hawks (-13.5)\"},{\"market_id\":\"7436148\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Hawks (-15.5)\"},{\"market_id\":\"7436070\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 217.5\"},{\"market_id\":\"7436077\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 215.5\"},{\"market_id\":\"7436083\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 219.5\"},{\"market_id\":\"7436089\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 213.5\"},{\"market_id\":\"7436095\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 221.5\"},{\"market_id\":\"7436101\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.63\\\", \\\"0.37\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 211.5\"},{\"market_id\":\"7436107\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 223.5\"},{\"market_id\":\"7436113\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 225.5\"},{\"market_id\":\"7436117\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.28\\\", \\\"0.72\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 227.5\"},{\"market_id\":\"7436121\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.24\\\", \\\"0.76\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Knicks: O/U 229.5\"}]"
     }
   ],
-  "last_updated": "2026-11-29T08:45:45.035816+00:00"
+  "last_updated": "2026-11-29T09:48:45.014212+00:00"
 }
