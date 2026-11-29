@@ -4454,7 +4454,241 @@
         }
       ],
       "signature": "[{\"market_id\":\"7058837\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Warriors\\\"]\",\"question\":\"Clippers vs. Warriors\"},{\"market_id\":\"7429588\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-4.5)\"},{\"market_id\":\"7429606\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-3.5)\"},{\"market_id\":\"7429620\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-5.5)\"},{\"market_id\":\"7429635\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-2.5)\"},{\"market_id\":\"7429649\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-6.5)\"},{\"market_id\":\"7429664\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-1.5)\"},{\"market_id\":\"7429679\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-7.5)\"},{\"market_id\":\"7429708\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-9.5)\"},{\"market_id\":\"7429723\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Warriors\\\"]\",\"question\":\"Spread: Clippers (-1.5)\"},{\"market_id\":\"7429597\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 217.5\"},{\"market_id\":\"7429613\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 215.5\"},{\"market_id\":\"7429628\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 219.5\"},{\"market_id\":\"7429657\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 221.5\"},{\"market_id\":\"7429701\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.65\\\", \\\"0.35\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 209.5\"},{\"market_id\":\"7429716\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 225.5\"},{\"market_id\":\"7429803\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.19\\\", \\\"0.81\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 231.5\"},{\"market_id\":\"7433919\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 216.5\"}]"
+    },
+    {
+      "captured_at": "2026-11-29T14:50:31.546005+00:00",
+      "markets": [
+        {
+          "market_id": "7058837",
+          "market_type": "moneyline",
+          "question": "Clippers vs. Warriors",
+          "slug": "nba-lac-gsw-2026-11-29",
+          "outcomes": "[\"Clippers\", \"Warriors\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 6299.144133,
+          "liquidity": "130651.1337",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429588",
+          "market_type": "spread",
+          "question": "Spread: Warriors (-4.5)",
+          "slug": "nba-lac-gsw-2026-11-29-spread-home-4pt5",
+          "outcomes": "[\"Warriors\", \"Clippers\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 357.732143,
+          "liquidity": "37555.3423",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429606",
+          "market_type": "spread",
+          "question": "Spread: Warriors (-3.5)",
+          "slug": "nba-lac-gsw-2026-11-29-spread-home-3pt5",
+          "outcomes": "[\"Warriors\", \"Clippers\"]",
+          "outcome_prices": "[\"0.48\", \"0.52\"]",
+          "volume_24h": 5588.234105000001,
+          "liquidity": "60634.1879",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429620",
+          "market_type": "spread",
+          "question": "Spread: Warriors (-5.5)",
+          "slug": "nba-lac-gsw-2026-11-29-spread-home-5pt5",
+          "outcomes": "[\"Warriors\", \"Clippers\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 96.05,
+          "liquidity": "40943.075",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429635",
+          "market_type": "spread",
+          "question": "Spread: Warriors (-2.5)",
+          "slug": "nba-lac-gsw-2026-11-29-spread-home-2pt5",
+          "outcomes": "[\"Warriors\", \"Clippers\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 3503.798385,
+          "liquidity": "69226.2251",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429649",
+          "market_type": "spread",
+          "question": "Spread: Warriors (-6.5)",
+          "slug": "nba-lac-gsw-2026-11-29-spread-home-6pt5",
+          "outcomes": "[\"Warriors\", \"Clippers\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 5,
+          "liquidity": "22466.1607",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429664",
+          "market_type": "spread",
+          "question": "Spread: Warriors (-1.5)",
+          "slug": "nba-lac-gsw-2026-11-29-spread-home-1pt5",
+          "outcomes": "[\"Warriors\", \"Clippers\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 89.691667,
+          "liquidity": "43679.1765",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429679",
+          "market_type": "spread",
+          "question": "Spread: Warriors (-7.5)",
+          "slug": "nba-lac-gsw-2026-11-29-spread-home-7pt5",
+          "outcomes": "[\"Warriors\", \"Clippers\"]",
+          "outcome_prices": "[\"0.355\", \"0.645\"]",
+          "volume_24h": 59,
+          "liquidity": "23102.2724",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429708",
+          "market_type": "spread",
+          "question": "Spread: Warriors (-9.5)",
+          "slug": "nba-lac-gsw-2026-11-29-spread-home-9pt5",
+          "outcomes": "[\"Warriors\", \"Clippers\"]",
+          "outcome_prices": "[\"0.3\", \"0.7\"]",
+          "volume_24h": 109.166667,
+          "liquidity": "20905.9446",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429723",
+          "market_type": "spread",
+          "question": "Spread: Clippers (-1.5)",
+          "slug": "nba-lac-gsw-2026-11-29-spread-away-1pt5",
+          "outcomes": "[\"Clippers\", \"Warriors\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 5,
+          "liquidity": "44135.5325",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429781",
+          "market_type": "spread",
+          "question": "Spread: Clippers (-5.5)",
+          "slug": "nba-lac-gsw-2026-11-29-spread-away-5pt5",
+          "outcomes": "[\"Clippers\", \"Warriors\"]",
+          "outcome_prices": "[\"0.275\", \"0.725\"]",
+          "volume_24h": 99.197366,
+          "liquidity": "22636.2243",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429597",
+          "market_type": "total",
+          "question": "Clippers vs. Warriors: O/U 217.5",
+          "slug": "nba-lac-gsw-2026-11-29-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.46\", \"0.54\"]",
+          "volume_24h": 19.897558,
+          "liquidity": "47606.7068",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429613",
+          "market_type": "total",
+          "question": "Clippers vs. Warriors: O/U 215.5",
+          "slug": "nba-lac-gsw-2026-11-29-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 776.178735,
+          "liquidity": "74676.3212",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429628",
+          "market_type": "total",
+          "question": "Clippers vs. Warriors: O/U 219.5",
+          "slug": "nba-lac-gsw-2026-11-29-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 8.278689,
+          "liquidity": "31305.1941",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429657",
+          "market_type": "total",
+          "question": "Clippers vs. Warriors: O/U 221.5",
+          "slug": "nba-lac-gsw-2026-11-29-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 7.631579,
+          "liquidity": "27221.8083",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429701",
+          "market_type": "total",
+          "question": "Clippers vs. Warriors: O/U 209.5",
+          "slug": "nba-lac-gsw-2026-11-29-total-209pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.64\", \"0.36\"]",
+          "volume_24h": 6,
+          "liquidity": "28730.6223",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429716",
+          "market_type": "total",
+          "question": "Clippers vs. Warriors: O/U 225.5",
+          "slug": "nba-lac-gsw-2026-11-29-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.295\", \"0.705\"]",
+          "volume_24h": 16.129033,
+          "liquidity": "27095.7349",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7429803",
+          "market_type": "total",
+          "question": "Clippers vs. Warriors: O/U 231.5",
+          "slug": "nba-lac-gsw-2026-11-29-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.195\", \"0.805\"]",
+          "volume_24h": 1.219511,
+          "liquidity": "18755.9129",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        },
+        {
+          "market_id": "7433919",
+          "market_type": "total",
+          "question": "Clippers vs. Warriors: O/U 216.5",
+          "slug": "nba-lac-gsw-2026-11-29-total-216pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 2.040817,
+          "liquidity": "55079.9894",
+          "end_date": "2026-11-30T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-gsw-2026-11-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7058837\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Warriors\\\"]\",\"question\":\"Clippers vs. Warriors\"},{\"market_id\":\"7429588\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-4.5)\"},{\"market_id\":\"7429606\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-3.5)\"},{\"market_id\":\"7429620\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-5.5)\"},{\"market_id\":\"7429635\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-2.5)\"},{\"market_id\":\"7429649\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-6.5)\"},{\"market_id\":\"7429664\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-1.5)\"},{\"market_id\":\"7429679\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-7.5)\"},{\"market_id\":\"7429708\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Warriors (-9.5)\"},{\"market_id\":\"7429723\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Warriors\\\"]\",\"question\":\"Spread: Clippers (-1.5)\"},{\"market_id\":\"7429781\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Warriors\\\"]\",\"question\":\"Spread: Clippers (-5.5)\"},{\"market_id\":\"7429597\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.46\\\", \\\"0.54\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 217.5\"},{\"market_id\":\"7429613\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 215.5\"},{\"market_id\":\"7429628\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 219.5\"},{\"market_id\":\"7429657\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 221.5\"},{\"market_id\":\"7429701\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.64\\\", \\\"0.36\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 209.5\"},{\"market_id\":\"7429716\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 225.5\"},{\"market_id\":\"7429803\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.195\\\", \\\"0.805\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 231.5\"},{\"market_id\":\"7433919\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Warriors: O/U 216.5\"}]"
     }
   ],
-  "last_updated": "2026-11-29T13:59:31.725237+00:00"
+  "last_updated": "2026-11-29T14:50:31.546005+00:00"
 }
