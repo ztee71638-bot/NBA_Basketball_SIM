@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T21:19:20.884692+00:00",
+  "last_updated": "2026-11-29T22:18:43.728198+00:00",
   "source": "ESPN game summaries",
   "games": [
     {
@@ -223,9 +223,71 @@
       "date": "2026-11-29T22:00Z",
       "home_team": "UTA",
       "away_team": "PHX",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "3102530",
+          "name": "Jusuf Nurkic",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "4432811",
+          "name": "Josh Green",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4433627",
+          "name": "Keyonte George",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4873138",
+          "name": "Ace Bailey",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "5041955",
+          "name": "Darryn Peterson",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "3155526",
+          "name": "Dillon Brooks",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4066383",
+          "name": "Miles Bridges",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4601023",
+          "name": "Oso Ighodaro",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "3136193",
+          "name": "Devin Booker",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4437244",
+          "name": "Jalen Green",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {
