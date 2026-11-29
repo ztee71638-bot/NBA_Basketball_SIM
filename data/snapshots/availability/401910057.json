@@ -1,0 +1,190 @@
+{
+  "game_id": "401910057",
+  "game_date": "2026-11-29T23:00Z",
+  "home_team": "TOR",
+  "away_team": "DEN",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-11-29T15:39:49.884146+00:00",
+      "minutes_to_tipoff": 440.2,
+      "injuries": [
+        {
+          "athlete_id": "4395625",
+          "name": "RJ Barrett",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-11-19T21:13Z",
+          "return_date": "2026-12-13",
+          "short_comment": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
+          "long_comment": "Based on his re-evaluation timeline, Barrett likely won't return to game action until mid-December at the earliest. Jamison Battle, Allen Graves and Jamal Shead are candidates for increased playing time in Barrett's absence, especially while Kawhi Leonard (knee) is also sidelined.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4395724",
+          "name": "Immanuel Quickley",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Right",
+          "date": "2026-11-29T00:36Z",
+          "return_date": "2026-11-29",
+          "short_comment": "Quickley (foot) is questionable to play Sunday's game against Denver, Josh Lewenberg of TSN.ca reports.",
+          "long_comment": "Quickley appeared on Saturday's injury report due to a sore right foot. He's coming off posting the third triple-double of his seven-year career during Friday's 124-100 win over the Nets. Quickley racked up 24 points, 10 rebounds, 14 assists and one steal to go along with four triples in 38 minutes.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4684272",
+          "name": "Ja'Kobe Walter",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Right",
+          "date": "2026-11-29T00:31Z",
+          "return_date": "2026-11-29",
+          "short_comment": "Walter (quadriceps) is questionable to play Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports.",
+          "long_comment": "Walter was forced to leave Friday's 124-100 win over Brooklyn due to a right quad contusion, so it's not too surprising to see him listed as questionable with just one day off in between games. Walter has been a bright spot for the Raptors in his third season, averaging career highs across the board with 11.6 points, 4.0 rebounds, 2.2 assists, 1.2 steals and 2.3 three-pointers in 31.3 minutes over 18 contests (16 starts).",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5093267",
+          "name": "Collin Murray-Boyles",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Left",
+          "date": "2026-11-29T00:32Z",
+          "return_date": "2026-11-29",
+          "short_comment": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.",
+          "long_comment": "Murray-Boyles posted an impressive stat line against the Nets on Friday, delivering 19 points (4-9 FG, 1-2 3Pt, 10-11 FT), seven rebounds, one assist and two steals over 25 minutes. He's competing with Jakob Poeltl for the starting role, but even if he comes off the bench, he should see steady playing time. If he doesn't suit up Sunday, Jamison Battle and Trayce Jackson-Davis would be in line to see more minutes in the frontcourt.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "6450",
+          "name": "Kawhi Leonard",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-11-24T21:15Z",
+          "return_date": "2026-12-03",
+          "short_comment": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.",
+          "long_comment": "Leonard continues to progress in his recovery, and the Raptors are expected to provide another update in a week. Collin Murray-Boyles and Allen Graves will likely continue seeing increased burn for as long as Leonard is sidelined.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910057",
+        "date": "2026-11-29T23:00Z",
+        "home_team": "TOR",
+        "away_team": "DEN",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4395625",
+            "name": "RJ Barrett",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-11-19T21:13Z",
+            "return_date": "2026-12-13",
+            "short_comment": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
+            "long_comment": "Based on his re-evaluation timeline, Barrett likely won't return to game action until mid-December at the earliest. Jamison Battle, Allen Graves and Jamal Shead are candidates for increased playing time in Barrett's absence, especially while Kawhi Leonard (knee) is also sidelined.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4395724",
+            "name": "Immanuel Quickley",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Right",
+            "date": "2026-11-29T00:36Z",
+            "return_date": "2026-11-29",
+            "short_comment": "Quickley (foot) is questionable to play Sunday's game against Denver, Josh Lewenberg of TSN.ca reports.",
+            "long_comment": "Quickley appeared on Saturday's injury report due to a sore right foot. He's coming off posting the third triple-double of his seven-year career during Friday's 124-100 win over the Nets. Quickley racked up 24 points, 10 rebounds, 14 assists and one steal to go along with four triples in 38 minutes.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4684272",
+            "name": "Ja'Kobe Walter",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Right",
+            "date": "2026-11-29T00:31Z",
+            "return_date": "2026-11-29",
+            "short_comment": "Walter (quadriceps) is questionable to play Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports.",
+            "long_comment": "Walter was forced to leave Friday's 124-100 win over Brooklyn due to a right quad contusion, so it's not too surprising to see him listed as questionable with just one day off in between games. Walter has been a bright spot for the Raptors in his third season, averaging career highs across the board with 11.6 points, 4.0 rebounds, 2.2 assists, 1.2 steals and 2.3 three-pointers in 31.3 minutes over 18 contests (16 starts).",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5093267",
+            "name": "Collin Murray-Boyles",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Left",
+            "date": "2026-11-29T00:32Z",
+            "return_date": "2026-11-29",
+            "short_comment": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.",
+            "long_comment": "Murray-Boyles posted an impressive stat line against the Nets on Friday, delivering 19 points (4-9 FG, 1-2 3Pt, 10-11 FT), seven rebounds, one assist and two steals over 25 minutes. He's competing with Jakob Poeltl for the starting role, but even if he comes off the bench, he should see steady playing time. If he doesn't suit up Sunday, Jamison Battle and Trayce Jackson-Davis would be in line to see more minutes in the frontcourt.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "6450",
+            "name": "Kawhi Leonard",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-11-24T21:15Z",
+            "return_date": "2026-12-03",
+            "short_comment": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.",
+            "long_comment": "Leonard continues to progress in his recovery, and the Raptors are expected to provide another update in a week. Collin Murray-Boyles and Allen Graves will likely continue seeing increased burn for as long as Leonard is sidelined.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910057",
+          "date": "2026-11-29T23:00Z",
+          "home_team": "TOR",
+          "away_team": "DEN",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-11-29T15:39:49.884146+00:00"
+}
