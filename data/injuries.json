@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T15:39:49.882470+00:00",
+  "last_updated": "2026-11-29T16:28:06.214308+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -98,10 +98,10 @@
       "team": "BKN",
       "team_name": "Brooklyn Nets",
       "position": "C",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
       "side": "Left",
-      "date": "2026-11-28T18:05Z",
+      "date": "2026-11-29T16:07Z",
       "return_date": "2026-11-30",
       "short_comment": "Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports.",
       "long_comment": "Wagner injured his left knee during Wednesday's win over Milwaukee and will now sit out a second consecutive game as a result. Grant Nelson should continue to get more minutes in Wagner's absence.",
@@ -252,9 +252,24 @@
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
       "date": "2026-11-16T22:06Z",
-      "return_date": "2026-11-29",
+      "return_date": "2026-12-01",
       "short_comment": "Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a right great toe sprain, and he'll be re-evaluated in the next 7-to-10 days.",
       "long_comment": "Mobley is set to miss his third straight game Monday since suffering the injury, and he's slated to miss at least the next week while on the mend. The Cavs should have a better idea on when he'll return to the court as he begins to progress through the treatment and rehab phase.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "6442",
+      "name": "Kyrie Irving",
+      "team": "DAL",
+      "team_name": "Dallas Mavericks",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-11-29T16:06Z",
+      "return_date": "2026-11-30",
+      "short_comment": "Irving (knee) has been ruled out for Friday's game against the Suns, Noah Weber of TheSmokingCuban.com reports.",
+      "long_comment": "The Mavericks will give Irving a breather to manage his surgically repaired left knee. His absence will likely open up more playmaking opportunities for Cooper Flagg; meanwhile, Max Christie and Naji Marshall are likely to receive a bump in playing time.",
       "source": "ESPN"
     },
     {
@@ -270,21 +285,6 @@
       "return_date": "2026-11-30",
       "short_comment": "Martin didn't return for the second half of Friday's win over the Suns due to a left ankle sprain, Grant Afseth of DallasHoopsJournal.com reports.",
       "long_comment": "Martin finished the game with five points (2-6 FG, 1-5 3Pt), three rebounds, four assists and a steal across 14 minutes. Further tests will be needed to determine the severity of the injury, but Martin should be considered questionable to face the Celtics on Monday.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "6442",
-      "name": "Kyrie Irving",
-      "team": "DAL",
-      "team_name": "Dallas Mavericks",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-11-28T00:30Z",
-      "return_date": "2026-11-30",
-      "short_comment": "Irving (knee) has been ruled out for Friday's game against the Suns, Noah Weber of TheSmokingCuban.com reports.",
-      "long_comment": "The Mavericks will give Irving a breather to manage his surgically repaired left knee. His absence will likely open up more playmaking opportunities for Cooper Flagg; meanwhile, Max Christie and Naji Marshall are likely to receive a bump in playing time.",
       "source": "ESPN"
     },
     {
@@ -348,6 +348,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4433621",
+      "name": "Jalen Duren",
+      "team": "DET",
+      "team_name": "Detroit Pistons",
+      "position": "C",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-11-29T15:33Z",
+      "return_date": "2026-11-30",
+      "short_comment": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Saturday.",
+      "long_comment": "Duren is getting back into shape by practicing with the affiliate team as he nears his return from a strain that has sidelined him since October. Having played a vital role prior to the issue, his availability would be excellent news for Detroit, though his return to the court might be gradual. John Collins and Paul Reed remain the primary fill-in options while Duren works on his recovery.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "3157465",
       "name": "Duncan Robinson",
       "team": "DET",
@@ -375,21 +390,6 @@
       "return_date": "2026-11-30",
       "short_comment": "Cunningham (knee) has been ruled out for Sunday's game against Orlando, Eric Vincent of ClutchPoints.com reports.",
       "long_comment": "Cunningham will miss a third straight game due to a knee injury. Daniss Jenkins should continue to start in Cunningham's place, while Isaiah Joe and Elijah Harkless will keep getting increased burn off Detroit's bench. It's the first night of a back-to-back set for the Pistons, so we'll have to wait and see what Cunningham's status will be for Monday versus the Nuggets.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4433621",
-      "name": "Jalen Duren",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
-      "position": "C",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Right",
-      "date": "2026-11-26T15:31Z",
-      "return_date": "2026-11-30",
-      "short_comment": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Wednesday.",
-      "long_comment": "Duren has been dealing with a hamstring strain since October, and his return is not yet expected in immediate contests. The fact that he has practiced with the G League club is still a good sign as he makes progress in his recovery. Duren would be a reliable source of production once he's healthy, but until then, John Collins and Paul Reed may continue to absorb his responsibilities at center.",
       "source": "ESPN"
     },
     {
@@ -618,6 +618,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4600663",
+      "name": "Zach Edey",
+      "team": "MEM",
+      "team_name": "Memphis Grizzlies",
+      "position": "C",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-11-29T16:04Z",
+      "return_date": "2026-12-01",
+      "short_comment": "Edey (ankle) has been ruled out for Sunday's game against the Lakers.",
+      "long_comment": "Edey has been dealing with left ankle soreness recently, and he'll miss Sunday's contest after totaling just 21 minutes of action in his last two appearances. With Isaiah Stewart (hip) in jeopardy of joining Edey on the inactive list, Taylor Hendricks and Quinten Post could both see an uptick in minutes. Edey's next chance to play will come Tuesday at Philadelphia.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4432810",
       "name": "Isaiah Stewart",
       "team": "MEM",
@@ -630,21 +645,6 @@
       "return_date": "2026-11-29",
       "short_comment": "Stewart (hip) is listed as questionable for Sunday's game against the Lakers.",
       "long_comment": "Stewart is in danger of missing his second consecutive contest. If he's not available versus the Lakers, Quinten Post should continue to be more involved.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4600663",
-      "name": "Zach Edey",
-      "team": "MEM",
-      "team_name": "Memphis Grizzlies",
-      "position": "C",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-11-28T23:12Z",
-      "return_date": "2026-11-29",
-      "short_comment": "Edey is doubtful for Sunday's game against the Lakers due to left ankle soreness.",
-      "long_comment": "Edey was limited to 12 minutes Friday, finishing with five points and six rebounds. The doubtful tag makes it unlikely that he'll suit up Sunday, and that would cause a big problem for Memphis since Isaiah Stewart (hip) is questionable as well.",
       "source": "ESPN"
     },
     {
@@ -918,6 +918,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "3934719",
+      "name": "OG Anunoby",
+      "team": "NY",
+      "team_name": "New York Knicks",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-11-29T16:14Z",
+      "return_date": "2026-11-29",
+      "short_comment": "Anunoby (calf) is listed as questionable for Sunday's game against the Hawks.",
+      "long_comment": "Anunoby is in danger of missing a fifth consecutive contest due to a left calf strain, though the questionable tag is a step in the right direction. If the 29-year-old forward remains sidelined, Landry Shamet would likely stay in the starting five.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "6585",
       "name": "Andre Drummond",
       "team": "NY",
@@ -975,21 +990,6 @@
       "return_date": "2026-11-29",
       "short_comment": "McBride (groin) is questionable for Sunday's game against the Hawks.",
       "long_comment": "McBride has missed each of New York's last three games because of his groin injury. He likely wouldn't make a large impact if he were to return Sunday after scoring exactly three points in each of his last four appearances.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3934719",
-      "name": "OG Anunoby",
-      "team": "NY",
-      "team_name": "New York Knicks",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-11-27T18:20Z",
-      "return_date": "2026-11-29",
-      "short_comment": "Anunoby (calf) has been ruled out for Friday's game against the Heat. The forward was previously listed as doubtful and will miss his third consecutive contest due to a left calf strain.",
-      "long_comment": "Landry Shamet could remain in the starting lineup, while Josh Hart may absorb additional responsibilities on the wing. Anunoby's return to on-court activities is encouraging, but his next opportunity to play comes Sunday against Atlanta.",
       "source": "ESPN"
     },
     {

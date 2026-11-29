@@ -94,7 +94,97 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-11-29T16:28:06.216115+00:00",
+      "minutes_to_tipoff": 241.9,
+      "injuries": [
+        {
+          "athlete_id": "4432158",
+          "name": "Evan Mobley",
+          "team": "CLE",
+          "team_name": "Cleveland Cavaliers",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-11-16T22:06Z",
+          "return_date": "2026-12-01",
+          "short_comment": "Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a right great toe sprain, and he'll be re-evaluated in the next 7-to-10 days.",
+          "long_comment": "Mobley is set to miss his third straight game Monday since suffering the injury, and he's slated to miss at least the next week while on the mend. The Cavs should have a better idea on when he'll return to the court as he begins to progress through the treatment and rehab phase.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5106268",
+          "name": "Nae'Qwan Tomlin",
+          "team": "CLE",
+          "team_name": "Cleveland Cavaliers",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-11-29T01:45Z",
+          "return_date": "2026-12-15",
+          "short_comment": "Tomlin (back) will remain on the inactive list for Sunday's game against the Heat.",
+          "long_comment": "Tomlin remains without a timetable to return from a lower-back stress reaction. He's still yet to appear in a game in 2026-27, and he should be considered week-to-week until the Cavs provide a firm update.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910054",
+        "date": "2026-11-29T20:30Z",
+        "home_team": "CLE",
+        "away_team": "MIA",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4432158",
+            "name": "Evan Mobley",
+            "team": "CLE",
+            "team_name": "Cleveland Cavaliers",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-11-16T22:06Z",
+            "return_date": "2026-12-01",
+            "short_comment": "Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a right great toe sprain, and he'll be re-evaluated in the next 7-to-10 days.",
+            "long_comment": "Mobley is set to miss his third straight game Monday since suffering the injury, and he's slated to miss at least the next week while on the mend. The Cavs should have a better idea on when he'll return to the court as he begins to progress through the treatment and rehab phase.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5106268",
+            "name": "Nae'Qwan Tomlin",
+            "team": "CLE",
+            "team_name": "Cleveland Cavaliers",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-11-29T01:45Z",
+            "return_date": "2026-12-15",
+            "short_comment": "Tomlin (back) will remain on the inactive list for Sunday's game against the Heat.",
+            "long_comment": "Tomlin remains without a timetable to return from a lower-back stress reaction. He's still yet to appear in a game in 2026-27, and he should be considered week-to-week until the Cavs provide a firm update.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910054",
+          "date": "2026-11-29T20:30Z",
+          "home_team": "CLE",
+          "away_team": "MIA",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-11-29T12:52:16.683302+00:00"
+  "last_updated": "2026-11-29T16:28:06.216115+00:00"
 }
