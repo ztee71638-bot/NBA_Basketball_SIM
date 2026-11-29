@@ -939,9 +939,21 @@
       "confidence": 0.604594,
       "model_version": "opponent-weighted-score-v1",
       "created_at": "2026-11-27T00:02:02.131032+00:00",
-      "prediction_status": "pregame",
-      "actual": null,
-      "evaluation": null
+      "prediction_status": "final",
+      "actual": {
+        "home_score": 108,
+        "away_score": 107,
+        "winner": "CHI",
+        "finalized_at": "2026-11-29T04:01:56.141407+00:00",
+        "source": "ESPN scoreboard"
+      },
+      "evaluation": {
+        "winner_correct": true,
+        "home_score_absolute_error": 11.32,
+        "away_score_absolute_error": 9.47,
+        "combined_score_absolute_error": 20.79,
+        "brier_score": 0.156346
+      }
     },
     {
       "game_id": "401910049",
@@ -955,9 +967,21 @@
       "confidence": 0.675716,
       "model_version": "opponent-weighted-score-v1",
       "created_at": "2026-11-27T00:02:02.131032+00:00",
-      "prediction_status": "pregame",
-      "actual": null,
-      "evaluation": null
+      "prediction_status": "final",
+      "actual": {
+        "home_score": 119,
+        "away_score": 111,
+        "winner": "MIL",
+        "finalized_at": "2026-11-29T04:01:56.141457+00:00",
+        "source": "ESPN scoreboard"
+      },
+      "evaluation": {
+        "winner_correct": false,
+        "home_score_absolute_error": 6.22,
+        "away_score_absolute_error": 5.08,
+        "combined_score_absolute_error": 11.3,
+        "brier_score": 0.456592
+      }
     },
     {
       "game_id": "401910050",
@@ -971,9 +995,21 @@
       "confidence": 0.701074,
       "model_version": "opponent-weighted-score-v1",
       "created_at": "2026-11-27T00:02:02.131032+00:00",
-      "prediction_status": "pregame",
-      "actual": null,
-      "evaluation": null
+      "prediction_status": "final",
+      "actual": {
+        "home_score": 131,
+        "away_score": 93,
+        "winner": "HOU",
+        "finalized_at": "2026-11-29T04:01:56.141465+00:00",
+        "source": "ESPN scoreboard"
+      },
+      "evaluation": {
+        "winner_correct": true,
+        "home_score_absolute_error": 12.77,
+        "away_score_absolute_error": 20.2,
+        "combined_score_absolute_error": 32.97,
+        "brier_score": 0.089357
+      }
     },
     {
       "game_id": "401910054",
@@ -1275,8 +1311,13 @@
     },
     "2026-11-29": {
       "predictions_saved": 10,
-      "games_evaluated": 0,
-      "pending_results": 10
+      "games_evaluated": 3,
+      "pending_results": 7,
+      "winner_accuracy": 0.6667,
+      "home_score_mae": 10.103,
+      "away_score_mae": 11.583,
+      "combined_score_mae_per_team": 10.843,
+      "brier_score": 0.2341
     },
     "2026-11-30": {
       "predictions_saved": 2,
@@ -1291,39 +1332,39 @@
   },
   "overall": {
     "predictions_saved": 52,
-    "games_evaluated": 33,
-    "pending_results": 19,
-    "winner_accuracy": 0.5455,
-    "home_score_mae": 10.122,
-    "away_score_mae": 8.438,
-    "combined_score_mae_per_team": 9.28,
-    "brier_score": 0.214
+    "games_evaluated": 36,
+    "pending_results": 16,
+    "winner_accuracy": 0.5556,
+    "home_score_mae": 10.12,
+    "away_score_mae": 8.7,
+    "combined_score_mae_per_team": 9.41,
+    "brier_score": 0.2156
   },
-  "updated_at": "2026-11-29T02:22:20.167773+00:00",
+  "updated_at": "2026-11-29T04:01:55.933346+00:00",
   "rolling": {
     "7d": {
       "predictions_saved": 36,
-      "games_evaluated": 33,
-      "pending_results": 3,
-      "winner_accuracy": 0.5455,
-      "home_score_mae": 10.122,
-      "away_score_mae": 8.438,
-      "combined_score_mae_per_team": 9.28,
-      "brier_score": 0.214
+      "games_evaluated": 36,
+      "pending_results": 0,
+      "winner_accuracy": 0.5556,
+      "home_score_mae": 10.12,
+      "away_score_mae": 8.7,
+      "combined_score_mae_per_team": 9.41,
+      "brier_score": 0.2156
     },
     "30d": {
       "predictions_saved": 36,
-      "games_evaluated": 33,
-      "pending_results": 3,
-      "winner_accuracy": 0.5455,
-      "home_score_mae": 10.122,
-      "away_score_mae": 8.438,
-      "combined_score_mae_per_team": 9.28,
-      "brier_score": 0.214
+      "games_evaluated": 36,
+      "pending_results": 0,
+      "winner_accuracy": 0.5556,
+      "home_score_mae": 10.12,
+      "away_score_mae": 8.7,
+      "combined_score_mae_per_team": 9.41,
+      "brier_score": 0.2156
     }
   },
   "last_run": {
-    "at": "2026-11-29T02:22:20.167773+00:00",
+    "at": "2026-11-29T04:01:55.933346+00:00",
     "scoreboard_dates_checked": [
       "20261128",
       "20261129",
