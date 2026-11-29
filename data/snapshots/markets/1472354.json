@@ -38,7 +38,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415563\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.765\\\", \\\"0.235\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Rockets vs. Clippers\"}]"
+    },
+    {
+      "captured_at": "2026-11-29T23:15:42.881695+00:00",
+      "markets": [
+        {
+          "market_id": "7415563",
+          "market_type": "moneyline",
+          "question": "Rockets vs. Clippers",
+          "slug": "nba-hou-lac-2026-12-10",
+          "outcomes": "[\"Rockets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.76\", \"0.24\"]",
+          "volume_24h": 20,
+          "liquidity": "185.9085",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415563\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.76\\\", \\\"0.24\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Rockets vs. Clippers\"}]"
     }
   ],
-  "last_updated": "2026-11-29T05:19:48.627460+00:00"
+  "last_updated": "2026-11-29T23:15:42.881695+00:00"
 }

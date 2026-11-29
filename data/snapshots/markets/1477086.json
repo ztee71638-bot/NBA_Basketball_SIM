@@ -1,0 +1,26 @@
+{
+  "event_id": "1477086",
+  "event_title": "Pistons vs. Pacers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-11-29T23:15:42.881695+00:00",
+      "markets": [
+        {
+          "market_id": "7442264",
+          "market_type": "moneyline",
+          "question": "Pistons vs. Pacers",
+          "slug": "nba-det-ind-2026-12-13",
+          "outcomes": "[\"Pistons\", \"Pacers\"]",
+          "outcome_prices": "[\"0.625\", \"0.375\"]",
+          "volume_24h": null,
+          "liquidity": "209.6791",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7442264\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.625\\\", \\\"0.375\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Pacers\\\"]\",\"question\":\"Pistons vs. Pacers\"}]"
+    }
+  ],
+  "last_updated": "2026-11-29T23:15:42.881695+00:00"
+}
