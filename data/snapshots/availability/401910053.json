@@ -184,7 +184,157 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-11-29T21:19:20.884967+00:00",
+      "minutes_to_tipoff": 40.7,
+      "injuries": [
+        {
+          "athlete_id": "4701232",
+          "name": "Mark Williams",
+          "team": "PHX",
+          "team_name": "Phoenix Suns",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-09-11T16:03Z",
+          "return_date": "2027-02-03",
+          "short_comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+          "long_comment": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3133602",
+          "name": "Svi Mykhailiuk",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-11-29T20:54Z",
+          "return_date": "2026-12-01",
+          "short_comment": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix.",
+          "long_comment": "Mykhailiuk will his first game of the season, and it couldn't have come at a worse time for the 29-year-old. He's averaged 17.4 points, 4.2 three-pointers, 4.0 rebounds and 2.4 assists in 29.4 minutes over the last five games. Mykhailiuk's absence should open up more opportunities for Brice Sensabaugh and Josh Okogie off the bench.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4066336",
+          "name": "Lauri Markkanen",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-11-11T18:22Z",
+          "return_date": "2027-01-04",
+          "short_comment": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
+          "long_comment": "Markkanen has missed two straight games due to what was being described as a right wrist sprain, but it appears the issue was much worse than initially thought. The talented big man now joins Jusuf Nurkic (foot) and Jaren Jackson (knee) on Utah's long-term injury list, while Keyonte George's status moving forward is unclear while dealing with an ankle sprain. Given all of the injuries, Ace Bailey and Darryn Peterson will have to lead the offense, while Isaiah Collier, Brice Sensabaugh, Svi Mykhailiuk, Josh Okogie and Josh Green are candidates for increased roles.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4277961",
+          "name": "Jaren Jackson Jr.",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-10-27T19:25Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
+          "long_comment": "Jackson sustained the injury early in Monday's loss to Memphis, and he's now expected to miss at least a month and a half of action. The star big man's absence creates a major void in the Utah lineup, one that is likely to be filled by a timeshare of Jaxson Hayes (shoulder), Kyle Filipowski and Mo Bamba. The Jazz could also shift Lauri Markkanen (wrist), when healthy, to the center spot at times, perhaps allowing Ace Bailey to spend more time at power forward.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910053",
+        "date": "2026-11-29T22:00Z",
+        "home_team": "UTA",
+        "away_team": "PHX",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4701232",
+            "name": "Mark Williams",
+            "team": "PHX",
+            "team_name": "Phoenix Suns",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-09-11T16:03Z",
+            "return_date": "2027-02-03",
+            "short_comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+            "long_comment": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3133602",
+            "name": "Svi Mykhailiuk",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-11-29T20:54Z",
+            "return_date": "2026-12-01",
+            "short_comment": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix.",
+            "long_comment": "Mykhailiuk will his first game of the season, and it couldn't have come at a worse time for the 29-year-old. He's averaged 17.4 points, 4.2 three-pointers, 4.0 rebounds and 2.4 assists in 29.4 minutes over the last five games. Mykhailiuk's absence should open up more opportunities for Brice Sensabaugh and Josh Okogie off the bench.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4066336",
+            "name": "Lauri Markkanen",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-11-11T18:22Z",
+            "return_date": "2027-01-04",
+            "short_comment": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
+            "long_comment": "Markkanen has missed two straight games due to what was being described as a right wrist sprain, but it appears the issue was much worse than initially thought. The talented big man now joins Jusuf Nurkic (foot) and Jaren Jackson (knee) on Utah's long-term injury list, while Keyonte George's status moving forward is unclear while dealing with an ankle sprain. Given all of the injuries, Ace Bailey and Darryn Peterson will have to lead the offense, while Isaiah Collier, Brice Sensabaugh, Svi Mykhailiuk, Josh Okogie and Josh Green are candidates for increased roles.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4277961",
+            "name": "Jaren Jackson Jr.",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-10-27T19:25Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
+            "long_comment": "Jackson sustained the injury early in Monday's loss to Memphis, and he's now expected to miss at least a month and a half of action. The star big man's absence creates a major void in the Utah lineup, one that is likely to be filled by a timeshare of Jaxson Hayes (shoulder), Kyle Filipowski and Mo Bamba. The Jazz could also shift Lauri Markkanen (wrist), when healthy, to the center spot at times, perhaps allowing Ace Bailey to spend more time at power forward.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910053",
+          "date": "2026-11-29T22:00Z",
+          "home_team": "UTA",
+          "away_team": "PHX",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-11-29T14:50:31.546005+00:00"
+  "last_updated": "2026-11-29T21:19:20.884967+00:00"
 }

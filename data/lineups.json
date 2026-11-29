@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T20:19:50.324241+00:00",
+  "last_updated": "2026-11-29T21:19:20.884692+00:00",
   "source": "ESPN game summaries",
   "games": [
     {
@@ -7,9 +7,71 @@
       "date": "2026-11-29T20:30Z",
       "home_team": "CLE",
       "away_team": "MIA",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "4066328",
+          "name": "Jarrett Allen",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "3992",
+          "name": "James Harden",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "3908809",
+          "name": "Donovan Mitchell",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4576087",
+          "name": "Peyton Watson",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4683747",
+          "name": "Jaylon Tyson",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "3064482",
+          "name": "Bobby Portis",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4066261",
+          "name": "Bam Adebayo",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "6475",
+          "name": "Klay Thompson",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4278053",
+          "name": "Davion Mitchell",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4601025",
+          "name": "Pelle Larsson",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {
@@ -17,9 +79,71 @@
       "date": "2026-11-29T21:00Z",
       "home_team": "MEM",
       "away_team": "LAL",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "4594326",
+          "name": "Kris Murray",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4903027",
+          "name": "Cedric Coward",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "5112087",
+          "name": "Jaylen Wells",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4596528",
+          "name": "Lawson Lovering",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "4065733",
+          "name": "Ty Jerome",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "4592691",
+          "name": "Jake LaRavia",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4433136",
+          "name": "Walker Kessler",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "3907498",
+          "name": "Matisse Thybulle",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "3945274",
+          "name": "Luka Doncic",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4066457",
+          "name": "Austin Reaves",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {
@@ -27,9 +151,71 @@
       "date": "2026-11-29T21:00Z",
       "home_team": "SAS",
       "away_team": "BOS",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "4592479",
+          "name": "Julian Champagnie",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "5104157",
+          "name": "Victor Wembanyama",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4066259",
+          "name": "De'Aaron Fox",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4395630",
+          "name": "Devin Vassell",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4845367",
+          "name": "Stephon Castle",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "4251",
+          "name": "Paul George",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4065648",
+          "name": "Jayson Tatum",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4397424",
+          "name": "Neemias Queta",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "3078576",
+          "name": "Derrick White",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "5175647",
+          "name": "Hugo Gonzalez",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {

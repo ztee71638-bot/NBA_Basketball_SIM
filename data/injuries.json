@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T20:19:50.322839+00:00",
+  "last_updated": "2026-11-29T21:19:20.883445+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -563,13 +563,13 @@
       "team": "LAC",
       "team_name": "LA Clippers",
       "position": "C",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-11-29T01:11Z",
-      "return_date": "2026-11-29",
-      "short_comment": "Niederhauser (toe) is questionable to suit up for Sunday's game against the Warriors.",
-      "long_comment": "Niederhauser missed the first 13 games of the season while recovering from offseason foot surgery, but he's now dealing with soreness in his right toe. He suffered the injury during Friday's 105-104 loss to the Pelicans. If Niederhauser sits out, Isaiah Jackson would soak up most of the vacated minutes behind starter Brook Lopez.",
+      "date": "2026-11-29T21:02Z",
+      "return_date": "2026-12-01",
+      "short_comment": "Niederhauser (toe) has been ruled out for Sunday's game against the Warriors, Ohm Youngmisuk of ESPN.com reports.",
+      "long_comment": "Niederhauser will miss Sunday's tilt due to right toe soreness after leaving Friday's game against New Orleans with the ailment. Isaiah Jackson will earn more opportunities to make an impact off the bench.",
       "source": "ESPN"
     },
     {
@@ -615,21 +615,6 @@
       "return_date": "2026-12-01",
       "short_comment": "Edey (ankle) has been ruled out for Sunday's game against the Lakers.",
       "long_comment": "Edey has been dealing with left ankle soreness recently, and he'll miss Sunday's contest after totaling just 21 minutes of action in his last two appearances. With Isaiah Stewart (hip) in jeopardy of joining Edey on the inactive list, Taylor Hendricks and Quinten Post could both see an uptick in minutes. Edey's next chance to play will come Tuesday at Philadelphia.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4432810",
-      "name": "Isaiah Stewart",
-      "team": "MEM",
-      "team_name": "Memphis Grizzlies",
-      "position": "C",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-11-28T23:18Z",
-      "return_date": "2026-11-29",
-      "short_comment": "Stewart (hip) is listed as questionable for Sunday's game against the Lakers.",
-      "long_comment": "Stewart is in danger of missing his second consecutive contest. If he's not available versus the Lakers, Quinten Post should continue to be more involved.",
       "source": "ESPN"
     },
     {
@@ -873,6 +858,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4395628",
+      "name": "Zion Williamson",
+      "team": "NO",
+      "team_name": "New Orleans Pelicans",
+      "position": "F",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-11-29T21:07Z",
+      "return_date": "2026-11-29",
+      "short_comment": "Williamson has been downgraded to questionable for Sunday's game against the Trail Blazers due to left thigh contusion injury management.",
+      "long_comment": "Williamson was a late addition to the injury report and is in danger of missing the front end of this back-to-back set. The star forward's absence would open up additional minutes for the likes of Derik Queen, Herbert Jones and Saddiq Bey. Williamson has reached the 20-point mark in four straight games, averaging 24.0 points, 6.0 rebounds, 3.3 assists and 1.0 steals in 35.0 minutes per tilt during that time.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4683634",
       "name": "Bennedict Mathurin",
       "team": "NO",
@@ -918,48 +918,18 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "2528426",
-      "name": "Jordan Clarkson",
-      "team": "NY",
-      "team_name": "New York Knicks",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Right",
-      "date": "2026-11-29T17:46Z",
-      "return_date": "2026-11-29",
-      "short_comment": "Clarkson (foot) is probable to play Sunday's game against the Hawks.",
-      "long_comment": "Clarkson was tagged as questionable Saturday, so it's a good sign that he's been upgraded to probable status. He has the chance to return from a five-game absence due to plantar fasciitis in his right foot. Across 12 outings in 2026-27, Clarkson is averaging 4.9 points and 1.6 rebounds in 9.8 minutes a night.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4431823",
-      "name": "Miles McBride",
+      "athlete_id": "3062679",
+      "name": "Josh Hart",
       "team": "NY",
       "team_name": "New York Knicks",
       "position": "G",
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-11-29T17:36Z",
-      "return_date": "2026-11-29",
-      "short_comment": "McBride (groin) has been upgraded to probable for Sunday's game against the Hawks.",
-      "long_comment": "McBride is expected to return from a three-game absence due to a groin issue. The 26-year-old guard has seen limited playing time recently, averaging 3.0 points across 11.3 minutes per game over his last four appearances.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3934719",
-      "name": "OG Anunoby",
-      "team": "NY",
-      "team_name": "New York Knicks",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-11-29T16:14Z",
-      "return_date": "2026-11-29",
-      "short_comment": "Anunoby (calf) is listed as questionable for Sunday's game against the Hawks.",
-      "long_comment": "Anunoby is in danger of missing a fifth consecutive contest due to a left calf strain, though the questionable tag is a step in the right direction. If the 29-year-old forward remains sidelined, Landry Shamet would likely stay in the starting five.",
+      "date": "2026-11-29T21:09Z",
+      "return_date": "2026-12-01",
+      "short_comment": "Hart (calf) is questionable for Sunday's game against the Hawks.",
+      "long_comment": "Hart has played nine consecutive games despite being listed questionable due to a shoulder injury, so it's a bit concerning to see him pop up on the injury report with a calf issue. If he's unable to go, Mohamed Diawara and Pacome Dadiet would likely see an increase in playing time.",
       "source": "ESPN"
     },
     {
@@ -975,21 +945,6 @@
       "return_date": "2026-12-01",
       "short_comment": "Drummond (concussion) has been ruled out for Sunday's game against the Hawks.",
       "long_comment": "Drummond will miss a second consecutive game due to a concussion he sustained versus the Cavaliers on Nov. 25. James Wiseman, Pacome Dadiet and Mohamed Diawara will continue to divvy up Drummond's vacated minutes.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3062679",
-      "name": "Josh Hart",
-      "team": "NY",
-      "team_name": "New York Knicks",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-11-28T22:55Z",
-      "return_date": "2026-11-29",
-      "short_comment": "Hart (calf) is questionable for Sunday's game against the Hawks.",
-      "long_comment": "Hart has played nine consecutive games despite being listed questionable due to a shoulder injury, so it's a bit concerning to see him pop up on the injury report with a calf issue. If he's unable to go, Mohamed Diawara and Pacome Dadiet would likely see an increase in playing time.",
       "source": "ESPN"
     },
     {
@@ -1533,33 +1488,18 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4277919",
-      "name": "Mo Bamba",
-      "team": "UTAH",
-      "team_name": "Utah Jazz",
-      "position": "C",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-11-29T00:00Z",
-      "return_date": "2026-11-29",
-      "short_comment": "Bamba (illness) is listed as questionable for Sunday's game against Phoenix.",
-      "long_comment": "Bamba didn't play in Friday's 120-107 loss to Denver. If he remains sidelined versus the Suns, Jusuf Nurkic and Jaxson Hayes should handle most of the work underneath the basket. Kyle Filipowski could also see more minutes.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "3133602",
       "name": "Svi Mykhailiuk",
       "team": "UTAH",
       "team_name": "Utah Jazz",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-11-28T23:59Z",
-      "return_date": "2026-11-29",
-      "short_comment": "Mykhailiuk (calf) is questionable for Sunday's game against Phoenix.",
-      "long_comment": "Mykhailiuk is dealing with a left calf strain, putting his status for Sunday's home tilt up in the air. He's yet to miss a game in 2026-27, so if he were forced to sit out, Brice Sensabaugh and Josh Okogie would likely see an increase in minutes off the bench.",
+      "date": "2026-11-29T20:54Z",
+      "return_date": "2026-12-01",
+      "short_comment": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix.",
+      "long_comment": "Mykhailiuk will his first game of the season, and it couldn't have come at a worse time for the 29-year-old. He's averaged 17.4 points, 4.2 three-pointers, 4.0 rebounds and 2.4 assists in 29.4 minutes over the last five games. Mykhailiuk's absence should open up more opportunities for Brice Sensabaugh and Josh Okogie off the bench.",
       "source": "ESPN"
     },
     {
