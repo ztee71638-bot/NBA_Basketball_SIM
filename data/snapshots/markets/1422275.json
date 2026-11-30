@@ -470,7 +470,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7166207\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.18\\\", \\\"0.82\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Heat\\\"]\",\"question\":\"Wizards vs. Heat\"}]"
+    },
+    {
+      "captured_at": "2026-11-30T04:04:17.508975+00:00",
+      "markets": [
+        {
+          "market_id": "7166207",
+          "market_type": "moneyline",
+          "question": "Wizards vs. Heat",
+          "slug": "nba-was-mia-2026-12-03",
+          "outcomes": "[\"Wizards\", \"Heat\"]",
+          "outcome_prices": "[\"0.22\", \"0.78\"]",
+          "volume_24h": 20.5,
+          "liquidity": "26154.1631",
+          "end_date": "2026-12-04T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-was-mia-2026-12-03"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7166207\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.22\\\", \\\"0.78\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Heat\\\"]\",\"question\":\"Wizards vs. Heat\"}]"
     }
   ],
-  "last_updated": "2026-11-30T02:56:22.587924+00:00"
+  "last_updated": "2026-11-30T04:04:17.508975+00:00"
 }

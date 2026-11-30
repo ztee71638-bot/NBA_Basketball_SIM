@@ -596,7 +596,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7136799\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.785\\\", \\\"0.215\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Knicks vs. Bucks\"}]"
+    },
+    {
+      "captured_at": "2026-11-30T04:04:17.508975+00:00",
+      "markets": [
+        {
+          "market_id": "7136799",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Bucks",
+          "slug": "nba-nyk-mil-2026-12-02",
+          "outcomes": "[\"Knicks\", \"Bucks\"]",
+          "outcome_prices": "[\"0.775\", \"0.225\"]",
+          "volume_24h": 12.108429,
+          "liquidity": "32323.306",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7136799\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.775\\\", \\\"0.225\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Knicks vs. Bucks\"}]"
     }
   ],
-  "last_updated": "2026-11-30T01:55:22.386061+00:00"
+  "last_updated": "2026-11-30T04:04:17.508975+00:00"
 }
