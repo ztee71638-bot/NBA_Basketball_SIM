@@ -9350,7 +9350,49 @@
         }
       ],
       "signature": "[{\"market_id\":\"7413115\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.735\\\", \\\"0.265\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Mavericks\\\"]\",\"question\":\"Spurs vs. Mavericks\"},{\"market_id\":\"7413356\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.49\\\", \\\"0.51\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Spurs (-8.5)\"},{\"market_id\":\"7413358\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Mavericks: O/U 223.5\"}]"
+    },
+    {
+      "captured_at": "2026-11-30T14:59:11.625702+00:00",
+      "markets": [
+        {
+          "market_id": "7413115",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Mavericks",
+          "slug": "nba-sas-dal-2026-12-04",
+          "outcomes": "[\"Spurs\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.735\", \"0.265\"]",
+          "volume_24h": 9.976347,
+          "liquidity": "24546.5029",
+          "end_date": "2026-12-05T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-dal-2026-12-04"
+        },
+        {
+          "market_id": "7413356",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-8.5)",
+          "slug": "nba-sas-dal-2026-12-04-spread-away-8pt5",
+          "outcomes": "[\"Spurs\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 66,
+          "liquidity": "15653.4165",
+          "end_date": "2026-12-05T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-dal-2026-12-04"
+        },
+        {
+          "market_id": "7413358",
+          "market_type": "total",
+          "question": "Spurs vs. Mavericks: O/U 223.5",
+          "slug": "nba-sas-dal-2026-12-04-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 45.444445,
+          "liquidity": "13974.8737",
+          "end_date": "2026-12-05T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-dal-2026-12-04"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7413115\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.735\\\", \\\"0.265\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Mavericks\\\"]\",\"question\":\"Spurs vs. Mavericks\"},{\"market_id\":\"7413356\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Spurs (-8.5)\"},{\"market_id\":\"7413358\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Mavericks: O/U 223.5\"}]"
     }
   ],
-  "last_updated": "2026-11-30T13:53:16.160042+00:00"
+  "last_updated": "2026-11-30T14:59:11.625702+00:00"
 }

@@ -3374,7 +3374,253 @@
         }
       ],
       "signature": "[{\"market_id\":\"7086139\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Kings\\\"]\",\"question\":\"Pelicans vs. Kings\"},{\"market_id\":\"7469841\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Pelicans (-2.5)\"},{\"market_id\":\"7469845\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Pelicans (-3.5)\"},{\"market_id\":\"7469849\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Pelicans (-1.5)\"},{\"market_id\":\"7469877\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.19\\\", \\\"0.81\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Kings (-9.5)\"},{\"market_id\":\"7469881\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.16\\\", \\\"0.84\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Kings (-11.5)\"},{\"market_id\":\"7469842\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 228.5\"},{\"market_id\":\"7469847\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 226.5\"},{\"market_id\":\"7469850\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 230.5\"},{\"market_id\":\"7469854\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 232.5\"},{\"market_id\":\"7469864\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.705\\\", \\\"0.295\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 218.5\"},{\"market_id\":\"7469874\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.215\\\", \\\"0.785\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 242.5\"},{\"market_id\":\"7469876\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.815\\\", \\\"0.185\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 212.5\"},{\"market_id\":\"7469884\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.875\\\", \\\"0.125\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 208.5\"},{\"market_id\":\"7469896\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.93\\\", \\\"0.07\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 202.5\"},{\"market_id\":\"7469900\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.96\\\", \\\"0.04\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 200.5\"},{\"market_id\":\"7470385\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.36\\\", \\\"0.64\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Trey Murphy III: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7470388\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Trey Murphy III: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7471045\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.13\\\", \\\"0.87\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Jeremiah Fears: 3-Pointers Made O/U 2.5\"}]"
+    },
+    {
+      "captured_at": "2026-11-30T14:59:11.625702+00:00",
+      "markets": [
+        {
+          "market_id": "7086139",
+          "market_type": "moneyline",
+          "question": "Pelicans vs. Kings",
+          "slug": "nba-nop-sac-2026-11-30",
+          "outcomes": "[\"Pelicans\", \"Kings\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 8133.080886999999,
+          "liquidity": "101824.821",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469841",
+          "market_type": "spread",
+          "question": "Spread: Pelicans (-2.5)",
+          "slug": "nba-nop-sac-2026-11-30-spread-away-2pt5",
+          "outcomes": "[\"Pelicans\", \"Kings\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 311.25490399999995,
+          "liquidity": "99567.6213",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469845",
+          "market_type": "spread",
+          "question": "Spread: Pelicans (-3.5)",
+          "slug": "nba-nop-sac-2026-11-30-spread-away-3pt5",
+          "outcomes": "[\"Pelicans\", \"Kings\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 467.48766,
+          "liquidity": "51714.5127",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469849",
+          "market_type": "spread",
+          "question": "Spread: Pelicans (-1.5)",
+          "slug": "nba-nop-sac-2026-11-30-spread-away-1pt5",
+          "outcomes": "[\"Pelicans\", \"Kings\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 297.085455,
+          "liquidity": "42191.001",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469877",
+          "market_type": "spread",
+          "question": "Spread: Kings (-9.5)",
+          "slug": "nba-nop-sac-2026-11-30-spread-home-9pt5",
+          "outcomes": "[\"Kings\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.19\", \"0.81\"]",
+          "volume_24h": 8.536583,
+          "liquidity": "18254.9708",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469881",
+          "market_type": "spread",
+          "question": "Spread: Kings (-11.5)",
+          "slug": "nba-nop-sac-2026-11-30-spread-home-11pt5",
+          "outcomes": "[\"Kings\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.15\", \"0.85\"]",
+          "volume_24h": 2.906971,
+          "liquidity": "18039.2964",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469842",
+          "market_type": "total",
+          "question": "Pelicans vs. Kings: O/U 228.5",
+          "slug": "nba-nop-sac-2026-11-30-total-228pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 721.582814,
+          "liquidity": "65669.495",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469847",
+          "market_type": "total",
+          "question": "Pelicans vs. Kings: O/U 226.5",
+          "slug": "nba-nop-sac-2026-11-30-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 269.950016,
+          "liquidity": "49375.0733",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469850",
+          "market_type": "total",
+          "question": "Pelicans vs. Kings: O/U 230.5",
+          "slug": "nba-nop-sac-2026-11-30-total-230pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.44\", \"0.56\"]",
+          "volume_24h": 10,
+          "liquidity": "44898.7104",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469854",
+          "market_type": "total",
+          "question": "Pelicans vs. Kings: O/U 232.5",
+          "slug": "nba-nop-sac-2026-11-30-total-232pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 8.19672,
+          "liquidity": "31059.1638",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469856",
+          "market_type": "total",
+          "question": "Pelicans vs. Kings: O/U 222.5",
+          "slug": "nba-nop-sac-2026-11-30-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.63\", \"0.37\"]",
+          "volume_24h": 46.953125,
+          "liquidity": "26893.862",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469864",
+          "market_type": "total",
+          "question": "Pelicans vs. Kings: O/U 218.5",
+          "slug": "nba-nop-sac-2026-11-30-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.705\", \"0.295\"]",
+          "volume_24h": 15.686554000000001,
+          "liquidity": "27943.4493",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469874",
+          "market_type": "total",
+          "question": "Pelicans vs. Kings: O/U 242.5",
+          "slug": "nba-nop-sac-2026-11-30-total-242pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.21\", \"0.79\"]",
+          "volume_24h": 1.162785,
+          "liquidity": "20849.2788",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469876",
+          "market_type": "total",
+          "question": "Pelicans vs. Kings: O/U 212.5",
+          "slug": "nba-nop-sac-2026-11-30-total-212pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.815\", \"0.185\"]",
+          "volume_24h": 18.182343,
+          "liquidity": "20634.8767",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469884",
+          "market_type": "total",
+          "question": "Pelicans vs. Kings: O/U 208.5",
+          "slug": "nba-nop-sac-2026-11-30-total-208pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.875\", \"0.125\"]",
+          "volume_24h": 20.333334,
+          "liquidity": "17523.2823",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469896",
+          "market_type": "total",
+          "question": "Pelicans vs. Kings: O/U 202.5",
+          "slug": "nba-nop-sac-2026-11-30-total-202pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.925\", \"0.075\"]",
+          "volume_24h": 22.777778,
+          "liquidity": "18603.3236",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7469900",
+          "market_type": "total",
+          "question": "Pelicans vs. Kings: O/U 200.5",
+          "slug": "nba-nop-sac-2026-11-30-total-200pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.955\", \"0.045\"]",
+          "volume_24h": 57.857143,
+          "liquidity": "14264.5768",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7470385",
+          "market_type": "total",
+          "question": "Trey Murphy III: 3-Pointers Made O/U 1.5",
+          "slug": "nba-nop-sac-2026-11-30-threes-trey-murphy-iii-1pt5",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcome_prices": "[\"0.365\", \"0.635\"]",
+          "volume_24h": 88.333334,
+          "liquidity": "810.239",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7470388",
+          "market_type": "total",
+          "question": "Trey Murphy III: 3-Pointers Made O/U 2.5",
+          "slug": "nba-nop-sac-2026-11-30-threes-trey-murphy-iii-2pt5",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcome_prices": "[\"0.16\", \"0.84\"]",
+          "volume_24h": 32.25,
+          "liquidity": "1144.2656",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        },
+        {
+          "market_id": "7471045",
+          "market_type": "total",
+          "question": "Jeremiah Fears: 3-Pointers Made O/U 2.5",
+          "slug": "nba-nop-sac-2026-11-30-threes-jeremiah-fears-2pt5",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcome_prices": "[\"0.13\", \"0.87\"]",
+          "volume_24h": 115.576924,
+          "liquidity": "245.6024",
+          "end_date": "2026-12-01T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-sac-2026-11-30"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7086139\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Kings\\\"]\",\"question\":\"Pelicans vs. Kings\"},{\"market_id\":\"7469841\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Pelicans (-2.5)\"},{\"market_id\":\"7469845\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Pelicans (-3.5)\"},{\"market_id\":\"7469849\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Pelicans (-1.5)\"},{\"market_id\":\"7469877\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.19\\\", \\\"0.81\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Kings (-9.5)\"},{\"market_id\":\"7469881\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.15\\\", \\\"0.85\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Kings (-11.5)\"},{\"market_id\":\"7469842\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 228.5\"},{\"market_id\":\"7469847\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 226.5\"},{\"market_id\":\"7469850\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 230.5\"},{\"market_id\":\"7469854\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 232.5\"},{\"market_id\":\"7469856\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.63\\\", \\\"0.37\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 222.5\"},{\"market_id\":\"7469864\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.705\\\", \\\"0.295\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 218.5\"},{\"market_id\":\"7469874\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.21\\\", \\\"0.79\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 242.5\"},{\"market_id\":\"7469876\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.815\\\", \\\"0.185\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 212.5\"},{\"market_id\":\"7469884\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.875\\\", \\\"0.125\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 208.5\"},{\"market_id\":\"7469896\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.925\\\", \\\"0.075\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 202.5\"},{\"market_id\":\"7469900\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.955\\\", \\\"0.045\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Kings: O/U 200.5\"},{\"market_id\":\"7470385\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Trey Murphy III: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7470388\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.16\\\", \\\"0.84\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Trey Murphy III: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7471045\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.13\\\", \\\"0.87\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Jeremiah Fears: 3-Pointers Made O/U 2.5\"}]"
     }
   ],
-  "last_updated": "2026-11-30T13:53:16.160042+00:00"
+  "last_updated": "2026-11-30T14:59:11.625702+00:00"
 }
