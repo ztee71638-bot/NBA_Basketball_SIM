@@ -968,7 +968,49 @@
         }
       ],
       "signature": "[{\"market_id\":\"7110966\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Cavaliers\\\"]\",\"question\":\"Pacers vs. Cavaliers\"},{\"market_id\":\"7480955\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Cavaliers (-1.5)\"}]"
+    },
+    {
+      "captured_at": "2026-11-30T23:39:58.882665+00:00",
+      "markets": [
+        {
+          "market_id": "7110966",
+          "market_type": "moneyline",
+          "question": "Pacers vs. Cavaliers",
+          "slug": "nba-ind-cle-2026-12-01",
+          "outcomes": "[\"Pacers\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 16669.639848,
+          "liquidity": "51191.4293",
+          "end_date": "2026-12-02T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-cle-2026-12-01"
+        },
+        {
+          "market_id": "7480935",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-2.5)",
+          "slug": "nba-ind-cle-2026-12-01-spread-home-2pt5",
+          "outcomes": "[\"Cavaliers\", \"Pacers\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 223.742341,
+          "liquidity": "17290.8723",
+          "end_date": "2026-12-02T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-cle-2026-12-01"
+        },
+        {
+          "market_id": "7480955",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-1.5)",
+          "slug": "nba-ind-cle-2026-12-01-spread-home-1pt5",
+          "outcomes": "[\"Cavaliers\", \"Pacers\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 716,
+          "liquidity": "6868.6333",
+          "end_date": "2026-12-02T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-cle-2026-12-01"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7110966\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Cavaliers\\\"]\",\"question\":\"Pacers vs. Cavaliers\"},{\"market_id\":\"7480935\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Cavaliers (-2.5)\"},{\"market_id\":\"7480955\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Cavaliers (-1.5)\"}]"
     }
   ],
-  "last_updated": "2026-11-30T22:38:34.588777+00:00"
+  "last_updated": "2026-11-30T23:39:58.882665+00:00"
 }

@@ -524,7 +524,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7413324\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Spurs\\\"]\",\"question\":\"Raptors vs. Spurs\"}]"
+    },
+    {
+      "captured_at": "2026-11-30T23:39:58.882665+00:00",
+      "markets": [
+        {
+          "market_id": "7413324",
+          "market_type": "moneyline",
+          "question": "Raptors vs. Spurs",
+          "slug": "nba-tor-sas-2026-12-02",
+          "outcomes": "[\"Raptors\", \"Spurs\"]",
+          "outcome_prices": "[\"0.175\", \"0.825\"]",
+          "volume_24h": 893.850358,
+          "liquidity": "43558.157",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7413324\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.175\\\", \\\"0.825\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Spurs\\\"]\",\"question\":\"Raptors vs. Spurs\"}]"
     }
   ],
-  "last_updated": "2026-11-30T21:26:24.066503+00:00"
+  "last_updated": "2026-11-30T23:39:58.882665+00:00"
 }

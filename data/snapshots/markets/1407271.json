@@ -734,7 +734,73 @@
         }
       ],
       "signature": "[{\"market_id\":\"7110981\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Rockets\\\"]\",\"question\":\"Raptors vs. Rockets\"},{\"market_id\":\"7487170\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.71\\\", \\\"0.29\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Rockets: O/U 215.5\"},{\"market_id\":\"7487184\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.71\\\", \\\"0.29\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Rockets: O/U 213.5\"},{\"market_id\":\"7487198\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.71\\\", \\\"0.29\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Rockets: O/U 211.5\"},{\"market_id\":\"7488578\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.71\\\", \\\"0.29\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Rockets: O/U 218.5\"}]"
+    },
+    {
+      "captured_at": "2026-11-30T23:39:58.882665+00:00",
+      "markets": [
+        {
+          "market_id": "7110981",
+          "market_type": "moneyline",
+          "question": "Raptors vs. Rockets",
+          "slug": "nba-tor-hou-2026-12-01",
+          "outcomes": "[\"Raptors\", \"Rockets\"]",
+          "outcome_prices": "[\"0.315\", \"0.685\"]",
+          "volume_24h": 2356.591119,
+          "liquidity": "41779.4975",
+          "end_date": "2026-12-02T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-tor-hou-2026-12-01"
+        },
+        {
+          "market_id": "7487170",
+          "market_type": "total",
+          "question": "Raptors vs. Rockets: O/U 215.5",
+          "slug": "nba-tor-hou-2026-12-01-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.69\", \"0.31\"]",
+          "volume_24h": 1914,
+          "liquidity": "308.27",
+          "end_date": "2026-12-02T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-tor-hou-2026-12-01"
+        },
+        {
+          "market_id": "7487184",
+          "market_type": "total",
+          "question": "Raptors vs. Rockets: O/U 213.5",
+          "slug": "nba-tor-hou-2026-12-01-total-213pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.695\", \"0.305\"]",
+          "volume_24h": 1052.136472,
+          "liquidity": "518.73",
+          "end_date": "2026-12-02T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-tor-hou-2026-12-01"
+        },
+        {
+          "market_id": "7487198",
+          "market_type": "total",
+          "question": "Raptors vs. Rockets: O/U 211.5",
+          "slug": "nba-tor-hou-2026-12-01-total-211pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.69\", \"0.31\"]",
+          "volume_24h": 2367.981291,
+          "liquidity": "341.03",
+          "end_date": "2026-12-02T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-tor-hou-2026-12-01"
+        },
+        {
+          "market_id": "7488578",
+          "market_type": "total",
+          "question": "Raptors vs. Rockets: O/U 218.5",
+          "slug": "nba-tor-hou-2026-12-01-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.69\", \"0.31\"]",
+          "volume_24h": 246.042554,
+          "liquidity": "308.27",
+          "end_date": "2026-12-02T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-tor-hou-2026-12-01"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7110981\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Rockets\\\"]\",\"question\":\"Raptors vs. Rockets\"},{\"market_id\":\"7487170\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.69\\\", \\\"0.31\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Rockets: O/U 215.5\"},{\"market_id\":\"7487184\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.695\\\", \\\"0.305\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Rockets: O/U 213.5\"},{\"market_id\":\"7487198\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.69\\\", \\\"0.31\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Rockets: O/U 211.5\"},{\"market_id\":\"7488578\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.69\\\", \\\"0.31\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Rockets: O/U 218.5\"}]"
     }
   ],
-  "last_updated": "2026-11-30T22:38:34.588777+00:00"
+  "last_updated": "2026-11-30T23:39:58.882665+00:00"
 }
