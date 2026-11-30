@@ -1,0 +1,70 @@
+{
+  "game_id": "401910064",
+  "game_date": "2026-12-01T00:30Z",
+  "home_team": "HOU",
+  "away_team": "LAL",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-11-30T17:16:30.663102+00:00",
+      "minutes_to_tipoff": 433.5,
+      "injuries": [
+        {
+          "athlete_id": "2991235",
+          "name": "Steven Adams",
+          "team": "HOU",
+          "team_name": "Houston Rockets",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-11-29T22:26Z",
+          "return_date": "2026-12-01",
+          "short_comment": "Adams (knee) won't play in Monday's game against the Lakers.",
+          "long_comment": "Adams has been ruled out for the second straight game due to patellofemoral pain in his right knee. Clint Capela will resume backup center duties, while Tari Eason could see a slight uptick in minutes off the bench.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910064",
+        "date": "2026-12-01T00:30Z",
+        "home_team": "HOU",
+        "away_team": "LAL",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "2991235",
+            "name": "Steven Adams",
+            "team": "HOU",
+            "team_name": "Houston Rockets",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-11-29T22:26Z",
+            "return_date": "2026-12-01",
+            "short_comment": "Adams (knee) won't play in Monday's game against the Lakers.",
+            "long_comment": "Adams has been ruled out for the second straight game due to patellofemoral pain in his right knee. Clint Capela will resume backup center duties, while Tari Eason could see a slight uptick in minutes off the bench.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910064",
+          "date": "2026-12-01T00:30Z",
+          "home_team": "HOU",
+          "away_team": "LAL",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-11-30T17:16:30.663102+00:00"
+}
