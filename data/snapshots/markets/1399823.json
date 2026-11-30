@@ -6002,7 +6002,277 @@
         }
       ],
       "signature": "[{\"market_id\":\"7086124\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.745\\\", \\\"0.255\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Thunder vs. Nets\"},{\"market_id\":\"7466322\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-7.5)\"},{\"market_id\":\"7466326\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-8.5)\"},{\"market_id\":\"7466330\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-6.5)\"},{\"market_id\":\"7466334\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-9.5)\"},{\"market_id\":\"7466338\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-5.5)\"},{\"market_id\":\"7466342\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-10.5)\"},{\"market_id\":\"7466350\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-11.5)\"},{\"market_id\":\"7466354\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.66\\\", \\\"0.34\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-3.5)\"},{\"market_id\":\"7466366\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-13.5)\"},{\"market_id\":\"7466378\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-17.5)\"},{\"market_id\":\"7466386\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.195\\\", \\\"0.805\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-19.5)\"},{\"market_id\":\"7466410\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.085\\\", \\\"0.915\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-25.5)\"},{\"market_id\":\"7466328\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 225.5\"},{\"market_id\":\"7466336\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 223.5\"},{\"market_id\":\"7466368\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.725\\\", \\\"0.275\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 215.5\"},{\"market_id\":\"7466392\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.815\\\", \\\"0.185\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 209.5\"},{\"market_id\":\"7466408\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.89\\\", \\\"0.11\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 205.5\"},{\"market_id\":\"7466527\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 226.5\"}]"
+    },
+    {
+      "captured_at": "2026-11-30T09:59:23.272069+00:00",
+      "markets": [
+        {
+          "market_id": "7086124",
+          "market_type": "moneyline",
+          "question": "Thunder vs. Nets",
+          "slug": "nba-okc-bkn-2026-11-30",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.745\", \"0.255\"]",
+          "volume_24h": 11087.469570000001,
+          "liquidity": "79426.229",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466322",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-7.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-7pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 4003.78494,
+          "liquidity": "43539.1106",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466326",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-8.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-8pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 1983.132127,
+          "liquidity": "57535.1592",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466330",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-6.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-6pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 40,
+          "liquidity": "40729.5742",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466334",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-9.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-9pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 2861.181664,
+          "liquidity": "44861.4872",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466338",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-5.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-5pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 108.33,
+          "liquidity": "34617.3779",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466342",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-10.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-10pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 129.847924,
+          "liquidity": "43013.8862",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466350",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-11.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-11pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 246.639343,
+          "liquidity": "40867.2401",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466354",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-3.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-3pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.66\", \"0.34\"]",
+          "volume_24h": 15,
+          "liquidity": "29040.7966",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466366",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-13.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-13pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.345\", \"0.655\"]",
+          "volume_24h": 263,
+          "liquidity": "30916.1638",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466378",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-17.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-17pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.24\", \"0.76\"]",
+          "volume_24h": 374.458334,
+          "liquidity": "30413.0919",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466386",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-19.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-19pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.2\", \"0.8\"]",
+          "volume_24h": 1.162785,
+          "liquidity": "20839.9311",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466394",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-21.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-21pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.165\", \"0.835\"]",
+          "volume_24h": 112,
+          "liquidity": "20827.5848",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466410",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-25.5)",
+          "slug": "nba-okc-bkn-2026-11-30-spread-away-25pt5",
+          "outcomes": "[\"Thunder\", \"Nets\"]",
+          "outcome_prices": "[\"0.1\", \"0.9\"]",
+          "volume_24h": 221.7,
+          "liquidity": "17724.5506",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466328",
+          "market_type": "total",
+          "question": "Thunder vs. Nets: O/U 225.5",
+          "slug": "nba-okc-bkn-2026-11-30-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 1410.2691269999998,
+          "liquidity": "51434.6953",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466336",
+          "market_type": "total",
+          "question": "Thunder vs. Nets: O/U 223.5",
+          "slug": "nba-okc-bkn-2026-11-30-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 441.14893800000004,
+          "liquidity": "41308.1719",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466344",
+          "market_type": "total",
+          "question": "Thunder vs. Nets: O/U 221.5",
+          "slug": "nba-okc-bkn-2026-11-30-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.58\", \"0.42\"]",
+          "volume_24h": 3.448276,
+          "liquidity": "35249.6731",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466360",
+          "market_type": "total",
+          "question": "Thunder vs. Nets: O/U 217.5",
+          "slug": "nba-okc-bkn-2026-11-30-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.675\", \"0.325\"]",
+          "volume_24h": 2.941177,
+          "liquidity": "28613.4459",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466368",
+          "market_type": "total",
+          "question": "Thunder vs. Nets: O/U 215.5",
+          "slug": "nba-okc-bkn-2026-11-30-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.715\", \"0.285\"]",
+          "volume_24h": 9.83871,
+          "liquidity": "27928.5651",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466392",
+          "market_type": "total",
+          "question": "Thunder vs. Nets: O/U 209.5",
+          "slug": "nba-okc-bkn-2026-11-30-total-209pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.815\", \"0.185\"]",
+          "volume_24h": 8.55095,
+          "liquidity": "25861.369",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466408",
+          "market_type": "total",
+          "question": "Thunder vs. Nets: O/U 205.5",
+          "slug": "nba-okc-bkn-2026-11-30-total-205pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.89\", \"0.11\"]",
+          "volume_24h": 21.83333,
+          "liquidity": "19381.9296",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        },
+        {
+          "market_id": "7466527",
+          "market_type": "total",
+          "question": "Thunder vs. Nets: O/U 226.5",
+          "slug": "nba-okc-bkn-2026-11-30-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 38.2748,
+          "liquidity": "41992.3034",
+          "end_date": "2026-12-01T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-bkn-2026-11-30"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7086124\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.745\\\", \\\"0.255\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Thunder vs. Nets\"},{\"market_id\":\"7466322\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-7.5)\"},{\"market_id\":\"7466326\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-8.5)\"},{\"market_id\":\"7466330\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-6.5)\"},{\"market_id\":\"7466334\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-9.5)\"},{\"market_id\":\"7466338\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-5.5)\"},{\"market_id\":\"7466342\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-10.5)\"},{\"market_id\":\"7466350\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-11.5)\"},{\"market_id\":\"7466354\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.66\\\", \\\"0.34\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-3.5)\"},{\"market_id\":\"7466366\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-13.5)\"},{\"market_id\":\"7466378\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.24\\\", \\\"0.76\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-17.5)\"},{\"market_id\":\"7466386\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-19.5)\"},{\"market_id\":\"7466394\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.165\\\", \\\"0.835\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-21.5)\"},{\"market_id\":\"7466410\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.1\\\", \\\"0.9\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Thunder (-25.5)\"},{\"market_id\":\"7466328\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 225.5\"},{\"market_id\":\"7466336\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 223.5\"},{\"market_id\":\"7466344\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 221.5\"},{\"market_id\":\"7466360\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.675\\\", \\\"0.325\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 217.5\"},{\"market_id\":\"7466368\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.715\\\", \\\"0.285\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 215.5\"},{\"market_id\":\"7466392\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.815\\\", \\\"0.185\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 209.5\"},{\"market_id\":\"7466408\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.89\\\", \\\"0.11\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 205.5\"},{\"market_id\":\"7466527\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Nets: O/U 226.5\"}]"
     }
   ],
-  "last_updated": "2026-11-30T08:39:10.171065+00:00"
+  "last_updated": "2026-11-30T09:59:23.272069+00:00"
 }
