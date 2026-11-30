@@ -908,7 +908,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7110966\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Cavaliers\\\"]\",\"question\":\"Pacers vs. Cavaliers\"},{\"market_id\":\"7480955\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Cavaliers (-1.5)\"}]"
+    },
+    {
+      "captured_at": "2026-11-30T21:26:24.066503+00:00",
+      "markets": [
+        {
+          "market_id": "7110966",
+          "market_type": "moneyline",
+          "question": "Pacers vs. Cavaliers",
+          "slug": "nba-ind-cle-2026-12-01",
+          "outcomes": "[\"Pacers\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 10450.621105,
+          "liquidity": "50662.9855",
+          "end_date": "2026-12-02T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-cle-2026-12-01"
+        },
+        {
+          "market_id": "7480955",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-1.5)",
+          "slug": "nba-ind-cle-2026-12-01-spread-home-1pt5",
+          "outcomes": "[\"Cavaliers\", \"Pacers\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": 617,
+          "liquidity": "17189.2734",
+          "end_date": "2026-12-02T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-cle-2026-12-01"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7110966\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Cavaliers\\\"]\",\"question\":\"Pacers vs. Cavaliers\"},{\"market_id\":\"7480955\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Cavaliers (-1.5)\"}]"
     }
   ],
-  "last_updated": "2026-11-30T20:27:53.358206+00:00"
+  "last_updated": "2026-11-30T21:26:24.066503+00:00"
 }
