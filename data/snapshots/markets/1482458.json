@@ -1,0 +1,26 @@
+{
+  "event_id": "1482458",
+  "event_title": "Pelicans vs. Lakers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-11-30T05:26:53.983566+00:00",
+      "markets": [
+        {
+          "market_id": "7469711",
+          "market_type": "moneyline",
+          "question": "Pelicans vs. Lakers",
+          "slug": "nba-nop-lal-2026-12-14",
+          "outcomes": "[\"Pelicans\", \"Lakers\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": null,
+          "liquidity": "65.36",
+          "end_date": "2026-12-15T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-lal-2026-12-14"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7469711\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Lakers\\\"]\",\"question\":\"Pelicans vs. Lakers\"}]"
+    }
+  ],
+  "last_updated": "2026-11-30T05:26:53.983566+00:00"
+}
