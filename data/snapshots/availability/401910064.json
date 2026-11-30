@@ -64,7 +64,67 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-11-30T19:37:19.690316+00:00",
+      "minutes_to_tipoff": 292.7,
+      "injuries": [
+        {
+          "athlete_id": "4592857",
+          "name": "Isaiah Crawford",
+          "team": "HOU",
+          "team_name": "Houston Rockets",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-11-30T19:10Z",
+          "return_date": "2026-12-01",
+          "short_comment": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
+          "long_comment": "Crawford's absence leaves Houston without a depth option on the wing, though his limited playing time makes the fantasy impact negligible. The forward has averaged just 5.4 minutes across 13 appearances this season.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910064",
+        "date": "2026-12-01T00:30Z",
+        "home_team": "HOU",
+        "away_team": "LAL",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4592857",
+            "name": "Isaiah Crawford",
+            "team": "HOU",
+            "team_name": "Houston Rockets",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-11-30T19:10Z",
+            "return_date": "2026-12-01",
+            "short_comment": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
+            "long_comment": "Crawford's absence leaves Houston without a depth option on the wing, though his limited playing time makes the fantasy impact negligible. The forward has averaged just 5.4 minutes across 13 appearances this season.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910064",
+          "date": "2026-12-01T00:30Z",
+          "home_team": "HOU",
+          "away_team": "LAL",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-11-30T17:16:30.663102+00:00"
+  "last_updated": "2026-11-30T19:37:19.690316+00:00"
 }
