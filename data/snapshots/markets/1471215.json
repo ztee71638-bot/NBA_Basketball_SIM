@@ -9842,7 +9842,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7411302\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Hawks\\\"]\",\"question\":\"76ers vs. Hawks\"},{\"market_id\":\"7413978\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: 76ers (-26.5)\"},{\"market_id\":\"7413390\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Hawks: O/U 224.5\"},{\"market_id\":\"7413499\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.755\\\", \\\"0.245\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Hawks: O/U 202.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-01T09:57:38.010852+00:00",
+      "markets": [
+        {
+          "market_id": "7411302",
+          "market_type": "moneyline",
+          "question": "76ers vs. Hawks",
+          "slug": "nba-phi-atl-2026-12-04",
+          "outcomes": "[\"76ers\", \"Hawks\"]",
+          "outcome_prices": "[\"0.52\", \"0.48\"]",
+          "volume_24h": 5.779462,
+          "liquidity": "16155.8907",
+          "end_date": "2026-12-04T05:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-atl-2026-12-04"
+        },
+        {
+          "market_id": "7413978",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-26.5)",
+          "slug": "nba-phi-atl-2026-12-04-spread-away-26pt5",
+          "outcomes": "[\"76ers\", \"Hawks\"]",
+          "outcome_prices": "[\"0.085\", \"0.915\"]",
+          "volume_24h": 4.444445,
+          "liquidity": "11165.1432",
+          "end_date": "2026-12-05T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-atl-2026-12-04"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7411302\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Hawks\\\"]\",\"question\":\"76ers vs. Hawks\"},{\"market_id\":\"7413978\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.085\\\", \\\"0.915\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: 76ers (-26.5)\"}]"
     }
   ],
-  "last_updated": "2026-12-01T07:10:42.024610+00:00"
+  "last_updated": "2026-12-01T09:57:38.010852+00:00"
 }
