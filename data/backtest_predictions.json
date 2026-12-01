@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T11:03:44.654523+00:00",
-  "prediction_count": 5824,
+  "generated_at": "2026-12-01T12:03:00.250487+00:00",
+  "prediction_count": 5831,
   "method": "chronological walk-forward; pregame inputs only",
   "predictions": [
     {
@@ -198016,6 +198016,244 @@
       "actual": {
         "home_score": 98.0,
         "away_score": 116.0,
+        "home_win": false
+      }
+    },
+    {
+      "game_id": "401910062",
+      "date": "2026-12-01T00:00Z",
+      "season": "2027",
+      "home_team": "DET",
+      "away_team": "DEN",
+      "model_version": "opponent-weighted-score-v1",
+      "baseline_version": "last10-ui-v1",
+      "pregame_inputs": {
+        "league_points_average": 113.985,
+        "league_points_sd": 12.687,
+        "home_prior_games": 388,
+        "away_prior_games": 423,
+        "home_recent10_points_for": 112.7,
+        "home_recent10_points_against": 109.4,
+        "away_recent10_points_for": 115.9,
+        "away_recent10_points_against": 116.8
+      },
+      "production_baseline": {
+        "home_score": 116.25,
+        "away_score": 111.15,
+        "home_win_probability": 0.622711
+      },
+      "experimental_model": {
+        "home_score": 115.14,
+        "away_score": 112.19,
+        "home_win_probability": 0.560851
+      },
+      "actual": {
+        "home_score": 112.0,
+        "away_score": 99.0,
+        "home_win": true
+      }
+    },
+    {
+      "game_id": "401910061",
+      "date": "2026-12-01T00:00Z",
+      "season": "2027",
+      "home_team": "CHA",
+      "away_team": "WAS",
+      "model_version": "opponent-weighted-score-v1",
+      "baseline_version": "last10-ui-v1",
+      "pregame_inputs": {
+        "league_points_average": 113.985,
+        "league_points_sd": 12.687,
+        "home_prior_games": 371,
+        "away_prior_games": 366,
+        "home_recent10_points_for": 105.2,
+        "home_recent10_points_against": 113.0,
+        "away_recent10_points_for": 111.5,
+        "away_recent10_points_against": 119.9
+      },
+      "production_baseline": {
+        "home_score": 114.05,
+        "away_score": 110.75,
+        "home_win_probability": 0.581348
+      },
+      "experimental_model": {
+        "home_score": 112.67,
+        "away_score": 110.65,
+        "home_win_probability": 0.542273
+      },
+      "actual": {
+        "home_score": 115.0,
+        "away_score": 103.0,
+        "home_win": true
+      }
+    },
+    {
+      "game_id": "401910064",
+      "date": "2026-12-01T00:30Z",
+      "season": "2027",
+      "home_team": "HOU",
+      "away_team": "LAL",
+      "model_version": "opponent-weighted-score-v1",
+      "baseline_version": "last10-ui-v1",
+      "pregame_inputs": {
+        "league_points_average": 113.985,
+        "league_points_sd": 12.687,
+        "home_prior_games": 381,
+        "away_prior_games": 416,
+        "home_recent10_points_for": 121.3,
+        "home_recent10_points_against": 111.1,
+        "away_recent10_points_for": 112.8,
+        "away_recent10_points_against": 108.0
+      },
+      "production_baseline": {
+        "home_score": 116.15,
+        "away_score": 110.45,
+        "home_win_probability": 0.646157
+      },
+      "experimental_model": {
+        "home_score": 115.85,
+        "away_score": 111.06,
+        "home_win_probability": 0.606877
+      },
+      "actual": {
+        "home_score": 110.0,
+        "away_score": 105.0,
+        "home_win": true
+      }
+    },
+    {
+      "game_id": "401910063",
+      "date": "2026-12-01T00:30Z",
+      "season": "2027",
+      "home_team": "BKN",
+      "away_team": "OKC",
+      "model_version": "opponent-weighted-score-v1",
+      "baseline_version": "last10-ui-v1",
+      "pregame_inputs": {
+        "league_points_average": 113.985,
+        "league_points_sd": 12.687,
+        "home_prior_games": 369,
+        "away_prior_games": 423,
+        "home_recent10_points_for": 112.7,
+        "home_recent10_points_against": 123.4,
+        "away_recent10_points_for": 113.6,
+        "away_recent10_points_against": 117.4
+      },
+      "production_baseline": {
+        "home_score": 116.55,
+        "away_score": 117.0,
+        "home_win_probability": 0.487164
+      },
+      "experimental_model": {
+        "home_score": 113.68,
+        "away_score": 116.13,
+        "home_win_probability": 0.439262
+      },
+      "actual": {
+        "home_score": 101.0,
+        "away_score": 109.0,
+        "home_win": false
+      }
+    },
+    {
+      "game_id": "401910065",
+      "date": "2026-12-01T01:00Z",
+      "season": "2027",
+      "home_team": "DAL",
+      "away_team": "BOS",
+      "model_version": "opponent-weighted-score-v1",
+      "baseline_version": "last10-ui-v1",
+      "pregame_inputs": {
+        "league_points_average": 113.985,
+        "league_points_sd": 12.687,
+        "home_prior_games": 389,
+        "away_prior_games": 427,
+        "home_recent10_points_for": 113.5,
+        "home_recent10_points_against": 112.4,
+        "away_recent10_points_for": 106.3,
+        "away_recent10_points_against": 102.2
+      },
+      "production_baseline": {
+        "home_score": 109.35,
+        "away_score": 107.85,
+        "home_win_probability": 0.537344
+      },
+      "experimental_model": {
+        "home_score": 110.93,
+        "away_score": 111.2,
+        "home_win_probability": 0.49423
+      },
+      "actual": {
+        "home_score": 101.0,
+        "away_score": 125.0,
+        "home_win": false
+      }
+    },
+    {
+      "game_id": "401910066",
+      "date": "2026-12-01T01:00Z",
+      "season": "2027",
+      "home_team": "MIL",
+      "away_team": "SAS",
+      "model_version": "opponent-weighted-score-v1",
+      "baseline_version": "last10-ui-v1",
+      "pregame_inputs": {
+        "league_points_average": 113.985,
+        "league_points_sd": 12.687,
+        "home_prior_games": 389,
+        "away_prior_games": 397,
+        "home_recent10_points_for": 112.0,
+        "home_recent10_points_against": 117.5,
+        "away_recent10_points_for": 114.7,
+        "away_recent10_points_against": 103.8
+      },
+      "production_baseline": {
+        "home_score": 109.4,
+        "away_score": 114.6,
+        "home_win_probability": 0.356367
+      },
+      "experimental_model": {
+        "home_score": 109.29,
+        "away_score": 116.6,
+        "home_win_probability": 0.325015
+      },
+      "actual": {
+        "home_score": 132.0,
+        "away_score": 125.0,
+        "home_win": true
+      }
+    },
+    {
+      "game_id": "401910067",
+      "date": "2026-12-01T03:00Z",
+      "season": "2027",
+      "home_team": "SAC",
+      "away_team": "NOP",
+      "model_version": "opponent-weighted-score-v1",
+      "baseline_version": "last10-ui-v1",
+      "pregame_inputs": {
+        "league_points_average": 113.985,
+        "league_points_sd": 12.687,
+        "home_prior_games": 380,
+        "away_prior_games": 374,
+        "home_recent10_points_for": 104.1,
+        "home_recent10_points_against": 116.4,
+        "away_recent10_points_for": 109.8,
+        "away_recent10_points_against": 119.8
+      },
+      "production_baseline": {
+        "home_score": 113.45,
+        "away_score": 111.6,
+        "home_win_probability": 0.55908
+      },
+      "experimental_model": {
+        "home_score": 113.91,
+        "away_score": 115.04,
+        "home_win_probability": 0.467423
+      },
+      "actual": {
+        "home_score": 105.0,
+        "away_score": 113.0,
         "home_win": false
       }
     }
