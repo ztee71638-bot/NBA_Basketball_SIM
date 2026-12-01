@@ -1280,7 +1280,73 @@
         }
       ],
       "signature": "[{\"market_id\":\"7110977\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.735\\\", \\\"0.265\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bulls\\\"]\",\"question\":\"Knicks vs. Bulls\"},{\"market_id\":\"7480922\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.53\\\", \\\"0.47\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bulls: O/U 221.5\"},{\"market_id\":\"7480962\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.735\\\", \\\"0.265\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bulls: O/U 217.5\"},{\"market_id\":\"7480982\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.8\\\", \\\"0.2\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bulls: O/U 215.5\"},{\"market_id\":\"7483149\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bulls: O/U 222.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-01T00:43:20.170232+00:00",
+      "markets": [
+        {
+          "market_id": "7110977",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Bulls",
+          "slug": "nba-nyk-chi-2026-12-01",
+          "outcomes": "[\"Knicks\", \"Bulls\"]",
+          "outcome_prices": "[\"0.735\", \"0.265\"]",
+          "volume_24h": 6810.919475999999,
+          "liquidity": "39223.4498",
+          "end_date": "2026-12-02T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-chi-2026-12-01"
+        },
+        {
+          "market_id": "7480922",
+          "market_type": "total",
+          "question": "Knicks vs. Bulls: O/U 221.5",
+          "slug": "nba-nyk-chi-2026-12-01-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 1276.24,
+          "liquidity": "9715.7845",
+          "end_date": "2026-12-02T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-chi-2026-12-01"
+        },
+        {
+          "market_id": "7480962",
+          "market_type": "total",
+          "question": "Knicks vs. Bulls: O/U 217.5",
+          "slug": "nba-nyk-chi-2026-12-01-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.745\", \"0.255\"]",
+          "volume_24h": 3214,
+          "liquidity": "3476.9499",
+          "end_date": "2026-12-02T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-chi-2026-12-01"
+        },
+        {
+          "market_id": "7480982",
+          "market_type": "total",
+          "question": "Knicks vs. Bulls: O/U 215.5",
+          "slug": "nba-nyk-chi-2026-12-01-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.8\", \"0.2\"]",
+          "volume_24h": 2897.307693,
+          "liquidity": "4369.1414",
+          "end_date": "2026-12-02T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-chi-2026-12-01"
+        },
+        {
+          "market_id": "7483149",
+          "market_type": "total",
+          "question": "Knicks vs. Bulls: O/U 222.5",
+          "slug": "nba-nyk-chi-2026-12-01-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 224.25532,
+          "liquidity": "7346.7443",
+          "end_date": "2026-12-02T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-chi-2026-12-01"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7110977\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.735\\\", \\\"0.265\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bulls\\\"]\",\"question\":\"Knicks vs. Bulls\"},{\"market_id\":\"7480922\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bulls: O/U 221.5\"},{\"market_id\":\"7480962\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.745\\\", \\\"0.255\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bulls: O/U 217.5\"},{\"market_id\":\"7480982\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.8\\\", \\\"0.2\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bulls: O/U 215.5\"},{\"market_id\":\"7483149\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bulls: O/U 222.5\"}]"
     }
   ],
-  "last_updated": "2026-11-30T23:39:58.882665+00:00"
+  "last_updated": "2026-12-01T00:43:20.170232+00:00"
 }

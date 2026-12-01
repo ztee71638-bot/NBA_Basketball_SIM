@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T23:39:58.881362+00:00",
+  "last_updated": "2026-12-01T00:43:20.168819+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -75,21 +75,6 @@
       "return_date": "2027-07-01",
       "short_comment": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
       "long_comment": "Veesaar suffered the injury during a workout on Sept. 15, and an MRI confirmed the diagnosis. The No. 52 overall pick in the 2026 NBA Draft, Veesaar was expected to spend a lot of time with Atlanta's G League affiliate this season.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4351852",
-      "name": "Mitchell Robinson",
-      "team": "BOS",
-      "team_name": "Boston Celtics",
-      "position": "C",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": null,
-      "date": "2026-11-30T19:29Z",
-      "return_date": "2026-11-30",
-      "short_comment": "Robinson (illness) is questionable for Monday's game against Dallas, Justin Turpin of WEEI.com reports.",
-      "long_comment": "Robinson is still recovering from COVID-19 and could miss a sixth straight game Monday. If the big man remains sidelined, Luka Garza and Chris Cenac would be candidates for increased playing time behind Neemias Queta.",
       "source": "ESPN"
     },
     {
@@ -413,13 +398,13 @@
       "team": "DET",
       "team_name": "Detroit Pistons",
       "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-11-30T18:35Z",
-      "return_date": "2026-11-30",
-      "short_comment": "Reed (wrist) is listed as questionable for Monday's game against the Nuggets.",
-      "long_comment": "Reed may be held out of the second leg of this back-to-back set due to a right wrist sprain. If the big man joins Jalen Duren (hamstring) on the inactive list, John Collins would likely need to take on a sizable workload.",
+      "date": "2026-11-30T23:50Z",
+      "return_date": "2026-12-02",
+      "short_comment": "Reed (wrist) has been ruled out for Monday's game against the Nuggets.",
+      "long_comment": "Reed will miss his first outing of the season due to a sprained right wrist. Ronald Holland, Tolu Smith and Isaac Jones could see a bump in minutes with Jalen Duren (hamstring) still sidelined.",
       "source": "ESPN"
     },
     {
@@ -428,28 +413,13 @@
       "team": "DET",
       "team_name": "Detroit Pistons",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-11-30T18:32Z",
-      "return_date": "2026-11-30",
-      "short_comment": "Huerter (calf) is questionable for Monday's game against Denver.",
-      "long_comment": "Huerter is dealing with a left calf contusion after appearing in Detroit's recent contests. Duncan Robinson (quadriceps) is also questionable, leaving the Pistons' wing rotation uncertain. Huerter's availability should become clearer closer to Monday's tipoff.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3157465",
-      "name": "Duncan Robinson",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
-      "position": "F",
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-11-30T18:27Z",
-      "return_date": "2026-11-30",
-      "short_comment": "Robinson (quadriceps) is listed as questionable for Monday's game against Denver.",
-      "long_comment": "Robinson practiced with the Pistons' G League affiliate Saturday and Monday, and he appears to be nearing a return to game action. If the sharpshooter is cleared to play Monday, fewer minutes will be available for guys like Kevin Huerter, Isaiah Joe and Ronald Holland. However, it wouldn't be surprising to see Robinson operate under a minutes restriction upon his return.",
+      "date": "2026-11-30T23:48Z",
+      "return_date": "2026-12-02",
+      "short_comment": "Huerter (calf) is out for Monday's meeting with the Nuggets.",
+      "long_comment": "Huerter will miss his first game of the season, and his absence will result in Isaiah Joe drawing a start. Huerter's next chance to play will come Wednesday against the Grizzlies.",
       "source": "ESPN"
     },
     {
@@ -701,10 +671,10 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": "Right",
-      "date": "2026-11-30T13:22Z",
+      "date": "2026-12-01T00:03Z",
       "return_date": "2026-12-01",
-      "short_comment": "Niederhauser (toe) has been ruled out for Sunday's game against the Warriors, Ohm Youngmisuk of ESPN.com reports.",
-      "long_comment": "Niederhauser will miss Sunday's tilt due to right toe soreness after leaving Friday's game against New Orleans with the ailment. Isaiah Jackson will earn more opportunities to make an impact off the bench.",
+      "short_comment": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",
+      "long_comment": "Niederhauser missed Sunday's 105-103 loss to Golden State due to right toe soreness. He appears to be in danger of missing consecutive games with the issue, but we'll have to wait for the Clippers to provide an update prior to tipoff. Isaiah Jackson should see a boost in opportunities off the bench.",
       "source": "ESPN"
     },
     {
@@ -873,6 +843,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4432848",
+      "name": "Jaime Jaquez Jr.",
+      "team": "MIL",
+      "team_name": "Milwaukee Bucks",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-01T00:11Z",
+      "return_date": "2026-12-02",
+      "short_comment": "Jaquez (ankle) won't play Monday against San Antonio.",
+      "long_comment": "It appeared as though Jaquez was on track to return Monday after initially being omitted from the injury report, but he was later downgraded to questionable and has since been ruled out for Monday's clash. His next opportunity to return will arrive Wednesday against the Knicks.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "5214640",
       "name": "Kasparas Jakucionis",
       "team": "MIL",
@@ -885,21 +870,6 @@
       "return_date": "2026-12-02",
       "short_comment": "Jakucionis (ankle) has been ruled out for Monday's game against the Spurs.",
       "long_comment": "Jakucionis was left off the initial injury report, though he's since been ruled out for a third straight game due to a left ankle injury. His next opportunity to play will come Wednesday against New York. With the second-year guard sidelined, Brayden Burries, AJ Green and Gary Trent are candidates for increased playing time.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4432848",
-      "name": "Jaime Jaquez Jr.",
-      "team": "MIL",
-      "team_name": "Milwaukee Bucks",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-11-30T19:32Z",
-      "return_date": "2026-11-30",
-      "short_comment": "Jaquez (ankle) has been downgraded to questionable for Monday's game against the Spurs.",
-      "long_comment": "Jaquez wasn't included on the Bucks' initial injury report for Monday's contest after missing Saturday's win over the Thunder, though he's now in danger of missing a second straight game with a right ankle impingement. His absence would leave additional minutes available for the likes of Nate Ament, Gary Trent and Ousmane Dieng.",
       "source": "ESPN"
     },
     {
@@ -1353,6 +1323,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4706557",
+      "name": "Chris Youngblood",
+      "team": "POR",
+      "team_name": "Portland Trail Blazers",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-01T00:28Z",
+      "return_date": "2026-12-01",
+      "short_comment": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
+      "long_comment": "Portland upgraded Youngblood to questionable following a 10-game absence due to a right heel contusion. Tuesday's injury report will provide more clarity on a potential return, but there's been no clear indication of his status yet.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4066211",
       "name": "Robert Williams III",
       "team": "POR",
@@ -1361,25 +1346,10 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": null,
-      "date": "2026-11-30T13:21Z",
+      "date": "2026-12-01T00:24Z",
       "return_date": "2026-12-01",
-      "short_comment": "Williams (illness) is out for Sunday's game against the Pelicans.",
-      "long_comment": "Williams will be absent for a fourth time this season, this time due to an illness. Donovan Clingan figures to see a significant role with Williams out, while Micah Potter and Branden Carlson could also get some extra run.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "6606",
-      "name": "Damian Lillard",
-      "team": "POR",
-      "team_name": "Portland Trail Blazers",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-11-30T13:21Z",
-      "return_date": "2026-12-01",
-      "short_comment": "Lillard (calf) is out for Sunday's game against the Pelicans.",
-      "long_comment": "Lillard will miss a second straight game while dealing with right calf tightness and soreness, and the Blazers are being cautious with the veteran floor general. Jrue Holiday could remain in the starting lineup as long as Lillard is out, while Scoot Henderson could see more playing time and Deni Avdija could take on more playmaking responsibilities. Lillard's next chance to play will come Tuesday at home against the Timberwolves.",
+      "short_comment": "Williams (illness) is questionable for Tuesday's game against the Timberwolves.",
+      "long_comment": "Williams missed Sunday's 112-109 win over New Orleans due to a gastrointestinal illness. If he's forced to sit out a second straight contest with the ailment, Micah Potter and Branden Carlson will earn additional minutes off the bench.",
       "source": "ESPN"
     },
     {
@@ -1388,13 +1358,28 @@
       "team": "POR",
       "team_name": "Portland Trail Blazers",
       "position": "C",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-11-30T13:21Z",
-      "return_date": "2026-12-01",
-      "short_comment": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans.",
-      "long_comment": "Yang will miss consecutive games due to a left ankle sprain. Micah Potter and Branden Carlson could get some extra run with Yang sidelined. His next chance to suit up will come against the Timberwolves on Tuesday.",
+      "date": "2026-12-01T00:23Z",
+      "return_date": "2026-12-03",
+      "short_comment": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
+      "long_comment": "This will be Hansen's second straight game on the sidelines due to injury. His next chance to suit up will come Thursday against the Jazz.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "6606",
+      "name": "Damian Lillard",
+      "team": "POR",
+      "team_name": "Portland Trail Blazers",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-01T00:21Z",
+      "return_date": "2026-12-03",
+      "short_comment": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
+      "long_comment": "Lillard remains sidelined due to soreness in his right calf, as he's slated to miss a third consecutive outing. Ja Morant returned from a lengthy absence and immediately returned to the starting lineup. Jrue Holiday and Scoot Henderson will continue earning extra minutes with Lillard out.",
       "source": "ESPN"
     },
     {
@@ -1406,25 +1391,10 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": "Right",
-      "date": "2026-11-30T00:56Z",
+      "date": "2026-12-01T00:19Z",
       "return_date": "2026-12-01",
-      "short_comment": "Avdija will not return to Sunday's game against the Pelicans due to a right quad contusion.",
-      "long_comment": "Avdija exited Sunday's game in the second quarter and will not be able to return. He concludes the contest with seven points (2-7 FG, 0-3 3Pt, 3-4 FT) and seven rebounds in 15 minutes. Jrue Holiday figures to see extra minutes with Avdija sidelined.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4706557",
-      "name": "Chris Youngblood",
-      "team": "POR",
-      "team_name": "Portland Trail Blazers",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Right",
-      "date": "2026-11-29T19:20Z",
-      "return_date": "2026-12-05",
-      "short_comment": "Youngblood (heel) has been ruled out for Sunday's game against New Orleans.",
-      "long_comment": "Youngblood hasn't played since Nov. 10 due to a bone bruise in his right heel, and he remains without a clear timetable to return. He can be considered week-to-week moving forward.",
+      "short_comment": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves.",
+      "long_comment": "Avdija was forced out of Sunday's 112-109 win over the Pelicans after tweaking his quad, and now he's in danger of missing Tuesday's game. If he's out, Ja Morant and Scoot Henderson would see an uptick in usage, and there would be more minutes available for Jrue Holiday, Micah Potter and Jayson Kent.",
       "source": "ESPN"
     },
     {
@@ -1500,21 +1470,6 @@
       "return_date": "2027-10-01",
       "short_comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
       "long_comment": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4395723",
-      "name": "Keldon Johnson",
-      "team": "SA",
-      "team_name": "San Antonio Spurs",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-11-30T19:41Z",
-      "return_date": "2026-11-30",
-      "short_comment": "Johnson (knee) is questionable for Monday's game against Milwaukee due to left knee soreness.",
-      "long_comment": "Johnson played through the same injury designation Sunday, finishing with nine points in 21 minutes against Boston. With Victor Wembanyama (back) and Tobias Harris (calf) sidelined, Johnson could see additional frontcourt opportunities if cleared. His status warrants monitoring before tipoff.",
       "source": "ESPN"
     },
     {
