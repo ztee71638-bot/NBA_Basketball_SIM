@@ -11018,7 +11018,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7412595\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Pistons\\\"]\",\"question\":\"Celtics vs. Pistons\"},{\"market_id\":\"7413161\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Celtics (-4.5)\"}]"
+    },
+    {
+      "captured_at": "2026-12-01T12:08:39.324787+00:00",
+      "markets": [
+        {
+          "market_id": "7412595",
+          "market_type": "moneyline",
+          "question": "Celtics vs. Pistons",
+          "slug": "nba-bos-det-2026-12-05",
+          "outcomes": "[\"Celtics\", \"Pistons\"]",
+          "outcome_prices": "[\"0.59\", \"0.41\"]",
+          "volume_24h": 80,
+          "liquidity": "18013.911",
+          "end_date": "2026-12-05T05:00:00Z",
+          "url": "https://polymarket.com/event/nba-bos-det-2026-12-05"
+        },
+        {
+          "market_id": "7413161",
+          "market_type": "spread",
+          "question": "Spread: Celtics (-4.5)",
+          "slug": "nba-bos-det-2026-12-05-spread-away-4pt5",
+          "outcomes": "[\"Celtics\", \"Pistons\"]",
+          "outcome_prices": "[\"0.45\", \"0.55\"]",
+          "volume_24h": 100.909091,
+          "liquidity": "14946.8372",
+          "end_date": "2026-12-05T05:00:00Z",
+          "url": "https://polymarket.com/event/nba-bos-det-2026-12-05"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7412595\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Pistons\\\"]\",\"question\":\"Celtics vs. Pistons\"},{\"market_id\":\"7413161\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Celtics (-4.5)\"}]"
     }
   ],
-  "last_updated": "2026-12-01T09:57:38.010852+00:00"
+  "last_updated": "2026-12-01T12:08:39.324787+00:00"
 }

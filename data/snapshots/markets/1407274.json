@@ -3206,7 +3206,157 @@
         }
       ],
       "signature": "[{\"market_id\":\"7110987\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers\"},{\"market_id\":\"7492556\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Trail Blazers (-3.5)\"},{\"market_id\":\"7492558\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.53\\\", \\\"0.47\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Trail Blazers (-2.5)\"},{\"market_id\":\"7492563\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Trail Blazers (-1.5)\"},{\"market_id\":\"7492586\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.205\\\", \\\"0.795\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Trail Blazers (-13.5)\"},{\"market_id\":\"7492596\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.14\\\", \\\"0.86\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Spread: Timberwolves (-12.5)\"},{\"market_id\":\"7492557\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers: O/U 220.5\"},{\"market_id\":\"7492559\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers: O/U 218.5\"},{\"market_id\":\"7492597\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.865\\\", \\\"0.135\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers: O/U 200.5\"},{\"market_id\":\"7494927\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers: O/U 219.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-01T12:08:39.324787+00:00",
+      "markets": [
+        {
+          "market_id": "7110987",
+          "market_type": "moneyline",
+          "question": "Timberwolves vs. Trail Blazers",
+          "slug": "nba-min-por-2026-12-01",
+          "outcomes": "[\"Timberwolves\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 27085.01878,
+          "liquidity": "80108.7093",
+          "end_date": "2026-12-02T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        },
+        {
+          "market_id": "7492556",
+          "market_type": "spread",
+          "question": "Spread: Trail Blazers (-3.5)",
+          "slug": "nba-min-por-2026-12-01-spread-home-3pt5",
+          "outcomes": "[\"Trail Blazers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 462.303181,
+          "liquidity": "31023.6779",
+          "end_date": "2026-12-02T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        },
+        {
+          "market_id": "7492558",
+          "market_type": "spread",
+          "question": "Spread: Trail Blazers (-2.5)",
+          "slug": "nba-min-por-2026-12-01-spread-home-2pt5",
+          "outcomes": "[\"Trail Blazers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.52\", \"0.48\"]",
+          "volume_24h": 253.183674,
+          "liquidity": "40305.2609",
+          "end_date": "2026-12-02T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        },
+        {
+          "market_id": "7492561",
+          "market_type": "spread",
+          "question": "Spread: Trail Blazers (-4.5)",
+          "slug": "nba-min-por-2026-12-01-spread-home-4pt5",
+          "outcomes": "[\"Trail Blazers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.44\", \"0.56\"]",
+          "volume_24h": 24,
+          "liquidity": "14747.2854",
+          "end_date": "2026-12-02T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        },
+        {
+          "market_id": "7492563",
+          "market_type": "spread",
+          "question": "Spread: Trail Blazers (-1.5)",
+          "slug": "nba-min-por-2026-12-01-spread-home-1pt5",
+          "outcomes": "[\"Trail Blazers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 13.73,
+          "liquidity": "15963.7118",
+          "end_date": "2026-12-02T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        },
+        {
+          "market_id": "7492586",
+          "market_type": "spread",
+          "question": "Spread: Trail Blazers (-13.5)",
+          "slug": "nba-min-por-2026-12-01-spread-home-13pt5",
+          "outcomes": "[\"Trail Blazers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.2\", \"0.8\"]",
+          "volume_24h": 12,
+          "liquidity": "9256.4789",
+          "end_date": "2026-12-02T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        },
+        {
+          "market_id": "7492596",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-12.5)",
+          "slug": "nba-min-por-2026-12-01-spread-away-12pt5",
+          "outcomes": "[\"Timberwolves\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.135\", \"0.865\"]",
+          "volume_24h": 3.258427,
+          "liquidity": "9334.6676",
+          "end_date": "2026-12-02T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        },
+        {
+          "market_id": "7492557",
+          "market_type": "total",
+          "question": "Timberwolves vs. Trail Blazers: O/U 220.5",
+          "slug": "nba-min-por-2026-12-01-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 195.96372,
+          "liquidity": "14555.8681",
+          "end_date": "2026-12-02T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        },
+        {
+          "market_id": "7492559",
+          "market_type": "total",
+          "question": "Timberwolves vs. Trail Blazers: O/U 218.5",
+          "slug": "nba-min-por-2026-12-01-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 391.02648300000004,
+          "liquidity": "27734.1655",
+          "end_date": "2026-12-02T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        },
+        {
+          "market_id": "7492566",
+          "market_type": "total",
+          "question": "Timberwolves vs. Trail Blazers: O/U 224.5",
+          "slug": "nba-min-por-2026-12-01-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.38\", \"0.62\"]",
+          "volume_24h": 8.015872,
+          "liquidity": "9684.4922",
+          "end_date": "2026-12-02T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        },
+        {
+          "market_id": "7492597",
+          "market_type": "total",
+          "question": "Timberwolves vs. Trail Blazers: O/U 200.5",
+          "slug": "nba-min-por-2026-12-01-total-200pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.855\", \"0.145\"]",
+          "volume_24h": 16.431816,
+          "liquidity": "6187.8053",
+          "end_date": "2026-12-02T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        },
+        {
+          "market_id": "7494927",
+          "market_type": "total",
+          "question": "Timberwolves vs. Trail Blazers: O/U 219.5",
+          "slug": "nba-min-por-2026-12-01-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 50,
+          "liquidity": "14547.6558",
+          "end_date": "2026-12-02T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-por-2026-12-01"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7110987\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers\"},{\"market_id\":\"7492556\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Trail Blazers (-3.5)\"},{\"market_id\":\"7492558\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Trail Blazers (-2.5)\"},{\"market_id\":\"7492561\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Trail Blazers (-4.5)\"},{\"market_id\":\"7492563\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Trail Blazers (-1.5)\"},{\"market_id\":\"7492586\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Trail Blazers (-13.5)\"},{\"market_id\":\"7492596\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Spread: Timberwolves (-12.5)\"},{\"market_id\":\"7492557\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers: O/U 220.5\"},{\"market_id\":\"7492559\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers: O/U 218.5\"},{\"market_id\":\"7492566\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.38\\\", \\\"0.62\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers: O/U 224.5\"},{\"market_id\":\"7492597\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.855\\\", \\\"0.145\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers: O/U 200.5\"},{\"market_id\":\"7494927\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Trail Blazers: O/U 219.5\"}]"
     }
   ],
-  "last_updated": "2026-12-01T09:57:38.010852+00:00"
+  "last_updated": "2026-12-01T12:08:39.324787+00:00"
 }
