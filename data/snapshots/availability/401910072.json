@@ -184,7 +184,187 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-01T20:40:27.816558+00:00",
+      "minutes_to_tipoff": 289.5,
+      "injuries": [
+        {
+          "athlete_id": "2991230",
+          "name": "Fred VanVleet",
+          "team": "HOU",
+          "team_name": "Houston Rockets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-01T19:02Z",
+          "return_date": "2026-12-06",
+          "short_comment": "VanVleet (rest) is out for Tuesday's game against Toronto.",
+          "long_comment": "The veteran point guard is sitting out the back end of this back-to-back set. Reed Sheppard should play a larger role in the backcourt for the Rockets on Tuesday and is worth streaming in most fantasy leagues.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4592857",
+          "name": "Isaiah Crawford",
+          "team": "HOU",
+          "team_name": "Houston Rockets",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-01T19:05Z",
+          "return_date": "2026-12-06",
+          "short_comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
+          "long_comment": "Crawford will miss his second consecutive contest due to a left knee hyperextension. The forward is averaging just 5.4 minutes across 13 appearances this season, so his absence shouldn't significantly impact Houston's rotation.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4395625",
+          "name": "RJ Barrett",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-11-19T21:13Z",
+          "return_date": "2026-12-13",
+          "short_comment": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
+          "long_comment": "Based on his re-evaluation timeline, Barrett likely won't return to game action until mid-December at the earliest. Jamison Battle, Allen Graves and Jamal Shead are candidates for increased playing time in Barrett's absence, especially while Kawhi Leonard (knee) is also sidelined.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5149115",
+          "name": "Allen Graves",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Left",
+          "date": "2026-11-30T21:25Z",
+          "return_date": "2026-12-01",
+          "short_comment": "Graves is questionable for Tuesday's game at Houston due to a left hip pointer, Vivek Jacob of the Raptors' official site reports.",
+          "long_comment": "Graves is in danger of missing the front end of this back-to-back set. If the rookie forward is ultimately ruled out, Jamison Battle and Alijah Martin would be candidates for increased playing time. Graves has started four straight games, averaging 10.8 points, 6.0 rebounds and 1.5 steals in 30.0 minutes per tilt during that span.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "6450",
+          "name": "Kawhi Leonard",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-11-24T21:15Z",
+          "return_date": "2026-12-07",
+          "short_comment": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.",
+          "long_comment": "Leonard continues to progress in his recovery, and the Raptors are expected to provide another update in a week. Collin Murray-Boyles and Allen Graves will likely continue seeing increased burn for as long as Leonard is sidelined.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910072",
+        "date": "2026-12-02T01:30Z",
+        "home_team": "HOU",
+        "away_team": "TOR",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "2991230",
+            "name": "Fred VanVleet",
+            "team": "HOU",
+            "team_name": "Houston Rockets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-01T19:02Z",
+            "return_date": "2026-12-06",
+            "short_comment": "VanVleet (rest) is out for Tuesday's game against Toronto.",
+            "long_comment": "The veteran point guard is sitting out the back end of this back-to-back set. Reed Sheppard should play a larger role in the backcourt for the Rockets on Tuesday and is worth streaming in most fantasy leagues.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4592857",
+            "name": "Isaiah Crawford",
+            "team": "HOU",
+            "team_name": "Houston Rockets",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-01T19:05Z",
+            "return_date": "2026-12-06",
+            "short_comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
+            "long_comment": "Crawford will miss his second consecutive contest due to a left knee hyperextension. The forward is averaging just 5.4 minutes across 13 appearances this season, so his absence shouldn't significantly impact Houston's rotation.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4395625",
+            "name": "RJ Barrett",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-11-19T21:13Z",
+            "return_date": "2026-12-13",
+            "short_comment": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
+            "long_comment": "Based on his re-evaluation timeline, Barrett likely won't return to game action until mid-December at the earliest. Jamison Battle, Allen Graves and Jamal Shead are candidates for increased playing time in Barrett's absence, especially while Kawhi Leonard (knee) is also sidelined.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5149115",
+            "name": "Allen Graves",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Left",
+            "date": "2026-11-30T21:25Z",
+            "return_date": "2026-12-01",
+            "short_comment": "Graves is questionable for Tuesday's game at Houston due to a left hip pointer, Vivek Jacob of the Raptors' official site reports.",
+            "long_comment": "Graves is in danger of missing the front end of this back-to-back set. If the rookie forward is ultimately ruled out, Jamison Battle and Alijah Martin would be candidates for increased playing time. Graves has started four straight games, averaging 10.8 points, 6.0 rebounds and 1.5 steals in 30.0 minutes per tilt during that span.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "6450",
+            "name": "Kawhi Leonard",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-11-24T21:15Z",
+            "return_date": "2026-12-07",
+            "short_comment": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.",
+            "long_comment": "Leonard continues to progress in his recovery, and the Raptors are expected to provide another update in a week. Collin Murray-Boyles and Allen Graves will likely continue seeing increased burn for as long as Leonard is sidelined.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910072",
+          "date": "2026-12-02T01:30Z",
+          "home_team": "HOU",
+          "away_team": "TOR",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-01T18:27:53.954635+00:00"
+  "last_updated": "2026-12-01T20:40:27.816558+00:00"
 }
