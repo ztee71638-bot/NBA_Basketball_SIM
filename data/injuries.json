@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-01T16:28:52.086882+00:00",
+  "last_updated": "2026-12-01T18:27:53.953037+00:00",
   "source": "ESPN public injury report",
   "injuries": [
+    {
+      "athlete_id": "4278039",
+      "name": "Nickeil Alexander-Walker",
+      "team": "ATL",
+      "team_name": "Atlanta Hawks",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Not Specified",
+      "date": "2026-12-01T18:09Z",
+      "return_date": "2026-12-01",
+      "short_comment": "Alexander-Walker is questionable for Tuesday's game against Miami due to an illness.",
+      "long_comment": "Alexander-Walker is a late addition to the injury report, and his potential absence could lead to expanded opportunities for Aaron Wiggins and Kingston Flemings. Alexander-Walker has averaged 20.4 points, 3.2 rebounds and 3.2 assists over his last five appearances.",
+      "source": "ESPN"
+    },
     {
       "athlete_id": "3146557",
       "name": "Jock Landale",
@@ -180,21 +195,6 @@
       "return_date": "2026-12-03",
       "short_comment": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.",
       "long_comment": "Powell will miss a fifth consecutive contest due to a mild right hamstring strain, and his next chance to suit up will come Thursday against Cleveland. Buddy Hield and Jordan Hawkins are candidates for increased playing time for as long as Powell remains on the inactive list.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4871145",
-      "name": "Josh Giddey",
-      "team": "CHI",
-      "team_name": "Chicago Bulls",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-11-30T20:36Z",
-      "return_date": "2026-12-01",
-      "short_comment": "Giddey (ankle) is listed as probable for Tuesday's game against New York.",
-      "long_comment": "Giddey is trending toward returning from a one-game absence due to right ankle soreness after participating in Monday's practice. If the 24-year-old point guard returns to action, Tre Jones would likely shift back to the second unit.",
       "source": "ESPN"
     },
     {
@@ -828,6 +828,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "3032977",
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "team_name": "Miami Heat",
+      "position": "F",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-01T18:10Z",
+      "return_date": "2026-12-01",
+      "short_comment": "Antetokounmpo (leg) is listed as probable for Tuesday's game against the Hawks.",
+      "long_comment": "After initially being listed as questionable, Antetokounmpo appears to be trending toward playing Tuesday. His status still bears monitoring until a final pregame decision is made.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4601025",
       "name": "Pelle Larsson",
       "team": "MIA",
@@ -840,21 +855,6 @@
       "return_date": "2026-12-01",
       "short_comment": "Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.",
       "long_comment": "Larsson is dealing with inflammation in his left hip and could miss his first game since Nov. 16. He's played in each of Miami's last five outings, averaging 11.2 points, 3.2 assists, 2.8 rebounds and 1.0 steals across 26.6 minutes per game during that span. His absence would open up minutes for the likes of Andrew Wiggins, Myron Gardner and Ryan Conwell.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3032977",
-      "name": "Giannis Antetokounmpo",
-      "team": "MIA",
-      "team_name": "Miami Heat",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-11-30T22:21Z",
-      "return_date": "2026-12-01",
-      "short_comment": "Antetokounmpo (lower leg) is listed as questionable for Tuesday's game against Atlanta.",
-      "long_comment": "Antetokounmpo was deemed questionable to play shortly before Sunday's win over Cleveland and missed tipoff due to left Achilles discomfort, though he eventually entered the game off the bench. He's now on the injury report with lower-leg tightness, and if he's forced to miss Tuesday's contest, Bobby Portis would likely draw another start.",
       "source": "ESPN"
     },
     {
@@ -1043,13 +1043,28 @@
       "team": "NY",
       "team_name": "New York Knicks",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-12-01T01:40Z",
-      "return_date": "2026-12-01",
+      "date": "2026-12-01T18:20Z",
+      "return_date": "2026-12-02",
       "short_comment": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
       "long_comment": "Tuesday's game will be the first of a back-to-back set, so there's a chance Clarkson will get hit with a maintenance day. If Clarkson gets ruled out, Tyler Kolek might see a marginal uptick in minutes.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "3062679",
+      "name": "Josh Hart",
+      "team": "NY",
+      "team_name": "New York Knicks",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-01T18:19Z",
+      "return_date": "2026-12-02",
+      "short_comment": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
+      "long_comment": "Hart was also questionable ahead of Sunday's loss to Atlanta and ultimately didn't play, marking his fourth absence of the campaign. If the veteran wing is sidelined again, Landry Shamet should continue to get looks with the first unit.",
       "source": "ESPN"
     },
     {
@@ -1065,21 +1080,6 @@
       "return_date": "2026-12-02",
       "short_comment": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
       "long_comment": "Drummond will miss a third consecutive contest due to a concussion, and his next chance to play will come Wednesday against Milwaukee. James Wiseman could continue seeing increased burn in Drummond's stead.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3062679",
-      "name": "Josh Hart",
-      "team": "NY",
-      "team_name": "New York Knicks",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-11-30T21:49Z",
-      "return_date": "2026-12-01",
-      "short_comment": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
-      "long_comment": "Hart was also questionable ahead of Sunday's loss to Atlanta and ultimately didn't play, marking his fourth absence of the campaign. If the veteran wing is sidelined again, Landry Shamet should continue to get looks with the first unit.",
       "source": "ESPN"
     },
     {

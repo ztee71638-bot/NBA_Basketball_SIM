@@ -1,0 +1,160 @@
+{
+  "game_id": "401910073",
+  "game_date": "2026-12-02T02:00Z",
+  "home_team": "PHX",
+  "away_team": "LAC",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-01T18:27:53.954635+00:00",
+      "minutes_to_tipoff": 452.1,
+      "injuries": [
+        {
+          "athlete_id": "4396818",
+          "name": "Jordan Miller",
+          "team": "LAC",
+          "team_name": "LA Clippers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-08-26T20:04Z",
+          "return_date": "2027-03-02",
+          "short_comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
+          "long_comment": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5108024",
+          "name": "Yanic Konan Niederhauser",
+          "team": "LAC",
+          "team_name": "LA Clippers",
+          "position": "C",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Right",
+          "date": "2026-12-01T00:03Z",
+          "return_date": "2026-12-01",
+          "short_comment": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",
+          "long_comment": "Niederhauser missed Sunday's 105-103 loss to Golden State due to right toe soreness. He appears to be in danger of missing consecutive games with the issue, but we'll have to wait for the Clippers to provide an update prior to tipoff. Isaiah Jackson should see a boost in opportunities off the bench.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "6580",
+          "name": "Bradley Beal",
+          "team": "LAC",
+          "team_name": "LA Clippers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-10-15T01:03Z",
+          "return_date": "2026-12-06",
+          "short_comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
+          "long_comment": "Beal is dealing with knee inflammation that will keep him sidelined for Opening Night. While it's unclear how long the Clippers will be without the veteran guard, Darius Garland, Keaton Wagler and Kris Dunn should dominate the backcourt minutes in his absence. Beal's 2025-26 campaign was cut short by a hip injury after he averaged 8.2 points and 1.7 assists in 20.6 minutes across just six regular-season appearances.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4701232",
+          "name": "Mark Williams",
+          "team": "PHX",
+          "team_name": "Phoenix Suns",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-09-11T16:03Z",
+          "return_date": "2027-02-03",
+          "short_comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+          "long_comment": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910073",
+        "date": "2026-12-02T02:00Z",
+        "home_team": "PHX",
+        "away_team": "LAC",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4396818",
+            "name": "Jordan Miller",
+            "team": "LAC",
+            "team_name": "LA Clippers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-08-26T20:04Z",
+            "return_date": "2027-03-02",
+            "short_comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
+            "long_comment": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5108024",
+            "name": "Yanic Konan Niederhauser",
+            "team": "LAC",
+            "team_name": "LA Clippers",
+            "position": "C",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Right",
+            "date": "2026-12-01T00:03Z",
+            "return_date": "2026-12-01",
+            "short_comment": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",
+            "long_comment": "Niederhauser missed Sunday's 105-103 loss to Golden State due to right toe soreness. He appears to be in danger of missing consecutive games with the issue, but we'll have to wait for the Clippers to provide an update prior to tipoff. Isaiah Jackson should see a boost in opportunities off the bench.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "6580",
+            "name": "Bradley Beal",
+            "team": "LAC",
+            "team_name": "LA Clippers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-10-15T01:03Z",
+            "return_date": "2026-12-06",
+            "short_comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
+            "long_comment": "Beal is dealing with knee inflammation that will keep him sidelined for Opening Night. While it's unclear how long the Clippers will be without the veteran guard, Darius Garland, Keaton Wagler and Kris Dunn should dominate the backcourt minutes in his absence. Beal's 2025-26 campaign was cut short by a hip injury after he averaged 8.2 points and 1.7 assists in 20.6 minutes across just six regular-season appearances.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4701232",
+            "name": "Mark Williams",
+            "team": "PHX",
+            "team_name": "Phoenix Suns",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-09-11T16:03Z",
+            "return_date": "2027-02-03",
+            "short_comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+            "long_comment": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910073",
+          "date": "2026-12-02T02:00Z",
+          "home_team": "PHX",
+          "away_team": "LAC",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-01T18:27:53.954635+00:00"
+}
