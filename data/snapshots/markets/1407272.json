@@ -2486,7 +2486,205 @@
         }
       ],
       "signature": "[{\"market_id\":\"7110982\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Clippers vs. Suns\"},{\"market_id\":\"7480888\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-6.5)\"},{\"market_id\":\"7480898\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-5.5)\"},{\"market_id\":\"7480908\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-7.5)\"},{\"market_id\":\"7480918\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-4.5)\"},{\"market_id\":\"7480928\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-8.5)\"},{\"market_id\":\"7480938\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-3.5)\"},{\"market_id\":\"7480948\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-9.5)\"},{\"market_id\":\"7480958\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.63\\\", \\\"0.37\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-2.5)\"},{\"market_id\":\"7480968\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.38\\\", \\\"0.62\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-10.5)\"},{\"market_id\":\"7480978\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.665\\\", \\\"0.335\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-1.5)\"},{\"market_id\":\"7480988\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.36\\\", \\\"0.64\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-11.5)\"},{\"market_id\":\"7480998\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-12.5)\"},{\"market_id\":\"7481008\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.285\\\", \\\"0.715\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Clippers (-1.5)\"},{\"market_id\":\"7481018\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-14.5)\"},{\"market_id\":\"7481028\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Clippers (-3.5)\"},{\"market_id\":\"7481038\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.215\\\", \\\"0.785\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-16.5)\"},{\"market_id\":\"7481048\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Clippers (-5.5)\"},{\"market_id\":\"7481058\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.175\\\", \\\"0.825\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-18.5)\"},{\"market_id\":\"7481068\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.145\\\", \\\"0.855\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Clippers (-7.5)\"},{\"market_id\":\"7481078\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.13\\\", \\\"0.87\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-20.5)\"},{\"market_id\":\"7481088\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.11\\\", \\\"0.89\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Clippers (-9.5)\"},{\"market_id\":\"7481098\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.11\\\", \\\"0.89\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-22.5)\"},{\"market_id\":\"7481108\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.08\\\", \\\"0.92\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Clippers (-11.5)\"},{\"market_id\":\"7481118\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.09\\\", \\\"0.91\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-24.5)\"},{\"market_id\":\"7481128\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.06\\\", \\\"0.94\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Clippers (-13.5)\"},{\"market_id\":\"7481138\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-26.5)\"},{\"market_id\":\"7481148\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.06\\\", \\\"0.94\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Clippers (-15.5)\"},{\"market_id\":\"7481158\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.06\\\", \\\"0.94\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-28.5)\"},{\"market_id\":\"7481168\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Clippers (-17.5)\"},{\"market_id\":\"7481178\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-30.5)\"},{\"market_id\":\"7481183\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.05\\\", \\\"0.95\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Clippers (-19.5)\"},{\"market_id\":\"7481547\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.05\\\", \\\"0.95\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-32.5)\"},{\"market_id\":\"7481554\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.045\\\", \\\"0.955\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Clippers (-21.5)\"},{\"market_id\":\"7481558\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.045\\\", \\\"0.955\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-34.5)\"},{\"market_id\":\"7480893\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 223.5\"},{\"market_id\":\"7480903\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 221.5\"},{\"market_id\":\"7480913\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 225.5\"},{\"market_id\":\"7480923\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 219.5\"},{\"market_id\":\"7480933\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 227.5\"},{\"market_id\":\"7480943\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 217.5\"},{\"market_id\":\"7480953\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 229.5\"},{\"market_id\":\"7480963\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.635\\\", \\\"0.365\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 215.5\"},{\"market_id\":\"7480973\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 231.5\"},{\"market_id\":\"7480983\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.675\\\", \\\"0.325\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 213.5\"},{\"market_id\":\"7480993\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 233.5\"},{\"market_id\":\"7481003\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.715\\\", \\\"0.285\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 211.5\"},{\"market_id\":\"7481013\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 235.5\"},{\"market_id\":\"7481023\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.75\\\", \\\"0.25\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 209.5\"},{\"market_id\":\"7481033\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 237.5\"},{\"market_id\":\"7481043\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.785\\\", \\\"0.215\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 207.5\"},{\"market_id\":\"7481053\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.155\\\", \\\"0.845\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 239.5\"},{\"market_id\":\"7481063\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.82\\\", \\\"0.18\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 205.5\"},{\"market_id\":\"7481073\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.14\\\", \\\"0.86\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 241.5\"},{\"market_id\":\"7481083\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.85\\\", \\\"0.15\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 203.5\"},{\"market_id\":\"7481093\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.11\\\", \\\"0.89\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 243.5\"},{\"market_id\":\"7481103\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.875\\\", \\\"0.125\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 201.5\"},{\"market_id\":\"7481113\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.09\\\", \\\"0.91\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 245.5\"},{\"market_id\":\"7481123\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.9\\\", \\\"0.1\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 199.5\"},{\"market_id\":\"7481133\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.07\\\", \\\"0.93\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 247.5\"},{\"market_id\":\"7481143\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.915\\\", \\\"0.085\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 197.5\"},{\"market_id\":\"7481153\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 249.5\"},{\"market_id\":\"7481163\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.945\\\", \\\"0.055\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 195.5\"},{\"market_id\":\"7481173\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 251.5\"},{\"market_id\":\"7494070\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brandon Ingram: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7494071\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brandon Ingram: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7494072\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.14\\\", \\\"0.86\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brandon Ingram: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7494073\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brook Lopez: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7494074\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brook Lopez: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7494075\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brook Lopez: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7494076\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Darius Garland: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7494077\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.38\\\", \\\"0.62\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Darius Garland: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7494078\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Darius Garland: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7494079\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.16\\\", \\\"0.84\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Darius Garland: 3-Pointers Made O/U 3.5\"},{\"market_id\":\"7494080\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Darius Garland: 3-Pointers Made O/U 4.5\"},{\"market_id\":\"7494081\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Rui Hachimura: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7494082\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.325\\\", \\\"0.675\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Rui Hachimura: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7494083\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.195\\\", \\\"0.805\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Rui Hachimura: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7494084\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.11\\\", \\\"0.89\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Rui Hachimura: 3-Pointers Made O/U 3.5\"},{\"market_id\":\"7494085\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Rui Hachimura: 3-Pointers Made O/U 4.5\"},{\"market_id\":\"7494324\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Collin Gillespie: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7494326\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Collin Gillespie: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7494328\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Collin Gillespie: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7494331\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Collin Gillespie: 3-Pointers Made O/U 3.5\"},{\"market_id\":\"7494333\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Collin Gillespie: 3-Pointers Made O/U 4.5\"},{\"market_id\":\"7494335\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Devin Booker: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7494336\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Devin Booker: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7494337\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Devin Booker: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7494338\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Dillon Brooks: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7494339\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Dillon Brooks: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7494340\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Dillon Brooks: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7494341\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Jalen Green: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7494342\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Jalen Green: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7494343\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Jalen Green: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7494344\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Miles Bridges: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7494345\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Miles Bridges: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7494346\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Miles Bridges: 3-Pointers Made O/U 2.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-01T07:10:42.024610+00:00",
+      "markets": [
+        {
+          "market_id": "7110982",
+          "market_type": "moneyline",
+          "question": "Clippers vs. Suns",
+          "slug": "nba-lac-phx-2026-12-01",
+          "outcomes": "[\"Clippers\", \"Suns\"]",
+          "outcome_prices": "[\"0.295\", \"0.705\"]",
+          "volume_24h": 3568.908091,
+          "liquidity": "48066.1127",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7480888",
+          "market_type": "spread",
+          "question": "Spread: Suns (-6.5)",
+          "slug": "nba-lac-phx-2026-12-01-spread-home-6pt5",
+          "outcomes": "[\"Suns\", \"Clippers\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 4500.172222,
+          "liquidity": "45264.6391",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7480898",
+          "market_type": "spread",
+          "question": "Spread: Suns (-5.5)",
+          "slug": "nba-lac-phx-2026-12-01-spread-home-5pt5",
+          "outcomes": "[\"Suns\", \"Clippers\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 3382.477307,
+          "liquidity": "35900.0429",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7480908",
+          "market_type": "spread",
+          "question": "Spread: Suns (-7.5)",
+          "slug": "nba-lac-phx-2026-12-01-spread-home-7pt5",
+          "outcomes": "[\"Suns\", \"Clippers\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 1081.849058,
+          "liquidity": "35928.2318",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7480918",
+          "market_type": "spread",
+          "question": "Spread: Suns (-4.5)",
+          "slug": "nba-lac-phx-2026-12-01-spread-home-4pt5",
+          "outcomes": "[\"Suns\", \"Clippers\"]",
+          "outcome_prices": "[\"0.585\", \"0.415\"]",
+          "volume_24h": 37.86,
+          "liquidity": "34319.7813",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7480928",
+          "market_type": "spread",
+          "question": "Spread: Suns (-8.5)",
+          "slug": "nba-lac-phx-2026-12-01-spread-home-8pt5",
+          "outcomes": "[\"Suns\", \"Clippers\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 10.446429,
+          "liquidity": "34664.7381",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7480893",
+          "market_type": "total",
+          "question": "Clippers vs. Suns: O/U 223.5",
+          "slug": "nba-lac-phx-2026-12-01-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 222.165766,
+          "liquidity": "34684.7122",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7480903",
+          "market_type": "total",
+          "question": "Clippers vs. Suns: O/U 221.5",
+          "slug": "nba-lac-phx-2026-12-01-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 5327.072376,
+          "liquidity": "54522.5106",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7480913",
+          "market_type": "total",
+          "question": "Clippers vs. Suns: O/U 225.5",
+          "slug": "nba-lac-phx-2026-12-01-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 2207.066667,
+          "liquidity": "21935.2688",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7480923",
+          "market_type": "total",
+          "question": "Clippers vs. Suns: O/U 219.5",
+          "slug": "nba-lac-phx-2026-12-01-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 104.866667,
+          "liquidity": "34345.0041",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7480933",
+          "market_type": "total",
+          "question": "Clippers vs. Suns: O/U 227.5",
+          "slug": "nba-lac-phx-2026-12-01-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 5,
+          "liquidity": "19640.456",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7480973",
+          "market_type": "total",
+          "question": "Clippers vs. Suns: O/U 231.5",
+          "slug": "nba-lac-phx-2026-12-01-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.295\", \"0.705\"]",
+          "volume_24h": 12,
+          "liquidity": "19556.4433",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7481013",
+          "market_type": "total",
+          "question": "Clippers vs. Suns: O/U 235.5",
+          "slug": "nba-lac-phx-2026-12-01-total-235pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.215\", \"0.785\"]",
+          "volume_24h": 15.95,
+          "liquidity": "14670.9312",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7481053",
+          "market_type": "total",
+          "question": "Clippers vs. Suns: O/U 239.5",
+          "slug": "nba-lac-phx-2026-12-01-total-239pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.155\", \"0.845\"]",
+          "volume_24h": 12,
+          "liquidity": "14322.2834",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7481083",
+          "market_type": "total",
+          "question": "Clippers vs. Suns: O/U 203.5",
+          "slug": "nba-lac-phx-2026-12-01-total-203pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.85\", \"0.15\"]",
+          "volume_24h": 3.409091,
+          "liquidity": "13766.7222",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        },
+        {
+          "market_id": "7481143",
+          "market_type": "total",
+          "question": "Clippers vs. Suns: O/U 197.5",
+          "slug": "nba-lac-phx-2026-12-01-total-197pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.92\", \"0.08\"]",
+          "volume_24h": 5.32,
+          "liquidity": "14440.3043",
+          "end_date": "2026-12-02T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7110982\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Suns\\\"]\",\"question\":\"Clippers vs. Suns\"},{\"market_id\":\"7480888\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-6.5)\"},{\"market_id\":\"7480898\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-5.5)\"},{\"market_id\":\"7480908\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-7.5)\"},{\"market_id\":\"7480918\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-4.5)\"},{\"market_id\":\"7480928\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Suns (-8.5)\"},{\"market_id\":\"7480893\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 223.5\"},{\"market_id\":\"7480903\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 221.5\"},{\"market_id\":\"7480913\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 225.5\"},{\"market_id\":\"7480923\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 219.5\"},{\"market_id\":\"7480933\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 227.5\"},{\"market_id\":\"7480973\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 231.5\"},{\"market_id\":\"7481013\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.215\\\", \\\"0.785\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 235.5\"},{\"market_id\":\"7481053\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.155\\\", \\\"0.845\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 239.5\"},{\"market_id\":\"7481083\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.85\\\", \\\"0.15\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 203.5\"},{\"market_id\":\"7481143\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.92\\\", \\\"0.08\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Suns: O/U 197.5\"}]"
     }
   ],
-  "last_updated": "2026-12-01T04:55:17.972327+00:00"
+  "last_updated": "2026-12-01T07:10:42.024610+00:00"
 }
