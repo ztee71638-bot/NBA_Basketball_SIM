@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T18:24:38.677480+00:00",
+  "last_updated": "2026-12-02T20:35:05.168696+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -146,10 +146,10 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": "Right",
-      "date": "2026-12-02T14:57Z",
+      "date": "2026-12-02T20:21Z",
       "return_date": "2026-12-03",
-      "short_comment": "Miller (hamstring) is out for Tuesday's game against the Knicks.",
-      "long_comment": "With Miller unavailable Tuesday, Chicago will be without a depth forward who had previously been listed as questionable for the contest. His absence is unlikely to have a major impact on the Bulls' rotation, though.",
+      "short_comment": "Miller (hamstring) is questionable for Thursday's game against the Cavaliers.",
+      "long_comment": "Miller continues to battle right hamstring tightness and could be a true game-time decision for Thursday. His status should have a negligible impact on the Bulls' rotation, though.",
       "source": "ESPN"
     },
     {
@@ -161,10 +161,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-11-30T20:39Z",
-      "return_date": "2026-12-03",
-      "short_comment": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.",
-      "long_comment": "Powell will miss a fifth consecutive contest due to a mild right hamstring strain, and his next chance to suit up will come Thursday against Cleveland. Buddy Hield and Jordan Hawkins are candidates for increased playing time for as long as Powell remains on the inactive list.",
+      "date": "2026-12-02T20:19Z",
+      "return_date": "2026-12-10",
+      "short_comment": "Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.",
+      "long_comment": "The shooting guard remains without a clear timeline for a return with a hamstring strain. Tre Jones remains worth rostering in the majority of fantasy leagues while Powell is on the shelf.",
       "source": "ESPN"
     },
     {
@@ -363,6 +363,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4433621",
+      "name": "Jalen Duren",
+      "team": "DET",
+      "team_name": "Detroit Pistons",
+      "position": "C",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-02T20:03Z",
+      "return_date": "2026-12-13",
+      "short_comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
+      "long_comment": "It's another tough blow for Duren, who's suffered a new setback during his recovery process. The star big man had been progressing well through rehab for a hamstring strain, having logged multiple G League practices, but the added ankle sprain delays his path back and keeps the Pistons more dependent on John Collins and Paul Reed (wrist) at center for the time being.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4432166",
       "name": "Cade Cunningham",
       "team": "DET",
@@ -375,21 +390,6 @@
       "return_date": "2026-12-05",
       "short_comment": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
       "long_comment": "The Pistons haven't shed much light on the recovery of Cunningham, who's missing a fifth consecutive outing Wednesday. Daniss Jenkins should continue to orchestrate the offense in Cunningham's stead.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4433621",
-      "name": "Jalen Duren",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
-      "position": "C",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Right",
-      "date": "2026-12-01T23:53Z",
-      "return_date": "2026-12-13",
-      "short_comment": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies.",
-      "long_comment": "Duren doesn't have a timeline for a return, but his presence at recent G League practices implies he's closing in on getting back into the lineup for the Pistons. Paul Reed (wrist) remains worth rostering in all fantasy leagues until Duren is finally given the green light to play.",
       "source": "ESPN"
     },
     {
@@ -543,6 +543,36 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4396993",
+      "name": "Tyrese Haliburton",
+      "team": "IND",
+      "team_name": "Indiana Pacers",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-02T18:24Z",
+      "return_date": "2026-12-07",
+      "short_comment": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
+      "long_comment": "As expected, Haliburton will sit out the second leg of this back-to-back set after posting 12 points, six assists and two rebounds across 16 minutes in his return from a 16-game absence due to a left hamstring injury Tuesday. With T.J. McConnell (hamstring injury management) also sidelined, Quenton Jackson and Braden Smith are candidates for increased burn, while Andrew Nembhard could take on increased playmaking duties.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "2530530",
+      "name": "T.J. McConnell",
+      "team": "IND",
+      "team_name": "Indiana Pacers",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-02T18:23Z",
+      "return_date": "2026-12-07",
+      "short_comment": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
+      "long_comment": "With Indiana ruling out Tyrese Haliburton (hamstring) as well Wednesday, McConnell's absence removes a second-unit playmaker from the backcourt rotation. He had posted 14 points and six assists in 18 minutes Tuesday, and his absence frees up minutes for Quenton Jackson at point guard.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "5157066",
       "name": "Johnny Furphy",
       "team": "IND",
@@ -555,21 +585,6 @@
       "return_date": "2026-12-13",
       "short_comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
       "long_comment": "Furphy has been practicing with the G League team as he nears recovery from the ACL tear he suffered in February. He's back with the NBA club and could soon make his season debut, although his playing time could be managed in the short term. Once he's fully integrated in the rotation, Furphy will offer a viable option in both guard and forward spots.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4396993",
-      "name": "Tyrese Haliburton",
-      "team": "IND",
-      "team_name": "Indiana Pacers",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": null,
-      "date": "2026-12-02T03:33Z",
-      "return_date": "2026-12-02",
-      "short_comment": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
-      "long_comment": "Wednesday's game will be the second of a back-to-back set, so despite Haliburton logging just 16 minutes and sitting out the second half of Tuesday's win, it sounds like the Pacers will err on the side of caution and hold him out against the Hawks. If Haliburton can't play, Kelly Oubre will likely return to the starting lineup.",
       "source": "ESPN"
     },
     {
@@ -630,21 +645,6 @@
       "return_date": "2027-03-02",
       "short_comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
       "long_comment": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3907498",
-      "name": "Matisse Thybulle",
-      "team": "LAL",
-      "team_name": "Los Angeles Lakers",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-01T23:24Z",
-      "return_date": "2026-12-02",
-      "short_comment": "Thybulle (back) is listed as questionable for Wednesday's game versus New Orleans.",
-      "long_comment": "Thybulle hasn't missed a game this season, but that could change if he can't get on the floor Wednesday versus the Pelicans. Without Thybulle, Quentin Grimes should be considered the favorite to move into the starting lineup.",
       "source": "ESPN"
     },
     {
@@ -720,6 +720,21 @@
       "return_date": "2027-01-18",
       "short_comment": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
       "long_comment": "Saunders is still on the mend from a torn right ACL that he suffered during his final year at BYU. However, he has been cleared for on-court activities and will be allowed to practice with the Grizzlies now that he's officially signed with the team.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "5214640",
+      "name": "Kasparas Jakucionis",
+      "team": "MIL",
+      "team_name": "Milwaukee Bucks",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-02T19:03Z",
+      "return_date": "2026-12-06",
+      "short_comment": "Jakucionis (ankle) is starting the Wisconsin Herd's game against the Cleveland Charge on Wednesday.",
+      "long_comment": "Jakucionis will return to action in the G League after missing time at the NBA level due to a left ankle injury. His next chance to suit up for the Bucks will come Sunday at Utah.",
       "source": "ESPN"
     },
     {
@@ -828,6 +843,51 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "5061589",
+      "name": "Yves Missi",
+      "team": "NO",
+      "team_name": "New Orleans Pelicans",
+      "position": "C",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-02T18:58Z",
+      "return_date": "2026-12-02",
+      "short_comment": "Missi (knee) has been upgraded to probable for Wednesday's game against the Lakers.",
+      "long_comment": "Missi initially drew a questionable tag, though he's now trending toward returning from a one-game absence due to left knee soreness. DeAndre Jordan, who started Monday's win over the Kings, could fall out of the rotation entirely if Missi is cleared to return. The third-year center has averaged 4.2 points and 9.4 rebounds in 24.6 minutes per contest over his last five outings.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4683634",
+      "name": "Bennedict Mathurin",
+      "team": "NO",
+      "team_name": "New Orleans Pelicans",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-02T18:55Z",
+      "return_date": "2026-12-07",
+      "short_comment": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
+      "long_comment": "Given that Wednesday is neither the front nor back end of a back-to-back for the Pelicans, it's unclear if Mathurin's absence with plantar fasciitis is for maintenance purposes or due to a re-aggravation of the issue. In any case, Jordan Poole should handle a larger role in the backcourt in Mathurin's place.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4277813",
+      "name": "Herbert Jones",
+      "team": "NO",
+      "team_name": "New Orleans Pelicans",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-02T18:53Z",
+      "return_date": "2026-12-07",
+      "short_comment": "Jones (knee) is out for Wednesday's game against the Lakers.",
+      "long_comment": "Jones is missing back-to-back contests with knee tendinitis. His absence should keep Trendon Watford in the starting lineup and allow the struggling Saddiq Bey to see more playing time off the bench.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4712862",
       "name": "Malik Dia",
       "team": "NO",
@@ -843,36 +903,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "5061589",
-      "name": "Yves Missi",
-      "team": "NO",
-      "team_name": "New Orleans Pelicans",
-      "position": "C",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-01T22:37Z",
-      "return_date": "2026-12-02",
-      "short_comment": "Missi (knee) is listed as questionable for Wednesday's game against the Lakers.",
-      "long_comment": "Missi didn't play in Monday's 113-105 victory over the Kings due to left knee soreness, resulting in DeAndre Jordan receiving the spot start. That should remain the case Wednesday if Missi can't get back on the floor.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4683634",
-      "name": "Bennedict Mathurin",
-      "team": "NO",
-      "team_name": "New Orleans Pelicans",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-01T22:36Z",
-      "return_date": "2026-12-02",
-      "short_comment": "Mathurin (foot) is questionable for Wednesday's game against the Lakers.",
-      "long_comment": "The Pelicans continue to monitor the swingman's health after Mathurin recently returned from a lengthy absence with plantar fasciitis. Jordan Poole would likely handle a larger role in the backcourt if Mathurin is held out of action Wednesday.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "4397688",
       "name": "Trey Murphy III",
       "team": "NO",
@@ -885,21 +915,6 @@
       "return_date": "2026-12-02",
       "short_comment": "Murphy (knees) is probable for Wednesday's game against the Lakers.",
       "long_comment": "Murphy missed Monday's 113-105 win over the Kings due to bilateral patellar tendinopathy, but he's on track to get back out there for Wednesday's game. Murphy's return will likely mean Trendon Watford heads back to the second unit.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4277813",
-      "name": "Herbert Jones",
-      "team": "NO",
-      "team_name": "New Orleans Pelicans",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-01T22:34Z",
-      "return_date": "2026-12-02",
-      "short_comment": "Jones (knee) is questionable for Wednesday's game against the Lakers.",
-      "long_comment": "Jones is looking to keep his absence to a one-game minimum with knee tendinitis. Trendon Watford would likely maintain a significant role for the Pelicans on Wednesday if Jones is downgraded to out.",
       "source": "ESPN"
     },
     {
@@ -933,33 +948,18 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "3062679",
-      "name": "Josh Hart",
-      "team": "NY",
-      "team_name": "New York Knicks",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-02T14:56Z",
-      "return_date": "2026-12-02",
-      "short_comment": "Hart (calf) is out for Tuesday's game against the Bulls.",
-      "long_comment": "Hart is sitting out the front end of this back-to-back set. Landry Shamet should draw the start for the Knicks on Tuesday and see a boost in streaming value.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "2528426",
       "name": "Jordan Clarkson",
       "team": "NY",
       "team_name": "New York Knicks",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-12-02T14:56Z",
-      "return_date": "2026-12-02",
-      "short_comment": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
-      "long_comment": "Clarkson will miss Tuesday's contest due to right plantar fasciitis after returning from a five-game absence Sunday against Atlanta. Miles McBride and Jose Alvarado could see additional minutes. Clarkson's next opportunity to play comes Wednesday against Milwaukee.",
+      "date": "2026-12-02T18:59Z",
+      "return_date": "2026-12-06",
+      "short_comment": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
+      "long_comment": "Clarkson will miss his second consecutive contest after briefly returning to action Sunday against Atlanta. Tyler Kolek could see additional minutes off the bench, while Clarkson's next opportunity to return will come Sunday against Washington.",
       "source": "ESPN"
     },
     {
@@ -971,10 +971,25 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-11-30T21:51Z",
+      "date": "2026-12-02T18:56Z",
+      "return_date": "2026-12-06",
+      "short_comment": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
+      "long_comment": "Drummond's continued absence leaves James Wiseman positioned to handle backup center duties behind Karl-Anthony Towns. The veteran big man's next opportunity to return will come Sunday against Washington.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "3062679",
+      "name": "Josh Hart",
+      "team": "NY",
+      "team_name": "New York Knicks",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-02T18:55Z",
       "return_date": "2026-12-02",
-      "short_comment": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
-      "long_comment": "Drummond will miss a third consecutive contest due to a concussion, and his next chance to play will come Wednesday against Milwaukee. James Wiseman could continue seeing increased burn in Drummond's stead.",
+      "short_comment": "Hart (calf) is listed as questionable for Wednesday's game against the Bucks.",
+      "long_comment": "Hart is in danger of missing a third straight game due to left calf tightness. If the veteran wing remains sidelined, Landry Shamet, Pacome Dadiet and Miles McBride would be candidates for increased playing time.",
       "source": "ESPN"
     },
     {
@@ -1121,10 +1136,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-02T18:12Z",
+      "date": "2026-12-02T18:13Z",
       "return_date": "2026-12-04",
-      "short_comment": "Barlow recorded 16 points (8-12 FG), nine rebounds, one assist, one block and two steals across 30 minutes during Tuesday's 103-97 win over the Grizzlies.",
-      "long_comment": "Barlow finished just one rebound shy of a double-double while providing excellent shooting efficiency and meaningful defensive production. Four of his nine rebounds came on the offensive glass, and his ability to generate scoring opportunities without requiring plays to be drawn up for him makes him an intriguing complementary piece alongside Philadelphia's established stars. Barlow warrants consideration in deeper category-based leagues if he can maintain a starting role, which is far from a given once Jaylen Brown (hamstring) is ready to return, and/or a workload around 30 minutes.",
+      "short_comment": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
+      "long_comment": "With Barlow unavailable Wednesday, Philadelphia will lose some frontcourt depth after he produced 16 points and nine rebounds in Tuesday's win over Memphis. His absence is more notable with Joel Embiid (foot) and Dean Wade (hamstring) also out, which leaves the 76ers awfully thin in the middle against Nikola Jokic.",
       "source": "ESPN"
     },
     {
@@ -1200,6 +1215,21 @@
       "return_date": "2027-10-01",
       "short_comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
       "long_comment": "Hukporti went down with an Achilles injury in Monday's preseason opener against the Knicks, and an MRI has since revealed a rupture. He signed a one-year deal with the 76ers over the summer, so Hukporti will be an unrestricted free agent come season's end. With Hukporti's year already finished, Adem Bona (foot) should assume the backup center role behind Joel Embiid once healthy.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4437244",
+      "name": "Jalen Green",
+      "team": "PHX",
+      "team_name": "Phoenix Suns",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-02T20:23Z",
+      "return_date": "2026-12-02",
+      "short_comment": "Green (illness) is listed as questionable for Wednesday's game against Sacramento.",
+      "long_comment": "Green is in danger of missing the second leg of this back-to-back set after posting 13 points, five rebounds, five assists and a steal across 30 minutes in Tuesday's loss to the Clippers. If the 24-year-old guard is unable to play, Luke Kennard and Collin Gillespie would likely see increased playing time.",
       "source": "ESPN"
     },
     {
