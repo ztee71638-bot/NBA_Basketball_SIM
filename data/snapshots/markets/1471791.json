@@ -236,7 +236,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7413323\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Hawks\\\"]\",\"question\":\"Pacers vs. Hawks\"}]"
+    },
+    {
+      "captured_at": "2026-12-02T02:28:27.739858+00:00",
+      "markets": [
+        {
+          "market_id": "7413323",
+          "market_type": "moneyline",
+          "question": "Pacers vs. Hawks",
+          "slug": "nba-ind-atl-2026-12-02",
+          "outcomes": "[\"Pacers\", \"Hawks\"]",
+          "outcome_prices": "[\"0.295\", \"0.705\"]",
+          "volume_24h": 137.930688,
+          "liquidity": "33796.1749",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7413323\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Hawks\\\"]\",\"question\":\"Pacers vs. Hawks\"}]"
     }
   ],
-  "last_updated": "2026-12-02T00:09:03.293445+00:00"
+  "last_updated": "2026-12-02T02:28:27.739858+00:00"
 }
