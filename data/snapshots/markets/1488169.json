@@ -1,0 +1,26 @@
+{
+  "event_id": "1488169",
+  "event_title": "Spurs vs. Cavaliers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-02T04:42:51.441621+00:00",
+      "markets": [
+        {
+          "market_id": "7495618",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Cavaliers",
+          "slug": "nba-sas-cle-2026-12-15",
+          "outcomes": "[\"Spurs\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.685\", \"0.315\"]",
+          "volume_24h": null,
+          "liquidity": "171.2794",
+          "end_date": "2026-12-16T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-cle-2026-12-15"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7495618\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.685\\\", \\\"0.315\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spurs vs. Cavaliers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-02T04:42:51.441621+00:00"
+}

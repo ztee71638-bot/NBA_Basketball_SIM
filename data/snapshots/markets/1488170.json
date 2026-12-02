@@ -1,0 +1,26 @@
+{
+  "event_id": "1488170",
+  "event_title": "Nuggets vs. Trail Blazers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-02T04:42:51.441621+00:00",
+      "markets": [
+        {
+          "market_id": "7495620",
+          "market_type": "moneyline",
+          "question": "Nuggets vs. Trail Blazers",
+          "slug": "nba-den-por-2026-12-15",
+          "outcomes": "[\"Nuggets\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.385\", \"0.615\"]",
+          "volume_24h": null,
+          "liquidity": "171.238",
+          "end_date": "2026-12-16T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-por-2026-12-15"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7495620\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Nuggets vs. Trail Blazers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-02T04:42:51.441621+00:00"
+}
