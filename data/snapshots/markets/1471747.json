@@ -12380,7 +12380,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7413115\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.755\\\", \\\"0.245\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Mavericks\\\"]\",\"question\":\"Spurs vs. Mavericks\"},{\"market_id\":\"7413388\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.42\\\", \\\"0.58\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Spurs (-11.5)\"}]"
+    },
+    {
+      "captured_at": "2026-12-02T22:26:31.698782+00:00",
+      "markets": [
+        {
+          "market_id": "7413115",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Mavericks",
+          "slug": "nba-sas-dal-2026-12-04",
+          "outcomes": "[\"Spurs\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.745\", \"0.255\"]",
+          "volume_24h": 736.83818,
+          "liquidity": "30250.1946",
+          "end_date": "2026-12-05T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-dal-2026-12-04"
+        },
+        {
+          "market_id": "7413388",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-11.5)",
+          "slug": "nba-sas-dal-2026-12-04-spread-away-11pt5",
+          "outcomes": "[\"Spurs\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 5,
+          "liquidity": "19037.2834",
+          "end_date": "2026-12-05T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-dal-2026-12-04"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7413115\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.745\\\", \\\"0.255\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Mavericks\\\"]\",\"question\":\"Spurs vs. Mavericks\"},{\"market_id\":\"7413388\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Spurs (-11.5)\"}]"
     }
   ],
-  "last_updated": "2026-12-02T20:35:05.170310+00:00"
+  "last_updated": "2026-12-02T22:26:31.698782+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T20:35:05.168696+00:00",
+  "last_updated": "2026-12-02T22:26:31.697689+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -385,7 +385,7 @@
       "position": "G",
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
-      "side": null,
+      "side": "Right",
       "date": "2026-12-02T18:05Z",
       "return_date": "2026-12-05",
       "short_comment": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
@@ -608,13 +608,43 @@
       "team": "LAC",
       "team_name": "LA Clippers",
       "position": "C",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-02T21:23Z",
+      "return_date": "2026-12-06",
+      "short_comment": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
+      "long_comment": "Niederhauser is missing a third consecutive contact due to a toe injury Wednesday. Meanwhile, Isaiah Jackson has the backup center role behind Brook Lopez all to himself.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4066648",
+      "name": "Rui Hachimura",
+      "team": "LAC",
+      "team_name": "LA Clippers",
+      "position": "F",
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-02T14:57Z",
+      "side": null,
+      "date": "2026-12-02T21:20Z",
       "return_date": "2026-12-02",
-      "short_comment": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
-      "long_comment": "With Niederhauser now unavailable after initially carrying a questionable tag, the Clippers will be without a reserve center for a second straight game due to right toe soreness. His absence should leave more frontcourt playing time off the bench for Isaiah Jackson behind Brook Lopez.",
+      "short_comment": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports.",
+      "long_comment": "The veteran forward is at risk of missing the second leg of this back-to-back set Wednesday. Kobe Sanders could soak up more playing time for the Clippers if Hachimura winds up sitting out.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "3913176",
+      "name": "Brandon Ingram",
+      "team": "LAC",
+      "team_name": "LA Clippers",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-02T21:18Z",
+      "return_date": "2026-12-06",
+      "short_comment": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
+      "long_comment": "The star forward is sitting out the second half of this back-to-back set. Kris Dunn is the most likely candidate to rejoin the starting lineup in Ingram's stead Wednesday.",
       "source": "ESPN"
     },
     {
@@ -780,6 +810,21 @@
       "return_date": "2027-01-12",
       "short_comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
       "long_comment": "Turner's absence should open additional frontcourt opportunities for Kel'el Ware, who delivered a career-best performance Saturday. Ware is the leading candidate for an expanded role, while Pete Nance and Ousmane Dieng could also benefit from the available minutes.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "3032976",
+      "name": "Rudy Gobert",
+      "team": "MIN",
+      "team_name": "Minnesota Timberwolves",
+      "position": "C",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-02T21:04Z",
+      "return_date": "2026-12-02",
+      "short_comment": "Gobert (foot) is listed as questionable for Wednesday's game against the Clippers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+      "long_comment": "Gobert is managing the same foot issue that has popped up recently, making his status is worth monitoring on the second half of a road back-to-back. If the veteran big man is unable to play, Minnesota would likely turn to Joan Beringer for a spot start down low to account for Gobert's minutes at center.",
       "source": "ESPN"
     },
     {
@@ -1128,6 +1173,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "1966",
+      "name": "LeBron James",
+      "team": "PHI",
+      "team_name": "Philadelphia 76ers",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-02T22:14Z",
+      "return_date": "2026-12-04",
+      "short_comment": "James (back) is doubtful for Wednesday's game against Denver.",
+      "long_comment": "James is dealing with lower back and sciatica issues and is unlikely to suit up Wednesday. Philadelphia will also be without Joel Embiid (foot) and Jaylen Brown (hamstring), leaving the 76ers significantly shorthanded offensively.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4870562",
       "name": "Dominick Barlow",
       "team": "PHI",
@@ -1185,21 +1245,6 @@
       "return_date": "2026-12-04",
       "short_comment": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
       "long_comment": "As expected, Embiid is sitting out the second half of this back-to-back set. With Dominick Barlow (back) joining the star big man in street clothes, Adem Bona could be in line for a spot start at center Wednesday.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "1966",
-      "name": "LeBron James",
-      "team": "PHI",
-      "team_name": "Philadelphia 76ers",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-02T18:05Z",
-      "return_date": "2026-12-02",
-      "short_comment": "James (back) is doubtful for Wednesday's game against Denver.",
-      "long_comment": "James is dealing with lower back and sciatica issues and is unlikely to suit up Wednesday. Philadelphia will also be without Joel Embiid (foot) and Jaylen Brown (hamstring), leaving the 76ers significantly shorthanded offensively.",
       "source": "ESPN"
     },
     {
@@ -1563,6 +1608,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4997537",
+      "name": "Tristan Vukcevic",
+      "team": "WSH",
+      "team_name": "Washington Wizards",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-02T20:48Z",
+      "return_date": "2026-12-14",
+      "short_comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
+      "long_comment": "Vukcevic has yet to make his season debut due to a left hip injury and remains without a clear timetable to return to game action. He can be considered week-to-week moving forward.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "5105841",
       "name": "Felix Okpara",
       "team": "WSH",
@@ -1575,21 +1635,6 @@
       "return_date": "2026-12-12",
       "short_comment": "Okpara (illness) is available for Friday's game against Toronto.",
       "long_comment": "Okpara will shed his questionable tag due to an illness and suit up Friday. However, the two-way player isn't guaranteed to see the floor.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4997537",
-      "name": "Tristan Vukcevic",
-      "team": "WSH",
-      "team_name": "Washington Wizards",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-11-23T22:10Z",
-      "return_date": "2026-12-03",
-      "short_comment": "Vukcevic (hip) has been ruled out for Tuesday's game against Boston.",
-      "long_comment": "Vukcevic has yet to suit up this season due to a left hip injury. He can be considered week-to-week until the Wizards provide an update on his progress.",
       "source": "ESPN"
     },
     {
