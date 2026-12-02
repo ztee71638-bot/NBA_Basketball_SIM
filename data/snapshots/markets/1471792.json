@@ -1676,7 +1676,169 @@
         }
       ],
       "signature": "[{\"market_id\":\"7413324\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.155\\\", \\\"0.845\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Spurs\\\"]\",\"question\":\"Raptors vs. Spurs\"},{\"market_id\":\"7524156\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-13.5)\"},{\"market_id\":\"7524179\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-12.5)\"},{\"market_id\":\"7524219\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-11.5)\"},{\"market_id\":\"7524259\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-10.5)\"},{\"market_id\":\"7524300\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-9.5)\"},{\"market_id\":\"7524345\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.675\\\", \\\"0.325\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-7.5)\"},{\"market_id\":\"7524405\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.825\\\", \\\"0.175\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-1.5)\"},{\"market_id\":\"7524209\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Spurs: O/U 219.5\"},{\"market_id\":\"7524269\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Spurs: O/U 211.5\"},{\"market_id\":\"7524580\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Spurs: O/U 216.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-02T13:59:21.128487+00:00",
+      "markets": [
+        {
+          "market_id": "7413324",
+          "market_type": "moneyline",
+          "question": "Raptors vs. Spurs",
+          "slug": "nba-tor-sas-2026-12-02",
+          "outcomes": "[\"Raptors\", \"Spurs\"]",
+          "outcome_prices": "[\"0.155\", \"0.845\"]",
+          "volume_24h": 11680.233661999999,
+          "liquidity": "63801.352",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        },
+        {
+          "market_id": "7524156",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-13.5)",
+          "slug": "nba-tor-sas-2026-12-02-spread-home-13pt5",
+          "outcomes": "[\"Spurs\", \"Raptors\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 7861.842267,
+          "liquidity": "37340.8813",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        },
+        {
+          "market_id": "7524179",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-12.5)",
+          "slug": "nba-tor-sas-2026-12-02-spread-home-12pt5",
+          "outcomes": "[\"Spurs\", \"Raptors\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 7474.5274930000005,
+          "liquidity": "32414.1083",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        },
+        {
+          "market_id": "7524219",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-11.5)",
+          "slug": "nba-tor-sas-2026-12-02-spread-home-11pt5",
+          "outcomes": "[\"Spurs\", \"Raptors\"]",
+          "outcome_prices": "[\"0.56\", \"0.44\"]",
+          "volume_24h": 42.618183,
+          "liquidity": "22214.8356",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        },
+        {
+          "market_id": "7524239",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-15.5)",
+          "slug": "nba-tor-sas-2026-12-02-spread-home-15pt5",
+          "outcomes": "[\"Spurs\", \"Raptors\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 37.288136,
+          "liquidity": "18999.7463",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        },
+        {
+          "market_id": "7524259",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-10.5)",
+          "slug": "nba-tor-sas-2026-12-02-spread-home-10pt5",
+          "outcomes": "[\"Spurs\", \"Raptors\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 44.83,
+          "liquidity": "17790.36",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        },
+        {
+          "market_id": "7524300",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-9.5)",
+          "slug": "nba-tor-sas-2026-12-02-spread-home-9pt5",
+          "outcomes": "[\"Spurs\", \"Raptors\"]",
+          "outcome_prices": "[\"0.61\", \"0.39\"]",
+          "volume_24h": 42.7,
+          "liquidity": "18130.8035",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        },
+        {
+          "market_id": "7524345",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-7.5)",
+          "slug": "nba-tor-sas-2026-12-02-spread-home-7pt5",
+          "outcomes": "[\"Spurs\", \"Raptors\"]",
+          "outcome_prices": "[\"0.67\", \"0.33\"]",
+          "volume_24h": 294,
+          "liquidity": "18637.4428",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        },
+        {
+          "market_id": "7524405",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-1.5)",
+          "slug": "nba-tor-sas-2026-12-02-spread-home-1pt5",
+          "outcomes": "[\"Spurs\", \"Raptors\"]",
+          "outcome_prices": "[\"0.82\", \"0.18\"]",
+          "volume_24h": 50,
+          "liquidity": "12392.1558",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        },
+        {
+          "market_id": "7524189",
+          "market_type": "total",
+          "question": "Raptors vs. Spurs: O/U 215.5",
+          "slug": "nba-tor-sas-2026-12-02-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 465.294118,
+          "liquidity": "20203.3589",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        },
+        {
+          "market_id": "7524209",
+          "market_type": "total",
+          "question": "Raptors vs. Spurs: O/U 219.5",
+          "slug": "nba-tor-sas-2026-12-02-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.4\", \"0.6\"]",
+          "volume_24h": 10.470742,
+          "liquidity": "19329.2799",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        },
+        {
+          "market_id": "7524269",
+          "market_type": "total",
+          "question": "Raptors vs. Spurs: O/U 211.5",
+          "slug": "nba-tor-sas-2026-12-02-total-211pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.585\", \"0.415\"]",
+          "volume_24h": 6,
+          "liquidity": "19700.7185",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        },
+        {
+          "market_id": "7524580",
+          "market_type": "total",
+          "question": "Raptors vs. Spurs: O/U 216.5",
+          "slug": "nba-tor-sas-2026-12-02-total-216pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 13.336922,
+          "liquidity": "16391.5033",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-sas-2026-12-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7413324\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.155\\\", \\\"0.845\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Spurs\\\"]\",\"question\":\"Raptors vs. Spurs\"},{\"market_id\":\"7524156\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-13.5)\"},{\"market_id\":\"7524179\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-12.5)\"},{\"market_id\":\"7524219\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.56\\\", \\\"0.44\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-11.5)\"},{\"market_id\":\"7524239\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-15.5)\"},{\"market_id\":\"7524259\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-10.5)\"},{\"market_id\":\"7524300\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-9.5)\"},{\"market_id\":\"7524345\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.67\\\", \\\"0.33\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-7.5)\"},{\"market_id\":\"7524405\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.82\\\", \\\"0.18\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Spurs (-1.5)\"},{\"market_id\":\"7524189\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Spurs: O/U 215.5\"},{\"market_id\":\"7524209\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Spurs: O/U 219.5\"},{\"market_id\":\"7524269\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Spurs: O/U 211.5\"},{\"market_id\":\"7524580\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Spurs: O/U 216.5\"}]"
     }
   ],
-  "last_updated": "2026-12-02T11:50:50.858968+00:00"
+  "last_updated": "2026-12-02T13:59:21.128487+00:00"
 }

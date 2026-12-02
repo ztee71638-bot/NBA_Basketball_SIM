@@ -1994,7 +1994,241 @@
         }
       ],
       "signature": "[{\"market_id\":\"7413323\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Hawks\\\"]\",\"question\":\"Pacers vs. Hawks\"},{\"market_id\":\"7525024\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Hawks (-6.5)\"},{\"market_id\":\"7525043\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Hawks (-5.5)\"},{\"market_id\":\"7525075\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Hawks (-3.5)\"},{\"market_id\":\"7525018\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 229.5\"},{\"market_id\":\"7525031\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 227.5\"},{\"market_id\":\"7525039\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 231.5\"},{\"market_id\":\"7525047\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 225.5\"},{\"market_id\":\"7525055\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 233.5\"},{\"market_id\":\"7525063\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 223.5\"},{\"market_id\":\"7525071\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 235.5\"},{\"market_id\":\"7525079\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 221.5\"},{\"market_id\":\"7525095\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.69\\\", \\\"0.31\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 219.5\"},{\"market_id\":\"7529408\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 228.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-02T13:59:21.128487+00:00",
+      "markets": [
+        {
+          "market_id": "7413323",
+          "market_type": "moneyline",
+          "question": "Pacers vs. Hawks",
+          "slug": "nba-ind-atl-2026-12-02",
+          "outcomes": "[\"Pacers\", \"Hawks\"]",
+          "outcome_prices": "[\"0.315\", \"0.685\"]",
+          "volume_24h": 17749.056682,
+          "liquidity": "110651.0719",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525024",
+          "market_type": "spread",
+          "question": "Spread: Hawks (-6.5)",
+          "slug": "nba-ind-atl-2026-12-02-spread-home-6pt5",
+          "outcomes": "[\"Hawks\", \"Pacers\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 729.21,
+          "liquidity": "49466.5364",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525043",
+          "market_type": "spread",
+          "question": "Spread: Hawks (-5.5)",
+          "slug": "nba-ind-atl-2026-12-02-spread-home-5pt5",
+          "outcomes": "[\"Hawks\", \"Pacers\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 6.87,
+          "liquidity": "35941.0709",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525059",
+          "market_type": "spread",
+          "question": "Spread: Hawks (-4.5)",
+          "slug": "nba-ind-atl-2026-12-02-spread-home-4pt5",
+          "outcomes": "[\"Hawks\", \"Pacers\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 2.272728,
+          "liquidity": "35795.8529",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525075",
+          "market_type": "spread",
+          "question": "Spread: Hawks (-3.5)",
+          "slug": "nba-ind-atl-2026-12-02-spread-home-3pt5",
+          "outcomes": "[\"Hawks\", \"Pacers\"]",
+          "outcome_prices": "[\"0.605\", \"0.395\"]",
+          "volume_24h": 13.76,
+          "liquidity": "32945.5043",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525018",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 229.5",
+          "slug": "nba-ind-atl-2026-12-02-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 5450.627986,
+          "liquidity": "38141.4876",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525031",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 227.5",
+          "slug": "nba-ind-atl-2026-12-02-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 3218.482579,
+          "liquidity": "63091.2523",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525039",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 231.5",
+          "slug": "nba-ind-atl-2026-12-02-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 1550.854225,
+          "liquidity": "20344.4027",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525047",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 225.5",
+          "slug": "nba-ind-atl-2026-12-02-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 1652.8655010000002,
+          "liquidity": "33791.3858",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525055",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 233.5",
+          "slug": "nba-ind-atl-2026-12-02-total-233pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.355\", \"0.645\"]",
+          "volume_24h": 695.121595,
+          "liquidity": "20625.2906",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525063",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 223.5",
+          "slug": "nba-ind-atl-2026-12-02-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 5,
+          "liquidity": "22039.6114",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525071",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 235.5",
+          "slug": "nba-ind-atl-2026-12-02-total-235pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.32\", \"0.68\"]",
+          "volume_24h": 136.242422,
+          "liquidity": "20349.4528",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525079",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 221.5",
+          "slug": "nba-ind-atl-2026-12-02-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.615\", \"0.385\"]",
+          "volume_24h": 1869.857144,
+          "liquidity": "18488.2228",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525095",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 219.5",
+          "slug": "nba-ind-atl-2026-12-02-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.665\", \"0.335\"]",
+          "volume_24h": 382.967742,
+          "liquidity": "18674.5735",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525111",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 217.5",
+          "slug": "nba-ind-atl-2026-12-02-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.705\", \"0.295\"]",
+          "volume_24h": 5,
+          "liquidity": "19040.8421",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525123",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 215.5",
+          "slug": "nba-ind-atl-2026-12-02-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.745\", \"0.255\"]",
+          "volume_24h": 5,
+          "liquidity": "18336.4192",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525135",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 213.5",
+          "slug": "nba-ind-atl-2026-12-02-total-213pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.78\", \"0.22\"]",
+          "volume_24h": 5,
+          "liquidity": "13438.8409",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7525165",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 249.5",
+          "slug": "nba-ind-atl-2026-12-02-total-249pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.11\", \"0.89\"]",
+          "volume_24h": 32.967033,
+          "liquidity": "13918.5888",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        },
+        {
+          "market_id": "7529408",
+          "market_type": "total",
+          "question": "Pacers vs. Hawks: O/U 228.5",
+          "slug": "nba-ind-atl-2026-12-02-total-228pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 1679.8294190000001,
+          "liquidity": "18615.0437",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-atl-2026-12-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7413323\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Hawks\\\"]\",\"question\":\"Pacers vs. Hawks\"},{\"market_id\":\"7525024\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Hawks (-6.5)\"},{\"market_id\":\"7525043\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Hawks (-5.5)\"},{\"market_id\":\"7525059\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Hawks (-4.5)\"},{\"market_id\":\"7525075\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Hawks (-3.5)\"},{\"market_id\":\"7525018\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 229.5\"},{\"market_id\":\"7525031\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 227.5\"},{\"market_id\":\"7525039\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 231.5\"},{\"market_id\":\"7525047\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 225.5\"},{\"market_id\":\"7525055\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 233.5\"},{\"market_id\":\"7525063\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 223.5\"},{\"market_id\":\"7525071\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 235.5\"},{\"market_id\":\"7525079\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 221.5\"},{\"market_id\":\"7525095\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.665\\\", \\\"0.335\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 219.5\"},{\"market_id\":\"7525111\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.705\\\", \\\"0.295\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 217.5\"},{\"market_id\":\"7525123\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.745\\\", \\\"0.255\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 215.5\"},{\"market_id\":\"7525135\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.78\\\", \\\"0.22\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 213.5\"},{\"market_id\":\"7525165\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.11\\\", \\\"0.89\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 249.5\"},{\"market_id\":\"7529408\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Hawks: O/U 228.5\"}]"
     }
   ],
-  "last_updated": "2026-12-02T11:50:50.858968+00:00"
+  "last_updated": "2026-12-02T13:59:21.128487+00:00"
 }
