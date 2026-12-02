@@ -1,0 +1,130 @@
+{
+  "game_id": "401910083",
+  "game_date": "2026-12-03T02:00Z",
+  "home_team": "PHX",
+  "away_team": "SAC",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-02T18:24:38.678631+00:00",
+      "minutes_to_tipoff": 455.4,
+      "injuries": [
+        {
+          "athlete_id": "4701232",
+          "name": "Mark Williams",
+          "team": "PHX",
+          "team_name": "Phoenix Suns",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-09-11T16:03Z",
+          "return_date": "2027-02-03",
+          "short_comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+          "long_comment": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3064440",
+          "name": "Zach LaVine",
+          "team": "SAC",
+          "team_name": "Sacramento Kings",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-02T00:36Z",
+          "return_date": "2026-12-06",
+          "short_comment": "LaVine (knee) is listed as out for Wednesday's game versus Phoenix.",
+          "long_comment": "LaVine will now miss a fourth consecutive contest. His next opportunity to suit up will come Sunday in Denver. In the meantime, Emanuel Sharp and Precious Achiuwa remain in line for more minutes.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3907387",
+          "name": "Ben Simmons",
+          "team": "SAC",
+          "team_name": "Sacramento Kings",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-10-21T04:22Z",
+          "return_date": "2027-10-01",
+          "short_comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
+          "long_comment": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910083",
+        "date": "2026-12-03T02:00Z",
+        "home_team": "PHX",
+        "away_team": "SAC",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4701232",
+            "name": "Mark Williams",
+            "team": "PHX",
+            "team_name": "Phoenix Suns",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-09-11T16:03Z",
+            "return_date": "2027-02-03",
+            "short_comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+            "long_comment": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3064440",
+            "name": "Zach LaVine",
+            "team": "SAC",
+            "team_name": "Sacramento Kings",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-02T00:36Z",
+            "return_date": "2026-12-06",
+            "short_comment": "LaVine (knee) is listed as out for Wednesday's game versus Phoenix.",
+            "long_comment": "LaVine will now miss a fourth consecutive contest. His next opportunity to suit up will come Sunday in Denver. In the meantime, Emanuel Sharp and Precious Achiuwa remain in line for more minutes.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3907387",
+            "name": "Ben Simmons",
+            "team": "SAC",
+            "team_name": "Sacramento Kings",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-10-21T04:22Z",
+            "return_date": "2027-10-01",
+            "short_comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
+            "long_comment": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910083",
+          "date": "2026-12-03T02:00Z",
+          "home_team": "PHX",
+          "away_team": "SAC",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-02T18:24:38.678631+00:00"
+}

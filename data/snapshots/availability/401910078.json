@@ -1,0 +1,100 @@
+{
+  "game_id": "401910078",
+  "game_date": "2026-12-03T00:30Z",
+  "home_team": "BOS",
+  "away_team": "CHA",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-02T18:24:38.678631+00:00",
+      "minutes_to_tipoff": 365.4,
+      "injuries": [
+        {
+          "athlete_id": "3032979",
+          "name": "Dennis Schroder",
+          "team": "CHA",
+          "team_name": "Charlotte Hornets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-11-24T22:32Z",
+          "return_date": "2026-12-12",
+          "short_comment": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
+          "long_comment": "Schroder remains out indefinitely with a hamstring strain. With Charlotte already eliminated from knockout-round contention in the NBA Cup, it's possible the veteran's point guard's absence extends into mid-December.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5061575",
+          "name": "Kon Knueppel",
+          "team": "CHA",
+          "team_name": "Charlotte Hornets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-11-08T22:31Z",
+          "return_date": "2026-12-12",
+          "short_comment": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
+          "long_comment": "Knueppel missed the first eight games of the 2026-27 campaign. He returned for the 114-104 loss to Brooklyn on Wednesday, though he exited the contest after just six minutes of work and didn't return. With Knueppel out of commission for at least a month, Grayson Allen and Sion James are candidates to replace him in the starting lineup, especially with Dennis Schroder (hamstring) sidelined for a minimum of two weeks.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910078",
+        "date": "2026-12-03T00:30Z",
+        "home_team": "BOS",
+        "away_team": "CHA",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3032979",
+            "name": "Dennis Schroder",
+            "team": "CHA",
+            "team_name": "Charlotte Hornets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-11-24T22:32Z",
+            "return_date": "2026-12-12",
+            "short_comment": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
+            "long_comment": "Schroder remains out indefinitely with a hamstring strain. With Charlotte already eliminated from knockout-round contention in the NBA Cup, it's possible the veteran's point guard's absence extends into mid-December.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5061575",
+            "name": "Kon Knueppel",
+            "team": "CHA",
+            "team_name": "Charlotte Hornets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-11-08T22:31Z",
+            "return_date": "2026-12-12",
+            "short_comment": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
+            "long_comment": "Knueppel missed the first eight games of the 2026-27 campaign. He returned for the 114-104 loss to Brooklyn on Wednesday, though he exited the contest after just six minutes of work and didn't return. With Knueppel out of commission for at least a month, Grayson Allen and Sion James are candidates to replace him in the starting lineup, especially with Dennis Schroder (hamstring) sidelined for a minimum of two weeks.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910078",
+          "date": "2026-12-03T00:30Z",
+          "home_team": "BOS",
+          "away_team": "CHA",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-02T18:24:38.678631+00:00"
+}
