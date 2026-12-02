@@ -1400,7 +1400,205 @@
         }
       ],
       "signature": "[{\"market_id\":\"7136806\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.775\\\", \\\"0.225\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Lakers vs. Pelicans\"},{\"market_id\":\"7524154\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-8.5)\"},{\"market_id\":\"7524187\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-9.5)\"},{\"market_id\":\"7524247\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.46\\\", \\\"0.54\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-10.5)\"},{\"market_id\":\"7524278\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.57\\\", \\\"0.43\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-6.5)\"},{\"market_id\":\"7524308\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-11.5)\"},{\"market_id\":\"7524338\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-5.5)\"},{\"market_id\":\"7524428\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-13.5)\"},{\"market_id\":\"7524669\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-18.5)\"},{\"market_id\":\"7524681\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-20.5)\"},{\"market_id\":\"7524159\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Pelicans: O/U 229.5\"},{\"market_id\":\"7524696\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.86\\\", \\\"0.14\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Pelicans: O/U 211.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-02T11:50:50.858968+00:00",
+      "markets": [
+        {
+          "market_id": "7136806",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Pelicans",
+          "slug": "nba-lal-nop-2026-12-02",
+          "outcomes": "[\"Lakers\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.765\", \"0.235\"]",
+          "volume_24h": 12613.632197,
+          "liquidity": "74202.3123",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524154",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-8.5)",
+          "slug": "nba-lal-nop-2026-12-02-spread-away-8pt5",
+          "outcomes": "[\"Lakers\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 1663.1950550000001,
+          "liquidity": "36965.6587",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524187",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-9.5)",
+          "slug": "nba-lal-nop-2026-12-02-spread-away-9pt5",
+          "outcomes": "[\"Lakers\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 2088.401755,
+          "liquidity": "56551.8341",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524247",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-10.5)",
+          "slug": "nba-lal-nop-2026-12-02-spread-away-10pt5",
+          "outcomes": "[\"Lakers\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 464.142856,
+          "liquidity": "22647.9624",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524278",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-6.5)",
+          "slug": "nba-lal-nop-2026-12-02-spread-away-6pt5",
+          "outcomes": "[\"Lakers\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.59\", \"0.41\"]",
+          "volume_24h": 35.88,
+          "liquidity": "19357.5044",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524308",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-11.5)",
+          "slug": "nba-lal-nop-2026-12-02-spread-away-11pt5",
+          "outcomes": "[\"Lakers\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 173.934425,
+          "liquidity": "22159.9147",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524338",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-5.5)",
+          "slug": "nba-lal-nop-2026-12-02-spread-away-5pt5",
+          "outcomes": "[\"Lakers\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.625\", \"0.375\"]",
+          "volume_24h": 35.17,
+          "liquidity": "7034.5174",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524428",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-13.5)",
+          "slug": "nba-lal-nop-2026-12-02-spread-away-13pt5",
+          "outcomes": "[\"Lakers\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.355\", \"0.645\"]",
+          "volume_24h": 17,
+          "liquidity": "7719.1366",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524669",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-18.5)",
+          "slug": "nba-lal-nop-2026-12-02-spread-away-18pt5",
+          "outcomes": "[\"Lakers\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.235\", \"0.765\"]",
+          "volume_24h": 5,
+          "liquidity": "4794.4202",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524681",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-20.5)",
+          "slug": "nba-lal-nop-2026-12-02-spread-away-20pt5",
+          "outcomes": "[\"Lakers\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.185\", \"0.815\"]",
+          "volume_24h": 5,
+          "liquidity": "5068.5732",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524747",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-26.5)",
+          "slug": "nba-lal-nop-2026-12-02-spread-away-26pt5",
+          "outcomes": "[\"Lakers\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.075\", \"0.925\"]",
+          "volume_24h": 217.137813,
+          "liquidity": "4312.5965",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7525033",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-30.5)",
+          "slug": "nba-lal-nop-2026-12-02-spread-away-30pt5",
+          "outcomes": "[\"Lakers\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.042\", \"0.958\"]",
+          "volume_24h": 109.2653,
+          "liquidity": "4391.53303",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524159",
+          "market_type": "total",
+          "question": "Lakers vs. Pelicans: O/U 229.5",
+          "slug": "nba-lal-nop-2026-12-02-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 126.686977,
+          "liquidity": "35533.1394",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524232",
+          "market_type": "total",
+          "question": "Lakers vs. Pelicans: O/U 231.5",
+          "slug": "nba-lal-nop-2026-12-02-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 5.454546,
+          "liquidity": "17200.0598",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524293",
+          "market_type": "total",
+          "question": "Lakers vs. Pelicans: O/U 233.5",
+          "slug": "nba-lal-nop-2026-12-02-total-233pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.41\", \"0.59\"]",
+          "volume_24h": 8.064515,
+          "liquidity": "8434.3466",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        },
+        {
+          "market_id": "7524696",
+          "market_type": "total",
+          "question": "Lakers vs. Pelicans: O/U 211.5",
+          "slug": "nba-lal-nop-2026-12-02-total-211pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.845\", \"0.155\"]",
+          "volume_24h": 4.70588,
+          "liquidity": "3758.2812",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-nop-2026-12-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7136806\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.765\\\", \\\"0.235\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Lakers vs. Pelicans\"},{\"market_id\":\"7524154\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-8.5)\"},{\"market_id\":\"7524187\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-9.5)\"},{\"market_id\":\"7524247\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-10.5)\"},{\"market_id\":\"7524278\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-6.5)\"},{\"market_id\":\"7524308\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-11.5)\"},{\"market_id\":\"7524338\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.625\\\", \\\"0.375\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-5.5)\"},{\"market_id\":\"7524428\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-13.5)\"},{\"market_id\":\"7524669\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-18.5)\"},{\"market_id\":\"7524681\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-20.5)\"},{\"market_id\":\"7524747\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.075\\\", \\\"0.925\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-26.5)\"},{\"market_id\":\"7525033\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.042\\\", \\\"0.958\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Lakers (-30.5)\"},{\"market_id\":\"7524159\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Pelicans: O/U 229.5\"},{\"market_id\":\"7524232\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Pelicans: O/U 231.5\"},{\"market_id\":\"7524293\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Pelicans: O/U 233.5\"},{\"market_id\":\"7524696\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.845\\\", \\\"0.155\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Pelicans: O/U 211.5\"}]"
     }
   ],
-  "last_updated": "2026-12-02T09:30:40.195069+00:00"
+  "last_updated": "2026-12-02T11:50:50.858968+00:00"
 }

@@ -2486,7 +2486,229 @@
         }
       ],
       "signature": "[{\"market_id\":\"7136799\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.725\\\", \\\"0.275\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Knicks vs. Bucks\"},{\"market_id\":\"7524153\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-8.5)\"},{\"market_id\":\"7524164\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-9.5)\"},{\"market_id\":\"7524196\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.56\\\", \\\"0.44\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-6.5)\"},{\"market_id\":\"7524216\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-5.5)\"},{\"market_id\":\"7524236\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-4.5)\"},{\"market_id\":\"7524256\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.66\\\", \\\"0.34\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-3.5)\"},{\"market_id\":\"7524158\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.54\\\", \\\"0.46\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 219.5\"},{\"market_id\":\"7524171\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 217.5\"},{\"market_id\":\"7524181\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 221.5\"},{\"market_id\":\"7524191\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 215.5\"},{\"market_id\":\"7524211\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.655\\\", \\\"0.345\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 213.5\"},{\"market_id\":\"7524231\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.7\\\", \\\"0.3\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 211.5\"},{\"market_id\":\"7527658\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 220.5\"},{\"market_id\":\"7527999\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Karl-Anthony Towns: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7528023\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"OG Anunoby: 3-Pointers Made O/U 1.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-02T11:50:50.858968+00:00",
+      "markets": [
+        {
+          "market_id": "7136799",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Bucks",
+          "slug": "nba-nyk-mil-2026-12-02",
+          "outcomes": "[\"Knicks\", \"Bucks\"]",
+          "outcome_prices": "[\"0.725\", \"0.275\"]",
+          "volume_24h": 12829.155405000001,
+          "liquidity": "82088.0448",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524153",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-8.5)",
+          "slug": "nba-nyk-mil-2026-12-02-spread-away-8pt5",
+          "outcomes": "[\"Knicks\", \"Bucks\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 559.4500800000001,
+          "liquidity": "35453.4786",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524164",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-9.5)",
+          "slug": "nba-nyk-mil-2026-12-02-spread-away-9pt5",
+          "outcomes": "[\"Knicks\", \"Bucks\"]",
+          "outcome_prices": "[\"0.44\", \"0.56\"]",
+          "volume_24h": 10.314717,
+          "liquidity": "25107.9413",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524176",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-7.5)",
+          "slug": "nba-nyk-mil-2026-12-02-spread-away-7pt5",
+          "outcomes": "[\"Knicks\", \"Bucks\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 99.5,
+          "liquidity": "40601.0831",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524196",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-6.5)",
+          "slug": "nba-nyk-mil-2026-12-02-spread-away-6pt5",
+          "outcomes": "[\"Knicks\", \"Bucks\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 52,
+          "liquidity": "20725.2671",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524216",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-5.5)",
+          "slug": "nba-nyk-mil-2026-12-02-spread-away-5pt5",
+          "outcomes": "[\"Knicks\", \"Bucks\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 17,
+          "liquidity": "16688.5967",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524236",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-4.5)",
+          "slug": "nba-nyk-mil-2026-12-02-spread-away-4pt5",
+          "outcomes": "[\"Knicks\", \"Bucks\"]",
+          "outcome_prices": "[\"0.62\", \"0.38\"]",
+          "volume_24h": 31,
+          "liquidity": "12707.0178",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524256",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-3.5)",
+          "slug": "nba-nyk-mil-2026-12-02-spread-away-3pt5",
+          "outcomes": "[\"Knicks\", \"Bucks\"]",
+          "outcome_prices": "[\"0.645\", \"0.355\"]",
+          "volume_24h": 48,
+          "liquidity": "12047.4756",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524158",
+          "market_type": "total",
+          "question": "Knicks vs. Bucks: O/U 219.5",
+          "slug": "nba-nyk-mil-2026-12-02-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 4634.688603,
+          "liquidity": "32725.0341",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524171",
+          "market_type": "total",
+          "question": "Knicks vs. Bucks: O/U 217.5",
+          "slug": "nba-nyk-mil-2026-12-02-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.57\", \"0.43\"]",
+          "volume_24h": 5,
+          "liquidity": "26087.1757",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524181",
+          "market_type": "total",
+          "question": "Knicks vs. Bucks: O/U 221.5",
+          "slug": "nba-nyk-mil-2026-12-02-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 210.201667,
+          "liquidity": "27075.1238",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524191",
+          "market_type": "total",
+          "question": "Knicks vs. Bucks: O/U 215.5",
+          "slug": "nba-nyk-mil-2026-12-02-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.615\", \"0.385\"]",
+          "volume_24h": 404.582533,
+          "liquidity": "11384.2771",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524211",
+          "market_type": "total",
+          "question": "Knicks vs. Bucks: O/U 213.5",
+          "slug": "nba-nyk-mil-2026-12-02-total-213pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.66\", \"0.34\"]",
+          "volume_24h": 38,
+          "liquidity": "10683.3576",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524221",
+          "market_type": "total",
+          "question": "Knicks vs. Bucks: O/U 225.5",
+          "slug": "nba-nyk-mil-2026-12-02-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.385\", \"0.615\"]",
+          "volume_24h": 7.890625,
+          "liquidity": "14666.2089",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7524231",
+          "market_type": "total",
+          "question": "Knicks vs. Bucks: O/U 211.5",
+          "slug": "nba-nyk-mil-2026-12-02-total-211pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.695\", \"0.305\"]",
+          "volume_24h": 12.142856,
+          "liquidity": "10308.4642",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7527658",
+          "market_type": "total",
+          "question": "Knicks vs. Bucks: O/U 220.5",
+          "slug": "nba-nyk-mil-2026-12-02-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 17.980393,
+          "liquidity": "31969.4289",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7527999",
+          "market_type": "total",
+          "question": "Karl-Anthony Towns: 3-Pointers Made O/U 1.5",
+          "slug": "nba-nyk-mil-2026-12-02-threes-karl-anthony-towns-1pt5",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcome_prices": "[\"0.25\", \"0.75\"]",
+          "volume_24h": 68.705883,
+          "liquidity": "261.668",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        },
+        {
+          "market_id": "7528023",
+          "market_type": "total",
+          "question": "OG Anunoby: 3-Pointers Made O/U 1.5",
+          "slug": "nba-nyk-mil-2026-12-02-threes-og-anunoby-1pt5",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcome_prices": "[\"0.29\", \"0.71\"]",
+          "volume_24h": 123.636364,
+          "liquidity": "215.7355",
+          "end_date": "2026-12-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mil-2026-12-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7136799\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.725\\\", \\\"0.275\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Knicks vs. Bucks\"},{\"market_id\":\"7524153\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-8.5)\"},{\"market_id\":\"7524164\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-9.5)\"},{\"market_id\":\"7524176\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-7.5)\"},{\"market_id\":\"7524196\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-6.5)\"},{\"market_id\":\"7524216\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-5.5)\"},{\"market_id\":\"7524236\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.62\\\", \\\"0.38\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-4.5)\"},{\"market_id\":\"7524256\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Knicks (-3.5)\"},{\"market_id\":\"7524158\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 219.5\"},{\"market_id\":\"7524171\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.57\\\", \\\"0.43\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 217.5\"},{\"market_id\":\"7524181\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 221.5\"},{\"market_id\":\"7524191\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 215.5\"},{\"market_id\":\"7524211\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.66\\\", \\\"0.34\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 213.5\"},{\"market_id\":\"7524221\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 225.5\"},{\"market_id\":\"7524231\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.695\\\", \\\"0.305\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 211.5\"},{\"market_id\":\"7527658\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Bucks: O/U 220.5\"},{\"market_id\":\"7527999\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Karl-Anthony Towns: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7528023\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"OG Anunoby: 3-Pointers Made O/U 1.5\"}]"
     }
   ],
-  "last_updated": "2026-12-02T09:30:40.195069+00:00"
+  "last_updated": "2026-12-02T11:50:50.858968+00:00"
 }
