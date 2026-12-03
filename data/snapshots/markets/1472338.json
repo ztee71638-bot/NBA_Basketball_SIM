@@ -434,7 +434,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415545\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Thunder\\\"]\",\"question\":\"Lakers vs. Thunder\"}]"
+    },
+    {
+      "captured_at": "2026-12-03T07:49:13.947446+00:00",
+      "markets": [
+        {
+          "market_id": "7415545",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Thunder",
+          "slug": "nba-lal-okc-2026-12-06",
+          "outcomes": "[\"Lakers\", \"Thunder\"]",
+          "outcome_prices": "[\"0.605\", \"0.395\"]",
+          "volume_24h": 180.33704,
+          "liquidity": "30180.7194",
+          "end_date": "2026-12-07T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-okc-2026-12-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415545\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Thunder\\\"]\",\"question\":\"Lakers vs. Thunder\"}]"
     }
   ],
-  "last_updated": "2026-12-03T05:27:01.449791+00:00"
+  "last_updated": "2026-12-03T07:49:13.947446+00:00"
 }
