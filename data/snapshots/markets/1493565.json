@@ -1,0 +1,26 @@
+{
+  "event_id": "1493565",
+  "event_title": "Mavericks vs. Nets",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-03T03:06:45.779572+00:00",
+      "markets": [
+        {
+          "market_id": "7526254",
+          "market_type": "moneyline",
+          "question": "Mavericks vs. Nets",
+          "slug": "nba-dal-bkn-2026-12-16",
+          "outcomes": "[\"Mavericks\", \"Nets\"]",
+          "outcome_prices": "[\"0.645\", \"0.355\"]",
+          "volume_24h": null,
+          "liquidity": "188.2284",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526254\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Mavericks vs. Nets\"}]"
+    }
+  ],
+  "last_updated": "2026-12-03T03:06:45.779572+00:00"
+}

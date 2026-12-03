@@ -1,0 +1,26 @@
+{
+  "event_id": "1493562",
+  "event_title": "Warriors vs. Pacers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-03T03:06:45.779572+00:00",
+      "markets": [
+        {
+          "market_id": "7526236",
+          "market_type": "moneyline",
+          "question": "Warriors vs. Pacers",
+          "slug": "nba-gsw-ind-2026-12-16",
+          "outcomes": "[\"Warriors\", \"Pacers\"]",
+          "outcome_prices": "[\"0.385\", \"0.615\"]",
+          "volume_24h": null,
+          "liquidity": "182.82",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-gsw-ind-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526236\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Pacers\\\"]\",\"question\":\"Warriors vs. Pacers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-03T03:06:45.779572+00:00"
+}

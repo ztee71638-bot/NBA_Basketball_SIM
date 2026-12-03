@@ -1,0 +1,26 @@
+{
+  "event_id": "1493569",
+  "event_title": "Heat vs. Grizzlies",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-03T03:06:45.779572+00:00",
+      "markets": [
+        {
+          "market_id": "7526269",
+          "market_type": "moneyline",
+          "question": "Heat vs. Grizzlies",
+          "slug": "nba-mia-mem-2026-12-16",
+          "outcomes": "[\"Heat\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": null,
+          "liquidity": "192.0068",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-mem-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526269\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Grizzlies\\\"]\",\"question\":\"Heat vs. Grizzlies\"}]"
+    }
+  ],
+  "last_updated": "2026-12-03T03:06:45.779572+00:00"
+}

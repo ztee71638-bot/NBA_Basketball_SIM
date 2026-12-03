@@ -1,0 +1,26 @@
+{
+  "event_id": "1493560",
+  "event_title": "Clippers vs. Hornets",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-03T03:06:45.779572+00:00",
+      "markets": [
+        {
+          "market_id": "7526226",
+          "market_type": "moneyline",
+          "question": "Clippers vs. Hornets",
+          "slug": "nba-lac-cha-2026-12-16",
+          "outcomes": "[\"Clippers\", \"Hornets\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": null,
+          "liquidity": "185.5596",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526226\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Hornets\\\"]\",\"question\":\"Clippers vs. Hornets\"}]"
+    }
+  ],
+  "last_updated": "2026-12-03T03:06:45.779572+00:00"
+}
