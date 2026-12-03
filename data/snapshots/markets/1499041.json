@@ -1,0 +1,26 @@
+{
+  "event_id": "1499041",
+  "event_title": "Trail Blazers vs. Pacers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-03T05:27:01.449791+00:00",
+      "markets": [
+        {
+          "market_id": "7552942",
+          "market_type": "moneyline",
+          "question": "Trail Blazers vs. Pacers",
+          "slug": "nba-por-ind-2026-12-17",
+          "outcomes": "[\"Trail Blazers\", \"Pacers\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": null,
+          "liquidity": "79.98",
+          "end_date": "2026-12-18T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-ind-2026-12-17"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7552942\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Pacers\\\"]\",\"question\":\"Trail Blazers vs. Pacers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-03T05:27:01.449791+00:00"
+}
