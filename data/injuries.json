@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T13:02:41.034336+00:00",
+  "last_updated": "2026-12-03T15:45:30.609361+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -483,6 +483,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4592829",
+      "name": "Quenton Jackson",
+      "team": "IND",
+      "team_name": "Indiana Pacers",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-03T15:09Z",
+      "return_date": "2026-12-07",
+      "short_comment": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
+      "long_comment": "Jackson will have four days to recover before Monday's matchup against Miami. Kelly Oubre and Braden Smith could see increased playing time if Jackson is unavailable, though Tyrese Haliburton's potential return could also impact the rotation.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "2530530",
       "name": "T.J. McConnell",
       "team": "IND",
@@ -495,21 +510,6 @@
       "return_date": "2026-12-07",
       "short_comment": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
       "long_comment": "With Indiana ruling out Tyrese Haliburton (hamstring) as well Wednesday, McConnell's absence removes a second-unit playmaker from the backcourt rotation. He had posted 14 points and six assists in 18 minutes Tuesday, and his absence frees up minutes for Quenton Jackson at point guard.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4592829",
-      "name": "Quenton Jackson",
-      "team": "IND",
-      "team_name": "Indiana Pacers",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-03T03:10Z",
-      "return_date": "2026-12-02",
-      "short_comment": "Jackson (foot) is questionable to return to Wednesday's game against Atlanta.",
-      "long_comment": "Jackson logged 14 minutes, though he's in danger of missing the remainder of Wednesday's meeting with the Hawks due to left foot soreness. If he doesn't return, Kelly Oubre and Jalen Slawson are candidates for additional playing time.",
       "source": "ESPN"
     },
     {
@@ -558,6 +558,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4396907",
+      "name": "Darius Garland",
+      "team": "LAC",
+      "team_name": "LA Clippers",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Right",
+      "date": "2026-12-03T15:05Z",
+      "return_date": "2026-12-06",
+      "short_comment": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
+      "long_comment": "Garland will have three days to recover before Sunday's rematch against Minnesota. Keaton Wagler, who scored a career-high 29 points Wednesday, would be in line for increased ball-handling responsibilities if Garland misses time.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "3913176",
       "name": "Brandon Ingram",
       "team": "LAC",
@@ -585,21 +600,6 @@
       "return_date": "2026-12-06",
       "short_comment": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
       "long_comment": "Hachimura is out with hamstring soreness, but he's not expected to miss much time. His next chance to play will come Sunday in a rematch against the Timberwolves, but that game will be played in Minnesota. With Hachimura out, Kobe Sanders could be in line for a bigger role in the Clippers' frontcourt.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4396907",
-      "name": "Darius Garland",
-      "team": "LAC",
-      "team_name": "LA Clippers",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-03T05:46Z",
-      "return_date": "2026-12-02",
-      "short_comment": "Garland (groin) is questionable to return to Wednesday's game against Minnesota, Ohm Youngmisuk of ESPN.com reports.",
-      "long_comment": "There was a belief Garland was on the bench late in the tight contest for load management purposes. However, it was later revealed he was sitting due to right groin soreness and was labeled as questionable to return. Assuming Garland is finished for the remainder of Wednesday's meeting with Minnesota, Keaton Wagler should see more minutes.",
       "source": "ESPN"
     },
     {
@@ -746,10 +746,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-02T19:03Z",
+      "date": "2026-12-03T15:34Z",
       "return_date": "2026-12-06",
-      "short_comment": "Jakucionis (ankle) is starting the Wisconsin Herd's game against the Cleveland Charge on Wednesday.",
-      "long_comment": "Jakucionis will return to action in the G League after missing time at the NBA level due to a left ankle injury. His next chance to suit up for the Bucks will come Sunday at Utah.",
+      "short_comment": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
+      "long_comment": "Jakucionis could return to action at the NBA level Sunday against the Jazz after recovering from an ankle injury and logging 13 minutes in the G League team's win over the Cleveland Charge on Wednesday. His addition to the parent team's rotation will restore some of the squad's depth behind starters Ryan Rollins and Tyler Herro, potentially pushing AJ Green to a limited role. Jakucionis is averaging 8.2 points, 2.5 rebounds and 3.3 assists in 17.6 minutes per game in the NBA season.",
       "source": "ESPN"
     },
     {
@@ -762,7 +762,7 @@
       "type": "INJURY_STATUS_DAYTODAY",
       "side": "Left",
       "date": "2026-12-02T16:01Z",
-      "return_date": "2026-12-02",
+      "return_date": "2026-12-05",
       "short_comment": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
       "long_comment": "Ryan provided Milwaukee with a perimeter scoring option, but he also committed three turnovers and finished without an assist. His outside shooting could help his case for additional opportunities, although his regular-season role remains dicey at best.",
       "source": "ESPN"
@@ -1002,7 +1002,7 @@
       "type": "INJURY_STATUS_OUT",
       "side": null,
       "date": "2026-12-01T23:35Z",
-      "return_date": "2026-12-09",
+      "return_date": "2026-12-10",
       "short_comment": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
       "long_comment": "Williams will miss a sixth consecutive game Wednesday, so unless there is an update from the team stating otherwise, he should be considered week-to-week. In the meantime, Kenrich Williams, Micah Peavy, Alex Caruso and Aday Mara are in line for more minutes.",
       "source": "ESPN"
