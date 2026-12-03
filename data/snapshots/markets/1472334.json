@@ -344,7 +344,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415541\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Jazz\\\"]\",\"question\":\"Bucks vs. Jazz\"}]"
+    },
+    {
+      "captured_at": "2026-12-03T13:02:41.035808+00:00",
+      "markets": [
+        {
+          "market_id": "7415541",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Jazz",
+          "slug": "nba-mil-uta-2026-12-06",
+          "outcomes": "[\"Bucks\", \"Jazz\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 29.899234,
+          "liquidity": "35100.6762",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415541\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Jazz\\\"]\",\"question\":\"Bucks vs. Jazz\"}]"
     }
   ],
-  "last_updated": "2026-12-03T10:38:25.326782+00:00"
+  "last_updated": "2026-12-03T13:02:41.035808+00:00"
 }
