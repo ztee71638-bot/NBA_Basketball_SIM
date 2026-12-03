@@ -254,7 +254,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415540\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.215\\\", \\\"0.785\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Rockets\\\"]\",\"question\":\"Suns vs. Rockets\"}]"
+    },
+    {
+      "captured_at": "2026-12-03T17:47:04.917576+00:00",
+      "markets": [
+        {
+          "market_id": "7415540",
+          "market_type": "moneyline",
+          "question": "Suns vs. Rockets",
+          "slug": "nba-phx-hou-2026-12-06",
+          "outcomes": "[\"Suns\", \"Rockets\"]",
+          "outcome_prices": "[\"0.225\", \"0.775\"]",
+          "volume_24h": 215.300171,
+          "liquidity": "33124.4554",
+          "end_date": "2026-12-06T20:30:00Z",
+          "url": "https://polymarket.com/event/nba-phx-hou-2026-12-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415540\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Rockets\\\"]\",\"question\":\"Suns vs. Rockets\"}]"
     }
   ],
-  "last_updated": "2026-12-03T15:45:30.610888+00:00"
+  "last_updated": "2026-12-03T17:47:04.917576+00:00"
 }
