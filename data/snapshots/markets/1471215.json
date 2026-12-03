@@ -11198,7 +11198,73 @@
         }
       ],
       "signature": "[{\"market_id\":\"7411302\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Hawks\\\"]\",\"question\":\"76ers vs. Hawks\"},{\"market_id\":\"7413497\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.085\\\", \\\"0.915\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: 76ers (-22.5)\"},{\"market_id\":\"7413357\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.42\\\", \\\"0.58\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Hawks: O/U 230.5\"},{\"market_id\":\"7413426\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.695\\\", \\\"0.305\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Hawks: O/U 218.5\"},{\"market_id\":\"7413499\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.83\\\", \\\"0.17\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Hawks: O/U 202.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-03T00:27:35.650528+00:00",
+      "markets": [
+        {
+          "market_id": "7411302",
+          "market_type": "moneyline",
+          "question": "76ers vs. Hawks",
+          "slug": "nba-phi-atl-2026-12-04",
+          "outcomes": "[\"76ers\", \"Hawks\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 908.4602339999999,
+          "liquidity": "18948.7623",
+          "end_date": "2026-12-04T05:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-atl-2026-12-04"
+        },
+        {
+          "market_id": "7413497",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-22.5)",
+          "slug": "nba-phi-atl-2026-12-04-spread-away-22pt5",
+          "outcomes": "[\"76ers\", \"Hawks\"]",
+          "outcome_prices": "[\"0.065\", \"0.935\"]",
+          "volume_24h": 2.9393,
+          "liquidity": "8909.4005",
+          "end_date": "2026-12-05T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-atl-2026-12-04"
+        },
+        {
+          "market_id": "7413357",
+          "market_type": "total",
+          "question": "76ers vs. Hawks: O/U 230.5",
+          "slug": "nba-phi-atl-2026-12-04-total-230pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 216.034344,
+          "liquidity": "9689.6523",
+          "end_date": "2026-12-05T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-atl-2026-12-04"
+        },
+        {
+          "market_id": "7413426",
+          "market_type": "total",
+          "question": "76ers vs. Hawks: O/U 218.5",
+          "slug": "nba-phi-atl-2026-12-04-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.66\", \"0.34\"]",
+          "volume_24h": 3,
+          "liquidity": "9082.5768",
+          "end_date": "2026-12-05T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-atl-2026-12-04"
+        },
+        {
+          "market_id": "7413499",
+          "market_type": "total",
+          "question": "76ers vs. Hawks: O/U 202.5",
+          "slug": "nba-phi-atl-2026-12-04-total-202pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.905\", \"0.095\"]",
+          "volume_24h": 11.0685,
+          "liquidity": "9917.5859",
+          "end_date": "2026-12-05T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-atl-2026-12-04"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7411302\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Hawks\\\"]\",\"question\":\"76ers vs. Hawks\"},{\"market_id\":\"7413497\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: 76ers (-22.5)\"},{\"market_id\":\"7413357\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Hawks: O/U 230.5\"},{\"market_id\":\"7413426\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.66\\\", \\\"0.34\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Hawks: O/U 218.5\"},{\"market_id\":\"7413499\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.905\\\", \\\"0.095\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Hawks: O/U 202.5\"}]"
     }
   ],
-  "last_updated": "2026-12-02T22:26:31.698782+00:00"
+  "last_updated": "2026-12-03T00:27:35.650528+00:00"
 }
