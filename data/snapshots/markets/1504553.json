@@ -1,0 +1,26 @@
+{
+  "event_id": "1504553",
+  "event_title": "Knicks vs. Wizards",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-04T05:56:45.567841+00:00",
+      "markets": [
+        {
+          "market_id": "7570988",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Wizards",
+          "slug": "nba-nyk-was-2026-12-18",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": null,
+          "liquidity": "60",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7570988\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Knicks vs. Wizards\"}]"
+    }
+  ],
+  "last_updated": "2026-12-04T05:56:45.567841+00:00"
+}

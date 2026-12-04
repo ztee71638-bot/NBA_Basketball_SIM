@@ -434,7 +434,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415549\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Bulls\\\"]\",\"question\":\"Nets vs. Bulls\"}]"
+    },
+    {
+      "captured_at": "2026-12-04T05:56:45.567841+00:00",
+      "markets": [
+        {
+          "market_id": "7415549",
+          "market_type": "moneyline",
+          "question": "Nets vs. Bulls",
+          "slug": "nba-bkn-chi-2026-12-07",
+          "outcomes": "[\"Nets\", \"Bulls\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 17.323077,
+          "liquidity": "22937.6247",
+          "end_date": "2026-12-08T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-chi-2026-12-07"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415549\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Bulls\\\"]\",\"question\":\"Nets vs. Bulls\"}]"
     }
   ],
-  "last_updated": "2026-12-04T04:55:56.860799+00:00"
+  "last_updated": "2026-12-04T05:56:45.567841+00:00"
 }
