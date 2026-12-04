@@ -146,7 +146,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415560\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.6\\\", \\\"0.4\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Warriors\\\"]\",\"question\":\"Nuggets vs. Warriors\"}]"
+    },
+    {
+      "captured_at": "2026-12-04T08:41:59.406842+00:00",
+      "markets": [
+        {
+          "market_id": "7415560",
+          "market_type": "moneyline",
+          "question": "Nuggets vs. Warriors",
+          "slug": "nba-den-gsw-2026-12-10",
+          "outcomes": "[\"Nuggets\", \"Warriors\"]",
+          "outcome_prices": "[\"0.58\", \"0.42\"]",
+          "volume_24h": null,
+          "liquidity": "21405.4903",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-gsw-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415560\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Warriors\\\"]\",\"question\":\"Nuggets vs. Warriors\"}]"
     }
   ],
-  "last_updated": "2026-12-04T05:56:45.567841+00:00"
+  "last_updated": "2026-12-04T08:41:59.406842+00:00"
 }
