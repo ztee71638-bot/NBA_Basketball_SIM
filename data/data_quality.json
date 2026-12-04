@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T09:53:02.508300+00:00",
+  "generated_at": "2026-12-04T10:27:31.919626+00:00",
   "status": "warning",
   "team_history": {
     "last_updated": "2026-12-03T12:07:57.315910+00:00",
-    "age_hours": 21.75,
+    "age_hours": 22.33,
     "team_count": 30,
     "seasons": {
       "2023": {
@@ -85,9 +85,9 @@
       2024,
       2023
     ],
-    "last_updated": "2026-12-03T11:41:25.869418+00:00",
-    "age_hours": 22.19,
-    "players_without_any_logs": 7,
+    "last_updated": "2026-12-04T10:27:30.762934+00:00",
+    "age_hours": 0.0,
+    "players_without_any_logs": 6,
     "players_without_logs_sample": [
       {
         "id": "5105571",
@@ -98,11 +98,6 @@
         "id": "4684269",
         "name": "Kylan Boswell",
         "team": "CHA"
-      },
-      {
-        "id": "4997530",
-        "name": "Khalifa Diop",
-        "team": "CLE"
       },
       {
         "id": "5105462",
@@ -125,7 +120,7 @@
         "team": "SAS"
       }
     ],
-    "roster_only_players_without_appearances": 7,
+    "roster_only_players_without_appearances": 6,
     "roster_only_players_sample": [
       {
         "id": "5105571",
@@ -136,11 +131,6 @@
         "id": "4684269",
         "name": "Kylan Boswell",
         "team": "CHA"
-      },
-      {
-        "id": "4997530",
-        "name": "Khalifa Diop",
-        "team": "CLE"
       },
       {
         "id": "5105462",
@@ -170,14 +160,14 @@
       "2024": 20580,
       "2025": 23641,
       "2026": 27264,
-      "2027": 8798
+      "2027": 8863
     },
     "players_with_logs_by_season": {
       "2023": 266,
       "2024": 319,
       "2025": 383,
       "2026": 447,
-      "2027": 508
+      "2027": 509
     },
     "duplicate_player_game_logs": 0,
     "invalid_player_game_dates": 0,
@@ -194,7 +184,7 @@
     "confirmed_lineup_snapshot_rate_pct": 0.0,
     "first_captured_at": "2026-11-21T15:02:11.487839+00:00",
     "last_captured_at": "2026-12-03T21:50:00.766860+00:00",
-    "latest_snapshot_age_hours": 12.05,
+    "latest_snapshot_age_hours": 12.63,
     "unreadable_snapshot_records": 0
   },
   "warnings": [
