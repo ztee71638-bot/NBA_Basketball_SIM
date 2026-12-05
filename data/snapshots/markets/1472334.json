@@ -5330,7 +5330,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415541\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Jazz\\\"]\",\"question\":\"Bucks vs. Jazz\"},{\"market_id\":\"7597432\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Jazz (-17.5)\"}]"
+    },
+    {
+      "captured_at": "2026-12-05T22:15:37.683470+00:00",
+      "markets": [
+        {
+          "market_id": "7415541",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Jazz",
+          "slug": "nba-mil-uta-2026-12-06",
+          "outcomes": "[\"Bucks\", \"Jazz\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 4662.5683420000005,
+          "liquidity": "36153.7783",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        },
+        {
+          "market_id": "7597432",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-17.5)",
+          "slug": "nba-mil-uta-2026-12-06-spread-home-17pt5",
+          "outcomes": "[\"Jazz\", \"Bucks\"]",
+          "outcome_prices": "[\"0.2\", \"0.8\"]",
+          "volume_24h": 6.604388,
+          "liquidity": "11240.7285",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415541\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Jazz\\\"]\",\"question\":\"Bucks vs. Jazz\"},{\"market_id\":\"7597432\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Jazz (-17.5)\"}]"
     }
   ],
-  "last_updated": "2026-12-05T21:16:31.242824+00:00"
+  "last_updated": "2026-12-05T22:15:37.683470+00:00"
 }
