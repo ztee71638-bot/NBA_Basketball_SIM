@@ -4262,7 +4262,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415544\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Clippers vs. Timberwolves\"},{\"market_id\":\"7598467\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Timberwolves: O/U 221.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-05T14:30:50.664811+00:00",
+      "markets": [
+        {
+          "market_id": "7415544",
+          "market_type": "moneyline",
+          "question": "Clippers vs. Timberwolves",
+          "slug": "nba-lac-min-2026-12-06",
+          "outcomes": "[\"Clippers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.265\", \"0.735\"]",
+          "volume_24h": 2204.396106,
+          "liquidity": "16183.706",
+          "end_date": "2026-12-07T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-min-2026-12-06"
+        },
+        {
+          "market_id": "7598467",
+          "market_type": "total",
+          "question": "Clippers vs. Timberwolves: O/U 221.5",
+          "slug": "nba-lac-min-2026-12-06-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.48\", \"0.52\"]",
+          "volume_24h": 6,
+          "liquidity": "4690.5662",
+          "end_date": "2026-12-07T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-min-2026-12-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415544\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Clippers vs. Timberwolves\"},{\"market_id\":\"7598467\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Timberwolves: O/U 221.5\"}]"
     }
   ],
-  "last_updated": "2026-12-05T13:41:44.211489+00:00"
+  "last_updated": "2026-12-05T14:30:50.664811+00:00"
 }
