@@ -5426,7 +5426,85 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415541\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Jazz\\\"]\",\"question\":\"Bucks vs. Jazz\"},{\"market_id\":\"7597432\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.15\\\", \\\"0.85\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Jazz (-17.5)\"},{\"market_id\":\"7597397\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Jazz: O/U 232.5\"},{\"market_id\":\"7597399\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Jazz: O/U 230.5\"},{\"market_id\":\"7597403\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Jazz: O/U 228.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-05T23:57:20.548381+00:00",
+      "markets": [
+        {
+          "market_id": "7415541",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Jazz",
+          "slug": "nba-mil-uta-2026-12-06",
+          "outcomes": "[\"Bucks\", \"Jazz\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 4836.5683420000005,
+          "liquidity": "38257.945",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        },
+        {
+          "market_id": "7597432",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-17.5)",
+          "slug": "nba-mil-uta-2026-12-06-spread-home-17pt5",
+          "outcomes": "[\"Jazz\", \"Bucks\"]",
+          "outcome_prices": "[\"0.15\", \"0.85\"]",
+          "volume_24h": 6.604388,
+          "liquidity": "15500.2982",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        },
+        {
+          "market_id": "7597397",
+          "market_type": "total",
+          "question": "Bucks vs. Jazz: O/U 232.5",
+          "slug": "nba-mil-uta-2026-12-06-total-232pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.43\", \"0.57\"]",
+          "volume_24h": 5,
+          "liquidity": "22393.5755",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        },
+        {
+          "market_id": "7597399",
+          "market_type": "total",
+          "question": "Bucks vs. Jazz: O/U 230.5",
+          "slug": "nba-mil-uta-2026-12-06-total-230pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 217.875,
+          "liquidity": "26388.4757",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        },
+        {
+          "market_id": "7597403",
+          "market_type": "total",
+          "question": "Bucks vs. Jazz: O/U 228.5",
+          "slug": "nba-mil-uta-2026-12-06-total-228pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 5,
+          "liquidity": "24428.1711",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        },
+        {
+          "market_id": "7597427",
+          "market_type": "total",
+          "question": "Bucks vs. Jazz: O/U 216.5",
+          "slug": "nba-mil-uta-2026-12-06-total-216pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.755\", \"0.245\"]",
+          "volume_24h": 60.074073,
+          "liquidity": "16487.9384",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415541\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Jazz\\\"]\",\"question\":\"Bucks vs. Jazz\"},{\"market_id\":\"7597432\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.15\\\", \\\"0.85\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Jazz (-17.5)\"},{\"market_id\":\"7597397\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Jazz: O/U 232.5\"},{\"market_id\":\"7597399\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Jazz: O/U 230.5\"},{\"market_id\":\"7597403\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Jazz: O/U 228.5\"},{\"market_id\":\"7597427\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.755\\\", \\\"0.245\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Jazz: O/U 216.5\"}]"
     }
   ],
-  "last_updated": "2026-12-05T23:12:26.773907+00:00"
+  "last_updated": "2026-12-05T23:57:20.548381+00:00"
 }
