@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T10:49:25.433898+00:00",
-  "prediction_count": 5853,
+  "generated_at": "2026-12-05T10:48:22.969055+00:00",
+  "prediction_count": 5855,
   "method": "chronological walk-forward; pregame inputs only",
   "predictions": [
     {
@@ -199003,6 +199003,74 @@
         "home_score": 118.0,
         "away_score": 109.0,
         "home_win": true
+      }
+    },
+    {
+      "game_id": "401909450",
+      "date": "2026-12-05T00:00Z",
+      "season": "2027",
+      "home_team": "ATL",
+      "away_team": "PHI",
+      "model_version": "opponent-weighted-score-v1",
+      "baseline_version": "last10-ui-v1",
+      "pregame_inputs": {
+        "league_points_average": 113.971,
+        "league_points_sd": 12.676,
+        "home_prior_games": 387,
+        "away_prior_games": 402,
+        "home_recent10_points_for": 111.7,
+        "home_recent10_points_against": 108.7,
+        "away_recent10_points_for": 116.7,
+        "away_recent10_points_against": 114.2
+      },
+      "production_baseline": {
+        "home_score": 114.45,
+        "away_score": 111.2,
+        "home_win_probability": 0.585591
+      },
+      "experimental_model": {
+        "home_score": 115.16,
+        "away_score": 112.38,
+        "home_win_probability": 0.562062
+      },
+      "actual": {
+        "home_score": 107.0,
+        "away_score": 98.0,
+        "home_win": true
+      }
+    },
+    {
+      "game_id": "401909451",
+      "date": "2026-12-05T02:30Z",
+      "season": "2027",
+      "home_team": "DAL",
+      "away_team": "SAS",
+      "model_version": "opponent-weighted-score-v1",
+      "baseline_version": "last10-ui-v1",
+      "pregame_inputs": {
+        "league_points_average": 113.971,
+        "league_points_sd": 12.676,
+        "home_prior_games": 391,
+        "away_prior_games": 399,
+        "home_recent10_points_for": 107.7,
+        "home_recent10_points_against": 113.8,
+        "away_recent10_points_for": 114.5,
+        "away_recent10_points_against": 107.5
+      },
+      "production_baseline": {
+        "home_score": 109.1,
+        "away_score": 112.65,
+        "home_win_probability": 0.394722
+      },
+      "experimental_model": {
+        "home_score": 111.27,
+        "away_score": 115.22,
+        "home_win_probability": 0.396982
+      },
+      "actual": {
+        "home_score": 122.0,
+        "away_score": 129.0,
+        "home_win": false
       }
     }
   ]
