@@ -5270,7 +5270,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415541\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Jazz\\\"]\",\"question\":\"Bucks vs. Jazz\"},{\"market_id\":\"7597432\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.18\\\", \\\"0.82\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Jazz (-17.5)\"}]"
+    },
+    {
+      "captured_at": "2026-12-05T20:19:39.412656+00:00",
+      "markets": [
+        {
+          "market_id": "7415541",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Jazz",
+          "slug": "nba-mil-uta-2026-12-06",
+          "outcomes": "[\"Bucks\", \"Jazz\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 4726.949294,
+          "liquidity": "33765.3668",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        },
+        {
+          "market_id": "7597432",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-17.5)",
+          "slug": "nba-mil-uta-2026-12-06-spread-home-17pt5",
+          "outcomes": "[\"Jazz\", \"Bucks\"]",
+          "outcome_prices": "[\"0.2\", \"0.8\"]",
+          "volume_24h": 6.604388,
+          "liquidity": "8788.045",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415541\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Jazz\\\"]\",\"question\":\"Bucks vs. Jazz\"},{\"market_id\":\"7597432\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Jazz (-17.5)\"}]"
     }
   ],
-  "last_updated": "2026-12-05T19:16:47.560482+00:00"
+  "last_updated": "2026-12-05T20:19:39.412656+00:00"
 }
