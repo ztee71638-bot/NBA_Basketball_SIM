@@ -380,7 +380,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415558\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.675\\\", \\\"0.325\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Bucks\\\"]\",\"question\":\"Raptors vs. Bucks\"}]"
+    },
+    {
+      "captured_at": "2026-12-05T03:55:43.097041+00:00",
+      "markets": [
+        {
+          "market_id": "7415558",
+          "market_type": "moneyline",
+          "question": "Raptors vs. Bucks",
+          "slug": "nba-tor-mil-2026-12-10",
+          "outcomes": "[\"Raptors\", \"Bucks\"]",
+          "outcome_prices": "[\"0.68\", \"0.32\"]",
+          "volume_24h": null,
+          "liquidity": "7361.8855",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mil-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415558\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.68\\\", \\\"0.32\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Bucks\\\"]\",\"question\":\"Raptors vs. Bucks\"}]"
     }
   ],
-  "last_updated": "2026-12-05T02:46:38.917478+00:00"
+  "last_updated": "2026-12-05T03:55:43.097041+00:00"
 }
