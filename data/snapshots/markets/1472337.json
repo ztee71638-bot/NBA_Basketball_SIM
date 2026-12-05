@@ -4736,7 +4736,121 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415544\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.27\\\", \\\"0.73\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Clippers vs. Timberwolves\"},{\"market_id\":\"7598465\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Timberwolves (-7.5)\"},{\"market_id\":\"7598467\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Timberwolves: O/U 221.5\"},{\"market_id\":\"7598473\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Timberwolves: O/U 219.5\"},{\"market_id\":\"7598497\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Timberwolves: O/U 215.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-05T23:12:26.773907+00:00",
+      "markets": [
+        {
+          "market_id": "7415544",
+          "market_type": "moneyline",
+          "question": "Clippers vs. Timberwolves",
+          "slug": "nba-lac-min-2026-12-06",
+          "outcomes": "[\"Clippers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.255\", \"0.745\"]",
+          "volume_24h": 3411.4773699999996,
+          "liquidity": "36582.0291",
+          "end_date": "2026-12-07T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-min-2026-12-06"
+        },
+        {
+          "market_id": "7598465",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-7.5)",
+          "slug": "nba-lac-min-2026-12-06-spread-home-7pt5",
+          "outcomes": "[\"Timberwolves\", \"Clippers\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 14.185186,
+          "liquidity": "19747.4937",
+          "end_date": "2026-12-07T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-min-2026-12-06"
+        },
+        {
+          "market_id": "7598467",
+          "market_type": "total",
+          "question": "Clippers vs. Timberwolves: O/U 221.5",
+          "slug": "nba-lac-min-2026-12-06-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 418,
+          "liquidity": "20504.8636",
+          "end_date": "2026-12-07T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-min-2026-12-06"
+        },
+        {
+          "market_id": "7598473",
+          "market_type": "total",
+          "question": "Clippers vs. Timberwolves: O/U 219.5",
+          "slug": "nba-lac-min-2026-12-06-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 13,
+          "liquidity": "19330.5369",
+          "end_date": "2026-12-07T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-min-2026-12-06"
+        },
+        {
+          "market_id": "7598479",
+          "market_type": "total",
+          "question": "Clippers vs. Timberwolves: O/U 223.5",
+          "slug": "nba-lac-min-2026-12-06-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 29,
+          "liquidity": "18360.3646",
+          "end_date": "2026-12-07T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-min-2026-12-06"
+        },
+        {
+          "market_id": "7598485",
+          "market_type": "total",
+          "question": "Clippers vs. Timberwolves: O/U 217.5",
+          "slug": "nba-lac-min-2026-12-06-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 29,
+          "liquidity": "19163.5564",
+          "end_date": "2026-12-07T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-min-2026-12-06"
+        },
+        {
+          "market_id": "7598497",
+          "market_type": "total",
+          "question": "Clippers vs. Timberwolves: O/U 215.5",
+          "slug": "nba-lac-min-2026-12-06-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.58\", \"0.42\"]",
+          "volume_24h": 40,
+          "liquidity": "21551.5442",
+          "end_date": "2026-12-07T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-min-2026-12-06"
+        },
+        {
+          "market_id": "7598502",
+          "market_type": "total",
+          "question": "Clippers vs. Timberwolves: O/U 227.5",
+          "slug": "nba-lac-min-2026-12-06-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.35\", \"0.65\"]",
+          "volume_24h": 28,
+          "liquidity": "18029.0992",
+          "end_date": "2026-12-07T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-min-2026-12-06"
+        },
+        {
+          "market_id": "7598510",
+          "market_type": "total",
+          "question": "Clippers vs. Timberwolves: O/U 229.5",
+          "slug": "nba-lac-min-2026-12-06-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.3\", \"0.7\"]",
+          "volume_24h": 188,
+          "liquidity": "18053.2566",
+          "end_date": "2026-12-07T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-min-2026-12-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415544\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Clippers vs. Timberwolves\"},{\"market_id\":\"7598465\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Timberwolves (-7.5)\"},{\"market_id\":\"7598467\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Timberwolves: O/U 221.5\"},{\"market_id\":\"7598473\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Timberwolves: O/U 219.5\"},{\"market_id\":\"7598479\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Timberwolves: O/U 223.5\"},{\"market_id\":\"7598485\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Timberwolves: O/U 217.5\"},{\"market_id\":\"7598497\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Timberwolves: O/U 215.5\"},{\"market_id\":\"7598502\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Timberwolves: O/U 227.5\"},{\"market_id\":\"7598510\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Timberwolves: O/U 229.5\"}]"
     }
   ],
-  "last_updated": "2026-12-05T22:15:37.683470+00:00"
+  "last_updated": "2026-12-05T23:12:26.773907+00:00"
 }

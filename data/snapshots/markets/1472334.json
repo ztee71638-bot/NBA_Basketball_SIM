@@ -5360,7 +5360,73 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415541\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Jazz\\\"]\",\"question\":\"Bucks vs. Jazz\"},{\"market_id\":\"7597432\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Jazz (-17.5)\"}]"
+    },
+    {
+      "captured_at": "2026-12-05T23:12:26.773907+00:00",
+      "markets": [
+        {
+          "market_id": "7415541",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Jazz",
+          "slug": "nba-mil-uta-2026-12-06",
+          "outcomes": "[\"Bucks\", \"Jazz\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 4831.5683420000005,
+          "liquidity": "36376.4185",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        },
+        {
+          "market_id": "7597432",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-17.5)",
+          "slug": "nba-mil-uta-2026-12-06-spread-home-17pt5",
+          "outcomes": "[\"Jazz\", \"Bucks\"]",
+          "outcome_prices": "[\"0.15\", \"0.85\"]",
+          "volume_24h": 6.604388,
+          "liquidity": "12215.6849",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        },
+        {
+          "market_id": "7597397",
+          "market_type": "total",
+          "question": "Bucks vs. Jazz: O/U 232.5",
+          "slug": "nba-mil-uta-2026-12-06-total-232pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.44\", \"0.56\"]",
+          "volume_24h": 5,
+          "liquidity": "20401.9437",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        },
+        {
+          "market_id": "7597399",
+          "market_type": "total",
+          "question": "Bucks vs. Jazz: O/U 230.5",
+          "slug": "nba-mil-uta-2026-12-06-total-230pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 9.875,
+          "liquidity": "23130.673",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        },
+        {
+          "market_id": "7597403",
+          "market_type": "total",
+          "question": "Bucks vs. Jazz: O/U 228.5",
+          "slug": "nba-mil-uta-2026-12-06-total-228pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 5,
+          "liquidity": "24213.4995",
+          "end_date": "2026-12-06T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-uta-2026-12-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415541\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Jazz\\\"]\",\"question\":\"Bucks vs. Jazz\"},{\"market_id\":\"7597432\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.15\\\", \\\"0.85\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Jazz (-17.5)\"},{\"market_id\":\"7597397\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Jazz: O/U 232.5\"},{\"market_id\":\"7597399\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Jazz: O/U 230.5\"},{\"market_id\":\"7597403\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Jazz: O/U 228.5\"}]"
     }
   ],
-  "last_updated": "2026-12-05T22:15:37.683470+00:00"
+  "last_updated": "2026-12-05T23:12:26.773907+00:00"
 }
