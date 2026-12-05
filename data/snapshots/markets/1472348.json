@@ -128,7 +128,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415557\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Heat\\\"]\",\"question\":\"Cavaliers vs. Heat\"}]"
+    },
+    {
+      "captured_at": "2026-12-05T08:25:16.273461+00:00",
+      "markets": [
+        {
+          "market_id": "7415557",
+          "market_type": "moneyline",
+          "question": "Cavaliers vs. Heat",
+          "slug": "nba-cle-mia-2026-12-10",
+          "outcomes": "[\"Cavaliers\", \"Heat\"]",
+          "outcome_prices": "[\"0.37\", \"0.63\"]",
+          "volume_24h": null,
+          "liquidity": "21808.6344",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415557\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Heat\\\"]\",\"question\":\"Cavaliers vs. Heat\"}]"
     }
   ],
-  "last_updated": "2026-12-05T02:46:38.917478+00:00"
+  "last_updated": "2026-12-05T08:25:16.273461+00:00"
 }
