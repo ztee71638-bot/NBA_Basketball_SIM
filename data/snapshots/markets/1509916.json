@@ -1,0 +1,26 @@
+{
+  "event_id": "1509916",
+  "event_title": "Bulls vs. Mavericks",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-05T05:56:29.541770+00:00",
+      "markets": [
+        {
+          "market_id": "7597015",
+          "market_type": "moneyline",
+          "question": "Bulls vs. Mavericks",
+          "slug": "nba-chi-dal-2026-12-19",
+          "outcomes": "[\"Bulls\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.22\", \"0.78\"]",
+          "volume_24h": null,
+          "liquidity": "136.39",
+          "end_date": "2026-12-20T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-chi-dal-2026-12-19"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7597015\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.22\\\", \\\"0.78\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Mavericks\\\"]\",\"question\":\"Bulls vs. Mavericks\"}]"
+    }
+  ],
+  "last_updated": "2026-12-05T05:56:29.541770+00:00"
+}
