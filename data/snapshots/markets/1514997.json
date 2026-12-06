@@ -386,7 +386,61 @@
         }
       ],
       "signature": "[{\"market_id\":\"7625142\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Hawks\\\"]\",\"question\":\"Celtics vs. Hawks\"},{\"market_id\":\"7625201\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Celtics (-2.5)\"},{\"market_id\":\"7625215\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Celtics\\\"]\",\"question\":\"Spread: Hawks (-1.5)\"},{\"market_id\":\"7625202\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Celtics vs. Hawks: O/U 212.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-06T16:29:01.978448+00:00",
+      "markets": [
+        {
+          "market_id": "7625142",
+          "market_type": "moneyline",
+          "question": "Celtics vs. Hawks",
+          "slug": "nba-bos-atl-2026-12-08",
+          "outcomes": "[\"Celtics\", \"Hawks\"]",
+          "outcome_prices": "[\"0.605\", \"0.395\"]",
+          "volume_24h": 2182.428209,
+          "liquidity": "9667.4299",
+          "end_date": "2026-12-08T05:00:00Z",
+          "url": "https://polymarket.com/event/nba-bos-atl-2026-12-08"
+        },
+        {
+          "market_id": "7625201",
+          "market_type": "spread",
+          "question": "Spread: Celtics (-2.5)",
+          "slug": "nba-bos-atl-2026-12-08-spread-away-2pt5",
+          "outcomes": "[\"Celtics\", \"Hawks\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 9.090908,
+          "liquidity": "2497.2304",
+          "end_date": "2026-12-08T05:00:00Z",
+          "url": "https://polymarket.com/event/nba-bos-atl-2026-12-08"
+        },
+        {
+          "market_id": "7625215",
+          "market_type": "spread",
+          "question": "Spread: Hawks (-1.5)",
+          "slug": "nba-bos-atl-2026-12-08-spread-home-1pt5",
+          "outcomes": "[\"Hawks\", \"Celtics\"]",
+          "outcome_prices": "[\"0.38\", \"0.62\"]",
+          "volume_24h": 96.93183099999999,
+          "liquidity": "2746.3107",
+          "end_date": "2026-12-08T05:00:00Z",
+          "url": "https://polymarket.com/event/nba-bos-atl-2026-12-08"
+        },
+        {
+          "market_id": "7625202",
+          "market_type": "total",
+          "question": "Celtics vs. Hawks: O/U 212.5",
+          "slug": "nba-bos-atl-2026-12-08-total-212pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 9.615385,
+          "liquidity": "3027.22",
+          "end_date": "2026-12-08T05:00:00Z",
+          "url": "https://polymarket.com/event/nba-bos-atl-2026-12-08"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7625142\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Hawks\\\"]\",\"question\":\"Celtics vs. Hawks\"},{\"market_id\":\"7625201\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Celtics (-2.5)\"},{\"market_id\":\"7625215\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.38\\\", \\\"0.62\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Celtics\\\"]\",\"question\":\"Spread: Hawks (-1.5)\"},{\"market_id\":\"7625202\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Celtics vs. Hawks: O/U 212.5\"}]"
     }
   ],
-  "last_updated": "2026-12-06T15:30:47.198070+00:00"
+  "last_updated": "2026-12-06T16:29:01.978448+00:00"
 }
