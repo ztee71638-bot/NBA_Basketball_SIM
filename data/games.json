@@ -1,57 +1,7 @@
 {
-  "last_updated": "2026-12-05T23:57:20.529735+00:00",
+  "last_updated": "2026-12-06T01:00:40.739994+00:00",
   "source": "ESPN public scoreboard",
   "games": [
-    {
-      "id": "401909452",
-      "date": "2026-12-06T00:30Z",
-      "name": "Boston Celtics at Detroit Pistons",
-      "short_name": "BOS @ DET",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/5 - 7:30 PM EST",
-      "completed": false,
-      "home": {
-        "id": "8",
-        "name": "Detroit Pistons",
-        "abbreviation": "DET",
-        "score": "0",
-        "winner": null
-      },
-      "away": {
-        "id": "2",
-        "name": "Boston Celtics",
-        "abbreviation": "BOS",
-        "score": "0",
-        "winner": null
-      },
-      "venue": "Little Caesars Arena",
-      "source": "ESPN"
-    },
-    {
-      "id": "401909453",
-      "date": "2026-12-06T03:00Z",
-      "name": "Memphis Grizzlies at Portland Trail Blazers",
-      "short_name": "MEM @ POR",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/5 - 10:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "22",
-        "name": "Portland Trail Blazers",
-        "abbreviation": "POR",
-        "score": "0",
-        "winner": null
-      },
-      "away": {
-        "id": "29",
-        "name": "Memphis Grizzlies",
-        "abbreviation": "MEM",
-        "score": "0",
-        "winner": null
-      },
-      "venue": "Moda Center",
-      "source": "ESPN"
-    },
     {
       "id": "401937096",
       "date": "2026-12-06T20:30Z",
@@ -325,6 +275,56 @@
         "winner": null
       },
       "venue": "Smoothie King Center",
+      "source": "ESPN"
+    },
+    {
+      "id": "401937079",
+      "date": "2026-12-08T05:00Z",
+      "name": "TBD at TBD",
+      "short_name": "TBD @ TBD",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "TBD",
+      "completed": false,
+      "home": {
+        "id": "-1",
+        "name": "TBD",
+        "abbreviation": "TBD",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "-2",
+        "name": "TBD",
+        "abbreviation": "TBD",
+        "score": "0",
+        "winner": null
+      },
+      "venue": null,
+      "source": "ESPN"
+    },
+    {
+      "id": "401937080",
+      "date": "2026-12-08T05:00Z",
+      "name": "San Antonio Spurs at TBD",
+      "short_name": "SA @ TBD",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "TBD",
+      "completed": false,
+      "home": {
+        "id": "-1",
+        "name": "TBD",
+        "abbreviation": "TBD",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "abbreviation": "SA",
+        "score": "0",
+        "winner": null
+      },
+      "venue": null,
       "source": "ESPN"
     }
   ]
