@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T21:19:51.339603+00:00",
+  "last_updated": "2026-12-06T22:18:54.678833+00:00",
   "source": "ESPN game summaries",
   "games": [
     {
@@ -79,9 +79,71 @@
       "date": "2026-12-06T22:00Z",
       "home_team": "UTA",
       "away_team": "MIL",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "5105839",
+          "name": "Brice Sensabaugh",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "3102530",
+          "name": "Jusuf Nurkic",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "4433627",
+          "name": "Keyonte George",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4873138",
+          "name": "Ace Bailey",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "5041955",
+          "name": "Darryn Peterson",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "3134907",
+          "name": "Kyle Kuzma",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4432848",
+          "name": "Jaime Jaquez Jr.",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "5105623",
+          "name": "Kel'el Ware",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "4395725",
+          "name": "Tyler Herro",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4591725",
+          "name": "Ryan Rollins",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {

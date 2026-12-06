@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T21:19:51.338309+00:00",
+  "last_updated": "2026-12-06T22:18:54.677772+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -195,21 +195,6 @@
       "return_date": "2026-12-06",
       "short_comment": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
       "long_comment": "Thomas was a late addition to the injury report and could miss his first game since Oct. 29. If the rookie swingman is ultimately ruled out, Jaylon Tyson, Sam Merrill and Tyrese Proctor would be candidates for increased playing time.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4066328",
-      "name": "Jarrett Allen",
-      "team": "CLE",
-      "team_name": "Cleveland Cavaliers",
-      "position": "C",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-05T22:07Z",
-      "return_date": "2026-12-06",
-      "short_comment": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
-      "long_comment": "Allen is coming off a 22-point, 12-rebound double-double in Thursday's 116-104 win over the Bulls. He's at risk of missing his first game since the victory over Dallas on Nov. 14. If Allen can't suit up against the Magic, Thomas Bryant may be in line to handle the bulk of the minutes in the middle.",
       "source": "ESPN"
     },
     {
@@ -483,6 +468,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "5157066",
+      "name": "Johnny Furphy",
+      "team": "IND",
+      "team_name": "Indiana Pacers",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-06T22:12Z",
+      "return_date": "2026-12-10",
+      "short_comment": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
+      "long_comment": "Furphy has been practicing with the G League team as he nears recovery from the ACL tear he suffered in February. He's back with the NBA club and could soon make his season debut, although his playing time could be managed in the short term. Once he's fully integrated in the rotation, Furphy will offer a viable option in both guard and forward spots.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4592829",
       "name": "Quenton Jackson",
       "team": "IND",
@@ -495,36 +495,6 @@
       "return_date": "2027-02-26",
       "short_comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
       "long_comment": "After going down in Wednesday's win over the Hawks, Jackson has since been diagnosed with a Jones fracture in his left foot and will miss multiple months. The timeline for a return likely keeps Jackson out until sometime after the All-Star break in February. Until Johnny Furphy (knee) and Ben Sheppard (knee) are cleared to play, T.J. McConnell (hamstring) and Jalen Slawson should help pick up the slack for the Pacers.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "2530530",
-      "name": "T.J. McConnell",
-      "team": "IND",
-      "team_name": "Indiana Pacers",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-03T05:38Z",
-      "return_date": "2026-12-07",
-      "short_comment": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-      "long_comment": "With Indiana ruling out Tyrese Haliburton (hamstring) as well Wednesday, McConnell's absence removes a second-unit playmaker from the backcourt rotation. He had posted 14 points and six assists in 18 minutes Tuesday, and his absence frees up minutes for Quenton Jackson at point guard.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4396993",
-      "name": "Tyrese Haliburton",
-      "team": "IND",
-      "team_name": "Indiana Pacers",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-02T18:24Z",
-      "return_date": "2026-12-07",
-      "short_comment": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
-      "long_comment": "As expected, Haliburton will sit out the second leg of this back-to-back set after posting 12 points, six assists and two rebounds across 16 minutes in his return from a 16-game absence due to a left hamstring injury Tuesday. With T.J. McConnell (hamstring injury management) also sidelined, Quenton Jackson and Braden Smith are candidates for increased burn, while Andrew Nembhard could take on increased playmaking duties.",
       "source": "ESPN"
     },
     {
@@ -783,36 +753,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4437244",
-      "name": "Jalen Green",
-      "team": "NO",
-      "team_name": "New Orleans Pelicans",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-05T19:31Z",
-      "return_date": "2026-12-07",
-      "short_comment": "Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports.",
-      "long_comment": "The Pelicans traded Dejounte Murray (ankle) and draft capital to the Suns on Wednesday in exchange for Green. The 24-year-old shooting guard struggled in his first 20 regular-season appearances of the season, averaging 13.1 points, 3.6 rebounds, 3.0 assists and 0.9 steals across 27.3 minutes per contest. He'll look to bounce back with New Orleans, though he faces plenty of competition for usage.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4277813",
-      "name": "Herbert Jones",
-      "team": "NO",
-      "team_name": "New Orleans Pelicans",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-03T05:52Z",
-      "return_date": "2026-12-07",
-      "short_comment": "Jones (knee) is out for Wednesday's game against the Lakers.",
-      "long_comment": "Jones is missing back-to-back contests with knee tendinitis. His absence should keep Trendon Watford in the starting lineup and allow the struggling Saddiq Bey to see more playing time off the bench.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "4683634",
       "name": "Bennedict Mathurin",
       "team": "NO",
@@ -821,10 +761,25 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": null,
-      "date": "2026-12-03T05:51Z",
+      "date": "2026-12-06T21:29Z",
       "return_date": "2026-12-07",
-      "short_comment": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
-      "long_comment": "Given that Wednesday is neither the front nor back end of a back-to-back for the Pelicans, it's unclear if Mathurin's absence with plantar fasciitis is for maintenance purposes or due to a re-aggravation of the issue. In any case, Jordan Poole should handle a larger role in the backcourt in Mathurin's place.",
+      "short_comment": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
+      "long_comment": "Mathurin has missed 10 of the previous 12 games due to left plantar fasciitis, playing a total of just 16 minutes across his two outings during that span. Jalen Green (illness) is expected to make his Pelicans' debut, so if/when Mathurin returns, he'll have added competition for minutes in the backcourt.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4997538",
+      "name": "Karlo Matkovic",
+      "team": "NO",
+      "team_name": "New Orleans Pelicans",
+      "position": "F",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-06T21:27Z",
+      "return_date": "2026-12-07",
+      "short_comment": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
+      "long_comment": "Matkovic is dealing with left Achilles soreness but is expected to suit up Monday. He's totaled 14 minutes over two appearances in New Orleans' last four games, so the big man wouldn't be guaranteed a meaningful role if he's cleared to play.",
       "source": "ESPN"
     },
     {
@@ -843,6 +798,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "3934719",
+      "name": "OG Anunoby",
+      "team": "NY",
+      "team_name": "New York Knicks",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-06T21:31Z",
+      "return_date": "2026-12-10",
+      "short_comment": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+      "long_comment": "After appearing in each of New York's last three games, Anunoby will be held out of Sunday's contest due to right hamstring tightness. Landry Shamet is the top candidate to enter the starting lineup in Anunoby's absence, while Mohamed Diawara could also see increased playing time.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "2528426",
       "name": "Jordan Clarkson",
       "team": "NY",
@@ -855,21 +825,6 @@
       "return_date": "2026-12-10",
       "short_comment": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
       "long_comment": "Clarkson will be held out of a third consecutive contest due to plantar fasciitis. The veteran wing's next opportunity to play will come Thursday at Charlotte.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3934719",
-      "name": "OG Anunoby",
-      "team": "NY",
-      "team_name": "New York Knicks",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-05T22:06Z",
-      "return_date": "2026-12-06",
-      "short_comment": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
-      "long_comment": "A calf injury forced Anunoby to miss four games near the end of November, and he seems to be at risk of missing additional games now that he's picked up a hamstring issue. Landry Shamet would likely move back into the starting five if Anunoby is ruled out.",
       "source": "ESPN"
     },
     {
