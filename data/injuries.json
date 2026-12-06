@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T20:20:29.338998+00:00",
+  "last_updated": "2026-12-06T21:19:51.338309+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -78,6 +78,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "5175643",
+      "name": "Egor Demin",
+      "team": "BKN",
+      "team_name": "Brooklyn Nets",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-06T20:41Z",
+      "return_date": "2026-12-07",
+      "short_comment": "Demin (back) is listed as probable for Monday's game against the Bulls.",
+      "long_comment": "Demin is dealing with back stiffness, but his probable designation is a relatively good sign for the second-year guard's availability in Chicago. Brooklyn will confirm Demin's status prior to tipoff, but if he's unable to suit up, Keon Ellis would likely see an uptick in minutes off the bench.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "3150844",
       "name": "Moritz Wagner",
       "team": "BKN",
@@ -86,10 +101,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-11-30T23:18Z",
-      "return_date": "2026-12-07",
-      "short_comment": "Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",
-      "long_comment": "With Wednesday's scheduled absence, Wagner is slated to miss four consecutive games due to left knee soreness. It's not a great sign that's he being ruled out several days in advance, but Wagner and the Nets don't play again until Monday, Dec. 7 following their home-and-home series with Oklahoma City.",
+      "date": "2026-12-06T20:36Z",
+      "return_date": "2026-12-10",
+      "short_comment": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
+      "long_comment": "Wagner will miss his fifth straight game due to left knee injury management. His next chance to take the court will come Thursday against the Pelicans.",
       "source": "ESPN"
     },
     {
@@ -656,25 +671,25 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": "Right",
-      "date": "2026-12-05T17:41Z",
+      "date": "2026-12-06T20:52Z",
       "return_date": "2026-12-07",
-      "short_comment": "Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports.",
-      "long_comment": "Larsson suffered a sprained right ankle in Thursday's win over the Wizards and did not return. If the third-year swingman is forced to miss Monday's game at Indiana, Myron Gardner and Ryan Conwell could see increased playing time.",
+      "short_comment": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
+      "long_comment": "Larsson sprained his right ankle during Thursday's win over Washington, and he was subsequently limited in Saturday's practice. He's been deemed questionable to suit up in Indiana, and if he's forced to sit, Myron Gardner and Ryan Conwell could earn additional minutes off the bench.",
       "source": "ESPN"
     },
     {
-      "athlete_id": "5214640",
-      "name": "Kasparas Jakucionis",
-      "team": "MIL",
-      "team_name": "Milwaukee Bucks",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": null,
-      "date": "2026-12-05T23:55Z",
-      "return_date": "2026-12-06",
-      "short_comment": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
-      "long_comment": "Jakucionis has spent time in the G League of late. He was recalled by the Bucks on Thursday, though he still appeared on the injury report due to an ankle issue. The 20-year-old is averaging 8.2 points, 2.5 rebounds and 3.3 assists over 17.6 minutes per contest.",
+      "athlete_id": "3032977",
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "team_name": "Miami Heat",
+      "position": "F",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-06T20:51Z",
+      "return_date": "2026-12-07",
+      "short_comment": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
+      "long_comment": "Antetokounmpo is dealing with toe soreness and could miss his second game of the season. If the superstar forward is unable to give it a go, Bobby Portis, Nikola Jovic and Andrew Wiggins would all be candidates for increased playing time. Antetokounmpo has averaged 29.2 points, 13.6 rebounds, 3.8 assists and 1.8 combined steals-plus-blocks in 33.2 minutes per game over his last five outings.",
       "source": "ESPN"
     },
     {
@@ -1218,6 +1233,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4431684",
+      "name": "Trayce Jackson-Davis",
+      "team": "TOR",
+      "team_name": "Toronto Raptors",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-06T21:14Z",
+      "return_date": "2026-12-10",
+      "short_comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+      "long_comment": "Jackson-Davis sprained his ankle in Wednesday's loss to the Spurs and won't play Monday. The big man's next chance to play will come Thursday at Milwaukee. Collin Murray-Boyles could see a slight bump in minutes in Jackson-Davis' absence.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4395625",
       "name": "RJ Barrett",
       "team": "TOR",
@@ -1226,10 +1256,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-12-05T17:57Z",
-      "return_date": "2026-12-13",
-      "short_comment": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports.",
-      "long_comment": "Barrett hasn't played since Nov. 17 due to a right hamstring strain, though it's encouraging to hear he's making progress. The veteran swingman still has to go through live action in practice and can be considered week-to-week until the Raptors provide another update on his progress.",
+      "date": "2026-12-06T21:14Z",
+      "return_date": "2026-12-07",
+      "short_comment": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+      "long_comment": "Barrett continues to work his way back from a right hamstring strain, which has kept him sidelined since Nov. 17. He's missed seven consecutive games due to the injury, and if he's forced to miss an eighth Monday, Barrett's next chance to suit up will come Thursday in Milwaukee.",
       "source": "ESPN"
     },
     {
@@ -1245,21 +1275,6 @@
       "return_date": "2026-12-13",
       "short_comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
       "long_comment": "Leonard is ramping up his activity level at practice, and he should be cleared to come back from knee swelling at some point in December. Until the star forward makes his long-awaited return, Ja'Kobe Walter is worth holding onto in the majority of fantasy leagues.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4431684",
-      "name": "Trayce Jackson-Davis",
-      "team": "TOR",
-      "team_name": "Toronto Raptors",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-03T05:54Z",
-      "return_date": "2026-12-07",
-      "short_comment": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-      "long_comment": "Toronto is already down a handful of players, but the list has grown a little longer now that Jackson-Davis is ruled out for the remainder of Wednesday's meeting with the Spurs. As a result, Nate Bittle is in line for more minutes.",
       "source": "ESPN"
     },
     {
