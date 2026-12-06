@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T14:44:49.627511+00:00",
+  "last_updated": "2026-12-06T15:30:47.196697+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -318,6 +318,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "2596112",
+      "name": "Javonte Green",
+      "team": "DET",
+      "team_name": "Detroit Pistons",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-06T14:59Z",
+      "return_date": "2026-12-10",
+      "short_comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+      "long_comment": "Green has reached double figures in scoring in two of his last four appearances entering the meeting with Boston, so the injury isn't good news for a Pistons team that is down Cade Cunningham (knee) and Jalen Duren (ankle). With the 33-year-old veteran done for the evening, Elijah Harkless and Ron Holland could see more action.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4278562",
       "name": "Paul Reed",
       "team": "DET",
@@ -333,21 +348,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "2596112",
-      "name": "Javonte Green",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-06T02:03Z",
-      "return_date": "2026-12-13",
-      "short_comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
-      "long_comment": "Green has reached double figures in scoring in two of his last four appearances entering the meeting with Boston, so the injury isn't good news for a Pistons team that is down Cade Cunningham (knee) and Jalen Duren (ankle). With the 33-year-old veteran done for the evening, Elijah Harkless and Ron Holland could see more action.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "4432166",
       "name": "Cade Cunningham",
       "team": "DET",
@@ -357,7 +357,7 @@
       "type": "INJURY_STATUS_OUT",
       "side": "Right",
       "date": "2026-12-04T22:19Z",
-      "return_date": "2026-12-13",
+      "return_date": "2026-12-10",
       "short_comment": "Cunningham (knee) won't play Saturday against the Celtics.",
       "long_comment": "This will be Cunningham's sixth straight game on the sidelines, and it's not a great sign that he continues to get ruled out a full day in advance of tipoff. Daniss Jenkins, Isaiah Joe and Javonte Green will continue to help pick up the slack in Cunningham's absence.",
       "source": "ESPN"
@@ -372,7 +372,7 @@
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
       "date": "2026-12-02T20:03Z",
-      "return_date": "2026-12-13",
+      "return_date": "2026-12-10",
       "short_comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
       "long_comment": "It's another tough blow for Duren, who's suffered a new setback during his recovery process. The star big man had been progressing well through rehab for a hamstring strain, having logged multiple G League practices, but the added ankle sprain delays his path back and keeps the Pistons more dependent on John Collins and Paul Reed (wrist) at center for the time being.",
       "source": "ESPN"
@@ -597,7 +597,7 @@
       "type": "INJURY_STATUS_OUT",
       "side": null,
       "date": "2026-11-24T23:04Z",
-      "return_date": "2026-12-12",
+      "return_date": "2026-12-08",
       "short_comment": "Pippen (back) is out for Wednesday's game against the Clippers.",
       "long_comment": "Pippen hasn't been available for Memphis since Oct. 29 due to a lumbar disc herniation and remains without a clear timeline to return. He can be deemed week-to-week going forward, though his absence could extend into mid-December if the Grizzlies don't advance in the NBA Cup.",
       "source": "ESPN"
@@ -627,7 +627,7 @@
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
       "date": "2026-11-23T04:04Z",
-      "return_date": "2026-12-12",
+      "return_date": "2026-12-08",
       "short_comment": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
       "long_comment": "Grant suffered the injury during Thursday's 126-98 victory over Golden State. He will now be sidelined for at least two weeks, with the team expected to provide an update on his condition at that time. While Grant is on the shelf, Taylor Hendricks and Kris Murray are candidates for more minutes.",
       "source": "ESPN"
@@ -1088,11 +1088,11 @@
       "team": "POR",
       "team_name": "Portland Trail Blazers",
       "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
       "side": "Left",
-      "date": "2026-12-05T21:00Z",
-      "return_date": "2026-12-08",
+      "date": "2026-12-06T15:16Z",
+      "return_date": "2026-12-10",
       "short_comment": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
       "long_comment": "Holiday's streak of perfect attendance this season will come to an end due to left shoulder soreness. With the veteran guard sidelined, Scoot Henderson, Chris Youngblood and Jayson Kent are all candidates for increased playing time.",
       "source": "ESPN"
@@ -1107,7 +1107,7 @@
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
       "date": "2026-12-05T01:11Z",
-      "return_date": "2026-12-12",
+      "return_date": "2026-12-10",
       "short_comment": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
       "long_comment": "This will be Hansen's fourth consecutive game on the inactive list, and it's not a great sign that he continues to get ruled out 24 hours in advance of tipoff. His next chance to play will come next Saturday against the Hawks.",
       "source": "ESPN"
@@ -1122,7 +1122,7 @@
       "type": "INJURY_STATUS_OUT",
       "side": "Right",
       "date": "2026-12-05T01:06Z",
-      "return_date": "2026-12-12",
+      "return_date": "2026-12-10",
       "short_comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
       "long_comment": "Lillard will miss a fifth consecutive game as he continues to manage an injury in his right calf. His absence should allow Ja Morant to remain in the Blazers' starting five.",
       "source": "ESPN"
