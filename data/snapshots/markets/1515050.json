@@ -1,0 +1,26 @@
+{
+  "event_id": "1515050",
+  "event_title": "Pistons vs. 76ers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-06T07:58:17.036028+00:00",
+      "markets": [
+        {
+          "market_id": "7625302",
+          "market_type": "moneyline",
+          "question": "Pistons vs. 76ers",
+          "slug": "nba-det-phi-2026-12-10",
+          "outcomes": "[\"Pistons\", \"76ers\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 1.388889,
+          "liquidity": "940.1488",
+          "end_date": "2026-12-11T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-phi-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7625302\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"76ers\\\"]\",\"question\":\"Pistons vs. 76ers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-06T07:58:17.036028+00:00"
+}
