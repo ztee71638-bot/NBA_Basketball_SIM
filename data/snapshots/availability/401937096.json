@@ -154,7 +154,97 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-06T20:20:29.340406+00:00",
+      "minutes_to_tipoff": 9.5,
+      "injuries": [
+        {
+          "athlete_id": "3907497",
+          "name": "Dejounte Murray",
+          "team": "PHX",
+          "team_name": "Phoenix Suns",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-06T19:12Z",
+          "return_date": "2026-12-10",
+          "short_comment": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.",
+          "long_comment": "The veteran point guard is not yet ready to make his Suns debut after being traded to the team Wednesday. Collin Gillespie figures to draw another start in Murray's stead, while Luke Kennard and Jordan Goodwin could see increased playing time off the bench. Murray's next opportunity to play will come Thursday against the Thunder.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4701232",
+          "name": "Mark Williams",
+          "team": "PHX",
+          "team_name": "Phoenix Suns",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-09-11T16:03Z",
+          "return_date": "2027-02-03",
+          "short_comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+          "long_comment": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401937096",
+        "date": "2026-12-06T20:30Z",
+        "home_team": "HOU",
+        "away_team": "PHX",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3907497",
+            "name": "Dejounte Murray",
+            "team": "PHX",
+            "team_name": "Phoenix Suns",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-06T19:12Z",
+            "return_date": "2026-12-10",
+            "short_comment": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.",
+            "long_comment": "The veteran point guard is not yet ready to make his Suns debut after being traded to the team Wednesday. Collin Gillespie figures to draw another start in Murray's stead, while Luke Kennard and Jordan Goodwin could see increased playing time off the bench. Murray's next opportunity to play will come Thursday against the Thunder.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4701232",
+            "name": "Mark Williams",
+            "team": "PHX",
+            "team_name": "Phoenix Suns",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-09-11T16:03Z",
+            "return_date": "2027-02-03",
+            "short_comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+            "long_comment": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401937096",
+          "date": "2026-12-06T20:30Z",
+          "home_team": "HOU",
+          "away_team": "PHX",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-06T12:39:44.751909+00:00"
+  "last_updated": "2026-12-06T20:20:29.340406+00:00"
 }
