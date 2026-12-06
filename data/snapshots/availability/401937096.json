@@ -1,0 +1,160 @@
+{
+  "game_id": "401937096",
+  "game_date": "2026-12-06T20:30Z",
+  "home_team": "HOU",
+  "away_team": "PHX",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-06T12:39:44.751909+00:00",
+      "minutes_to_tipoff": 470.3,
+      "injuries": [
+        {
+          "athlete_id": "4433192",
+          "name": "Tari Eason",
+          "team": "HOU",
+          "team_name": "Houston Rockets",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-05T23:21Z",
+          "return_date": "2026-12-06",
+          "short_comment": "Eason (illness) is questionable for Sunday's game against the Suns.",
+          "long_comment": "Eason has yet to miss a game this season, but he's iffy for Sunday's home tilt due to an illness. If he's unable to play, Bogdan Bogdanovic and Isaiah Crawford would see an uptick in minutes off the bench.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4592857",
+          "name": "Isaiah Crawford",
+          "team": "HOU",
+          "team_name": "Houston Rockets",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Left",
+          "date": "2026-12-05T23:18Z",
+          "return_date": "2026-12-06",
+          "short_comment": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
+          "long_comment": "Crawford has missed the last two games. However, he's averaged 5.4 minutes per outing during the 2026-27 campaign, so his status for Sunday's meeting with the Suns won't have much of an effect on the rotation.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3907497",
+          "name": "Dejounte Murray",
+          "team": "PHX",
+          "team_name": "Phoenix Suns",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-05T23:29Z",
+          "return_date": "2026-12-06",
+          "short_comment": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
+          "long_comment": "Phoenix acquired Murray from New Orleans on Dec. 2 in exchange for Jalen Green (illness). The former Pelican hasn't played since Nov. 11, and across nine outings in 2026-27, Murray's averaging 13.4 points, 4.6 rebounds, 4.4 assists, 1.6 steals and 0.9 threes in 31.3 minutes. If he does suit up, he'll be making his Suns' debut in Houston.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4701232",
+          "name": "Mark Williams",
+          "team": "PHX",
+          "team_name": "Phoenix Suns",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-09-11T16:03Z",
+          "return_date": "2027-02-03",
+          "short_comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+          "long_comment": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401937096",
+        "date": "2026-12-06T20:30Z",
+        "home_team": "HOU",
+        "away_team": "PHX",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4433192",
+            "name": "Tari Eason",
+            "team": "HOU",
+            "team_name": "Houston Rockets",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-05T23:21Z",
+            "return_date": "2026-12-06",
+            "short_comment": "Eason (illness) is questionable for Sunday's game against the Suns.",
+            "long_comment": "Eason has yet to miss a game this season, but he's iffy for Sunday's home tilt due to an illness. If he's unable to play, Bogdan Bogdanovic and Isaiah Crawford would see an uptick in minutes off the bench.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4592857",
+            "name": "Isaiah Crawford",
+            "team": "HOU",
+            "team_name": "Houston Rockets",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Left",
+            "date": "2026-12-05T23:18Z",
+            "return_date": "2026-12-06",
+            "short_comment": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
+            "long_comment": "Crawford has missed the last two games. However, he's averaged 5.4 minutes per outing during the 2026-27 campaign, so his status for Sunday's meeting with the Suns won't have much of an effect on the rotation.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3907497",
+            "name": "Dejounte Murray",
+            "team": "PHX",
+            "team_name": "Phoenix Suns",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-05T23:29Z",
+            "return_date": "2026-12-06",
+            "short_comment": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
+            "long_comment": "Phoenix acquired Murray from New Orleans on Dec. 2 in exchange for Jalen Green (illness). The former Pelican hasn't played since Nov. 11, and across nine outings in 2026-27, Murray's averaging 13.4 points, 4.6 rebounds, 4.4 assists, 1.6 steals and 0.9 threes in 31.3 minutes. If he does suit up, he'll be making his Suns' debut in Houston.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4701232",
+            "name": "Mark Williams",
+            "team": "PHX",
+            "team_name": "Phoenix Suns",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-09-11T16:03Z",
+            "return_date": "2027-02-03",
+            "short_comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+            "long_comment": "This is a tough blow for the center with training camp right around the corner. With his status for Opening Night in jeopardy, this will put a lot of eyes on Oso Ighodaro and Khaman Maluach, with the latter already drawing buzz during the Summer League. More clarity on Williams' timeline should be known in the coming weeks.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401937096",
+          "date": "2026-12-06T20:30Z",
+          "home_team": "HOU",
+          "away_team": "PHX",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-06T12:39:44.751909+00:00"
+}
