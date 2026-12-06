@@ -1,0 +1,26 @@
+{
+  "event_id": "1515630",
+  "event_title": "Spurs vs. Grizzlies",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-06T06:39:11.834742+00:00",
+      "markets": [
+        {
+          "market_id": "7627136",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Grizzlies",
+          "slug": "nba-sas-mem-2026-12-08",
+          "outcomes": "[\"Spurs\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.715\", \"0.285\"]",
+          "volume_24h": 11.999996,
+          "liquidity": "1947.7695",
+          "end_date": "2026-12-09T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-mem-2026-12-08"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7627136\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.715\\\", \\\"0.285\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spurs vs. Grizzlies\"}]"
+    }
+  ],
+  "last_updated": "2026-12-06T06:39:11.834742+00:00"
+}
