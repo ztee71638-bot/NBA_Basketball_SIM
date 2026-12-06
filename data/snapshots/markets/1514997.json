@@ -1,0 +1,26 @@
+{
+  "event_id": "1514997",
+  "event_title": "Celtics vs. Hawks",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-06T04:34:37.054483+00:00",
+      "markets": [
+        {
+          "market_id": "7625142",
+          "market_type": "moneyline",
+          "question": "Celtics vs. Hawks",
+          "slug": "nba-bos-atl-2026-12-08",
+          "outcomes": "[\"Celtics\", \"Hawks\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 11.279064,
+          "liquidity": "1893.3156",
+          "end_date": "2026-12-08T05:00:00Z",
+          "url": "https://polymarket.com/event/nba-bos-atl-2026-12-08"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7625142\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Hawks\\\"]\",\"question\":\"Celtics vs. Hawks\"}]"
+    }
+  ],
+  "last_updated": "2026-12-06T04:34:37.054483+00:00"
+}
