@@ -524,7 +524,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7412604\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Grizzlies\\\"]\",\"question\":\"Bucks vs. Grizzlies\"}]"
+    },
+    {
+      "captured_at": "2026-12-06T11:45:07.379656+00:00",
+      "markets": [
+        {
+          "market_id": "7412604",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Grizzlies",
+          "slug": "nba-mil-mem-2026-12-12",
+          "outcomes": "[\"Bucks\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.36\", \"0.64\"]",
+          "volume_24h": 42.800825,
+          "liquidity": "6363.162",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7412604\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.36\\\", \\\"0.64\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Grizzlies\\\"]\",\"question\":\"Bucks vs. Grizzlies\"}]"
     }
   ],
-  "last_updated": "2026-12-06T10:49:15.865736+00:00"
+  "last_updated": "2026-12-06T11:45:07.379656+00:00"
 }
