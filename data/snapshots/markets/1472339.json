@@ -9506,7 +9506,109 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415546\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Nuggets\\\"]\",\"question\":\"Kings vs. Nuggets\"},{\"market_id\":\"7598466\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Nuggets (-14.5)\"},{\"market_id\":\"7598480\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Kings vs. Nuggets: O/U 230.5\"},{\"market_id\":\"7598539\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.8\\\", \\\"0.2\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Kings vs. Nuggets: O/U 212.5\"},{\"market_id\":\"7598547\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.84\\\", \\\"0.16\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Kings vs. Nuggets: O/U 210.5\"},{\"market_id\":\"7598555\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.865\\\", \\\"0.135\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Kings vs. Nuggets: O/U 208.5\"},{\"market_id\":\"7612579\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Kings vs. Nuggets: O/U 227.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-06T02:21:57.624590+00:00",
+      "markets": [
+        {
+          "market_id": "7415546",
+          "market_type": "moneyline",
+          "question": "Kings vs. Nuggets",
+          "slug": "nba-sac-den-2026-12-06",
+          "outcomes": "[\"Kings\", \"Nuggets\"]",
+          "outcome_prices": "[\"0.135\", \"0.865\"]",
+          "volume_24h": 4313.336257,
+          "liquidity": "43104.4676",
+          "end_date": "2026-12-07T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-den-2026-12-06"
+        },
+        {
+          "market_id": "7598466",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-14.5)",
+          "slug": "nba-sac-den-2026-12-06-spread-home-14pt5",
+          "outcomes": "[\"Nuggets\", \"Kings\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": 2.884616,
+          "liquidity": "30269.5516",
+          "end_date": "2026-12-07T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-den-2026-12-06"
+        },
+        {
+          "market_id": "7598468",
+          "market_type": "total",
+          "question": "Kings vs. Nuggets: O/U 228.5",
+          "slug": "nba-sac-den-2026-12-06-total-228pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 38,
+          "liquidity": "34248.673",
+          "end_date": "2026-12-07T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-den-2026-12-06"
+        },
+        {
+          "market_id": "7598480",
+          "market_type": "total",
+          "question": "Kings vs. Nuggets: O/U 230.5",
+          "slug": "nba-sac-den-2026-12-06-total-230pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.48\", \"0.52\"]",
+          "volume_24h": 15.982353,
+          "liquidity": "32142.0328",
+          "end_date": "2026-12-07T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-den-2026-12-06"
+        },
+        {
+          "market_id": "7598539",
+          "market_type": "total",
+          "question": "Kings vs. Nuggets: O/U 212.5",
+          "slug": "nba-sac-den-2026-12-06-total-212pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.81\", \"0.19\"]",
+          "volume_24h": 4,
+          "liquidity": "17598.405",
+          "end_date": "2026-12-07T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-den-2026-12-06"
+        },
+        {
+          "market_id": "7598547",
+          "market_type": "total",
+          "question": "Kings vs. Nuggets: O/U 210.5",
+          "slug": "nba-sac-den-2026-12-06-total-210pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.845\", \"0.155\"]",
+          "volume_24h": 5,
+          "liquidity": "20166.4135",
+          "end_date": "2026-12-07T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-den-2026-12-06"
+        },
+        {
+          "market_id": "7598555",
+          "market_type": "total",
+          "question": "Kings vs. Nuggets: O/U 208.5",
+          "slug": "nba-sac-den-2026-12-06-total-208pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.86\", \"0.14\"]",
+          "volume_24h": 5,
+          "liquidity": "15912.1982",
+          "end_date": "2026-12-07T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-den-2026-12-06"
+        },
+        {
+          "market_id": "7612579",
+          "market_type": "total",
+          "question": "Kings vs. Nuggets: O/U 227.5",
+          "slug": "nba-sac-den-2026-12-06-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.54\", \"0.46\"]",
+          "volume_24h": 1454.948891,
+          "liquidity": "22430.0155",
+          "end_date": "2026-12-07T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-den-2026-12-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415546\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Nuggets\\\"]\",\"question\":\"Kings vs. Nuggets\"},{\"market_id\":\"7598466\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Nuggets (-14.5)\"},{\"market_id\":\"7598468\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Kings vs. Nuggets: O/U 228.5\"},{\"market_id\":\"7598480\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Kings vs. Nuggets: O/U 230.5\"},{\"market_id\":\"7598539\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.81\\\", \\\"0.19\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Kings vs. Nuggets: O/U 212.5\"},{\"market_id\":\"7598547\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.845\\\", \\\"0.155\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Kings vs. Nuggets: O/U 210.5\"},{\"market_id\":\"7598555\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.86\\\", \\\"0.14\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Kings vs. Nuggets: O/U 208.5\"},{\"market_id\":\"7612579\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.54\\\", \\\"0.46\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Kings vs. Nuggets: O/U 227.5\"}]"
     }
   ],
-  "last_updated": "2026-12-06T01:00:40.756229+00:00"
+  "last_updated": "2026-12-06T02:21:57.624590+00:00"
 }
