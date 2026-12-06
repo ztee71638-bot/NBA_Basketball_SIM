@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T04:34:37.034516+00:00",
+  "last_updated": "2026-12-06T05:39:54.693820+00:00",
   "source": "ESPN public scoreboard",
   "games": [
     {
@@ -279,11 +279,11 @@
     },
     {
       "id": "401937079",
-      "date": "2026-12-08T05:00Z",
+      "date": "2026-12-09T00:00Z",
       "name": "Boston Celtics at Atlanta Hawks",
       "short_name": "BOS @ ATL",
       "status": "STATUS_SCHEDULED",
-      "status_detail": "TBD",
+      "status_detail": "12/8 - 7:00 PM EST",
       "completed": false,
       "home": {
         "id": "1",
@@ -304,16 +304,16 @@
     },
     {
       "id": "401937080",
-      "date": "2026-12-08T05:00Z",
-      "name": "San Antonio Spurs at TBD",
-      "short_name": "SA @ TBD",
+      "date": "2026-12-09T02:30Z",
+      "name": "San Antonio Spurs at Memphis Grizzlies",
+      "short_name": "SA @ MEM",
       "status": "STATUS_SCHEDULED",
-      "status_detail": "TBD",
+      "status_detail": "12/8 - 9:30 PM EST",
       "completed": false,
       "home": {
-        "id": "-1",
-        "name": "TBD",
-        "abbreviation": "TBD",
+        "id": "29",
+        "name": "Memphis Grizzlies",
+        "abbreviation": "MEM",
         "score": "0",
         "winner": null
       },
@@ -324,7 +324,7 @@
         "score": "0",
         "winner": null
       },
-      "venue": null,
+      "venue": "FedExForum",
       "source": "ESPN"
     }
   ]
