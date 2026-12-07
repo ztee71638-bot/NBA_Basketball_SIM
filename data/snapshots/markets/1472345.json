@@ -308,7 +308,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415554\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.28\\\", \\\"0.72\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Magic\\\"]\",\"question\":\"Bulls vs. Magic\"}]"
+    },
+    {
+      "captured_at": "2026-12-07T02:45:15.925591+00:00",
+      "markets": [
+        {
+          "market_id": "7415554",
+          "market_type": "moneyline",
+          "question": "Bulls vs. Magic",
+          "slug": "nba-chi-orl-2026-12-10",
+          "outcomes": "[\"Bulls\", \"Magic\"]",
+          "outcome_prices": "[\"0.275\", \"0.725\"]",
+          "volume_24h": null,
+          "liquidity": "25461.0176",
+          "end_date": "2026-12-11T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-chi-orl-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415554\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Magic\\\"]\",\"question\":\"Bulls vs. Magic\"}]"
     }
   ],
-  "last_updated": "2026-12-07T01:30:55.078859+00:00"
+  "last_updated": "2026-12-07T02:45:15.925591+00:00"
 }
