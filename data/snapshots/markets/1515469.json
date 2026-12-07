@@ -1,0 +1,26 @@
+{
+  "event_id": "1515469",
+  "event_title": "Rockets vs. Raptors",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T00:02:03.359282+00:00",
+      "markets": [
+        {
+          "market_id": "7626511",
+          "market_type": "moneyline",
+          "question": "Rockets vs. Raptors",
+          "slug": "nba-hou-tor-2026-12-20",
+          "outcomes": "[\"Rockets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.63\", \"0.37\"]",
+          "volume_24h": null,
+          "liquidity": "264.1967",
+          "end_date": "2026-12-20T20:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-tor-2026-12-20"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7626511\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.63\\\", \\\"0.37\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Raptors\\\"]\",\"question\":\"Rockets vs. Raptors\"}]"
+    }
+  ],
+  "last_updated": "2026-12-07T00:02:03.359282+00:00"
+}

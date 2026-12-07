@@ -1,0 +1,26 @@
+{
+  "event_id": "1515468",
+  "event_title": "Wizards vs. Nets",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T00:02:03.359282+00:00",
+      "markets": [
+        {
+          "market_id": "7626509",
+          "market_type": "moneyline",
+          "question": "Wizards vs. Nets",
+          "slug": "nba-was-bkn-2026-12-20",
+          "outcomes": "[\"Wizards\", \"Nets\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": null,
+          "liquidity": "225.5492",
+          "end_date": "2026-12-20T20:00:00Z",
+          "url": "https://polymarket.com/event/nba-was-bkn-2026-12-20"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7626509\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Nets\\\"]\",\"question\":\"Wizards vs. Nets\"}]"
+    }
+  ],
+  "last_updated": "2026-12-07T00:02:03.359282+00:00"
+}
