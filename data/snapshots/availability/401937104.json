@@ -184,7 +184,187 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-07T22:57:35.626010+00:00",
+      "minutes_to_tipoff": 92.4,
+      "injuries": [
+        {
+          "athlete_id": "4395651",
+          "name": "Coby White",
+          "team": "CHA",
+          "team_name": "Charlotte Hornets",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-06T22:22Z",
+          "return_date": "2026-12-07",
+          "short_comment": "White (back) is listed as questionable for Monday's game in Toronto.",
+          "long_comment": "White missed the first seven games of the 2026-27 campaign. He has been on the floor ever since, though he's in danger of being unavailable for Monday's meeting with the Raptors. If White can't suit up, Christian Anderson could work his way into the starting lineup for the first time in his career. Dennis Schroder (hamstring), who is not listed on the injury report after being sidelined for a month, could also be more involved than anticipated.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5061575",
+          "name": "Kon Knueppel",
+          "team": "CHA",
+          "team_name": "Charlotte Hornets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-11-08T22:31Z",
+          "return_date": "2026-12-12",
+          "short_comment": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
+          "long_comment": "Knueppel missed the first eight games of the 2026-27 campaign. He returned for the 114-104 loss to Brooklyn on Wednesday, though he exited the contest after just six minutes of work and didn't return. With Knueppel out of commission for at least a month, Grayson Allen and Sion James are candidates to replace him in the starting lineup, especially with Dennis Schroder (hamstring) sidelined for a minimum of two weeks.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4395625",
+          "name": "RJ Barrett",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Not Specified",
+          "date": "2026-12-07T22:40Z",
+          "return_date": "2026-12-07",
+          "short_comment": "Barrett is listed as doubtful for Monday's game against the Hornets.",
+          "long_comment": "Barrett has been downgraded to doubtful after being listed as questionable Sunday. He appears to be making progress in his recovery from a right hamstring strain, as Toronto deemed him doubtful due to return to competition reconditioning. If Barrett needs more time to get right, his next chance to play will arrive Thursday in Milwaukee.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4431684",
+          "name": "Trayce Jackson-Davis",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-07T15:38Z",
+          "return_date": "2026-12-22",
+          "short_comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
+          "long_comment": "Jackson-Davis suffered a sprained left ankle in Wednesday's loss to the Spurs and will hit the inactive list for at least the next two weeks. Collin Murray-Boyles could see a slight bump in minutes in Jackson-Davis' stead.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "6450",
+          "name": "Kawhi Leonard",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-04T20:43Z",
+          "return_date": "2026-12-13",
+          "short_comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+          "long_comment": "Leonard is ramping up his activity level at practice, and he should be cleared to come back from knee swelling at some point in December. Until the star forward makes his long-awaited return, Ja'Kobe Walter is worth holding onto in the majority of fantasy leagues.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401937104",
+        "date": "2026-12-08T00:30Z",
+        "home_team": "TOR",
+        "away_team": "CHA",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4395651",
+            "name": "Coby White",
+            "team": "CHA",
+            "team_name": "Charlotte Hornets",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-06T22:22Z",
+            "return_date": "2026-12-07",
+            "short_comment": "White (back) is listed as questionable for Monday's game in Toronto.",
+            "long_comment": "White missed the first seven games of the 2026-27 campaign. He has been on the floor ever since, though he's in danger of being unavailable for Monday's meeting with the Raptors. If White can't suit up, Christian Anderson could work his way into the starting lineup for the first time in his career. Dennis Schroder (hamstring), who is not listed on the injury report after being sidelined for a month, could also be more involved than anticipated.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5061575",
+            "name": "Kon Knueppel",
+            "team": "CHA",
+            "team_name": "Charlotte Hornets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-11-08T22:31Z",
+            "return_date": "2026-12-12",
+            "short_comment": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
+            "long_comment": "Knueppel missed the first eight games of the 2026-27 campaign. He returned for the 114-104 loss to Brooklyn on Wednesday, though he exited the contest after just six minutes of work and didn't return. With Knueppel out of commission for at least a month, Grayson Allen and Sion James are candidates to replace him in the starting lineup, especially with Dennis Schroder (hamstring) sidelined for a minimum of two weeks.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4395625",
+            "name": "RJ Barrett",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Not Specified",
+            "date": "2026-12-07T22:40Z",
+            "return_date": "2026-12-07",
+            "short_comment": "Barrett is listed as doubtful for Monday's game against the Hornets.",
+            "long_comment": "Barrett has been downgraded to doubtful after being listed as questionable Sunday. He appears to be making progress in his recovery from a right hamstring strain, as Toronto deemed him doubtful due to return to competition reconditioning. If Barrett needs more time to get right, his next chance to play will arrive Thursday in Milwaukee.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4431684",
+            "name": "Trayce Jackson-Davis",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-07T15:38Z",
+            "return_date": "2026-12-22",
+            "short_comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
+            "long_comment": "Jackson-Davis suffered a sprained left ankle in Wednesday's loss to the Spurs and will hit the inactive list for at least the next two weeks. Collin Murray-Boyles could see a slight bump in minutes in Jackson-Davis' stead.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "6450",
+            "name": "Kawhi Leonard",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-04T20:43Z",
+            "return_date": "2026-12-13",
+            "short_comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+            "long_comment": "Leonard is ramping up his activity level at practice, and he should be cleared to come back from knee swelling at some point in December. Until the star forward makes his long-awaited return, Ja'Kobe Walter is worth holding onto in the majority of fantasy leagues.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401937104",
+          "date": "2026-12-08T00:30Z",
+          "home_team": "TOR",
+          "away_team": "CHA",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-07T17:16:27.315757+00:00"
+  "last_updated": "2026-12-07T22:57:35.626010+00:00"
 }
