@@ -184,7 +184,157 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-07T18:24:56.670409+00:00",
+      "minutes_to_tipoff": 395.1,
+      "injuries": [
+        {
+          "athlete_id": "3150844",
+          "name": "Moritz Wagner",
+          "team": "BKN",
+          "team_name": "Brooklyn Nets",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-06T20:36Z",
+          "return_date": "2026-12-10",
+          "short_comment": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
+          "long_comment": "Wagner will miss his fifth straight game due to left knee injury management. His next chance to take the court will come Thursday against the Pelicans.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5279130",
+          "name": "Nolan Traore",
+          "team": "BKN",
+          "team_name": "Brooklyn Nets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-11-23T15:22Z",
+          "return_date": "2027-01-27",
+          "short_comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+          "long_comment": "Traore had a productive start to his second year in the NBA, though he's now set to miss an extended period after sustaining a hamstring injury in Friday's loss to Orlando. With the 20-year-old point guard sidelined, Egor Demin, Mikel Brown and Keon Ellis are candidates for increased playing time.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "2595516",
+          "name": "Norman Powell",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-07T17:36Z",
+          "return_date": "2026-12-10",
+          "short_comment": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
+          "long_comment": "As expected, Powell will remain sidelined Monday due to a right hamstring strain. He hasn't played since Nov. 20, though the veteran swingman participated in portions of Saturday's practice and appears to be inching closer to a return. His next chance to play will come Thursday at Orlando, and Buddy Hield will likely continue starting in Powell's absence.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5095151",
+          "name": "Caleb Wilson",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-11-12T21:35Z",
+          "return_date": "2026-12-13",
+          "short_comment": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
+          "long_comment": "The rookie forward went down during Wednesday's loss to the Spurs, and he now needs surgery to repair a fractured right hand. More pressure will likely fall on Josh Giddey going forward, while the likes of Tre Jones and Isaac Okoro will have a chance for added streaming value.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401937105",
+        "date": "2026-12-08T01:00Z",
+        "home_team": "CHI",
+        "away_team": "BKN",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3150844",
+            "name": "Moritz Wagner",
+            "team": "BKN",
+            "team_name": "Brooklyn Nets",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-06T20:36Z",
+            "return_date": "2026-12-10",
+            "short_comment": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
+            "long_comment": "Wagner will miss his fifth straight game due to left knee injury management. His next chance to take the court will come Thursday against the Pelicans.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5279130",
+            "name": "Nolan Traore",
+            "team": "BKN",
+            "team_name": "Brooklyn Nets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-11-23T15:22Z",
+            "return_date": "2027-01-27",
+            "short_comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+            "long_comment": "Traore had a productive start to his second year in the NBA, though he's now set to miss an extended period after sustaining a hamstring injury in Friday's loss to Orlando. With the 20-year-old point guard sidelined, Egor Demin, Mikel Brown and Keon Ellis are candidates for increased playing time.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "2595516",
+            "name": "Norman Powell",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-07T17:36Z",
+            "return_date": "2026-12-10",
+            "short_comment": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
+            "long_comment": "As expected, Powell will remain sidelined Monday due to a right hamstring strain. He hasn't played since Nov. 20, though the veteran swingman participated in portions of Saturday's practice and appears to be inching closer to a return. His next chance to play will come Thursday at Orlando, and Buddy Hield will likely continue starting in Powell's absence.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5095151",
+            "name": "Caleb Wilson",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-11-12T21:35Z",
+            "return_date": "2026-12-13",
+            "short_comment": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
+            "long_comment": "The rookie forward went down during Wednesday's loss to the Spurs, and he now needs surgery to repair a fractured right hand. More pressure will likely fall on Josh Giddey going forward, while the likes of Tre Jones and Isaac Okoro will have a chance for added streaming value.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401937105",
+          "date": "2026-12-08T01:00Z",
+          "home_team": "CHI",
+          "away_team": "BKN",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-07T17:16:27.315757+00:00"
+  "last_updated": "2026-12-07T18:24:56.670409+00:00"
 }
