@@ -470,7 +470,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7442252\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.75\\\", \\\"0.25\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Nets\\\"]\",\"question\":\"Celtics vs. Nets\"}]"
+    },
+    {
+      "captured_at": "2026-12-07T06:39:18.655590+00:00",
+      "markets": [
+        {
+          "market_id": "7442252",
+          "market_type": "moneyline",
+          "question": "Celtics vs. Nets",
+          "slug": "nba-bos-bkn-2026-12-13",
+          "outcomes": "[\"Celtics\", \"Nets\"]",
+          "outcome_prices": "[\"0.755\", \"0.245\"]",
+          "volume_24h": 35,
+          "liquidity": "25254.3368",
+          "end_date": "2026-12-13T20:00:00Z",
+          "url": "https://polymarket.com/event/nba-bos-bkn-2026-12-13"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7442252\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.755\\\", \\\"0.245\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Nets\\\"]\",\"question\":\"Celtics vs. Nets\"}]"
     }
   ],
-  "last_updated": "2026-12-07T05:14:12.701393+00:00"
+  "last_updated": "2026-12-07T06:39:18.655590+00:00"
 }
