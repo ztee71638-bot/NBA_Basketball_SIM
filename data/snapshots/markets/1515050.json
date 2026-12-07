@@ -560,7 +560,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7625302\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"76ers\\\"]\",\"question\":\"Pistons vs. 76ers\"}]"
+    },
+    {
+      "captured_at": "2026-12-07T23:55:36.711906+00:00",
+      "markets": [
+        {
+          "market_id": "7625302",
+          "market_type": "moneyline",
+          "question": "Pistons vs. 76ers",
+          "slug": "nba-det-phi-2026-12-10",
+          "outcomes": "[\"Pistons\", \"76ers\"]",
+          "outcome_prices": "[\"0.345\", \"0.655\"]",
+          "volume_24h": 4712.529521,
+          "liquidity": "6782.0511",
+          "end_date": "2026-12-11T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-phi-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7625302\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"76ers\\\"]\",\"question\":\"Pistons vs. 76ers\"}]"
     }
   ],
-  "last_updated": "2026-12-07T22:57:35.626010+00:00"
+  "last_updated": "2026-12-07T23:55:36.711906+00:00"
 }
