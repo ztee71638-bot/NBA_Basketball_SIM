@@ -686,7 +686,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415555\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Wizards\\\"]\",\"question\":\"Pacers vs. Wizards\"}]"
+    },
+    {
+      "captured_at": "2026-12-07T17:16:27.315757+00:00",
+      "markets": [
+        {
+          "market_id": "7415555",
+          "market_type": "moneyline",
+          "question": "Pacers vs. Wizards",
+          "slug": "nba-ind-was-2026-12-10",
+          "outcomes": "[\"Pacers\", \"Wizards\"]",
+          "outcome_prices": "[\"0.585\", \"0.415\"]",
+          "volume_24h": 55.676458,
+          "liquidity": "13582.8116",
+          "end_date": "2026-12-11T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-was-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415555\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Wizards\\\"]\",\"question\":\"Pacers vs. Wizards\"}]"
     }
   ],
-  "last_updated": "2026-12-07T13:53:44.286683+00:00"
+  "last_updated": "2026-12-07T17:16:27.315757+00:00"
 }

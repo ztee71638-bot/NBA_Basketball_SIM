@@ -184,7 +184,187 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-07T17:16:27.315757+00:00",
+      "minutes_to_tipoff": 403.5,
+      "injuries": [
+        {
+          "athlete_id": "4433076",
+          "name": "Ben Sheppard",
+          "team": "IND",
+          "team_name": "Indiana Pacers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-10-28T21:41Z",
+          "return_date": "2027-01-02",
+          "short_comment": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
+          "long_comment": "Sheppard required a full repair and is without a definitive timetable for a return to action. With Tyrese Haliburton (hamstring) expected to miss at least two weeks, Quenton Jackson figures to see a significant uptick in playing time. Two-way player Braden Smith could also see increased action with the parent club.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4592829",
+          "name": "Quenton Jackson",
+          "team": "IND",
+          "team_name": "Indiana Pacers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-04T18:42Z",
+          "return_date": "2027-02-26",
+          "short_comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+          "long_comment": "After going down in Wednesday's win over the Hawks, Jackson has since been diagnosed with a Jones fracture in his left foot and will miss multiple months. The timeline for a return likely keeps Jackson out until sometime after the All-Star break in February. Until Johnny Furphy (knee) and Ben Sheppard (knee) are cleared to play, T.J. McConnell (hamstring) and Jalen Slawson should help pick up the slack for the Pacers.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5157066",
+          "name": "Johnny Furphy",
+          "team": "IND",
+          "team_name": "Indiana Pacers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-06T22:20Z",
+          "return_date": "2026-12-10",
+          "short_comment": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+          "long_comment": "Furphy suffered a torn ACL in February and has yet to make his season debut for the parent club. However, he returned to game action with the Pacers' G League affiliate, the Noblesville Boom, on Sunday. In the Boom's win over the Cleveland Charge on Sunday, he posted 14 points (7-7 FG), six rebounds, two assists and a steal in 14 minutes. Furphy's next opportunity to suit up for the Pacers will come Thursday at Washington.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3032977",
+          "name": "Giannis Antetokounmpo",
+          "team": "MIA",
+          "team_name": "Miami Heat",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Left",
+          "date": "2026-12-06T20:51Z",
+          "return_date": "2026-12-07",
+          "short_comment": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
+          "long_comment": "Antetokounmpo is dealing with toe soreness and could miss his second game of the season. If the superstar forward is unable to give it a go, Bobby Portis, Nikola Jovic and Andrew Wiggins would all be candidates for increased playing time. Antetokounmpo has averaged 29.2 points, 13.6 rebounds, 3.8 assists and 1.8 combined steals-plus-blocks in 33.2 minutes per game over his last five outings.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4601025",
+          "name": "Pelle Larsson",
+          "team": "MIA",
+          "team_name": "Miami Heat",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Right",
+          "date": "2026-12-07T16:23Z",
+          "return_date": "2026-12-07",
+          "short_comment": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
+          "long_comment": "Larsson is trending toward playing Monday after exiting Thursday's win over Washington due to a sprained right ankle. The third-year swingman has averaged 8.8 points, 2.8 assists and 2.2 rebounds across 26.8 minutes per contest over his last five appearances.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401937103",
+        "date": "2026-12-08T00:00Z",
+        "home_team": "IND",
+        "away_team": "MIA",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4433076",
+            "name": "Ben Sheppard",
+            "team": "IND",
+            "team_name": "Indiana Pacers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-10-28T21:41Z",
+            "return_date": "2027-01-02",
+            "short_comment": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
+            "long_comment": "Sheppard required a full repair and is without a definitive timetable for a return to action. With Tyrese Haliburton (hamstring) expected to miss at least two weeks, Quenton Jackson figures to see a significant uptick in playing time. Two-way player Braden Smith could also see increased action with the parent club.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4592829",
+            "name": "Quenton Jackson",
+            "team": "IND",
+            "team_name": "Indiana Pacers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-04T18:42Z",
+            "return_date": "2027-02-26",
+            "short_comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+            "long_comment": "After going down in Wednesday's win over the Hawks, Jackson has since been diagnosed with a Jones fracture in his left foot and will miss multiple months. The timeline for a return likely keeps Jackson out until sometime after the All-Star break in February. Until Johnny Furphy (knee) and Ben Sheppard (knee) are cleared to play, T.J. McConnell (hamstring) and Jalen Slawson should help pick up the slack for the Pacers.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5157066",
+            "name": "Johnny Furphy",
+            "team": "IND",
+            "team_name": "Indiana Pacers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-06T22:20Z",
+            "return_date": "2026-12-10",
+            "short_comment": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+            "long_comment": "Furphy suffered a torn ACL in February and has yet to make his season debut for the parent club. However, he returned to game action with the Pacers' G League affiliate, the Noblesville Boom, on Sunday. In the Boom's win over the Cleveland Charge on Sunday, he posted 14 points (7-7 FG), six rebounds, two assists and a steal in 14 minutes. Furphy's next opportunity to suit up for the Pacers will come Thursday at Washington.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3032977",
+            "name": "Giannis Antetokounmpo",
+            "team": "MIA",
+            "team_name": "Miami Heat",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Left",
+            "date": "2026-12-06T20:51Z",
+            "return_date": "2026-12-07",
+            "short_comment": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
+            "long_comment": "Antetokounmpo is dealing with toe soreness and could miss his second game of the season. If the superstar forward is unable to give it a go, Bobby Portis, Nikola Jovic and Andrew Wiggins would all be candidates for increased playing time. Antetokounmpo has averaged 29.2 points, 13.6 rebounds, 3.8 assists and 1.8 combined steals-plus-blocks in 33.2 minutes per game over his last five outings.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4601025",
+            "name": "Pelle Larsson",
+            "team": "MIA",
+            "team_name": "Miami Heat",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Right",
+            "date": "2026-12-07T16:23Z",
+            "return_date": "2026-12-07",
+            "short_comment": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
+            "long_comment": "Larsson is trending toward playing Monday after exiting Thursday's win over Washington due to a sprained right ankle. The third-year swingman has averaged 8.8 points, 2.8 assists and 2.2 rebounds across 26.8 minutes per contest over his last five appearances.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401937103",
+          "date": "2026-12-08T00:00Z",
+          "home_team": "IND",
+          "away_team": "MIA",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-07T16:06:53.685010+00:00"
+  "last_updated": "2026-12-07T17:16:27.315757+00:00"
 }
