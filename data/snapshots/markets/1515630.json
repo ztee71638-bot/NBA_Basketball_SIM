@@ -7124,7 +7124,109 @@
         }
       ],
       "signature": "[{\"market_id\":\"7627136\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.735\\\", \\\"0.265\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spurs vs. Grizzlies\"},{\"market_id\":\"7627181\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Spurs (-7.5)\"},{\"market_id\":\"7627240\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0255\\\", \\\"0.9745\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Spurs (-33.5)\"},{\"market_id\":\"7627317\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0425\\\", \\\"0.9575\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Spurs (-35.5)\"},{\"market_id\":\"7627186\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Grizzlies: O/U 218.5\"},{\"market_id\":\"7627188\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.665\\\", \\\"0.335\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Grizzlies: O/U 212.5\"},{\"market_id\":\"7627196\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.745\\\", \\\"0.255\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Grizzlies: O/U 208.5\"},{\"market_id\":\"7627214\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Grizzlies: O/U 232.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-07T13:53:44.286683+00:00",
+      "markets": [
+        {
+          "market_id": "7627136",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Grizzlies",
+          "slug": "nba-sas-mem-2026-12-08",
+          "outcomes": "[\"Spurs\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.735\", \"0.265\"]",
+          "volume_24h": 1615.981142,
+          "liquidity": "12713.6061",
+          "end_date": "2026-12-09T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-mem-2026-12-08"
+        },
+        {
+          "market_id": "7627181",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-7.5)",
+          "slug": "nba-sas-mem-2026-12-08-spread-away-7pt5",
+          "outcomes": "[\"Spurs\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.52\", \"0.48\"]",
+          "volume_24h": 133.532231,
+          "liquidity": "11463.0825",
+          "end_date": "2026-12-09T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-mem-2026-12-08"
+        },
+        {
+          "market_id": "7627240",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-33.5)",
+          "slug": "nba-sas-mem-2026-12-08-spread-away-33pt5",
+          "outcomes": "[\"Spurs\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.026\", \"0.974\"]",
+          "volume_24h": 224.147738,
+          "liquidity": "4018.75804",
+          "end_date": "2026-12-09T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-mem-2026-12-08"
+        },
+        {
+          "market_id": "7627317",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-35.5)",
+          "slug": "nba-sas-mem-2026-12-08-spread-away-35pt5",
+          "outcomes": "[\"Spurs\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.14\", \"0.86\"]",
+          "volume_24h": 222.57,
+          "liquidity": "1887.72416",
+          "end_date": "2026-12-09T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-mem-2026-12-08"
+        },
+        {
+          "market_id": "7627186",
+          "market_type": "total",
+          "question": "Spurs vs. Grizzlies: O/U 218.5",
+          "slug": "nba-sas-mem-2026-12-08-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 1.793104,
+          "liquidity": "6008.509",
+          "end_date": "2026-12-09T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-mem-2026-12-08"
+        },
+        {
+          "market_id": "7627188",
+          "market_type": "total",
+          "question": "Spurs vs. Grizzlies: O/U 212.5",
+          "slug": "nba-sas-mem-2026-12-08-total-212pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.665\", \"0.335\"]",
+          "volume_24h": 83.333332,
+          "liquidity": "5339.9754",
+          "end_date": "2026-12-09T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-mem-2026-12-08"
+        },
+        {
+          "market_id": "7627196",
+          "market_type": "total",
+          "question": "Spurs vs. Grizzlies: O/U 208.5",
+          "slug": "nba-sas-mem-2026-12-08-total-208pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.75\", \"0.25\"]",
+          "volume_24h": 4.938268,
+          "liquidity": "5996.7425",
+          "end_date": "2026-12-09T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-mem-2026-12-08"
+        },
+        {
+          "market_id": "7627214",
+          "market_type": "total",
+          "question": "Spurs vs. Grizzlies: O/U 232.5",
+          "slug": "nba-sas-mem-2026-12-08-total-232pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.235\", \"0.765\"]",
+          "volume_24h": 7.14,
+          "liquidity": "5753.443",
+          "end_date": "2026-12-09T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-mem-2026-12-08"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7627136\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.735\\\", \\\"0.265\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spurs vs. Grizzlies\"},{\"market_id\":\"7627181\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Spurs (-7.5)\"},{\"market_id\":\"7627240\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.026\\\", \\\"0.974\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Spurs (-33.5)\"},{\"market_id\":\"7627317\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.14\\\", \\\"0.86\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Spurs (-35.5)\"},{\"market_id\":\"7627186\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Grizzlies: O/U 218.5\"},{\"market_id\":\"7627188\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.665\\\", \\\"0.335\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Grizzlies: O/U 212.5\"},{\"market_id\":\"7627196\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.75\\\", \\\"0.25\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Grizzlies: O/U 208.5\"},{\"market_id\":\"7627214\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Grizzlies: O/U 232.5\"}]"
     }
   ],
-  "last_updated": "2026-12-07T12:16:52.007165+00:00"
+  "last_updated": "2026-12-07T13:53:44.286683+00:00"
 }
