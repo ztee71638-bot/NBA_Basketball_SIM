@@ -344,7 +344,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7412651\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Hawks vs. Trail Blazers\"}]"
+    },
+    {
+      "captured_at": "2026-12-07T01:30:55.078859+00:00",
+      "markets": [
+        {
+          "market_id": "7412651",
+          "market_type": "moneyline",
+          "question": "Hawks vs. Trail Blazers",
+          "slug": "nba-atl-por-2026-12-12",
+          "outcomes": "[\"Hawks\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": null,
+          "liquidity": "23637.2711",
+          "end_date": "2026-12-13T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-por-2026-12-12"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7412651\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Hawks vs. Trail Blazers\"}]"
     }
   ],
-  "last_updated": "2026-12-07T00:02:03.359282+00:00"
+  "last_updated": "2026-12-07T01:30:55.078859+00:00"
 }
