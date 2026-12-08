@@ -254,7 +254,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7571030\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Pelicans\\\"]\",\"question\":\"Kings vs. Pelicans\"}]"
+    },
+    {
+      "captured_at": "2026-12-08T22:09:13.937567+00:00",
+      "markets": [
+        {
+          "market_id": "7571030",
+          "market_type": "moneyline",
+          "question": "Kings vs. Pelicans",
+          "slug": "nba-sac-nop-2026-12-18",
+          "outcomes": "[\"Kings\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.36\", \"0.64\"]",
+          "volume_24h": null,
+          "liquidity": "193.5851",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-nop-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7571030\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.36\\\", \\\"0.64\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Pelicans\\\"]\",\"question\":\"Kings vs. Pelicans\"}]"
     }
   ],
-  "last_updated": "2026-12-08T21:04:11.992876+00:00"
+  "last_updated": "2026-12-08T22:09:13.937567+00:00"
 }
