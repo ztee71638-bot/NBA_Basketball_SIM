@@ -506,7 +506,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7442266\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.8\\\", \\\"0.2\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bulls\\\"]\",\"question\":\"Rockets vs. Bulls\"}]"
+    },
+    {
+      "captured_at": "2026-12-08T13:12:26.851412+00:00",
+      "markets": [
+        {
+          "market_id": "7442266",
+          "market_type": "moneyline",
+          "question": "Rockets vs. Bulls",
+          "slug": "nba-hou-chi-2026-12-13",
+          "outcomes": "[\"Rockets\", \"Bulls\"]",
+          "outcome_prices": "[\"0.785\", \"0.215\"]",
+          "volume_24h": null,
+          "liquidity": "13209.0767",
+          "end_date": "2026-12-13T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-chi-2026-12-13"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7442266\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.785\\\", \\\"0.215\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bulls\\\"]\",\"question\":\"Rockets vs. Bulls\"}]"
     }
   ],
-  "last_updated": "2026-12-08T10:55:27.345226+00:00"
+  "last_updated": "2026-12-08T13:12:26.851412+00:00"
 }
