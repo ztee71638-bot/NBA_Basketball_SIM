@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T11:02:18.487442+00:00",
+  "generated_at": "2026-12-08T10:47:48.445018+00:00",
   "source": "BoxScore Lab (upstream attribution: NBA Stats)",
   "license": "CC BY 4.0",
   "team_games": {
-    "source_rows": 10498,
-    "matched_rows": 10498,
+    "source_rows": 10512,
+    "matched_rows": 10512,
     "unmatched_rows": 0,
     "score_or_key_mismatches": 0,
     "duplicate_source_rows": 0,
-    "advanced_rows_added": 2,
-    "advanced_fields_filled": 10,
+    "advanced_rows_added": 4,
+    "advanced_fields_filled": 20,
     "by_season": {
       "2022-23": {
         "source_rows": 2460,
@@ -44,12 +44,12 @@
         "advanced_fields_filled": 0
       },
       "2026-27": {
-        "source_rows": 658,
-        "matched_rows": 658,
+        "source_rows": 672,
+        "matched_rows": 672,
         "unmatched_rows": 0,
         "score_or_key_mismatches": 0,
-        "advanced_rows_added": 2,
-        "advanced_fields_filled": 10
+        "advanced_rows_added": 4,
+        "advanced_fields_filled": 20
       }
     },
     "unmatched_samples": [],
@@ -57,34 +57,34 @@
     "duplicate_canonical_rows": 0
   },
   "player_totals": {
-    "source_rows": 2752,
-    "matched_rows": 1883,
-    "unmatched_rows": 869,
+    "source_rows": 2753,
+    "matched_rows": 1879,
+    "unmatched_rows": 874,
     "by_season": {
       "2022-23": {
         "source_rows": 539,
-        "matched_rows": 262,
-        "unmatched_rows": 277
+        "matched_rows": 261,
+        "unmatched_rows": 278
       },
       "2023-24": {
         "source_rows": 572,
-        "matched_rows": 314,
-        "unmatched_rows": 258
+        "matched_rows": 313,
+        "unmatched_rows": 259
       },
       "2024-25": {
         "source_rows": 569,
-        "matched_rows": 377,
-        "unmatched_rows": 192
+        "matched_rows": 376,
+        "unmatched_rows": 193
       },
       "2025-26": {
         "source_rows": 582,
-        "matched_rows": 444,
-        "unmatched_rows": 138
+        "matched_rows": 443,
+        "unmatched_rows": 139
       },
       "2026-27": {
-        "source_rows": 490,
+        "source_rows": 491,
         "matched_rows": 486,
-        "unmatched_rows": 4
+        "unmatched_rows": 5
       }
     },
     "unmatched_samples": [
@@ -164,6 +164,14 @@
         "season": "2022-23",
         "player_name": "Malik Beasley",
         "team": "LAL",
+        "same_name_candidates": 0,
+        "same_season_candidates": 0,
+        "same_team_candidates": 0
+      },
+      {
+        "season": "2022-23",
+        "player_name": "Mason Plumlee",
+        "team": "LAC",
         "same_name_candidates": 0,
         "same_season_candidates": 0,
         "same_team_candidates": 0
@@ -476,14 +484,6 @@
         "season": "2022-23",
         "player_name": "Terrence Ross",
         "team": "PHX",
-        "same_name_candidates": 0,
-        "same_season_candidates": 0,
-        "same_team_candidates": 0
-      },
-      {
-        "season": "2022-23",
-        "player_name": "Doug McDermott",
-        "team": "SAS",
         "same_name_candidates": 0,
         "same_season_candidates": 0,
         "same_team_candidates": 0
