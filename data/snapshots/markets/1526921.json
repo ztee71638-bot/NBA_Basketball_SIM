@@ -1,0 +1,26 @@
+{
+  "event_id": "1526921",
+  "event_title": "Raptors vs. Wizards",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-08T05:57:15.734219+00:00",
+      "markets": [
+        {
+          "market_id": "7674162",
+          "market_type": "moneyline",
+          "question": "Raptors vs. Wizards",
+          "slug": "nba-tor-was-2026-12-22",
+          "outcomes": "[\"Raptors\", \"Wizards\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": null,
+          "liquidity": "128.25",
+          "end_date": "2026-12-23T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-was-2026-12-22"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7674162\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Wizards\\\"]\",\"question\":\"Raptors vs. Wizards\"}]"
+    }
+  ],
+  "last_updated": "2026-12-08T05:57:15.734219+00:00"
+}
