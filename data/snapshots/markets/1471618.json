@@ -1334,7 +1334,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7412628\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Heat\\\"]\",\"question\":\"Knicks vs. Heat\"}]"
+    },
+    {
+      "captured_at": "2026-12-08T14:32:46.817337+00:00",
+      "markets": [
+        {
+          "market_id": "7412628",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Heat",
+          "slug": "nba-nyk-mia-2026-12-12",
+          "outcomes": "[\"Knicks\", \"Heat\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": null,
+          "liquidity": "8009.0725",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7412628\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Heat\\\"]\",\"question\":\"Knicks vs. Heat\"}]"
     }
   ],
-  "last_updated": "2026-12-08T13:12:26.851412+00:00"
+  "last_updated": "2026-12-08T14:32:46.817337+00:00"
 }
