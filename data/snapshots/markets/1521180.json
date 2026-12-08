@@ -1,0 +1,26 @@
+{
+  "event_id": "1521180",
+  "event_title": "Trail Blazers vs. Nets",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-08T01:00:21.373957+00:00",
+      "markets": [
+        {
+          "market_id": "7651705",
+          "market_type": "moneyline",
+          "question": "Trail Blazers vs. Nets",
+          "slug": "nba-por-bkn-2026-12-21",
+          "outcomes": "[\"Trail Blazers\", \"Nets\"]",
+          "outcome_prices": "[\"0.74\", \"0.26\"]",
+          "volume_24h": null,
+          "liquidity": "107.54",
+          "end_date": "2026-12-22T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-por-bkn-2026-12-21"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7651705\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.74\\\", \\\"0.26\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Nets\\\"]\",\"question\":\"Trail Blazers vs. Nets\"}]"
+    }
+  ],
+  "last_updated": "2026-12-08T01:00:21.373957+00:00"
+}

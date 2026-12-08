@@ -1,0 +1,26 @@
+{
+  "event_id": "1521184",
+  "event_title": "Grizzlies vs. Pelicans",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-08T01:00:21.373957+00:00",
+      "markets": [
+        {
+          "market_id": "7651718",
+          "market_type": "moneyline",
+          "question": "Grizzlies vs. Pelicans",
+          "slug": "nba-mem-nop-2026-12-21",
+          "outcomes": "[\"Grizzlies\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.62\", \"0.38\"]",
+          "volume_24h": null,
+          "liquidity": "187.98",
+          "end_date": "2026-12-22T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mem-nop-2026-12-21"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7651718\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.62\\\", \\\"0.38\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Pelicans\\\"]\",\"question\":\"Grizzlies vs. Pelicans\"}]"
+    }
+  ],
+  "last_updated": "2026-12-08T01:00:21.373957+00:00"
+}
