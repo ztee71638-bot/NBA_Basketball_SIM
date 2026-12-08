@@ -272,7 +272,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7626509\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.46\\\", \\\"0.54\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Nets\\\"]\",\"question\":\"Wizards vs. Nets\"}]"
+    },
+    {
+      "captured_at": "2026-12-08T16:48:40.432648+00:00",
+      "markets": [
+        {
+          "market_id": "7626509",
+          "market_type": "moneyline",
+          "question": "Wizards vs. Nets",
+          "slug": "nba-was-bkn-2026-12-20",
+          "outcomes": "[\"Wizards\", \"Nets\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": null,
+          "liquidity": "189.29",
+          "end_date": "2026-12-20T20:00:00Z",
+          "url": "https://polymarket.com/event/nba-was-bkn-2026-12-20"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7626509\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Nets\\\"]\",\"question\":\"Wizards vs. Nets\"}]"
     }
   ],
-  "last_updated": "2026-12-08T15:42:42.216259+00:00"
+  "last_updated": "2026-12-08T16:48:40.432648+00:00"
 }
