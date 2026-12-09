@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T22:26:04.052542+00:00",
+  "last_updated": "2026-12-09T23:36:27.472624+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -228,6 +228,36 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4896372",
+      "name": "Walter Clayton Jr.",
+      "team": "DAL",
+      "team_name": "Dallas Mavericks",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-09T22:21Z",
+      "return_date": "2026-12-10",
+      "short_comment": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
+      "long_comment": "Clayton has been questionable for the past two games, but has played in each of them, so he feels a bit closer to probable for Thursday's game. Clayton is averaging 6.8 points and 3.0 assists per game this season.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4278078",
+      "name": "P.J. Washington",
+      "team": "DAL",
+      "team_name": "Dallas Mavericks",
+      "position": "F",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-09T22:19Z",
+      "return_date": "2026-12-10",
+      "short_comment": "Washington (illness) is questionable for Thursday's game against Portland.",
+      "long_comment": "Washington is under the weather Wednesday, so Dallas could take his status all the way down the tipoff Thursday. Daniel Gafford and Zaccharie Risacher would be in line for more playing time in the frontcourt if Washington isn't feeling well enough to give it a go.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4683688",
       "name": "Dereck Lively II",
       "team": "DAL",
@@ -240,36 +270,6 @@
       "return_date": "2026-12-22",
       "short_comment": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
       "long_comment": "Lively underwent right foot surgery last December and hasn't seen game action since. The big man appears to be making some progress, though he'll need more time to ramp up.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4432107",
-      "name": "Marcus Sasser",
-      "team": "DAL",
-      "team_name": "Dallas Mavericks",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-06T19:01Z",
-      "return_date": "2026-12-10",
-      "short_comment": "Sasser (leg) won't play Friday against the Spurs.",
-      "long_comment": "This will be Sasser's second straight game on the sidelines. His next chance to play will come Monday versus Milwaukee.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3138160",
-      "name": "Caleb Martin",
-      "team": "DAL",
-      "team_name": "Dallas Mavericks",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-05T01:43Z",
-      "return_date": "2026-12-10",
-      "short_comment": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
-      "long_comment": "Martin suffered a left ankle sprain during last Friday's win over the Suns, and it will officially cause him to miss a third consecutive game. Zaccharie Risacher will likely get the nod to start as a result.",
       "source": "ESPN"
     },
     {
@@ -333,18 +333,33 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4433621",
+      "name": "Jalen Duren",
+      "team": "DET",
+      "team_name": "Detroit Pistons",
+      "position": "C",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-09T22:35Z",
+      "return_date": "2026-12-16",
+      "short_comment": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
+      "long_comment": "As of Dec. 2, the star big man was expected to stay sidelined for at least one more week due to a left ankle sprain suffered during rehab for a right hamstring strain. Until the Pistons offer up another update on Duren's rehab, he can be deemed week-to-week. Meanwhile, Detroit should continue to lean more heavily upon John Collins for the center minutes.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "2596112",
       "name": "Javonte Green",
       "team": "DET",
       "team_name": "Detroit Pistons",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-06T14:59Z",
+      "date": "2026-12-09T22:19Z",
       "return_date": "2026-12-13",
-      "short_comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
-      "long_comment": "Green has reached double figures in scoring in two of his last four appearances entering the meeting with Boston, so the injury isn't good news for a Pistons team that is down Cade Cunningham (knee) and Jalen Duren (ankle). With the 33-year-old veteran done for the evening, Elijah Harkless and Ron Holland could see more action.",
+      "short_comment": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
+      "long_comment": "Green played just three minutes in Saturday's loss to Boston before exiting with an injury, and he'll be forced to miss his first outing of the season now due to a strained left groin. Ronald Holland and Elijah Harkless should see an uptick in minutes with the Pistons short-handed in Philadelphia.",
       "source": "ESPN"
     },
     {
@@ -353,13 +368,13 @@
       "team": "DET",
       "team_name": "Detroit Pistons",
       "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-12-06T04:12Z",
+      "date": "2026-12-09T22:14Z",
       "return_date": "2026-12-13",
-      "short_comment": "Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes.",
-      "long_comment": "Reed tweaked his ankle in the third quarter. He was initially listed as questionable to return, though he never made it back on the court. With the Pistons still down Jalen Duren (ankle), the team may have to play smaller than normal if Reed is forced to miss time moving forward. Tolu Smith, who logged four minutes Saturday, could also see more action in the middle.",
+      "short_comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
+      "long_comment": "Reed left Saturday's 117-103 loss to Boston with an ankle injury, and he'll be forced to miss his second contest of the season due to a sprained right ankle. John Collins and Tolu Smith will split time at the five while Jalen Duren (ankle) remains sidelined.",
       "source": "ESPN"
     },
     {
@@ -371,25 +386,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-12-04T22:19Z",
+      "date": "2026-12-09T22:08Z",
       "return_date": "2026-12-13",
-      "short_comment": "Cunningham (knee) won't play Saturday against the Celtics.",
-      "long_comment": "This will be Cunningham's sixth straight game on the sidelines, and it's not a great sign that he continues to get ruled out a full day in advance of tipoff. Daniss Jenkins, Isaiah Joe and Javonte Green will continue to help pick up the slack in Cunningham's absence.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4433621",
-      "name": "Jalen Duren",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
-      "position": "C",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-02T20:03Z",
-      "return_date": "2026-12-10",
-      "short_comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
-      "long_comment": "It's another tough blow for Duren, who's suffered a new setback during his recovery process. The star big man had been progressing well through rehab for a hamstring strain, having logged multiple G League practices, but the added ankle sprain delays his path back and keeps the Pistons more dependent on John Collins and Paul Reed (wrist) at center for the time being.",
+      "short_comment": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
+      "long_comment": "With Cunningham set to miss another game, Detroit will again be without its primary ball-handler and offensive engine. His continued absence should keep more backcourt playmaking duties available for the rest of the guard rotation, especially Daniss Jenkins and Ausar Thompson.",
       "source": "ESPN"
     },
     {
@@ -476,10 +476,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-06T22:20Z",
+      "date": "2026-12-09T22:17Z",
       "return_date": "2026-12-13",
-      "short_comment": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
-      "long_comment": "Furphy suffered a torn ACL in February and has yet to make his season debut for the parent club. However, he returned to game action with the Pacers' G League affiliate, the Noblesville Boom, on Sunday. In the Boom's win over the Cleveland Charge on Sunday, he posted 14 points (7-7 FG), six rebounds, two assists and a steal in 14 minutes. Furphy's next opportunity to suit up for the Pacers will come Thursday at Washington.",
+      "short_comment": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
+      "long_comment": "Furphy has yet to debut for the Pacers this season. His next chance to play will come Sunday against the Pistons.",
       "source": "ESPN"
     },
     {
@@ -1008,6 +1008,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "3912848",
+      "name": "Dean Wade",
+      "team": "PHI",
+      "team_name": "Philadelphia 76ers",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Not Specified",
+      "date": "2026-12-09T22:22Z",
+      "return_date": "2026-12-10",
+      "short_comment": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
+      "long_comment": "Wade is set to miss his sixth consecutive game due to left hamstring injury management and an illness. Jabari Walker and Justin Edwards should continue seeing additional minutes off the bench. Wade's next chance to suit up will come Saturday against Orlando.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "5105637",
       "name": "Adem Bona",
       "team": "PHI",
@@ -1035,21 +1050,6 @@
       "return_date": "2026-12-12",
       "short_comment": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports.",
       "long_comment": "With Brown set to miss another game, Philadelphia will remain without its star forward despite his full participation in Wednesday's practice. His absence extends a recent run on the sidelines due to a left hamstring issue and keeps minutes available for replacement options in the frontcourt and on the wing, particularly Kentavious Caldwell-Pope and Dominick Barlow.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3912848",
-      "name": "Dean Wade",
-      "team": "PHI",
-      "team_name": "Philadelphia 76ers",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Not Specified",
-      "date": "2026-12-09T17:26Z",
-      "return_date": "2026-12-10",
-      "short_comment": "Wade (illness) missed Wednesday's practice, per Ky Carlin of USA Today",
-      "long_comment": "Wade hasn't played since Nov. 25 due to a hamstring injury and has now missed three consecutive practices due to an illness. His availability for Thursday's game against Detroit remains uncertain, with Jabari Walker potentially benefiting from his absence.",
       "source": "ESPN"
     },
     {
@@ -1088,13 +1088,28 @@
       "team": "POR",
       "team_name": "Portland Trail Blazers",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-06T15:16Z",
-      "return_date": "2026-12-10",
-      "short_comment": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
-      "long_comment": "Holiday's streak of perfect attendance this season will come to an end due to left shoulder soreness. With the veteran guard sidelined, Scoot Henderson, Chris Youngblood and Jayson Kent are all candidates for increased playing time.",
+      "date": "2026-12-09T22:59Z",
+      "return_date": "2026-12-12",
+      "short_comment": "Holiday (shoulder) is out for Thursday's game in Dallas.",
+      "long_comment": "This will be Holiday's second straight game on the sidelines, and it's not a great sign that he's getting ruled out a full day in advance of tipoff. His minutes will likely be divvied up between Scoot Henderson and Sidy Cissoko. For now, Holiday should be considered questionable for Saturday's meeting with the Hawks.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "6606",
+      "name": "Damian Lillard",
+      "team": "POR",
+      "team_name": "Portland Trail Blazers",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-09T22:58Z",
+      "return_date": "2026-12-12",
+      "short_comment": "Lillard (calf) is out for Thursday's game against Dallas.",
+      "long_comment": "The Trail Blazers appear to be playing the long game with the 36-year-old point guard, who's missing a sixth consecutive game after sitting out all of last season due to Achilles recovery. Portland's offense should run through Ja Morant on Thursday, while Scoot Henderson and Sidy Cissoko are worthy of streaming consideration in most fantasy settings.",
       "source": "ESPN"
     },
     {
@@ -1107,24 +1122,9 @@
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
       "date": "2026-12-05T01:11Z",
-      "return_date": "2026-12-10",
+      "return_date": "2026-12-11",
       "short_comment": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
       "long_comment": "This will be Hansen's fourth consecutive game on the inactive list, and it's not a great sign that he continues to get ruled out 24 hours in advance of tipoff. His next chance to play will come next Saturday against the Hawks.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "6606",
-      "name": "Damian Lillard",
-      "team": "POR",
-      "team_name": "Portland Trail Blazers",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Right",
-      "date": "2026-12-05T01:06Z",
-      "return_date": "2026-12-10",
-      "short_comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
-      "long_comment": "Lillard will miss a fifth consecutive game as he continues to manage an injury in his right calf. His absence should allow Ja Morant to remain in the Blazers' starting five.",
       "source": "ESPN"
     },
     {
@@ -1263,6 +1263,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4395625",
+      "name": "RJ Barrett",
+      "team": "TOR",
+      "team_name": "Toronto Raptors",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-09T22:32Z",
+      "return_date": "2026-12-10",
+      "short_comment": "Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
+      "long_comment": "Barrett has been out since Nov. 18 with a hamstring injury, but he was a full participant at Wednesday's practice, so there's a chance he'll be able to get back out there Thursday evening. His return would likely result in Allen Graves heading back to the second unit and Ja'Kobe Walter's usage would dip.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "6450",
       "name": "Kawhi Leonard",
       "team": "TOR",
@@ -1275,21 +1290,6 @@
       "return_date": "2026-12-22",
       "short_comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
       "long_comment": "Leonard is already expected to return in the coming weeks, and this assignment appears to be another step in his ramp-up process. The star forward has been progressing from left knee swelling, and getting extra work with Raptors 905 suggests he is entering the final stages of his rehab.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4395625",
-      "name": "RJ Barrett",
-      "team": "TOR",
-      "team_name": "Toronto Raptors",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Right",
-      "date": "2026-12-09T17:53Z",
-      "return_date": "2026-12-10",
-      "short_comment": "Barrett (hamstring) was a full participant in Wednesday's practice, Ryan Wolstat of the Toronto Sun reports.",
-      "long_comment": "Barrett hasn't played since Nov. 17 due to a right hamstring strain, though he appears to be nearing a return to game action. He can be considered questionable for Thursday's game at Milwaukee until the Raptors offer an update on his status.",
       "source": "ESPN"
     },
     {
