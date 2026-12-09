@@ -236,7 +236,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7651691\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.6\\\", \\\"0.4\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Hornets\\\"]\",\"question\":\"76ers vs. Hornets\"}]"
+    },
+    {
+      "captured_at": "2026-12-09T03:02:24.507370+00:00",
+      "markets": [
+        {
+          "market_id": "7651691",
+          "market_type": "moneyline",
+          "question": "76ers vs. Hornets",
+          "slug": "nba-phi-cha-2026-12-21",
+          "outcomes": "[\"76ers\", \"Hornets\"]",
+          "outcome_prices": "[\"0.605\", \"0.395\"]",
+          "volume_24h": null,
+          "liquidity": "158.4",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-cha-2026-12-21"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7651691\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Hornets\\\"]\",\"question\":\"76ers vs. Hornets\"}]"
     }
   ],
-  "last_updated": "2026-12-09T00:17:08.200379+00:00"
+  "last_updated": "2026-12-09T03:02:24.507370+00:00"
 }

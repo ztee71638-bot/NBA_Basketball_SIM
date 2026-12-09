@@ -290,7 +290,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7597011\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Hawks\\\"]\",\"question\":\"Magic vs. Hawks\"}]"
+    },
+    {
+      "captured_at": "2026-12-09T03:02:24.507370+00:00",
+      "markets": [
+        {
+          "market_id": "7597011",
+          "market_type": "moneyline",
+          "question": "Magic vs. Hawks",
+          "slug": "nba-orl-atl-2026-12-19",
+          "outcomes": "[\"Magic\", \"Hawks\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": null,
+          "liquidity": "172",
+          "end_date": "2026-12-20T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-orl-atl-2026-12-19"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7597011\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Hawks\\\"]\",\"question\":\"Magic vs. Hawks\"}]"
     }
   ],
-  "last_updated": "2026-12-09T00:17:08.200379+00:00"
+  "last_updated": "2026-12-09T03:02:24.507370+00:00"
 }

@@ -272,7 +272,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7571010\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Raptors\\\"]\",\"question\":\"Warriors vs. Raptors\"}]"
+    },
+    {
+      "captured_at": "2026-12-09T03:02:24.507370+00:00",
+      "markets": [
+        {
+          "market_id": "7571010",
+          "market_type": "moneyline",
+          "question": "Warriors vs. Raptors",
+          "slug": "nba-gsw-tor-2026-12-18",
+          "outcomes": "[\"Warriors\", \"Raptors\"]",
+          "outcome_prices": "[\"0.4\", \"0.6\"]",
+          "volume_24h": null,
+          "liquidity": "149.25",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-gsw-tor-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7571010\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Raptors\\\"]\",\"question\":\"Warriors vs. Raptors\"}]"
     }
   ],
-  "last_updated": "2026-12-09T00:17:08.200379+00:00"
+  "last_updated": "2026-12-09T03:02:24.507370+00:00"
 }
