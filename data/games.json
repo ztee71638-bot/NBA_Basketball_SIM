@@ -1,57 +1,7 @@
 {
-  "last_updated": "2026-12-08T23:13:46.414371+00:00",
+  "last_updated": "2026-12-09T00:17:08.192526+00:00",
   "source": "ESPN public scoreboard",
   "games": [
-    {
-      "id": "401937079",
-      "date": "2026-12-09T00:00Z",
-      "name": "Boston Celtics at Atlanta Hawks",
-      "short_name": "BOS @ ATL",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/8 - 7:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "1",
-        "name": "Atlanta Hawks",
-        "abbreviation": "ATL",
-        "score": "0",
-        "winner": null
-      },
-      "away": {
-        "id": "2",
-        "name": "Boston Celtics",
-        "abbreviation": "BOS",
-        "score": "0",
-        "winner": null
-      },
-      "venue": "State Farm Arena",
-      "source": "ESPN"
-    },
-    {
-      "id": "401937080",
-      "date": "2026-12-09T02:30Z",
-      "name": "San Antonio Spurs at Memphis Grizzlies",
-      "short_name": "SA @ MEM",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/8 - 9:30 PM EST",
-      "completed": false,
-      "home": {
-        "id": "29",
-        "name": "Memphis Grizzlies",
-        "abbreviation": "MEM",
-        "score": "0",
-        "winner": null
-      },
-      "away": {
-        "id": "24",
-        "name": "San Antonio Spurs",
-        "abbreviation": "SA",
-        "score": "0",
-        "winner": null
-      },
-      "venue": "FedExForum",
-      "source": "ESPN"
-    },
     {
       "id": "401937107",
       "date": "2026-12-11T00:00Z",
@@ -375,6 +325,31 @@
         "winner": null
       },
       "venue": "Intuit Dome",
+      "source": "ESPN"
+    },
+    {
+      "id": "401909456",
+      "date": "2026-12-12T01:00Z",
+      "name": "TBD at TBD",
+      "short_name": "TBD VS TBD",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "12/11 - 8:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "-1",
+        "name": "TBD",
+        "abbreviation": "TBD",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "-2",
+        "name": "TBD",
+        "abbreviation": "TBD",
+        "score": "0",
+        "winner": null
+      },
+      "venue": "Hinkle Fieldhouse",
       "source": "ESPN"
     }
   ]
