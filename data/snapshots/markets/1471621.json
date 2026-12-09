@@ -812,7 +812,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7412643\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.785\\\", \\\"0.215\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Jazz\\\"]\",\"question\":\"Nuggets vs. Jazz\"}]"
+    },
+    {
+      "captured_at": "2026-12-09T12:17:35.598193+00:00",
+      "markets": [
+        {
+          "market_id": "7412643",
+          "market_type": "moneyline",
+          "question": "Nuggets vs. Jazz",
+          "slug": "nba-den-uta-2026-12-12",
+          "outcomes": "[\"Nuggets\", \"Jazz\"]",
+          "outcome_prices": "[\"0.74\", \"0.26\"]",
+          "volume_24h": 5,
+          "liquidity": "20798.3625",
+          "end_date": "2026-12-13T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-uta-2026-12-12"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7412643\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.74\\\", \\\"0.26\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Jazz\\\"]\",\"question\":\"Nuggets vs. Jazz\"}]"
     }
   ],
-  "last_updated": "2026-12-09T10:41:43.432208+00:00"
+  "last_updated": "2026-12-09T12:17:35.598193+00:00"
 }
