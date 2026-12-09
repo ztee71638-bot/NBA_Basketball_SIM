@@ -1,0 +1,26 @@
+{
+  "event_id": "1532533",
+  "event_title": "Timberwolves vs. Bucks",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-09T06:36:30.714430+00:00",
+      "markets": [
+        {
+          "market_id": "7697928",
+          "market_type": "moneyline",
+          "question": "Timberwolves vs. Bucks",
+          "slug": "nba-min-mil-2026-12-23",
+          "outcomes": "[\"Timberwolves\", \"Bucks\"]",
+          "outcome_prices": "[\"0.685\", \"0.315\"]",
+          "volume_24h": null,
+          "liquidity": "129.8",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-mil-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697928\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.685\\\", \\\"0.315\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Bucks\\\"]\",\"question\":\"Timberwolves vs. Bucks\"}]"
+    }
+  ],
+  "last_updated": "2026-12-09T06:36:30.714430+00:00"
+}

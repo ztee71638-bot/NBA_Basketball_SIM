@@ -1,0 +1,26 @@
+{
+  "event_id": "1532526",
+  "event_title": "Trail Blazers vs. Celtics",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-09T06:36:30.714430+00:00",
+      "markets": [
+        {
+          "market_id": "7697904",
+          "market_type": "moneyline",
+          "question": "Trail Blazers vs. Celtics",
+          "slug": "nba-por-bos-2026-12-23",
+          "outcomes": "[\"Trail Blazers\", \"Celtics\"]",
+          "outcome_prices": "[\"0.275\", \"0.725\"]",
+          "volume_24h": null,
+          "liquidity": "134.8",
+          "end_date": "2026-12-24T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-por-bos-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697904\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Celtics\\\"]\",\"question\":\"Trail Blazers vs. Celtics\"}]"
+    }
+  ],
+  "last_updated": "2026-12-09T06:36:30.714430+00:00"
+}

@@ -524,7 +524,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526256\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.65\\\", \\\"0.35\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spurs vs. Raptors\"}]"
+    },
+    {
+      "captured_at": "2026-12-09T06:36:30.714430+00:00",
+      "markets": [
+        {
+          "market_id": "7526256",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Raptors",
+          "slug": "nba-sas-tor-2026-12-16",
+          "outcomes": "[\"Spurs\", \"Raptors\"]",
+          "outcome_prices": "[\"0.63\", \"0.37\"]",
+          "volume_24h": null,
+          "liquidity": "10697.7868",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-tor-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526256\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.63\\\", \\\"0.37\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Raptors\\\"]\",\"question\":\"Spurs vs. Raptors\"}]"
     }
   ],
-  "last_updated": "2026-12-09T03:02:24.507370+00:00"
+  "last_updated": "2026-12-09T06:36:30.714430+00:00"
 }

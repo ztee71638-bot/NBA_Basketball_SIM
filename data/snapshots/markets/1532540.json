@@ -1,0 +1,26 @@
+{
+  "event_id": "1532540",
+  "event_title": "Warriors vs. Clippers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-09T06:36:30.714430+00:00",
+      "markets": [
+        {
+          "market_id": "7697951",
+          "market_type": "moneyline",
+          "question": "Warriors vs. Clippers",
+          "slug": "nba-gsw-lac-2026-12-23",
+          "outcomes": "[\"Warriors\", \"Clippers\"]",
+          "outcome_prices": "[\"0.385\", \"0.615\"]",
+          "volume_24h": null,
+          "liquidity": "130.65",
+          "end_date": "2026-12-24T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-gsw-lac-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697951\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Clippers\\\"]\",\"question\":\"Warriors vs. Clippers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-09T06:36:30.714430+00:00"
+}

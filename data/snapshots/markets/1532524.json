@@ -1,0 +1,26 @@
+{
+  "event_id": "1532524",
+  "event_title": "Cavaliers vs. Wizards",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-09T06:36:30.714430+00:00",
+      "markets": [
+        {
+          "market_id": "7697899",
+          "market_type": "moneyline",
+          "question": "Cavaliers vs. Wizards",
+          "slug": "nba-cle-was-2026-12-23",
+          "outcomes": "[\"Cavaliers\", \"Wizards\"]",
+          "outcome_prices": "[\"0.625\", \"0.375\"]",
+          "volume_24h": null,
+          "liquidity": "129.95",
+          "end_date": "2026-12-24T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-was-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697899\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.625\\\", \\\"0.375\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Wizards\\\"]\",\"question\":\"Cavaliers vs. Wizards\"}]"
+    }
+  ],
+  "last_updated": "2026-12-09T06:36:30.714430+00:00"
+}

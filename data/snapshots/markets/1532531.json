@@ -1,0 +1,26 @@
+{
+  "event_id": "1532531",
+  "event_title": "Rockets vs. 76ers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-09T06:36:30.714430+00:00",
+      "markets": [
+        {
+          "market_id": "7697922",
+          "market_type": "moneyline",
+          "question": "Rockets vs. 76ers",
+          "slug": "nba-hou-phi-2026-12-23",
+          "outcomes": "[\"Rockets\", \"76ers\"]",
+          "outcome_prices": "[\"0.605\", \"0.395\"]",
+          "volume_24h": null,
+          "liquidity": "129.35",
+          "end_date": "2026-12-24T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-phi-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697922\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"76ers\\\"]\",\"question\":\"Rockets vs. 76ers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-09T06:36:30.714430+00:00"
+}

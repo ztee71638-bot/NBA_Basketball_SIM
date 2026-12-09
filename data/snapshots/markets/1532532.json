@@ -1,0 +1,26 @@
+{
+  "event_id": "1532532",
+  "event_title": "Raptors vs. Grizzlies",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-09T06:36:30.714430+00:00",
+      "markets": [
+        {
+          "market_id": "7697927",
+          "market_type": "moneyline",
+          "question": "Raptors vs. Grizzlies",
+          "slug": "nba-tor-mem-2026-12-23",
+          "outcomes": "[\"Raptors\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.305\", \"0.695\"]",
+          "volume_24h": null,
+          "liquidity": "131.55",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697927\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Grizzlies\\\"]\",\"question\":\"Raptors vs. Grizzlies\"}]"
+    }
+  ],
+  "last_updated": "2026-12-09T06:36:30.714430+00:00"
+}

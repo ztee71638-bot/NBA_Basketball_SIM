@@ -1,0 +1,26 @@
+{
+  "event_id": "1532529",
+  "event_title": "Jazz vs. Knicks",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-09T06:36:30.714430+00:00",
+      "markets": [
+        {
+          "market_id": "7697915",
+          "market_type": "moneyline",
+          "question": "Jazz vs. Knicks",
+          "slug": "nba-uta-nyk-2026-12-23",
+          "outcomes": "[\"Jazz\", \"Knicks\"]",
+          "outcome_prices": "[\"0.24\", \"0.76\"]",
+          "volume_24h": null,
+          "liquidity": "135.35",
+          "end_date": "2026-12-24T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-uta-nyk-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697915\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.24\\\", \\\"0.76\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Knicks\\\"]\",\"question\":\"Jazz vs. Knicks\"}]"
+    }
+  ],
+  "last_updated": "2026-12-09T06:36:30.714430+00:00"
+}
