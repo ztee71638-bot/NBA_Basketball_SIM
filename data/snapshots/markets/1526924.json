@@ -164,7 +164,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7674175\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Warriors\\\"]\",\"question\":\"Mavericks vs. Warriors\"}]"
+    },
+    {
+      "captured_at": "2026-12-09T14:21:43.096824+00:00",
+      "markets": [
+        {
+          "market_id": "7674175",
+          "market_type": "moneyline",
+          "question": "Mavericks vs. Warriors",
+          "slug": "nba-dal-gsw-2026-12-22",
+          "outcomes": "[\"Mavericks\", \"Warriors\"]",
+          "outcome_prices": "[\"0.46\", \"0.54\"]",
+          "volume_24h": null,
+          "liquidity": "214.8959",
+          "end_date": "2026-12-23T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-gsw-2026-12-22"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7674175\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.46\\\", \\\"0.54\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Warriors\\\"]\",\"question\":\"Mavericks vs. Warriors\"}]"
     }
   ],
-  "last_updated": "2026-12-09T12:17:35.598193+00:00"
+  "last_updated": "2026-12-09T14:21:43.096824+00:00"
 }
