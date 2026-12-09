@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T10:47:48.445018+00:00",
+  "generated_at": "2026-12-09T11:33:01.147123+00:00",
   "source": "BoxScore Lab (upstream attribution: NBA Stats)",
   "license": "CC BY 4.0",
   "team_games": {
-    "source_rows": 10512,
-    "matched_rows": 10512,
+    "source_rows": 10520,
+    "matched_rows": 10520,
     "unmatched_rows": 0,
     "score_or_key_mismatches": 0,
     "duplicate_source_rows": 0,
-    "advanced_rows_added": 4,
-    "advanced_fields_filled": 20,
+    "advanced_rows_added": 2,
+    "advanced_fields_filled": 10,
     "by_season": {
       "2022-23": {
         "source_rows": 2460,
@@ -44,12 +44,12 @@
         "advanced_fields_filled": 0
       },
       "2026-27": {
-        "source_rows": 672,
-        "matched_rows": 672,
+        "source_rows": 680,
+        "matched_rows": 680,
         "unmatched_rows": 0,
         "score_or_key_mismatches": 0,
-        "advanced_rows_added": 4,
-        "advanced_fields_filled": 20
+        "advanced_rows_added": 2,
+        "advanced_fields_filled": 10
       }
     },
     "unmatched_samples": [],
@@ -57,9 +57,9 @@
     "duplicate_canonical_rows": 0
   },
   "player_totals": {
-    "source_rows": 2753,
-    "matched_rows": 1879,
-    "unmatched_rows": 874,
+    "source_rows": 2754,
+    "matched_rows": 1875,
+    "unmatched_rows": 879,
     "by_season": {
       "2022-23": {
         "source_rows": 539,
@@ -73,18 +73,18 @@
       },
       "2024-25": {
         "source_rows": 569,
-        "matched_rows": 376,
-        "unmatched_rows": 193
+        "matched_rows": 374,
+        "unmatched_rows": 195
       },
       "2025-26": {
         "source_rows": 582,
-        "matched_rows": 443,
-        "unmatched_rows": 139
+        "matched_rows": 442,
+        "unmatched_rows": 140
       },
       "2026-27": {
-        "source_rows": 491,
-        "matched_rows": 486,
-        "unmatched_rows": 5
+        "source_rows": 492,
+        "matched_rows": 485,
+        "unmatched_rows": 7
       }
     },
     "unmatched_samples": [
