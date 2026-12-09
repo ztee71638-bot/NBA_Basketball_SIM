@@ -290,7 +290,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7570983\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Heat\\\"]\",\"question\":\"Clippers vs. Heat\"}]"
+    },
+    {
+      "captured_at": "2026-12-09T08:49:16.434815+00:00",
+      "markets": [
+        {
+          "market_id": "7570983",
+          "market_type": "moneyline",
+          "question": "Clippers vs. Heat",
+          "slug": "nba-lac-mia-2026-12-18",
+          "outcomes": "[\"Clippers\", \"Heat\"]",
+          "outcome_prices": "[\"0.31\", \"0.69\"]",
+          "volume_24h": null,
+          "liquidity": "688.5078",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-mia-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7570983\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Heat\\\"]\",\"question\":\"Clippers vs. Heat\"}]"
     }
   ],
-  "last_updated": "2026-12-09T06:36:30.714430+00:00"
+  "last_updated": "2026-12-09T08:49:16.434815+00:00"
 }
