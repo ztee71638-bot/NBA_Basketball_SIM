@@ -334,7 +334,187 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-10T23:40:58.185837+00:00",
+      "minutes_to_tipoff": 79.0,
+      "injuries": [
+        {
+          "athlete_id": "3133628",
+          "name": "Myles Turner",
+          "team": "MIL",
+          "team_name": "Milwaukee Bucks",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-11-30T19:18Z",
+          "return_date": "2027-01-12",
+          "short_comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
+          "long_comment": "Turner's absence should open additional frontcourt opportunities for Kel'el Ware, who delivered a career-best performance Saturday. Ware is the leading candidate for an expanded role, while Pete Nance and Ousmane Dieng could also benefit from the available minutes.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4277843",
+          "name": "Gary Trent Jr.",
+          "team": "MIL",
+          "team_name": "Milwaukee Bucks",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-10T20:48Z",
+          "return_date": "2026-12-12",
+          "short_comment": "Trent (adductor) is out for Thursday's game against Toronto.",
+          "long_comment": "With Trent sidelined, Milwaukee will be without a depth wing for Thursday's matchup. He has mostly worked in a limited role this season, so his absence is unlikely to result in a major fantasy ripple besides potentially leading to a few extra reserve minutes elsewhere in the rotation.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4395625",
+          "name": "RJ Barrett",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-09T22:32Z",
+          "return_date": null,
+          "short_comment": "Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
+          "long_comment": "Barrett has been out since Nov. 18 with a hamstring injury, but he was a full participant at Wednesday's practice, so there's a chance he'll be able to get back out there Thursday evening. His return would likely result in Allen Graves heading back to the second unit and Ja'Kobe Walter's usage would dip.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4431684",
+          "name": "Trayce Jackson-Davis",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-07T15:38Z",
+          "return_date": "2026-12-22",
+          "short_comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
+          "long_comment": "Jackson-Davis suffered a sprained left ankle in Wednesday's loss to the Spurs and will hit the inactive list for at least the next two weeks. Collin Murray-Boyles could see a slight bump in minutes in Jackson-Davis' stead.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "6450",
+          "name": "Kawhi Leonard",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-09T19:14Z",
+          "return_date": "2026-12-22",
+          "short_comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
+          "long_comment": "Leonard is already expected to return in the coming weeks, and this assignment appears to be another step in his ramp-up process. The star forward has been progressing from left knee swelling, and getting extra work with Raptors 905 suggests he is entering the final stages of his rehab.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401937112",
+        "date": "2026-12-11T01:00Z",
+        "home_team": "MIL",
+        "away_team": "TOR",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3133628",
+            "name": "Myles Turner",
+            "team": "MIL",
+            "team_name": "Milwaukee Bucks",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-11-30T19:18Z",
+            "return_date": "2027-01-12",
+            "short_comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
+            "long_comment": "Turner's absence should open additional frontcourt opportunities for Kel'el Ware, who delivered a career-best performance Saturday. Ware is the leading candidate for an expanded role, while Pete Nance and Ousmane Dieng could also benefit from the available minutes.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4277843",
+            "name": "Gary Trent Jr.",
+            "team": "MIL",
+            "team_name": "Milwaukee Bucks",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-10T20:48Z",
+            "return_date": "2026-12-12",
+            "short_comment": "Trent (adductor) is out for Thursday's game against Toronto.",
+            "long_comment": "With Trent sidelined, Milwaukee will be without a depth wing for Thursday's matchup. He has mostly worked in a limited role this season, so his absence is unlikely to result in a major fantasy ripple besides potentially leading to a few extra reserve minutes elsewhere in the rotation.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4395625",
+            "name": "RJ Barrett",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-09T22:32Z",
+            "return_date": null,
+            "short_comment": "Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
+            "long_comment": "Barrett has been out since Nov. 18 with a hamstring injury, but he was a full participant at Wednesday's practice, so there's a chance he'll be able to get back out there Thursday evening. His return would likely result in Allen Graves heading back to the second unit and Ja'Kobe Walter's usage would dip.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4431684",
+            "name": "Trayce Jackson-Davis",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-07T15:38Z",
+            "return_date": "2026-12-22",
+            "short_comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
+            "long_comment": "Jackson-Davis suffered a sprained left ankle in Wednesday's loss to the Spurs and will hit the inactive list for at least the next two weeks. Collin Murray-Boyles could see a slight bump in minutes in Jackson-Davis' stead.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "6450",
+            "name": "Kawhi Leonard",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-09T19:14Z",
+            "return_date": "2026-12-22",
+            "short_comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
+            "long_comment": "Leonard is already expected to return in the coming weeks, and this assignment appears to be another step in his ramp-up process. The star forward has been progressing from left knee swelling, and getting extra work with Raptors 905 suggests he is entering the final stages of his rehab.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401937112",
+          "date": "2026-12-11T01:00Z",
+          "home_team": "MIL",
+          "away_team": "TOR",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-10T20:57:00.229481+00:00"
+  "last_updated": "2026-12-10T23:40:58.185837+00:00"
 }

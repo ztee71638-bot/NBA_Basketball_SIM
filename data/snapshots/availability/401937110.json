@@ -214,7 +214,217 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-10T23:40:58.185837+00:00",
+      "minutes_to_tipoff": 49.0,
+      "injuries": [
+        {
+          "athlete_id": "3150844",
+          "name": "Moritz Wagner",
+          "team": "BKN",
+          "team_name": "Brooklyn Nets",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-09T21:34Z",
+          "return_date": "2026-12-18",
+          "short_comment": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
+          "long_comment": "The Nets are holding the big man out for a sixth consecutive game due to left knee injury management. Wagner can be considered out indefinitely until Brooklyn suggests otherwise.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5279130",
+          "name": "Nolan Traore",
+          "team": "BKN",
+          "team_name": "Brooklyn Nets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-11-23T15:22Z",
+          "return_date": "2027-01-27",
+          "short_comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+          "long_comment": "Traore had a productive start to his second year in the NBA, though he's now set to miss an extended period after sustaining a hamstring injury in Friday's loss to Orlando. With the 20-year-old point guard sidelined, Egor Demin, Mikel Brown and Keon Ellis are candidates for increased playing time.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3442",
+          "name": "DeAndre Jordan",
+          "team": "NO",
+          "team_name": "New Orleans Pelicans",
+          "position": "C",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-10T15:43Z",
+          "return_date": "2026-12-10",
+          "short_comment": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
+          "long_comment": "Jordan was a late addition to the injury report due to an illness. Considering the veteran center has made just one appearance over New Orleans' last eight games, his potential absence wouldn't affect the rotation.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4683634",
+          "name": "Bennedict Mathurin",
+          "team": "NO",
+          "team_name": "New Orleans Pelicans",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Left",
+          "date": "2026-12-09T22:00Z",
+          "return_date": "2026-12-10",
+          "short_comment": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
+          "long_comment": "Mathurin is trying to end a two-game absence with lingering plantar fasciitis. Jordan Poole would likely see a bit more playing time for the Pelicans on Thursday if Mathurin isn't healthy enough to suit up.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4683742",
+          "name": "Julian Reese",
+          "team": "NO",
+          "team_name": "New Orleans Pelicans",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Right",
+          "date": "2026-11-25T16:11Z",
+          "return_date": "2026-12-11",
+          "short_comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
+          "long_comment": "Reese dropped a 15-point, 15-rebound double-double in the Squadron's win over the Mexico City Capitanes on Saturday and will return to the parent club ahead of its game Monday. Through five regular-season appearances at the NBA level this season, the big man is averaging 1.2 points and 1.0 rebounds in 5.4 minutes per tilt.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4997538",
+          "name": "Karlo Matkovic",
+          "team": "NO",
+          "team_name": "New Orleans Pelicans",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-10T23:33Z",
+          "return_date": "2026-12-13",
+          "short_comment": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+          "long_comment": "Matkovic was initially listed as probable but is now trending in the wrong direction for Thursday's tilt after sitting out Monday's loss to the Warriors. His potential absence wouldn't cause any significant waves in the rotation, though Derik Queen could see a slight uptick in playing time.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401937110",
+        "date": "2026-12-11T00:30Z",
+        "home_team": "BKN",
+        "away_team": "NOP",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3150844",
+            "name": "Moritz Wagner",
+            "team": "BKN",
+            "team_name": "Brooklyn Nets",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-09T21:34Z",
+            "return_date": "2026-12-18",
+            "short_comment": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
+            "long_comment": "The Nets are holding the big man out for a sixth consecutive game due to left knee injury management. Wagner can be considered out indefinitely until Brooklyn suggests otherwise.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5279130",
+            "name": "Nolan Traore",
+            "team": "BKN",
+            "team_name": "Brooklyn Nets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-11-23T15:22Z",
+            "return_date": "2027-01-27",
+            "short_comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+            "long_comment": "Traore had a productive start to his second year in the NBA, though he's now set to miss an extended period after sustaining a hamstring injury in Friday's loss to Orlando. With the 20-year-old point guard sidelined, Egor Demin, Mikel Brown and Keon Ellis are candidates for increased playing time.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3442",
+            "name": "DeAndre Jordan",
+            "team": "NO",
+            "team_name": "New Orleans Pelicans",
+            "position": "C",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-10T15:43Z",
+            "return_date": "2026-12-10",
+            "short_comment": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
+            "long_comment": "Jordan was a late addition to the injury report due to an illness. Considering the veteran center has made just one appearance over New Orleans' last eight games, his potential absence wouldn't affect the rotation.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4683634",
+            "name": "Bennedict Mathurin",
+            "team": "NO",
+            "team_name": "New Orleans Pelicans",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Left",
+            "date": "2026-12-09T22:00Z",
+            "return_date": "2026-12-10",
+            "short_comment": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
+            "long_comment": "Mathurin is trying to end a two-game absence with lingering plantar fasciitis. Jordan Poole would likely see a bit more playing time for the Pelicans on Thursday if Mathurin isn't healthy enough to suit up.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4683742",
+            "name": "Julian Reese",
+            "team": "NO",
+            "team_name": "New Orleans Pelicans",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Right",
+            "date": "2026-11-25T16:11Z",
+            "return_date": "2026-12-11",
+            "short_comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
+            "long_comment": "Reese dropped a 15-point, 15-rebound double-double in the Squadron's win over the Mexico City Capitanes on Saturday and will return to the parent club ahead of its game Monday. Through five regular-season appearances at the NBA level this season, the big man is averaging 1.2 points and 1.0 rebounds in 5.4 minutes per tilt.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4997538",
+            "name": "Karlo Matkovic",
+            "team": "NO",
+            "team_name": "New Orleans Pelicans",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-10T23:33Z",
+            "return_date": "2026-12-13",
+            "short_comment": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+            "long_comment": "Matkovic was initially listed as probable but is now trending in the wrong direction for Thursday's tilt after sitting out Monday's loss to the Warriors. His potential absence wouldn't cause any significant waves in the rotation, though Derik Queen could see a slight uptick in playing time.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401937110",
+          "date": "2026-12-11T00:30Z",
+          "home_team": "BKN",
+          "away_team": "NOP",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-10T18:01:15.610341+00:00"
+  "last_updated": "2026-12-10T23:40:58.185837+00:00"
 }
