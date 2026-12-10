@@ -932,7 +932,73 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415560\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Warriors\\\"]\",\"question\":\"Nuggets vs. Warriors\"},{\"market_id\":\"7714643\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Warriors: O/U 231.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T04:42:28.059706+00:00",
+      "markets": [
+        {
+          "market_id": "7415560",
+          "market_type": "moneyline",
+          "question": "Nuggets vs. Warriors",
+          "slug": "nba-den-gsw-2026-12-10",
+          "outcomes": "[\"Nuggets\", \"Warriors\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 13616.126514,
+          "liquidity": "56127.4499",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-gsw-2026-12-10"
+        },
+        {
+          "market_id": "7714642",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-1.5)",
+          "slug": "nba-den-gsw-2026-12-10-spread-away-1pt5",
+          "outcomes": "[\"Nuggets\", \"Warriors\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 466.201569,
+          "liquidity": "13088.9649",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-gsw-2026-12-10"
+        },
+        {
+          "market_id": "7714653",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-2.5)",
+          "slug": "nba-den-gsw-2026-12-10-spread-away-2pt5",
+          "outcomes": "[\"Nuggets\", \"Warriors\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 570.3947829999998,
+          "liquidity": "9944.2201",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-gsw-2026-12-10"
+        },
+        {
+          "market_id": "7714659",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-3.5)",
+          "slug": "nba-den-gsw-2026-12-10-spread-away-3pt5",
+          "outcomes": "[\"Nuggets\", \"Warriors\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 228,
+          "liquidity": "9992.2974",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-gsw-2026-12-10"
+        },
+        {
+          "market_id": "7714643",
+          "market_type": "total",
+          "question": "Nuggets vs. Warriors: O/U 231.5",
+          "slug": "nba-den-gsw-2026-12-10-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 287.45,
+          "liquidity": "12939.6901",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-gsw-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415560\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Warriors\\\"]\",\"question\":\"Nuggets vs. Warriors\"},{\"market_id\":\"7714642\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Warriors\\\"]\",\"question\":\"Spread: Nuggets (-1.5)\"},{\"market_id\":\"7714653\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Warriors\\\"]\",\"question\":\"Spread: Nuggets (-2.5)\"},{\"market_id\":\"7714659\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Warriors\\\"]\",\"question\":\"Spread: Nuggets (-3.5)\"},{\"market_id\":\"7714643\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Warriors: O/U 231.5\"}]"
     }
   ],
-  "last_updated": "2026-12-10T02:50:27.900878+00:00"
+  "last_updated": "2026-12-10T04:42:28.059706+00:00"
 }
