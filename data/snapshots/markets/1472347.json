@@ -12752,7 +12752,253 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415556\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Pelicans vs. Nets\"},{\"market_id\":\"7698584\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Nets (-1.5)\"},{\"market_id\":\"7698591\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Nets (-2.5)\"},{\"market_id\":\"7698602\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Nets (-3.5)\"},{\"market_id\":\"7698610\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-1.5)\"},{\"market_id\":\"7698618\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Nets (-4.5)\"},{\"market_id\":\"7698626\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-2.5)\"},{\"market_id\":\"7698642\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-3.5)\"},{\"market_id\":\"7698658\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-4.5)\"},{\"market_id\":\"7698674\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-6.5)\"},{\"market_id\":\"7698686\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-8.5)\"},{\"market_id\":\"7698710\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.165\\\", \\\"0.835\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-12.5)\"},{\"market_id\":\"7698716\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Nets (-15.5)\"},{\"market_id\":\"7698722\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-14.5)\"},{\"market_id\":\"7698587\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Nets: O/U 230.5\"},{\"market_id\":\"7698606\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Nets: O/U 232.5\"},{\"market_id\":\"7698622\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Nets: O/U 234.5\"},{\"market_id\":\"7698670\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Nets: O/U 240.5\"},{\"market_id\":\"7698707\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.205\\\", \\\"0.795\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Nets: O/U 246.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T12:29:48.222030+00:00",
+      "markets": [
+        {
+          "market_id": "7415556",
+          "market_type": "moneyline",
+          "question": "Pelicans vs. Nets",
+          "slug": "nba-nop-bkn-2026-12-10",
+          "outcomes": "[\"Pelicans\", \"Nets\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 31030.230054,
+          "liquidity": "73240.9334",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698584",
+          "market_type": "spread",
+          "question": "Spread: Nets (-1.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-home-1pt5",
+          "outcomes": "[\"Nets\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 1530.183242,
+          "liquidity": "44916.7499",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698591",
+          "market_type": "spread",
+          "question": "Spread: Nets (-2.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-home-2pt5",
+          "outcomes": "[\"Nets\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 332.619131,
+          "liquidity": "40504.4988",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698602",
+          "market_type": "spread",
+          "question": "Spread: Nets (-3.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-home-3pt5",
+          "outcomes": "[\"Nets\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.41\", \"0.59\"]",
+          "volume_24h": 986,
+          "liquidity": "41389.3543",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698610",
+          "market_type": "spread",
+          "question": "Spread: Pelicans (-1.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-away-1pt5",
+          "outcomes": "[\"Pelicans\", \"Nets\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 7.84,
+          "liquidity": "38637.3507",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698618",
+          "market_type": "spread",
+          "question": "Spread: Nets (-4.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-home-4pt5",
+          "outcomes": "[\"Nets\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.39\", \"0.61\"]",
+          "volume_24h": 315.09091,
+          "liquidity": "31827.5524",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698626",
+          "market_type": "spread",
+          "question": "Spread: Pelicans (-2.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-away-2pt5",
+          "outcomes": "[\"Pelicans\", \"Nets\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 1050.075865,
+          "liquidity": "40341.6132",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698642",
+          "market_type": "spread",
+          "question": "Spread: Pelicans (-3.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-away-3pt5",
+          "outcomes": "[\"Pelicans\", \"Nets\"]",
+          "outcome_prices": "[\"0.4\", \"0.6\"]",
+          "volume_24h": 5,
+          "liquidity": "37058.4649",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698658",
+          "market_type": "spread",
+          "question": "Spread: Pelicans (-4.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-away-4pt5",
+          "outcomes": "[\"Pelicans\", \"Nets\"]",
+          "outcome_prices": "[\"0.365\", \"0.635\"]",
+          "volume_24h": 5,
+          "liquidity": "30653.337",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698674",
+          "market_type": "spread",
+          "question": "Spread: Pelicans (-6.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-away-6pt5",
+          "outcomes": "[\"Pelicans\", \"Nets\"]",
+          "outcome_prices": "[\"0.315\", \"0.685\"]",
+          "volume_24h": 129.07042,
+          "liquidity": "30270.6807",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698686",
+          "market_type": "spread",
+          "question": "Spread: Pelicans (-8.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-away-8pt5",
+          "outcomes": "[\"Pelicans\", \"Nets\"]",
+          "outcome_prices": "[\"0.26\", \"0.74\"]",
+          "volume_24h": 5,
+          "liquidity": "30011.0755",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698710",
+          "market_type": "spread",
+          "question": "Spread: Pelicans (-12.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-away-12pt5",
+          "outcomes": "[\"Pelicans\", \"Nets\"]",
+          "outcome_prices": "[\"0.175\", \"0.825\"]",
+          "volume_24h": 119.047053,
+          "liquidity": "24898.1546",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698716",
+          "market_type": "spread",
+          "question": "Spread: Nets (-15.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-home-15pt5",
+          "outcomes": "[\"Nets\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.135\", \"0.865\"]",
+          "volume_24h": 7.133334,
+          "liquidity": "25146.8221",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698722",
+          "market_type": "spread",
+          "question": "Spread: Pelicans (-14.5)",
+          "slug": "nba-nop-bkn-2026-12-10-spread-away-14pt5",
+          "outcomes": "[\"Pelicans\", \"Nets\"]",
+          "outcome_prices": "[\"0.135\", \"0.865\"]",
+          "volume_24h": 5.714286,
+          "liquidity": "24409.2234",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698587",
+          "market_type": "total",
+          "question": "Pelicans vs. Nets: O/U 230.5",
+          "slug": "nba-nop-bkn-2026-12-10-total-230pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.52\", \"0.48\"]",
+          "volume_24h": 3267.9506899999997,
+          "liquidity": "39586.5665",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698606",
+          "market_type": "total",
+          "question": "Pelicans vs. Nets: O/U 232.5",
+          "slug": "nba-nop-bkn-2026-12-10-total-232pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 10.166667,
+          "liquidity": "40277.1517",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698622",
+          "market_type": "total",
+          "question": "Pelicans vs. Nets: O/U 234.5",
+          "slug": "nba-nop-bkn-2026-12-10-total-234pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 2.586207,
+          "liquidity": "37976.5949",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698638",
+          "market_type": "total",
+          "question": "Pelicans vs. Nets: O/U 236.5",
+          "slug": "nba-nop-bkn-2026-12-10-total-236pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.38\", \"0.62\"]",
+          "volume_24h": 7.8125,
+          "liquidity": "30297.8196",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698670",
+          "market_type": "total",
+          "question": "Pelicans vs. Nets: O/U 240.5",
+          "slug": "nba-nop-bkn-2026-12-10-total-240pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.3\", \"0.7\"]",
+          "volume_24h": 1.369862,
+          "liquidity": "29321.2465",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        },
+        {
+          "market_id": "7698707",
+          "market_type": "total",
+          "question": "Pelicans vs. Nets: O/U 246.5",
+          "slug": "nba-nop-bkn-2026-12-10-total-246pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.195\", \"0.805\"]",
+          "volume_24h": 83.991129,
+          "liquidity": "24760.4888",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-nop-bkn-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415556\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Pelicans vs. Nets\"},{\"market_id\":\"7698584\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Nets (-1.5)\"},{\"market_id\":\"7698591\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Nets (-2.5)\"},{\"market_id\":\"7698602\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Nets (-3.5)\"},{\"market_id\":\"7698610\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-1.5)\"},{\"market_id\":\"7698618\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.39\\\", \\\"0.61\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Nets (-4.5)\"},{\"market_id\":\"7698626\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-2.5)\"},{\"market_id\":\"7698642\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-3.5)\"},{\"market_id\":\"7698658\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-4.5)\"},{\"market_id\":\"7698674\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-6.5)\"},{\"market_id\":\"7698686\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-8.5)\"},{\"market_id\":\"7698710\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.175\\\", \\\"0.825\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-12.5)\"},{\"market_id\":\"7698716\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Nets (-15.5)\"},{\"market_id\":\"7698722\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pelicans (-14.5)\"},{\"market_id\":\"7698587\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Nets: O/U 230.5\"},{\"market_id\":\"7698606\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Nets: O/U 232.5\"},{\"market_id\":\"7698622\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Nets: O/U 234.5\"},{\"market_id\":\"7698638\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.38\\\", \\\"0.62\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Nets: O/U 236.5\"},{\"market_id\":\"7698670\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Nets: O/U 240.5\"},{\"market_id\":\"7698707\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.195\\\", \\\"0.805\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Nets: O/U 246.5\"}]"
     }
   ],
-  "last_updated": "2026-12-10T10:47:08.020632+00:00"
+  "last_updated": "2026-12-10T12:29:48.222030+00:00"
 }
