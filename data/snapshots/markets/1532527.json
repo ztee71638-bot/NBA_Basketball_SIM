@@ -254,7 +254,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7697910\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.76\\\", \\\"0.24\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Nets\\\"]\",\"question\":\"Spurs vs. Nets\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T10:47:08.020632+00:00",
+      "markets": [
+        {
+          "market_id": "7697910",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Nets",
+          "slug": "nba-sas-bkn-2026-12-23",
+          "outcomes": "[\"Spurs\", \"Nets\"]",
+          "outcome_prices": "[\"0.755\", \"0.245\"]",
+          "volume_24h": 5,
+          "liquidity": "232.7059",
+          "end_date": "2026-12-24T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-sas-bkn-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697910\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.755\\\", \\\"0.245\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Nets\\\"]\",\"question\":\"Spurs vs. Nets\"}]"
     }
   ],
-  "last_updated": "2026-12-10T08:58:27.172801+00:00"
+  "last_updated": "2026-12-10T10:47:08.020632+00:00"
 }
