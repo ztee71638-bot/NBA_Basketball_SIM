@@ -824,7 +824,193 @@
         }
       ],
       "signature": "[{\"market_id\":\"7627137\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Mavericks\\\"]\",\"question\":\"Trail Blazers vs. Mavericks\"},{\"market_id\":\"7713285\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Trail Blazers vs. Mavericks: O/U 226.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T02:50:27.900878+00:00",
+      "markets": [
+        {
+          "market_id": "7627137",
+          "market_type": "moneyline",
+          "question": "Trail Blazers vs. Mavericks",
+          "slug": "nba-por-dal-2026-12-10",
+          "outcomes": "[\"Trail Blazers\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 3895.655849000001,
+          "liquidity": "32034.6401",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713284",
+          "market_type": "spread",
+          "question": "Spread: Mavericks (-1.5)",
+          "slug": "nba-por-dal-2026-12-10-spread-home-1pt5",
+          "outcomes": "[\"Mavericks\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 138.615097,
+          "liquidity": "17538.0022",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713290",
+          "market_type": "spread",
+          "question": "Spread: Mavericks (-2.5)",
+          "slug": "nba-por-dal-2026-12-10-spread-home-2pt5",
+          "outcomes": "[\"Mavericks\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 3050.196176,
+          "liquidity": "14679.16",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713298",
+          "market_type": "spread",
+          "question": "Spread: Mavericks (-3.5)",
+          "slug": "nba-por-dal-2026-12-10-spread-home-3pt5",
+          "outcomes": "[\"Mavericks\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 16,
+          "liquidity": "14040.2558",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713306",
+          "market_type": "spread",
+          "question": "Spread: Trail Blazers (-1.5)",
+          "slug": "nba-por-dal-2026-12-10-spread-away-1pt5",
+          "outcomes": "[\"Trail Blazers\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 614.7745869999999,
+          "liquidity": "13841.0523",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713314",
+          "market_type": "spread",
+          "question": "Spread: Mavericks (-4.5)",
+          "slug": "nba-por-dal-2026-12-10-spread-home-4pt5",
+          "outcomes": "[\"Mavericks\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 10,
+          "liquidity": "4625.006",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713322",
+          "market_type": "spread",
+          "question": "Spread: Trail Blazers (-2.5)",
+          "slug": "nba-por-dal-2026-12-10-spread-away-2pt5",
+          "outcomes": "[\"Trail Blazers\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 137.857143,
+          "liquidity": "15297.7648",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713393",
+          "market_type": "spread",
+          "question": "Spread: Trail Blazers (-14.5)",
+          "slug": "nba-por-dal-2026-12-10-spread-away-14pt5",
+          "outcomes": "[\"Trail Blazers\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.135\", \"0.865\"]",
+          "volume_24h": 5,
+          "liquidity": "3947.6094",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713285",
+          "market_type": "total",
+          "question": "Trail Blazers vs. Mavericks: O/U 226.5",
+          "slug": "nba-por-dal-2026-12-10-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 4755.922155,
+          "liquidity": "15833.4062",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713294",
+          "market_type": "total",
+          "question": "Trail Blazers vs. Mavericks: O/U 224.5",
+          "slug": "nba-por-dal-2026-12-10-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 1831.79592,
+          "liquidity": "13939.0397",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713302",
+          "market_type": "total",
+          "question": "Trail Blazers vs. Mavericks: O/U 228.5",
+          "slug": "nba-por-dal-2026-12-10-total-228pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 202.499928,
+          "liquidity": "13712.6051",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713310",
+          "market_type": "total",
+          "question": "Trail Blazers vs. Mavericks: O/U 222.5",
+          "slug": "nba-por-dal-2026-12-10-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.59\", \"0.41\"]",
+          "volume_24h": 2497.3958729999995,
+          "liquidity": "5163.0636",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713334",
+          "market_type": "total",
+          "question": "Trail Blazers vs. Mavericks: O/U 232.5",
+          "slug": "nba-por-dal-2026-12-10-total-232pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.37\", \"0.63\"]",
+          "volume_24h": 12,
+          "liquidity": "4082.5083",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7713347",
+          "market_type": "total",
+          "question": "Trail Blazers vs. Mavericks: O/U 234.5",
+          "slug": "nba-por-dal-2026-12-10-total-234pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.325\", \"0.675\"]",
+          "volume_24h": 3.4,
+          "liquidity": "3660.4002",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        },
+        {
+          "market_id": "7714806",
+          "market_type": "total",
+          "question": "Trail Blazers vs. Mavericks: O/U 225.5",
+          "slug": "nba-por-dal-2026-12-10-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 3.92157,
+          "liquidity": "8843.2846",
+          "end_date": "2026-12-11T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-dal-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7627137\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Mavericks\\\"]\",\"question\":\"Trail Blazers vs. Mavericks\"},{\"market_id\":\"7713284\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Spread: Mavericks (-1.5)\"},{\"market_id\":\"7713290\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Spread: Mavericks (-2.5)\"},{\"market_id\":\"7713298\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Spread: Mavericks (-3.5)\"},{\"market_id\":\"7713306\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Trail Blazers (-1.5)\"},{\"market_id\":\"7713314\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Spread: Mavericks (-4.5)\"},{\"market_id\":\"7713322\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Trail Blazers (-2.5)\"},{\"market_id\":\"7713393\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Trail Blazers (-14.5)\"},{\"market_id\":\"7713285\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Trail Blazers vs. Mavericks: O/U 226.5\"},{\"market_id\":\"7713294\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Trail Blazers vs. Mavericks: O/U 224.5\"},{\"market_id\":\"7713302\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Trail Blazers vs. Mavericks: O/U 228.5\"},{\"market_id\":\"7713310\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Trail Blazers vs. Mavericks: O/U 222.5\"},{\"market_id\":\"7713334\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Trail Blazers vs. Mavericks: O/U 232.5\"},{\"market_id\":\"7713347\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.325\\\", \\\"0.675\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Trail Blazers vs. Mavericks: O/U 234.5\"},{\"market_id\":\"7714806\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Trail Blazers vs. Mavericks: O/U 225.5\"}]"
     }
   ],
-  "last_updated": "2026-12-10T00:49:39.007146+00:00"
+  "last_updated": "2026-12-10T02:50:27.900878+00:00"
 }
