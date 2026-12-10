@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T18:01:15.605358+00:00",
+  "last_updated": "2026-12-10T19:45:07.247875+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -138,6 +138,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "5041951",
+      "name": "Meleek Thomas",
+      "team": "CLE",
+      "team_name": "Cleveland Cavaliers",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-10T18:04Z",
+      "return_date": "2026-12-10",
+      "short_comment": "Thomas (illness) is doubtful for Thursday's game in Miami.",
+      "long_comment": "After initially being deemed questionable, Thomas is now unlikely to be able to play through an illness Thursday. His expected absence should free up a few extra minutes for the likes of Jaylon Tyson, Mario Hezonja and Tyrese Proctor.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4701233",
       "name": "Craig Porter Jr.",
       "team": "CLE",
@@ -150,21 +165,6 @@
       "return_date": "2026-12-12",
       "short_comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
       "long_comment": "Porter is an inconsistent part of the Cavs' rotation, so his absence from the active roster won't impact fantasy leagues. His next chance to play will come Saturday against the Warriors.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "5041951",
-      "name": "Meleek Thomas",
-      "team": "CLE",
-      "team_name": "Cleveland Cavaliers",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-09T22:05Z",
-      "return_date": "2026-12-10",
-      "short_comment": "Thomas (illness) is questionable for Thursday's game in Miami.",
-      "long_comment": "Thomas is in danger of missing his second straight game, but we'll have a better idea of his status based on his activity level at Thursday's shootaround. If he's out again, Jaylon Tyson could see a slight bump in minutes.",
       "source": "ESPN"
     },
     {
@@ -563,13 +563,13 @@
       "team": "MEM",
       "team_name": "Memphis Grizzlies",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-12-09T05:33Z",
-      "return_date": "2026-12-12",
-      "short_comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-      "long_comment": "Jerome will miss his first game since Nov. 19 due to a right hamstring strain. With the 29-year-old guard unavailable for this NBA Cup semifinals matchup, Cam Spencer figures to see a sizable workload, while Javon Small and Jahmai Mashack could also see increased playing time.",
+      "date": "2026-12-10T19:22Z",
+      "return_date": "2027-01-03",
+      "short_comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
+      "long_comment": "The upstart point guard was sidelined by the issue earlier this week, but Memphis now has a clearer timeline for his absence. A multi-week layoff leaves the Grizzlies, who are also still waiting for Cameron Boozer (ankle) to return, without one of their key backcourt options for the foreseeable future. Jerome's absence should keep Cam Spencer in must-roster fantasy territory, while Jaylen Wells could see an uptick in usage as well.",
       "source": "ESPN"
     },
     {
@@ -630,21 +630,6 @@
       "return_date": "2027-01-18",
       "short_comment": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
       "long_comment": "Saunders is still on the mend from a torn right ACL that he suffered during his final year at BYU. However, he has been cleared for on-court activities and will be allowed to practice with the Grizzlies now that he's officially signed with the team.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "6475",
-      "name": "Klay Thompson",
-      "team": "MIA",
-      "team_name": "Miami Heat",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-09T18:28Z",
-      "return_date": "2026-12-10",
-      "short_comment": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-      "long_comment": "Thompson is now carrying a questionable tag after working on the side during Wednesday's practice. The veteran sharpshooter exited Monday's contest after rolling his left ankle, so a potential absence would leave the Heat needing Andrew Wiggins, Ryan Conwell and Myron Gardner to cover minutes on the wing.",
       "source": "ESPN"
     },
     {

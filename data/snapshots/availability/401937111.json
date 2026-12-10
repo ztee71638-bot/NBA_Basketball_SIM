@@ -244,7 +244,217 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-10T19:45:07.249323+00:00",
+      "minutes_to_tipoff": 284.9,
+      "injuries": [
+        {
+          "athlete_id": "4432158",
+          "name": "Evan Mobley",
+          "team": "CLE",
+          "team_name": "Cleveland Cavaliers",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-09T21:49Z",
+          "return_date": "2026-12-10",
+          "short_comment": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+          "long_comment": "With Mobley having missed Cleveland's last 11 games, a probable designation puts him on track to return to the lineup Thursday. His availability would likely force Jaylon Tyson to the bench and also give the Cavaliers a key frontcourt piece back after an extended absence, during which the Cavs went just 4-7.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4701233",
+          "name": "Craig Porter Jr.",
+          "team": "CLE",
+          "team_name": "Cleveland Cavaliers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-09T22:09Z",
+          "return_date": "2026-12-12",
+          "short_comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
+          "long_comment": "Porter is an inconsistent part of the Cavs' rotation, so his absence from the active roster won't impact fantasy leagues. His next chance to play will come Saturday against the Warriors.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4702134",
+          "name": "Norchad Omier",
+          "team": "CLE",
+          "team_name": "Cleveland Cavaliers",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-01T19:07Z",
+          "return_date": "2027-01-13",
+          "short_comment": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
+          "long_comment": "Omier averaged 18.3 points on 59.2 percent shooting, 11.4 rebounds and 2.5 assists per game in the G League last season. The 25-year-old forward brings an impressive rebounding profile to Minnesota, though he'll likely spend much of his time developing in the G League. Omier is unlikely to have a significant fantasy impact unless injuries open up opportunities in the Timberwolves' frontcourt.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5041951",
+          "name": "Meleek Thomas",
+          "team": "CLE",
+          "team_name": "Cleveland Cavaliers",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-10T18:04Z",
+          "return_date": "2026-12-10",
+          "short_comment": "Thomas (illness) is doubtful for Thursday's game in Miami.",
+          "long_comment": "After initially being deemed questionable, Thomas is now unlikely to be able to play through an illness Thursday. His expected absence should free up a few extra minutes for the likes of Jaylon Tyson, Mario Hezonja and Tyrese Proctor.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5106268",
+          "name": "Nae'Qwan Tomlin",
+          "team": "CLE",
+          "team_name": "Cleveland Cavaliers",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-11-30T18:16Z",
+          "return_date": "2026-12-15",
+          "short_comment": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
+          "long_comment": "Tomlin was diagnosed with a lower-back stress reaction Oct. 20 after not playing in the preseason. He has yet to make his season debut and can still be considered week-to-week.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3032977",
+          "name": "Giannis Antetokounmpo",
+          "team": "MIA",
+          "team_name": "Miami Heat",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Left",
+          "date": "2026-12-09T18:26Z",
+          "return_date": "2026-12-10",
+          "short_comment": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+          "long_comment": "Antetokounmpo is still managing toe soreness after working on the side during Wednesday's practice, and Miami appears set to take his status into Thursday. Another absence would again leave extra frontcourt minutes available for Bobby Portis at power forward.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401937111",
+        "date": "2026-12-11T00:30Z",
+        "home_team": "MIA",
+        "away_team": "CLE",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4432158",
+            "name": "Evan Mobley",
+            "team": "CLE",
+            "team_name": "Cleveland Cavaliers",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-09T21:49Z",
+            "return_date": "2026-12-10",
+            "short_comment": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+            "long_comment": "With Mobley having missed Cleveland's last 11 games, a probable designation puts him on track to return to the lineup Thursday. His availability would likely force Jaylon Tyson to the bench and also give the Cavaliers a key frontcourt piece back after an extended absence, during which the Cavs went just 4-7.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4701233",
+            "name": "Craig Porter Jr.",
+            "team": "CLE",
+            "team_name": "Cleveland Cavaliers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-09T22:09Z",
+            "return_date": "2026-12-12",
+            "short_comment": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
+            "long_comment": "Porter is an inconsistent part of the Cavs' rotation, so his absence from the active roster won't impact fantasy leagues. His next chance to play will come Saturday against the Warriors.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4702134",
+            "name": "Norchad Omier",
+            "team": "CLE",
+            "team_name": "Cleveland Cavaliers",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-01T19:07Z",
+            "return_date": "2027-01-13",
+            "short_comment": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
+            "long_comment": "Omier averaged 18.3 points on 59.2 percent shooting, 11.4 rebounds and 2.5 assists per game in the G League last season. The 25-year-old forward brings an impressive rebounding profile to Minnesota, though he'll likely spend much of his time developing in the G League. Omier is unlikely to have a significant fantasy impact unless injuries open up opportunities in the Timberwolves' frontcourt.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5041951",
+            "name": "Meleek Thomas",
+            "team": "CLE",
+            "team_name": "Cleveland Cavaliers",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-10T18:04Z",
+            "return_date": "2026-12-10",
+            "short_comment": "Thomas (illness) is doubtful for Thursday's game in Miami.",
+            "long_comment": "After initially being deemed questionable, Thomas is now unlikely to be able to play through an illness Thursday. His expected absence should free up a few extra minutes for the likes of Jaylon Tyson, Mario Hezonja and Tyrese Proctor.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5106268",
+            "name": "Nae'Qwan Tomlin",
+            "team": "CLE",
+            "team_name": "Cleveland Cavaliers",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-11-30T18:16Z",
+            "return_date": "2026-12-15",
+            "short_comment": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
+            "long_comment": "Tomlin was diagnosed with a lower-back stress reaction Oct. 20 after not playing in the preseason. He has yet to make his season debut and can still be considered week-to-week.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3032977",
+            "name": "Giannis Antetokounmpo",
+            "team": "MIA",
+            "team_name": "Miami Heat",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Left",
+            "date": "2026-12-09T18:26Z",
+            "return_date": "2026-12-10",
+            "short_comment": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+            "long_comment": "Antetokounmpo is still managing toe soreness after working on the side during Wednesday's practice, and Miami appears set to take his status into Thursday. Another absence would again leave extra frontcourt minutes available for Bobby Portis at power forward.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401937111",
+          "date": "2026-12-11T00:30Z",
+          "home_team": "MIA",
+          "away_team": "CLE",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-10T18:01:15.610341+00:00"
+  "last_updated": "2026-12-10T19:45:07.249323+00:00"
 }
