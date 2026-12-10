@@ -11120,7 +11120,121 @@
         }
       ],
       "signature": "[{\"market_id\":\"7698335\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Celtics\\\"]\",\"question\":\"Spurs vs. Celtics\"},{\"market_id\":\"7698368\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Celtics\\\"]\",\"question\":\"Spread: Spurs (-2.5)\"},{\"market_id\":\"7698380\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Celtics\\\"]\",\"question\":\"Spread: Spurs (-3.5)\"},{\"market_id\":\"7698392\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Celtics\\\"]\",\"question\":\"Spread: Spurs (-1.5)\"},{\"market_id\":\"7698404\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Celtics\\\"]\",\"question\":\"Spread: Spurs (-4.5)\"},{\"market_id\":\"7698440\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.42\\\", \\\"0.58\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Spurs\\\"]\",\"question\":\"Spread: Celtics (-1.5)\"},{\"market_id\":\"7698542\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.13\\\", \\\"0.87\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Spurs\\\"]\",\"question\":\"Spread: Celtics (-13.5)\"},{\"market_id\":\"7698604\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.09\\\", \\\"0.91\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Spurs\\\"]\",\"question\":\"Spread: Celtics (-15.5)\"},{\"market_id\":\"7698371\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Celtics: O/U 211.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T20:57:00.229481+00:00",
+      "markets": [
+        {
+          "market_id": "7698335",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Celtics",
+          "slug": "nba-sas-bos-2026-12-11",
+          "outcomes": "[\"Spurs\", \"Celtics\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 46014.843135999996,
+          "liquidity": "42241.9133",
+          "end_date": "2026-12-12T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11"
+        },
+        {
+          "market_id": "7698368",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-2.5)",
+          "slug": "nba-sas-bos-2026-12-11-spread-away-2pt5",
+          "outcomes": "[\"Spurs\", \"Celtics\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 595.490198,
+          "liquidity": "8461.1474",
+          "end_date": "2026-12-12T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11"
+        },
+        {
+          "market_id": "7698380",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-3.5)",
+          "slug": "nba-sas-bos-2026-12-11-spread-away-3pt5",
+          "outcomes": "[\"Spurs\", \"Celtics\"]",
+          "outcome_prices": "[\"0.45\", \"0.55\"]",
+          "volume_24h": 484.181972,
+          "liquidity": "7206.6852",
+          "end_date": "2026-12-12T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11"
+        },
+        {
+          "market_id": "7698392",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-1.5)",
+          "slug": "nba-sas-bos-2026-12-11-spread-away-1pt5",
+          "outcomes": "[\"Spurs\", \"Celtics\"]",
+          "outcome_prices": "[\"0.52\", \"0.48\"]",
+          "volume_24h": 395.681697,
+          "liquidity": "8801.3734",
+          "end_date": "2026-12-12T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11"
+        },
+        {
+          "market_id": "7698404",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-4.5)",
+          "slug": "nba-sas-bos-2026-12-11-spread-away-4pt5",
+          "outcomes": "[\"Spurs\", \"Celtics\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 287.841865,
+          "liquidity": "6773.9877",
+          "end_date": "2026-12-12T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11"
+        },
+        {
+          "market_id": "7698440",
+          "market_type": "spread",
+          "question": "Spread: Celtics (-1.5)",
+          "slug": "nba-sas-bos-2026-12-11-spread-home-1pt5",
+          "outcomes": "[\"Celtics\", \"Spurs\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 163.814286,
+          "liquidity": "6335.6313",
+          "end_date": "2026-12-12T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11"
+        },
+        {
+          "market_id": "7698542",
+          "market_type": "spread",
+          "question": "Spread: Celtics (-13.5)",
+          "slug": "nba-sas-bos-2026-12-11-spread-home-13pt5",
+          "outcomes": "[\"Celtics\", \"Spurs\"]",
+          "outcome_prices": "[\"0.13\", \"0.87\"]",
+          "volume_24h": 107,
+          "liquidity": "2688.7689",
+          "end_date": "2026-12-12T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11"
+        },
+        {
+          "market_id": "7698604",
+          "market_type": "spread",
+          "question": "Spread: Celtics (-15.5)",
+          "slug": "nba-sas-bos-2026-12-11-spread-home-15pt5",
+          "outcomes": "[\"Celtics\", \"Spurs\"]",
+          "outcome_prices": "[\"0.095\", \"0.905\"]",
+          "volume_24h": 58,
+          "liquidity": "2635.7721",
+          "end_date": "2026-12-12T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11"
+        },
+        {
+          "market_id": "7698371",
+          "market_type": "total",
+          "question": "Spurs vs. Celtics: O/U 211.5",
+          "slug": "nba-sas-bos-2026-12-11-total-211pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 327.6,
+          "liquidity": "10478.6941",
+          "end_date": "2026-12-12T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7698335\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Celtics\\\"]\",\"question\":\"Spurs vs. Celtics\"},{\"market_id\":\"7698368\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Celtics\\\"]\",\"question\":\"Spread: Spurs (-2.5)\"},{\"market_id\":\"7698380\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Celtics\\\"]\",\"question\":\"Spread: Spurs (-3.5)\"},{\"market_id\":\"7698392\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Celtics\\\"]\",\"question\":\"Spread: Spurs (-1.5)\"},{\"market_id\":\"7698404\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Celtics\\\"]\",\"question\":\"Spread: Spurs (-4.5)\"},{\"market_id\":\"7698440\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Spurs\\\"]\",\"question\":\"Spread: Celtics (-1.5)\"},{\"market_id\":\"7698542\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.13\\\", \\\"0.87\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Spurs\\\"]\",\"question\":\"Spread: Celtics (-13.5)\"},{\"market_id\":\"7698604\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Spurs\\\"]\",\"question\":\"Spread: Celtics (-15.5)\"},{\"market_id\":\"7698371\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Celtics: O/U 211.5\"}]"
     }
   ],
-  "last_updated": "2026-12-10T19:45:07.249323+00:00"
+  "last_updated": "2026-12-10T20:57:00.229481+00:00"
 }

@@ -214,7 +214,187 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-10T20:57:00.229481+00:00",
+      "minutes_to_tipoff": 363.0,
+      "injuries": [
+        {
+          "athlete_id": "3945274",
+          "name": "Luka Doncic",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-10T01:16Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
+          "long_comment": "Doncic will miss his third outing of the season due to a right calf contusion. Austin Reaves (heel) is off the injury report for Thursday, however, so he'll be tasked with leading the offense in Doncic's absence. Quentin Grimes and Collin Sexton should also see a bump in opportunities, with the former the likely candidate to join the first unit.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3133602",
+          "name": "Svi Mykhailiuk",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-10T01:34Z",
+          "return_date": "2026-12-12",
+          "short_comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
+          "long_comment": "This will be Mykhailiuk's fifth consecutive game on the inactive list. His next chance to suit up will come Saturday against the Nuggets.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4066336",
+          "name": "Lauri Markkanen",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-10T01:57Z",
+          "return_date": "2026-12-10",
+          "short_comment": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
+          "long_comment": "Markkanen was a limited participant during practice this week, and Utah has upgraded him to questionable for Thursday's road tilt in Los Angeles as a result. He's missed a little over a month of action due to a fractured right hand, as the talented forward last played against Dallas on Nov. 6. Markkanen should still be considered a long shot to play, however, but the questionable designation is undoubtedly a step in the right direction following a lengthy 15-game absence. We'll have to wait for the Jazz to provide a formal update on his recovery and potential return.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4277961",
+          "name": "Jaren Jackson Jr.",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-08T19:08Z",
+          "return_date": "2026-12-23",
+          "short_comment": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+          "long_comment": "It's the first sign of progression for Jackson, who has not yet been cleared for a full return to practice. This still marks a positive step in his recovery from the torn right MCL that was previously expected to sideline him for six-to-eight weeks, and the star big man could still be multiple weeks away from game action. Meanwhile, Jaxson Hayes remains worth holding in most fantasy leagues.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4432811",
+          "name": "Josh Green",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-05T21:34Z",
+          "return_date": "2026-12-16",
+          "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+          "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401937115",
+        "date": "2026-12-11T03:00Z",
+        "home_team": "LAL",
+        "away_team": "UTA",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3945274",
+            "name": "Luka Doncic",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-10T01:16Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
+            "long_comment": "Doncic will miss his third outing of the season due to a right calf contusion. Austin Reaves (heel) is off the injury report for Thursday, however, so he'll be tasked with leading the offense in Doncic's absence. Quentin Grimes and Collin Sexton should also see a bump in opportunities, with the former the likely candidate to join the first unit.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3133602",
+            "name": "Svi Mykhailiuk",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-10T01:34Z",
+            "return_date": "2026-12-12",
+            "short_comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
+            "long_comment": "This will be Mykhailiuk's fifth consecutive game on the inactive list. His next chance to suit up will come Saturday against the Nuggets.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4066336",
+            "name": "Lauri Markkanen",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-10T01:57Z",
+            "return_date": "2026-12-10",
+            "short_comment": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
+            "long_comment": "Markkanen was a limited participant during practice this week, and Utah has upgraded him to questionable for Thursday's road tilt in Los Angeles as a result. He's missed a little over a month of action due to a fractured right hand, as the talented forward last played against Dallas on Nov. 6. Markkanen should still be considered a long shot to play, however, but the questionable designation is undoubtedly a step in the right direction following a lengthy 15-game absence. We'll have to wait for the Jazz to provide a formal update on his recovery and potential return.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4277961",
+            "name": "Jaren Jackson Jr.",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-08T19:08Z",
+            "return_date": "2026-12-23",
+            "short_comment": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+            "long_comment": "It's the first sign of progression for Jackson, who has not yet been cleared for a full return to practice. This still marks a positive step in his recovery from the torn right MCL that was previously expected to sideline him for six-to-eight weeks, and the star big man could still be multiple weeks away from game action. Meanwhile, Jaxson Hayes remains worth holding in most fantasy leagues.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4432811",
+            "name": "Josh Green",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-05T21:34Z",
+            "return_date": "2026-12-16",
+            "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+            "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401937115",
+          "date": "2026-12-11T03:00Z",
+          "home_team": "LAL",
+          "away_team": "UTA",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-10T19:45:07.249323+00:00"
+  "last_updated": "2026-12-10T20:57:00.229481+00:00"
 }

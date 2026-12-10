@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T19:45:07.247875+00:00",
+  "last_updated": "2026-12-10T20:57:00.228647+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -303,6 +303,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4432166",
+      "name": "Cade Cunningham",
+      "team": "DET",
+      "team_name": "Detroit Pistons",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-10T20:24Z",
+      "return_date": "2026-12-27",
+      "short_comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
+      "long_comment": "Cunningham has already piled up seven consecutive absences for the Pistons, and he'll remain sidelined for another extended period of time. The superstar point guard's continued absence should keep more backcourt playmaking responsibilities available particularly for Daniss Jenkins and Ausar Thompson.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4433621",
       "name": "Jalen Duren",
       "team": "DET",
@@ -348,21 +363,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4432166",
-      "name": "Cade Cunningham",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Right",
-      "date": "2026-12-09T22:08Z",
-      "return_date": "2026-12-13",
-      "short_comment": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
-      "long_comment": "With Cunningham set to miss another game, Detroit will again be without its primary ball-handler and offensive engine. His continued absence should keep more backcourt playmaking duties available for the rest of the guard rotation, especially Daniss Jenkins and Ausar Thompson.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "2990962",
       "name": "Taurean Prince",
       "team": "DET",
@@ -372,7 +372,7 @@
       "type": "INJURY_STATUS_OUT",
       "side": "Right",
       "date": "2026-11-24T18:33Z",
-      "return_date": "2026-12-26",
+      "return_date": "2026-12-27",
       "short_comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
       "long_comment": "Prince last appeared in a game for Detroit on Nov. 14 and is now set to miss an extended period as he recovers from knee surgery. However, the veteran forward's absence shouldn't significantly impact Detroit's rotation.",
       "source": "ESPN"
@@ -528,21 +528,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "5060631",
-      "name": "Adou Thiero",
-      "team": "LAL",
-      "team_name": "Los Angeles Lakers",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-10T01:28Z",
-      "return_date": "2026-12-10",
-      "short_comment": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
-      "long_comment": "Thiero is battling an illness, leaving his status for Thursday's home tilt up in the air. Luka Doncic (calf) has already been ruled out, so if Thiero is able to suit up, he could get more burn off the Lakers' bench. If he can't play, his next opportunity to do so will come Monday against the Pelicans.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "3945274",
       "name": "Luka Doncic",
       "team": "LAL",
@@ -648,6 +633,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4277843",
+      "name": "Gary Trent Jr.",
+      "team": "MIL",
+      "team_name": "Milwaukee Bucks",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-10T20:48Z",
+      "return_date": "2026-12-12",
+      "short_comment": "Trent (adductor) is out for Thursday's game against Toronto.",
+      "long_comment": "With Trent sidelined, Milwaukee will be without a depth wing for Thursday's matchup. He has mostly worked in a limited role this season, so his absence is unlikely to result in a major fantasy ripple besides potentially leading to a few extra reserve minutes elsewhere in the rotation.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "3133628",
       "name": "Myles Turner",
       "team": "MIL",
@@ -668,28 +668,13 @@
       "team": "MIN",
       "team_name": "Minnesota Timberwolves",
       "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-10T01:43Z",
-      "return_date": "2026-12-10",
-      "short_comment": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
-      "long_comment": "Beringer has yet to miss a contest this season, but a sore left knee is threatening to change that for the 20-year-old Frenchman. If he's unable to suit up, Trey Lyles and Johni Broome could see an uptick in minutes, with the former likely to absorb the majority of them.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4432847",
-      "name": "Terrence Shannon Jr.",
-      "team": "MIN",
-      "team_name": "Minnesota Timberwolves",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-10T01:39Z",
-      "return_date": "2026-12-10",
-      "short_comment": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
-      "long_comment": "Shannon started the last five games with LaMelo Ball (ankle) sidelined, but the former is iffy to play in Sacramento due to a left knee contusion. Trey Lyles and Cody Williams could benefit from additional playing time if Shannon is forced to sit out. Over the five-game stretch as a starter, he's averaging 16.4 points, 3.0 rebounds, 3.2 assists, 1.0 steals and 1.8 triples in 31.0 minutes.",
+      "date": "2026-12-10T19:51Z",
+      "return_date": "2026-12-12",
+      "short_comment": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
+      "long_comment": "With Beringer unavailable after previously being listed as questionable for Thursday, Minnesota will be without its backup center. His absence could open up extra frontcourt minutes for Trey Lyles behind Rudy Gobert.",
       "source": "ESPN"
     },
     {
@@ -1050,6 +1035,21 @@
       "return_date": "2027-10-01",
       "short_comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
       "long_comment": "Hukporti went down with an Achilles injury in Monday's preseason opener against the Knicks, and an MRI has since revealed a rupture. He signed a one-year deal with the 76ers over the summer, so Hukporti will be an unrestricted free agent come season's end. With Hukporti's year already finished, Adem Bona (foot) should assume the backup center role behind Joel Embiid once healthy.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "3913174",
+      "name": "Luke Kennard",
+      "team": "PHX",
+      "team_name": "Phoenix Suns",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-10T20:48Z",
+      "return_date": "2026-12-10",
+      "short_comment": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",
+      "long_comment": "After not appearing on Phoenix's original injury report, Kennard's status is worth monitoring ahead of the Suns' next tipoff. If he's unavailable, the team could ask Jordan Goodwin to step up.",
       "source": "ESPN"
     },
     {

@@ -902,7 +902,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7469659\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.56\\\", \\\"0.44\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Raptors vs. Hornets\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T20:57:00.229481+00:00",
+      "markets": [
+        {
+          "market_id": "7469659",
+          "market_type": "moneyline",
+          "question": "Raptors vs. Hornets",
+          "slug": "nba-tor-cha-2026-12-14",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 10,
+          "liquidity": "7655.6737",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7469659\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Raptors vs. Hornets\"}]"
     }
   ],
-  "last_updated": "2026-12-10T19:45:07.249323+00:00"
+  "last_updated": "2026-12-10T20:57:00.229481+00:00"
 }
