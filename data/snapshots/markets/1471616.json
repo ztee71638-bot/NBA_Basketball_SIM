@@ -956,7 +956,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7412618\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Cavaliers\\\"]\",\"question\":\"Warriors vs. Cavaliers\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T16:20:47.126800+00:00",
+      "markets": [
+        {
+          "market_id": "7412618",
+          "market_type": "moneyline",
+          "question": "Warriors vs. Cavaliers",
+          "slug": "nba-gsw-cle-2026-12-12",
+          "outcomes": "[\"Warriors\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 601.113313,
+          "liquidity": "30066.0165",
+          "end_date": "2026-12-13T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-gsw-cle-2026-12-12"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7412618\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Cavaliers\\\"]\",\"question\":\"Warriors vs. Cavaliers\"}]"
     }
   ],
-  "last_updated": "2026-12-10T14:32:36.012512+00:00"
+  "last_updated": "2026-12-10T16:20:47.126800+00:00"
 }
