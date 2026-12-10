@@ -1082,7 +1082,133 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415562\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.785\\\", \\\"0.215\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Timberwolves vs. Kings\"},{\"market_id\":\"7714805\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Timberwolves (-9.5)\"},{\"market_id\":\"7714819\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Timberwolves (-11.5)\"},{\"market_id\":\"7714823\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Timberwolves (-7.5)\"},{\"market_id\":\"7714827\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Timberwolves (-12.5)\"},{\"market_id\":\"7714831\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.6\\\", \\\"0.4\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Timberwolves (-6.5)\"},{\"market_id\":\"7714870\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.17\\\", \\\"0.83\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Timberwolves (-21.5)\"},{\"market_id\":\"7714807\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Kings: O/U 217.5\"},{\"market_id\":\"7714813\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Kings: O/U 215.5\"},{\"market_id\":\"7714817\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Kings: O/U 219.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T08:58:27.172801+00:00",
+      "markets": [
+        {
+          "market_id": "7415562",
+          "market_type": "moneyline",
+          "question": "Timberwolves vs. Kings",
+          "slug": "nba-min-sac-2026-12-10",
+          "outcomes": "[\"Timberwolves\", \"Kings\"]",
+          "outcome_prices": "[\"0.785\", \"0.215\"]",
+          "volume_24h": 13341.584060999998,
+          "liquidity": "46057.8884",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-sac-2026-12-10"
+        },
+        {
+          "market_id": "7714805",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-9.5)",
+          "slug": "nba-min-sac-2026-12-10-spread-away-9pt5",
+          "outcomes": "[\"Timberwolves\", \"Kings\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 67.92156899999999,
+          "liquidity": "24541.4658",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-sac-2026-12-10"
+        },
+        {
+          "market_id": "7714819",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-11.5)",
+          "slug": "nba-min-sac-2026-12-10-spread-away-11pt5",
+          "outcomes": "[\"Timberwolves\", \"Kings\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 438,
+          "liquidity": "21948.4809",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-sac-2026-12-10"
+        },
+        {
+          "market_id": "7714823",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-7.5)",
+          "slug": "nba-min-sac-2026-12-10-spread-away-7pt5",
+          "outcomes": "[\"Timberwolves\", \"Kings\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 27.35,
+          "liquidity": "20270.4754",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-sac-2026-12-10"
+        },
+        {
+          "market_id": "7714827",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-12.5)",
+          "slug": "nba-min-sac-2026-12-10-spread-away-12pt5",
+          "outcomes": "[\"Timberwolves\", \"Kings\"]",
+          "outcome_prices": "[\"0.4\", \"0.6\"]",
+          "volume_24h": 3,
+          "liquidity": "12691.0481",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-sac-2026-12-10"
+        },
+        {
+          "market_id": "7714831",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-6.5)",
+          "slug": "nba-min-sac-2026-12-10-spread-away-6pt5",
+          "outcomes": "[\"Timberwolves\", \"Kings\"]",
+          "outcome_prices": "[\"0.605\", \"0.395\"]",
+          "volume_24h": 11,
+          "liquidity": "12184.6588",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-sac-2026-12-10"
+        },
+        {
+          "market_id": "7714870",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-21.5)",
+          "slug": "nba-min-sac-2026-12-10-spread-away-21pt5",
+          "outcomes": "[\"Timberwolves\", \"Kings\"]",
+          "outcome_prices": "[\"0.185\", \"0.815\"]",
+          "volume_24h": 100,
+          "liquidity": "8705.4053",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-sac-2026-12-10"
+        },
+        {
+          "market_id": "7714807",
+          "market_type": "total",
+          "question": "Timberwolves vs. Kings: O/U 217.5",
+          "slug": "nba-min-sac-2026-12-10-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 2849.892438,
+          "liquidity": "20694.3081",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-sac-2026-12-10"
+        },
+        {
+          "market_id": "7714813",
+          "market_type": "total",
+          "question": "Timberwolves vs. Kings: O/U 215.5",
+          "slug": "nba-min-sac-2026-12-10-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 895.07079,
+          "liquidity": "18194.4763",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-sac-2026-12-10"
+        },
+        {
+          "market_id": "7714817",
+          "market_type": "total",
+          "question": "Timberwolves vs. Kings: O/U 219.5",
+          "slug": "nba-min-sac-2026-12-10-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 3928.305009,
+          "liquidity": "18764.3681",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-sac-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415562\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.785\\\", \\\"0.215\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Timberwolves vs. Kings\"},{\"market_id\":\"7714805\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Timberwolves (-9.5)\"},{\"market_id\":\"7714819\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Timberwolves (-11.5)\"},{\"market_id\":\"7714823\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Timberwolves (-7.5)\"},{\"market_id\":\"7714827\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Timberwolves (-12.5)\"},{\"market_id\":\"7714831\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Timberwolves (-6.5)\"},{\"market_id\":\"7714870\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Timberwolves (-21.5)\"},{\"market_id\":\"7714807\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Kings: O/U 217.5\"},{\"market_id\":\"7714813\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Kings: O/U 215.5\"},{\"market_id\":\"7714817\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Kings: O/U 219.5\"}]"
     }
   ],
-  "last_updated": "2026-12-10T06:32:54.576802+00:00"
+  "last_updated": "2026-12-10T08:58:27.172801+00:00"
 }

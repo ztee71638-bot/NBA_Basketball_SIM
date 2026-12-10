@@ -11882,7 +11882,217 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415563\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.785\\\", \\\"0.215\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Rockets vs. Clippers\"},{\"market_id\":\"7698585\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-9.5)\"},{\"market_id\":\"7698603\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-8.5)\"},{\"market_id\":\"7698611\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-11.5)\"},{\"market_id\":\"7698635\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-6.5)\"},{\"market_id\":\"7698675\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-15.5)\"},{\"market_id\":\"7698687\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-17.5)\"},{\"market_id\":\"7698735\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.115\\\", \\\"0.885\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Clippers (-6.5)\"},{\"market_id\":\"7698741\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.07\\\", \\\"0.93\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-27.5)\"},{\"market_id\":\"7698753\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.05\\\", \\\"0.95\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-29.5)\"},{\"market_id\":\"7698588\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Clippers: O/U 220.5\"},{\"market_id\":\"7698607\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Clippers: O/U 222.5\"},{\"market_id\":\"7698623\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Clippers: O/U 224.5\"},{\"market_id\":\"7698684\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Clippers: O/U 232.5\"},{\"market_id\":\"7708020\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Clippers: O/U 221.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T08:58:27.172801+00:00",
+      "markets": [
+        {
+          "market_id": "7415563",
+          "market_type": "moneyline",
+          "question": "Rockets vs. Clippers",
+          "slug": "nba-hou-lac-2026-12-10",
+          "outcomes": "[\"Rockets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.785\", \"0.215\"]",
+          "volume_24h": 5088.772156,
+          "liquidity": "58576.89",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698585",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-9.5)",
+          "slug": "nba-hou-lac-2026-12-10-spread-away-9pt5",
+          "outcomes": "[\"Rockets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 438.646456,
+          "liquidity": "44681.493",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698603",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-8.5)",
+          "slug": "nba-hou-lac-2026-12-10-spread-away-8pt5",
+          "outcomes": "[\"Rockets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 279.95,
+          "liquidity": "32178.8352",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698611",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-11.5)",
+          "slug": "nba-hou-lac-2026-12-10-spread-away-11pt5",
+          "outcomes": "[\"Rockets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 2.586207,
+          "liquidity": "28883.4595",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698619",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-7.5)",
+          "slug": "nba-hou-lac-2026-12-10-spread-away-7pt5",
+          "outcomes": "[\"Rockets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 839.761963,
+          "liquidity": "29690.0833",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698635",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-6.5)",
+          "slug": "nba-hou-lac-2026-12-10-spread-away-6pt5",
+          "outcomes": "[\"Rockets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 14.285715,
+          "liquidity": "28163.4603",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698675",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-15.5)",
+          "slug": "nba-hou-lac-2026-12-10-spread-away-15pt5",
+          "outcomes": "[\"Rockets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.31\", \"0.69\"]",
+          "volume_24h": 1.42857,
+          "liquidity": "18765.4246",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698687",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-17.5)",
+          "slug": "nba-hou-lac-2026-12-10-spread-away-17pt5",
+          "outcomes": "[\"Rockets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.255\", \"0.745\"]",
+          "volume_24h": 5,
+          "liquidity": "19317.9534",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698735",
+          "market_type": "spread",
+          "question": "Spread: Clippers (-6.5)",
+          "slug": "nba-hou-lac-2026-12-10-spread-home-6pt5",
+          "outcomes": "[\"Clippers\", \"Rockets\"]",
+          "outcome_prices": "[\"0.115\", \"0.885\"]",
+          "volume_24h": 775.510001,
+          "liquidity": "15961.0496",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698741",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-27.5)",
+          "slug": "nba-hou-lac-2026-12-10-spread-away-27pt5",
+          "outcomes": "[\"Rockets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.07\", \"0.93\"]",
+          "volume_24h": 2487.272543,
+          "liquidity": "15263.6377",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698753",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-29.5)",
+          "slug": "nba-hou-lac-2026-12-10-spread-away-29pt5",
+          "outcomes": "[\"Rockets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.05\", \"0.95\"]",
+          "volume_24h": 1471.975498,
+          "liquidity": "16106.0461",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698765",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-31.5)",
+          "slug": "nba-hou-lac-2026-12-10-spread-away-31pt5",
+          "outcomes": "[\"Rockets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.0375\", \"0.9625\"]",
+          "volume_24h": 7.134043,
+          "liquidity": "15089.55054",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698588",
+          "market_type": "total",
+          "question": "Rockets vs. Clippers: O/U 220.5",
+          "slug": "nba-hou-lac-2026-12-10-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 215.9,
+          "liquidity": "25219.5991",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698607",
+          "market_type": "total",
+          "question": "Rockets vs. Clippers: O/U 222.5",
+          "slug": "nba-hou-lac-2026-12-10-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 98.218889,
+          "liquidity": "26677.2187",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698623",
+          "market_type": "total",
+          "question": "Rockets vs. Clippers: O/U 224.5",
+          "slug": "nba-hou-lac-2026-12-10-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 6.818182,
+          "liquidity": "24938.4501",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7698684",
+          "market_type": "total",
+          "question": "Rockets vs. Clippers: O/U 232.5",
+          "slug": "nba-hou-lac-2026-12-10-total-232pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.27\", \"0.73\"]",
+          "volume_24h": 5.172414,
+          "liquidity": "18645.7865",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        },
+        {
+          "market_id": "7708020",
+          "market_type": "total",
+          "question": "Rockets vs. Clippers: O/U 221.5",
+          "slug": "nba-hou-lac-2026-12-10-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 20,
+          "liquidity": "32370.0143",
+          "end_date": "2026-12-11T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415563\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.785\\\", \\\"0.215\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Rockets vs. Clippers\"},{\"market_id\":\"7698585\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-9.5)\"},{\"market_id\":\"7698603\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-8.5)\"},{\"market_id\":\"7698611\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-11.5)\"},{\"market_id\":\"7698619\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-7.5)\"},{\"market_id\":\"7698635\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-6.5)\"},{\"market_id\":\"7698675\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-15.5)\"},{\"market_id\":\"7698687\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-17.5)\"},{\"market_id\":\"7698735\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.115\\\", \\\"0.885\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Clippers (-6.5)\"},{\"market_id\":\"7698741\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.07\\\", \\\"0.93\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-27.5)\"},{\"market_id\":\"7698753\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.05\\\", \\\"0.95\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-29.5)\"},{\"market_id\":\"7698765\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0375\\\", \\\"0.9625\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Rockets (-31.5)\"},{\"market_id\":\"7698588\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Clippers: O/U 220.5\"},{\"market_id\":\"7698607\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Clippers: O/U 222.5\"},{\"market_id\":\"7698623\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Clippers: O/U 224.5\"},{\"market_id\":\"7698684\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.27\\\", \\\"0.73\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Clippers: O/U 232.5\"},{\"market_id\":\"7708020\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Clippers: O/U 221.5\"}]"
     }
   ],
-  "last_updated": "2026-12-10T06:32:54.576802+00:00"
+  "last_updated": "2026-12-10T08:58:27.172801+00:00"
 }
