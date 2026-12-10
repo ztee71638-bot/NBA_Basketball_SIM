@@ -154,7 +154,157 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-10T22:15:42.394241+00:00",
+      "minutes_to_tipoff": 104.3,
+      "injuries": [
+        {
+          "athlete_id": "5061575",
+          "name": "Kon Knueppel",
+          "team": "CHA",
+          "team_name": "Charlotte Hornets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-08T20:35Z",
+          "return_date": "2026-12-16",
+          "short_comment": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
+          "long_comment": "With Knueppel still working back from the left hamstring strain he suffered in November, this update from the Hornets points to positive movement in his recovery but doesn't quite establish a return date. His progression to individual work suggests he remains in the rehab phase rather than being close to game action, so Charlotte may still be without him for multiple weeks. Grayson Allen should be rostered in most fantasy leagues while Knueppel is on the mend.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "2528426",
+          "name": "Jordan Clarkson",
+          "team": "NY",
+          "team_name": "New York Knicks",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-09T22:10Z",
+          "return_date": "2026-12-12",
+          "short_comment": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
+          "long_comment": "Clarkson will miss his fourth consecutive game due to right plantar fasciitis Thursday. Landry Shamet will continue earning more minutes with Clarkson on the shelf.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3934719",
+          "name": "OG Anunoby",
+          "team": "NY",
+          "team_name": "New York Knicks",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-10T21:45Z",
+          "return_date": "2026-12-12",
+          "short_comment": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
+          "long_comment": "Despite logging back-to-back full practices, Anunoby won't suit up Thursday due to hamstring soreness. Mohamed Diawara could draw a second consecutive start, though Landry Shamet could see the larger rise in playing time off the bench.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4897943",
+          "name": "Dalton Knecht",
+          "team": "NY",
+          "team_name": "New York Knicks",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Left",
+          "date": "2026-12-07T16:31Z",
+          "return_date": "2026-12-11",
+          "short_comment": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
+          "long_comment": "Knecht provided a spark off the bench, knocking down two triples while collecting seven rebounds in limited action. The second-year wing made efficient use of his opportunities, but his 16-minute workload highlights the challenges of carving out consistent production in New York's crowded rotation. He remains a situational fantasy option unless his role expands.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401937107",
+        "date": "2026-12-11T00:00Z",
+        "home_team": "CHA",
+        "away_team": "NYK",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "5061575",
+            "name": "Kon Knueppel",
+            "team": "CHA",
+            "team_name": "Charlotte Hornets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-08T20:35Z",
+            "return_date": "2026-12-16",
+            "short_comment": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
+            "long_comment": "With Knueppel still working back from the left hamstring strain he suffered in November, this update from the Hornets points to positive movement in his recovery but doesn't quite establish a return date. His progression to individual work suggests he remains in the rehab phase rather than being close to game action, so Charlotte may still be without him for multiple weeks. Grayson Allen should be rostered in most fantasy leagues while Knueppel is on the mend.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "2528426",
+            "name": "Jordan Clarkson",
+            "team": "NY",
+            "team_name": "New York Knicks",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-09T22:10Z",
+            "return_date": "2026-12-12",
+            "short_comment": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
+            "long_comment": "Clarkson will miss his fourth consecutive game due to right plantar fasciitis Thursday. Landry Shamet will continue earning more minutes with Clarkson on the shelf.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3934719",
+            "name": "OG Anunoby",
+            "team": "NY",
+            "team_name": "New York Knicks",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-10T21:45Z",
+            "return_date": "2026-12-12",
+            "short_comment": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
+            "long_comment": "Despite logging back-to-back full practices, Anunoby won't suit up Thursday due to hamstring soreness. Mohamed Diawara could draw a second consecutive start, though Landry Shamet could see the larger rise in playing time off the bench.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4897943",
+            "name": "Dalton Knecht",
+            "team": "NY",
+            "team_name": "New York Knicks",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Left",
+            "date": "2026-12-07T16:31Z",
+            "return_date": "2026-12-11",
+            "short_comment": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
+            "long_comment": "Knecht provided a spark off the bench, knocking down two triples while collecting seven rebounds in limited action. The second-year wing made efficient use of his opportunities, but his 16-minute workload highlights the challenges of carving out consistent production in New York's crowded rotation. He remains a situational fantasy option unless his role expands.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401937107",
+          "date": "2026-12-11T00:00Z",
+          "home_team": "CHA",
+          "away_team": "NYK",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-10T16:20:47.126800+00:00"
+  "last_updated": "2026-12-10T22:15:42.394241+00:00"
 }
