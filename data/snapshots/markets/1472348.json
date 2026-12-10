@@ -3506,7 +3506,253 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415557\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Heat\\\"]\",\"question\":\"Cavaliers vs. Heat\"},{\"market_id\":\"7712537\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-1.5)\"},{\"market_id\":\"7712540\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-2.5)\"},{\"market_id\":\"7712546\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-3.5)\"},{\"market_id\":\"7712552\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Cavaliers (-1.5)\"},{\"market_id\":\"7712558\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-4.5)\"},{\"market_id\":\"7712564\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Cavaliers (-2.5)\"},{\"market_id\":\"7712570\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-5.5)\"},{\"market_id\":\"7712583\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-6.5)\"},{\"market_id\":\"7712593\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-7.5)\"},{\"market_id\":\"7712611\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.21\\\", \\\"0.79\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-11.5)\"},{\"market_id\":\"7712538\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 237.5\"},{\"market_id\":\"7712543\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 235.5\"},{\"market_id\":\"7712549\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 239.5\"},{\"market_id\":\"7712555\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.54\\\", \\\"0.46\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 233.5\"},{\"market_id\":\"7712561\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 241.5\"},{\"market_id\":\"7712567\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 231.5\"},{\"market_id\":\"7712580\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.62\\\", \\\"0.38\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 229.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T06:32:54.576802+00:00",
+      "markets": [
+        {
+          "market_id": "7415557",
+          "market_type": "moneyline",
+          "question": "Cavaliers vs. Heat",
+          "slug": "nba-cle-mia-2026-12-10",
+          "outcomes": "[\"Cavaliers\", \"Heat\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 22991.246873,
+          "liquidity": "62563.6089",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712537",
+          "market_type": "spread",
+          "question": "Spread: Heat (-1.5)",
+          "slug": "nba-cle-mia-2026-12-10-spread-home-1pt5",
+          "outcomes": "[\"Heat\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 458.639609,
+          "liquidity": "32336.6327",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712540",
+          "market_type": "spread",
+          "question": "Spread: Heat (-2.5)",
+          "slug": "nba-cle-mia-2026-12-10-spread-home-2pt5",
+          "outcomes": "[\"Heat\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 457.318924,
+          "liquidity": "29076.1792",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712546",
+          "market_type": "spread",
+          "question": "Spread: Heat (-3.5)",
+          "slug": "nba-cle-mia-2026-12-10-spread-home-3pt5",
+          "outcomes": "[\"Heat\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 586.103102,
+          "liquidity": "29073.678",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712552",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-1.5)",
+          "slug": "nba-cle-mia-2026-12-10-spread-away-1pt5",
+          "outcomes": "[\"Cavaliers\", \"Heat\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 513.136133,
+          "liquidity": "26141.6559",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712558",
+          "market_type": "spread",
+          "question": "Spread: Heat (-4.5)",
+          "slug": "nba-cle-mia-2026-12-10-spread-home-4pt5",
+          "outcomes": "[\"Heat\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 455.977704,
+          "liquidity": "23076.551",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712564",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-2.5)",
+          "slug": "nba-cle-mia-2026-12-10-spread-away-2pt5",
+          "outcomes": "[\"Cavaliers\", \"Heat\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 446.098697,
+          "liquidity": "21879.4761",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712570",
+          "market_type": "spread",
+          "question": "Spread: Heat (-5.5)",
+          "slug": "nba-cle-mia-2026-12-10-spread-home-5pt5",
+          "outcomes": "[\"Heat\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 5,
+          "liquidity": "17984.3605",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712583",
+          "market_type": "spread",
+          "question": "Spread: Heat (-6.5)",
+          "slug": "nba-cle-mia-2026-12-10-spread-home-6pt5",
+          "outcomes": "[\"Heat\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.345\", \"0.655\"]",
+          "volume_24h": 55,
+          "liquidity": "18165.9234",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712593",
+          "market_type": "spread",
+          "question": "Spread: Heat (-7.5)",
+          "slug": "nba-cle-mia-2026-12-10-spread-home-7pt5",
+          "outcomes": "[\"Heat\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.315\", \"0.685\"]",
+          "volume_24h": 5,
+          "liquidity": "18235.5815",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712611",
+          "market_type": "spread",
+          "question": "Spread: Heat (-11.5)",
+          "slug": "nba-cle-mia-2026-12-10-spread-home-11pt5",
+          "outcomes": "[\"Heat\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.215\", \"0.785\"]",
+          "volume_24h": 15.35,
+          "liquidity": "13265.5677",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712538",
+          "market_type": "total",
+          "question": "Cavaliers vs. Heat: O/U 237.5",
+          "slug": "nba-cle-mia-2026-12-10-total-237pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 379.108351,
+          "liquidity": "28018.9108",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712543",
+          "market_type": "total",
+          "question": "Cavaliers vs. Heat: O/U 235.5",
+          "slug": "nba-cle-mia-2026-12-10-total-235pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 315.715816,
+          "liquidity": "32131.6557",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712549",
+          "market_type": "total",
+          "question": "Cavaliers vs. Heat: O/U 239.5",
+          "slug": "nba-cle-mia-2026-12-10-total-239pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 525.449492,
+          "liquidity": "18422.2583",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712555",
+          "market_type": "total",
+          "question": "Cavaliers vs. Heat: O/U 233.5",
+          "slug": "nba-cle-mia-2026-12-10-total-233pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 64.04,
+          "liquidity": "27526.3727",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712561",
+          "market_type": "total",
+          "question": "Cavaliers vs. Heat: O/U 241.5",
+          "slug": "nba-cle-mia-2026-12-10-total-241pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.365\", \"0.635\"]",
+          "volume_24h": 2.5,
+          "liquidity": "17690.8771",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712567",
+          "market_type": "total",
+          "question": "Cavaliers vs. Heat: O/U 231.5",
+          "slug": "nba-cle-mia-2026-12-10-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.585\", \"0.415\"]",
+          "volume_24h": 65.99000000000001,
+          "liquidity": "19891.4065",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7712580",
+          "market_type": "total",
+          "question": "Cavaliers vs. Heat: O/U 229.5",
+          "slug": "nba-cle-mia-2026-12-10-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.625\", \"0.375\"]",
+          "volume_24h": 749.253403,
+          "liquidity": "19407.9294",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7717079",
+          "market_type": "total",
+          "question": "Cavaliers vs. Heat: O/U 236.5",
+          "slug": "nba-cle-mia-2026-12-10-total-236pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 2.083334,
+          "liquidity": "11871.4739",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        },
+        {
+          "market_id": "7717274",
+          "market_type": "total",
+          "question": "Jaylon Tyson: 3-Pointers Made O/U 1.5",
+          "slug": "nba-cle-mia-2026-12-10-threes-jaylon-tyson-1pt5",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcome_prices": "[\"0.26\", \"0.74\"]",
+          "volume_24h": 29.888890000000004,
+          "liquidity": "1257.413",
+          "end_date": "2026-12-11T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-mia-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415557\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Heat\\\"]\",\"question\":\"Cavaliers vs. Heat\"},{\"market_id\":\"7712537\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-1.5)\"},{\"market_id\":\"7712540\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-2.5)\"},{\"market_id\":\"7712546\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-3.5)\"},{\"market_id\":\"7712552\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Cavaliers (-1.5)\"},{\"market_id\":\"7712558\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-4.5)\"},{\"market_id\":\"7712564\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Cavaliers (-2.5)\"},{\"market_id\":\"7712570\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-5.5)\"},{\"market_id\":\"7712583\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-6.5)\"},{\"market_id\":\"7712593\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-7.5)\"},{\"market_id\":\"7712611\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.215\\\", \\\"0.785\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Heat (-11.5)\"},{\"market_id\":\"7712538\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 237.5\"},{\"market_id\":\"7712543\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 235.5\"},{\"market_id\":\"7712549\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 239.5\"},{\"market_id\":\"7712555\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 233.5\"},{\"market_id\":\"7712561\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 241.5\"},{\"market_id\":\"7712567\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 231.5\"},{\"market_id\":\"7712580\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.625\\\", \\\"0.375\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 229.5\"},{\"market_id\":\"7717079\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Heat: O/U 236.5\"},{\"market_id\":\"7717274\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Jaylon Tyson: 3-Pointers Made O/U 1.5\"}]"
     }
   ],
-  "last_updated": "2026-12-10T04:42:28.059706+00:00"
+  "last_updated": "2026-12-10T06:32:54.576802+00:00"
 }

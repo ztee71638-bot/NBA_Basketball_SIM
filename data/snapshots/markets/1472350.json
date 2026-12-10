@@ -13340,7 +13340,277 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415559\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Thunder vs. Suns\"},{\"market_id\":\"7698367\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.53\\\", \\\"0.47\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Thunder (-2.5)\"},{\"market_id\":\"7698373\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Thunder (-3.5)\"},{\"market_id\":\"7698379\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Thunder (-1.5)\"},{\"market_id\":\"7698385\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Thunder (-4.5)\"},{\"market_id\":\"7698391\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Thunder (-5.5)\"},{\"market_id\":\"7698499\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.08\\\", \\\"0.92\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Thunder\\\"]\",\"question\":\"Spread: Suns (-15.5)\"},{\"market_id\":\"7698370\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 222.5\"},{\"market_id\":\"7698376\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 220.5\"},{\"market_id\":\"7698382\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 224.5\"},{\"market_id\":\"7698388\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 218.5\"},{\"market_id\":\"7698394\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 226.5\"},{\"market_id\":\"7698400\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 216.5\"},{\"market_id\":\"7698412\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 214.5\"},{\"market_id\":\"7698430\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 232.5\"},{\"market_id\":\"7698448\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.765\\\", \\\"0.235\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 208.5\"},{\"market_id\":\"7698484\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.86\\\", \\\"0.14\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 202.5\"},{\"market_id\":\"7698514\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.08\\\", \\\"0.92\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 246.5\"},{\"market_id\":\"7698538\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 250.5\"},{\"market_id\":\"7706346\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 221.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T06:32:54.576802+00:00",
+      "markets": [
+        {
+          "market_id": "7415559",
+          "market_type": "moneyline",
+          "question": "Thunder vs. Suns",
+          "slug": "nba-okc-phx-2026-12-10",
+          "outcomes": "[\"Thunder\", \"Suns\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 5368.237117,
+          "liquidity": "90038.5736",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698367",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-2.5)",
+          "slug": "nba-okc-phx-2026-12-10-spread-away-2pt5",
+          "outcomes": "[\"Thunder\", \"Suns\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 430.27689399999997,
+          "liquidity": "44939.0461",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698373",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-3.5)",
+          "slug": "nba-okc-phx-2026-12-10-spread-away-3pt5",
+          "outcomes": "[\"Thunder\", \"Suns\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 168.153847,
+          "liquidity": "58339.3379",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698379",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-1.5)",
+          "slug": "nba-okc-phx-2026-12-10-spread-away-1pt5",
+          "outcomes": "[\"Thunder\", \"Suns\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 66.273334,
+          "liquidity": "43823.1925",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698385",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-4.5)",
+          "slug": "nba-okc-phx-2026-12-10-spread-away-4pt5",
+          "outcomes": "[\"Thunder\", \"Suns\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 431.860001,
+          "liquidity": "45472.2415",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698391",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-5.5)",
+          "slug": "nba-okc-phx-2026-12-10-spread-away-5pt5",
+          "outcomes": "[\"Thunder\", \"Suns\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 3117.805515,
+          "liquidity": "49013.1281",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698409",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-7.5)",
+          "slug": "nba-okc-phx-2026-12-10-spread-away-7pt5",
+          "outcomes": "[\"Thunder\", \"Suns\"]",
+          "outcome_prices": "[\"0.355\", \"0.645\"]",
+          "volume_24h": 161,
+          "liquidity": "29977.8327",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698427",
+          "market_type": "spread",
+          "question": "Spread: Suns (-3.5)",
+          "slug": "nba-okc-phx-2026-12-10-spread-home-3pt5",
+          "outcomes": "[\"Suns\", \"Thunder\"]",
+          "outcome_prices": "[\"0.325\", \"0.675\"]",
+          "volume_24h": 5,
+          "liquidity": "30519.052",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698499",
+          "market_type": "spread",
+          "question": "Spread: Suns (-15.5)",
+          "slug": "nba-okc-phx-2026-12-10-spread-home-15pt5",
+          "outcomes": "[\"Suns\", \"Thunder\"]",
+          "outcome_prices": "[\"0.08\", \"0.92\"]",
+          "volume_24h": 8,
+          "liquidity": "22017.4827",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698370",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 222.5",
+          "slug": "nba-okc-phx-2026-12-10-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 25.382979,
+          "liquidity": "38573.696",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698376",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 220.5",
+          "slug": "nba-okc-phx-2026-12-10-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 3670.1231389999994,
+          "liquidity": "49614.6143",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698382",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 224.5",
+          "slug": "nba-okc-phx-2026-12-10-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 3439.702438,
+          "liquidity": "33643.7283",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698388",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 218.5",
+          "slug": "nba-okc-phx-2026-12-10-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 775.890529,
+          "liquidity": "39260.8631",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698394",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 226.5",
+          "slug": "nba-okc-phx-2026-12-10-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 205,
+          "liquidity": "32562.3329",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698400",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 216.5",
+          "slug": "nba-okc-phx-2026-12-10-total-216pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.61\", \"0.39\"]",
+          "volume_24h": 131.774194,
+          "liquidity": "28667.6554",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698412",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 214.5",
+          "slug": "nba-okc-phx-2026-12-10-total-214pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.65\", \"0.35\"]",
+          "volume_24h": 224.439394,
+          "liquidity": "29470.0842",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698430",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 232.5",
+          "slug": "nba-okc-phx-2026-12-10-total-232pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.255\", \"0.745\"]",
+          "volume_24h": 211,
+          "liquidity": "30489.9094",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698448",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 208.5",
+          "slug": "nba-okc-phx-2026-12-10-total-208pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.77\", \"0.23\"]",
+          "volume_24h": 12,
+          "liquidity": "29783.4924",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698484",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 202.5",
+          "slug": "nba-okc-phx-2026-12-10-total-202pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.855\", \"0.145\"]",
+          "volume_24h": 103.092766,
+          "liquidity": "20872.235",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698514",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 246.5",
+          "slug": "nba-okc-phx-2026-12-10-total-246pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.08\", \"0.92\"]",
+          "volume_24h": 5,
+          "liquidity": "22223.804",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7698538",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 250.5",
+          "slug": "nba-okc-phx-2026-12-10-total-250pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.055\", \"0.945\"]",
+          "volume_24h": 5.208325,
+          "liquidity": "22491.3429",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        },
+        {
+          "market_id": "7706346",
+          "market_type": "total",
+          "question": "Thunder vs. Suns: O/U 221.5",
+          "slug": "nba-okc-phx-2026-12-10-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 258.328616,
+          "liquidity": "31820.9926",
+          "end_date": "2026-12-11T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phx-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415559\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Thunder vs. Suns\"},{\"market_id\":\"7698367\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Thunder (-2.5)\"},{\"market_id\":\"7698373\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Thunder (-3.5)\"},{\"market_id\":\"7698379\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Thunder (-1.5)\"},{\"market_id\":\"7698385\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Thunder (-4.5)\"},{\"market_id\":\"7698391\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Thunder (-5.5)\"},{\"market_id\":\"7698409\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Thunder (-7.5)\"},{\"market_id\":\"7698427\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.325\\\", \\\"0.675\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Thunder\\\"]\",\"question\":\"Spread: Suns (-3.5)\"},{\"market_id\":\"7698499\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.08\\\", \\\"0.92\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Thunder\\\"]\",\"question\":\"Spread: Suns (-15.5)\"},{\"market_id\":\"7698370\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 222.5\"},{\"market_id\":\"7698376\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 220.5\"},{\"market_id\":\"7698382\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 224.5\"},{\"market_id\":\"7698388\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 218.5\"},{\"market_id\":\"7698394\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 226.5\"},{\"market_id\":\"7698400\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 216.5\"},{\"market_id\":\"7698412\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.65\\\", \\\"0.35\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 214.5\"},{\"market_id\":\"7698430\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 232.5\"},{\"market_id\":\"7698448\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.77\\\", \\\"0.23\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 208.5\"},{\"market_id\":\"7698484\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.855\\\", \\\"0.145\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 202.5\"},{\"market_id\":\"7698514\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.08\\\", \\\"0.92\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 246.5\"},{\"market_id\":\"7698538\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 250.5\"},{\"market_id\":\"7706346\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Suns: O/U 221.5\"}]"
     }
   ],
-  "last_updated": "2026-12-10T04:42:28.059706+00:00"
+  "last_updated": "2026-12-10T06:32:54.576802+00:00"
 }
