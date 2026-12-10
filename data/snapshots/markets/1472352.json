@@ -6422,7 +6422,193 @@
         }
       ],
       "signature": "[{\"market_id\":\"7415561\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Lakers\\\"]\",\"question\":\"Jazz vs. Lakers\"},{\"market_id\":\"7715253\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-6.5)\"},{\"market_id\":\"7715257\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-5.5)\"},{\"market_id\":\"7715267\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-7.5)\"},{\"market_id\":\"7715276\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-4.5)\"},{\"market_id\":\"7715284\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-8.5)\"},{\"market_id\":\"7715307\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.63\\\", \\\"0.37\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-2.5)\"},{\"market_id\":\"7715254\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Lakers: O/U 223.5\"},{\"market_id\":\"7715262\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Lakers: O/U 221.5\"},{\"market_id\":\"7715272\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Lakers: O/U 225.5\"},{\"market_id\":\"7715316\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Lakers: O/U 231.5\"},{\"market_id\":\"7718710\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Lakers: O/U 222.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T14:32:36.012512+00:00",
+      "markets": [
+        {
+          "market_id": "7415561",
+          "market_type": "moneyline",
+          "question": "Jazz vs. Lakers",
+          "slug": "nba-uta-lal-2026-12-10",
+          "outcomes": "[\"Jazz\", \"Lakers\"]",
+          "outcome_prices": "[\"0.315\", \"0.685\"]",
+          "volume_24h": 48604.59407500001,
+          "liquidity": "92721.6923",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7715253",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-6.5)",
+          "slug": "nba-uta-lal-2026-12-10-spread-home-6pt5",
+          "outcomes": "[\"Lakers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 550.607844,
+          "liquidity": "83275.9711",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7715257",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-5.5)",
+          "slug": "nba-uta-lal-2026-12-10-spread-home-5pt5",
+          "outcomes": "[\"Lakers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 329.397828,
+          "liquidity": "43558.7446",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7715267",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-7.5)",
+          "slug": "nba-uta-lal-2026-12-10-spread-home-7pt5",
+          "outcomes": "[\"Lakers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 4551.176765,
+          "liquidity": "36487.3065",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7715276",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-4.5)",
+          "slug": "nba-uta-lal-2026-12-10-spread-home-4pt5",
+          "outcomes": "[\"Lakers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 384.152514,
+          "liquidity": "35960.0922",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7715284",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-8.5)",
+          "slug": "nba-uta-lal-2026-12-10-spread-home-8pt5",
+          "outcomes": "[\"Lakers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 3895.925173,
+          "liquidity": "37523.0073",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7715292",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-3.5)",
+          "slug": "nba-uta-lal-2026-12-10-spread-home-3pt5",
+          "outcomes": "[\"Lakers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.605\", \"0.395\"]",
+          "volume_24h": 408.081966,
+          "liquidity": "27916.8228",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7715307",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-2.5)",
+          "slug": "nba-uta-lal-2026-12-10-spread-home-2pt5",
+          "outcomes": "[\"Lakers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.625\", \"0.375\"]",
+          "volume_24h": 188,
+          "liquidity": "20203.1377",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7715254",
+          "market_type": "total",
+          "question": "Jazz vs. Lakers: O/U 223.5",
+          "slug": "nba-uta-lal-2026-12-10-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 7718.414734,
+          "liquidity": "35839.7278",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7715262",
+          "market_type": "total",
+          "question": "Jazz vs. Lakers: O/U 221.5",
+          "slug": "nba-uta-lal-2026-12-10-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 3957.30575,
+          "liquidity": "36440.1208",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7715272",
+          "market_type": "total",
+          "question": "Jazz vs. Lakers: O/U 225.5",
+          "slug": "nba-uta-lal-2026-12-10-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.43\", \"0.57\"]",
+          "volume_24h": 19.49,
+          "liquidity": "30327.4528",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7715280",
+          "market_type": "total",
+          "question": "Jazz vs. Lakers: O/U 219.5",
+          "slug": "nba-uta-lal-2026-12-10-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 3.508772,
+          "liquidity": "30240.1908",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7715316",
+          "market_type": "total",
+          "question": "Jazz vs. Lakers: O/U 231.5",
+          "slug": "nba-uta-lal-2026-12-10-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.315\", \"0.685\"]",
+          "volume_24h": 5,
+          "liquidity": "22128.4369",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7717084",
+          "market_type": "total",
+          "question": "Quentin Grimes: 3-Pointers Made O/U 1.5",
+          "slug": "nba-uta-lal-2026-12-10-threes-quentin-grimes-1pt5",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcome_prices": "[\"0.31\", \"0.69\"]",
+          "volume_24h": 427.26,
+          "liquidity": "294.508",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        },
+        {
+          "market_id": "7718710",
+          "market_type": "total",
+          "question": "Jazz vs. Lakers: O/U 222.5",
+          "slug": "nba-uta-lal-2026-12-10-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 18,
+          "liquidity": "44802.6615",
+          "end_date": "2026-12-11T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-lal-2026-12-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7415561\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Lakers\\\"]\",\"question\":\"Jazz vs. Lakers\"},{\"market_id\":\"7715253\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-6.5)\"},{\"market_id\":\"7715257\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-5.5)\"},{\"market_id\":\"7715267\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-7.5)\"},{\"market_id\":\"7715276\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-4.5)\"},{\"market_id\":\"7715284\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-8.5)\"},{\"market_id\":\"7715292\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-3.5)\"},{\"market_id\":\"7715307\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.625\\\", \\\"0.375\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Lakers (-2.5)\"},{\"market_id\":\"7715254\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Lakers: O/U 223.5\"},{\"market_id\":\"7715262\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Lakers: O/U 221.5\"},{\"market_id\":\"7715272\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Lakers: O/U 225.5\"},{\"market_id\":\"7715280\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Lakers: O/U 219.5\"},{\"market_id\":\"7715316\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Lakers: O/U 231.5\"},{\"market_id\":\"7717084\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Quentin Grimes: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7718710\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Lakers: O/U 222.5\"}]"
     }
   ],
-  "last_updated": "2026-12-10T12:29:48.222030+00:00"
+  "last_updated": "2026-12-10T14:32:36.012512+00:00"
 }

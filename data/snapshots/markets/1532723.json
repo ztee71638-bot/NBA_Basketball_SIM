@@ -10844,7 +10844,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7698335\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Celtics\\\"]\",\"question\":\"Spurs vs. Celtics\"},{\"market_id\":\"7698371\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Celtics: O/U 211.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-10T14:32:36.012512+00:00",
+      "markets": [
+        {
+          "market_id": "7698335",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Celtics",
+          "slug": "nba-sas-bos-2026-12-11",
+          "outcomes": "[\"Spurs\", \"Celtics\"]",
+          "outcome_prices": "[\"0.585\", \"0.415\"]",
+          "volume_24h": 10293.35273,
+          "liquidity": "22434.6623",
+          "end_date": "2026-12-12T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11"
+        },
+        {
+          "market_id": "7698371",
+          "market_type": "total",
+          "question": "Spurs vs. Celtics: O/U 211.5",
+          "slug": "nba-sas-bos-2026-12-11-total-211pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.53\", \"0.47\"]",
+          "volume_24h": 323.6,
+          "liquidity": "2502.696",
+          "end_date": "2026-12-12T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7698335\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Celtics\\\"]\",\"question\":\"Spurs vs. Celtics\"},{\"market_id\":\"7698371\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.53\\\", \\\"0.47\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Celtics: O/U 211.5\"}]"
     }
   ],
-  "last_updated": "2026-12-10T04:42:28.059706+00:00"
+  "last_updated": "2026-12-10T14:32:36.012512+00:00"
 }
