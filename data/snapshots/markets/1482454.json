@@ -578,7 +578,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7469697\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Rockets\\\"]\",\"question\":\"Knicks vs. Rockets\"}]"
+    },
+    {
+      "captured_at": "2026-12-11T11:52:24.539155+00:00",
+      "markets": [
+        {
+          "market_id": "7469697",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Rockets",
+          "slug": "nba-nyk-hou-2026-12-14",
+          "outcomes": "[\"Knicks\", \"Rockets\"]",
+          "outcome_prices": "[\"0.35\", \"0.65\"]",
+          "volume_24h": 60,
+          "liquidity": "20494.1686",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7469697\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Rockets\\\"]\",\"question\":\"Knicks vs. Rockets\"}]"
     }
   ],
-  "last_updated": "2026-12-11T10:15:25.888630+00:00"
+  "last_updated": "2026-12-11T11:52:24.539155+00:00"
 }
