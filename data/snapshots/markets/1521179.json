@@ -434,7 +434,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7651703\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.205\\\", \\\"0.795\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Magic\\\"]\",\"question\":\"Kings vs. Magic\"}]"
+    },
+    {
+      "captured_at": "2026-12-11T06:21:56.934687+00:00",
+      "markets": [
+        {
+          "market_id": "7651703",
+          "market_type": "moneyline",
+          "question": "Kings vs. Magic",
+          "slug": "nba-sac-orl-2026-12-21",
+          "outcomes": "[\"Kings\", \"Magic\"]",
+          "outcome_prices": "[\"0.225\", \"0.775\"]",
+          "volume_24h": null,
+          "liquidity": "193.4284",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-orl-2026-12-21"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7651703\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Magic\\\"]\",\"question\":\"Kings vs. Magic\"}]"
     }
   ],
-  "last_updated": "2026-12-11T04:35:22.503034+00:00"
+  "last_updated": "2026-12-11T06:21:56.934687+00:00"
 }
