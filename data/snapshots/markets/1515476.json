@@ -488,7 +488,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7626538\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.78\\\", \\\"0.22\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Pelicans\\\"]\",\"question\":\"Spurs vs. Pelicans\"}]"
+    },
+    {
+      "captured_at": "2026-12-11T08:28:13.138661+00:00",
+      "markets": [
+        {
+          "market_id": "7626538",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Pelicans",
+          "slug": "nba-sas-nop-2026-12-20",
+          "outcomes": "[\"Spurs\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.8\", \"0.2\"]",
+          "volume_24h": null,
+          "liquidity": "394.3359",
+          "end_date": "2026-12-21T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-nop-2026-12-20"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7626538\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.8\\\", \\\"0.2\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Pelicans\\\"]\",\"question\":\"Spurs vs. Pelicans\"}]"
     }
   ],
-  "last_updated": "2026-12-11T06:21:56.934687+00:00"
+  "last_updated": "2026-12-11T08:28:13.138661+00:00"
 }
