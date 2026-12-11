@@ -614,7 +614,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526270\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.67\\\", \\\"0.33\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Knicks vs. Pelicans\"}]"
+    },
+    {
+      "captured_at": "2026-12-11T20:53:46.186943+00:00",
+      "markets": [
+        {
+          "market_id": "7526270",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Pelicans",
+          "slug": "nba-nyk-nop-2026-12-16",
+          "outcomes": "[\"Knicks\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.675\", \"0.325\"]",
+          "volume_24h": null,
+          "liquidity": "14332.8786",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526270\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.675\\\", \\\"0.325\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Knicks vs. Pelicans\"}]"
     }
   ],
-  "last_updated": "2026-12-11T19:44:13.494603+00:00"
+  "last_updated": "2026-12-11T20:53:46.186943+00:00"
 }
