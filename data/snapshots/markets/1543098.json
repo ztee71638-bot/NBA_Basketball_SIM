@@ -146,7 +146,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7739331\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Knicks\\\"]\",\"question\":\"Spurs vs. Knicks\"}]"
+    },
+    {
+      "captured_at": "2026-12-11T22:00:24.340958+00:00",
+      "markets": [
+        {
+          "market_id": "7739331",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Knicks",
+          "slug": "nba-sas-nyk-2026-12-25",
+          "outcomes": "[\"Spurs\", \"Knicks\"]",
+          "outcome_prices": "[\"0.54\", \"0.46\"]",
+          "volume_24h": null,
+          "liquidity": "2663.7235",
+          "end_date": "2026-12-25T17:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-nyk-2026-12-25"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7739331\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.54\\\", \\\"0.46\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Knicks\\\"]\",\"question\":\"Spurs vs. Knicks\"}]"
     }
   ],
-  "last_updated": "2026-12-11T20:53:46.186943+00:00"
+  "last_updated": "2026-12-11T22:00:24.340958+00:00"
 }

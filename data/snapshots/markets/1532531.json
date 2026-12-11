@@ -146,7 +146,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7697922\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.66\\\", \\\"0.34\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"76ers\\\"]\",\"question\":\"Rockets vs. 76ers\"}]"
+    },
+    {
+      "captured_at": "2026-12-11T22:00:24.340958+00:00",
+      "markets": [
+        {
+          "market_id": "7697922",
+          "market_type": "moneyline",
+          "question": "Rockets vs. 76ers",
+          "slug": "nba-hou-phi-2026-12-23",
+          "outcomes": "[\"Rockets\", \"76ers\"]",
+          "outcome_prices": "[\"0.645\", \"0.355\"]",
+          "volume_24h": null,
+          "liquidity": "554.9151",
+          "end_date": "2026-12-24T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-phi-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697922\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"76ers\\\"]\",\"question\":\"Rockets vs. 76ers\"}]"
     }
   ],
-  "last_updated": "2026-12-11T16:45:06.839425+00:00"
+  "last_updated": "2026-12-11T22:00:24.340958+00:00"
 }
