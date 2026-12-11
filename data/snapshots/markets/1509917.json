@@ -506,7 +506,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7597024\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.42\\\", \\\"0.58\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Nuggets\\\"]\",\"question\":\"Lakers vs. Nuggets\"}]"
+    },
+    {
+      "captured_at": "2026-12-11T13:23:20.698906+00:00",
+      "markets": [
+        {
+          "market_id": "7597024",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Nuggets",
+          "slug": "nba-lal-den-2026-12-19",
+          "outcomes": "[\"Lakers\", \"Nuggets\"]",
+          "outcome_prices": "[\"0.43\", \"0.57\"]",
+          "volume_24h": null,
+          "liquidity": "142.7693",
+          "end_date": "2026-12-20T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-den-2026-12-19"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7597024\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Nuggets\\\"]\",\"question\":\"Lakers vs. Nuggets\"}]"
     }
   ],
-  "last_updated": "2026-12-11T08:28:13.138661+00:00"
+  "last_updated": "2026-12-11T13:23:20.698906+00:00"
 }
