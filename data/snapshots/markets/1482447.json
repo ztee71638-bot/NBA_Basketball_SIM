@@ -1388,7 +1388,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7469670\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.63\\\", \\\"0.37\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Magic\\\"]\",\"question\":\"76ers vs. Magic\"}]"
+    },
+    {
+      "captured_at": "2026-12-11T23:10:00.939496+00:00",
+      "markets": [
+        {
+          "market_id": "7469670",
+          "market_type": "moneyline",
+          "question": "76ers vs. Magic",
+          "slug": "nba-phi-orl-2026-12-14",
+          "outcomes": "[\"76ers\", \"Magic\"]",
+          "outcome_prices": "[\"0.635\", \"0.365\"]",
+          "volume_24h": 278.358077,
+          "liquidity": "22190.813",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-orl-2026-12-14"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7469670\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.635\\\", \\\"0.365\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Magic\\\"]\",\"question\":\"76ers vs. Magic\"}]"
     }
   ],
-  "last_updated": "2026-12-11T22:00:24.340958+00:00"
+  "last_updated": "2026-12-11T23:10:00.939496+00:00"
 }

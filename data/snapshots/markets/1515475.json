@@ -668,7 +668,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7626531\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Hawks\\\"]\",\"question\":\"Thunder vs. Hawks\"}]"
+    },
+    {
+      "captured_at": "2026-12-11T23:10:00.939496+00:00",
+      "markets": [
+        {
+          "market_id": "7626531",
+          "market_type": "moneyline",
+          "question": "Thunder vs. Hawks",
+          "slug": "nba-okc-atl-2026-12-20",
+          "outcomes": "[\"Thunder\", \"Hawks\"]",
+          "outcome_prices": "[\"0.585\", \"0.415\"]",
+          "volume_24h": null,
+          "liquidity": "649.9968",
+          "end_date": "2026-12-21T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-atl-2026-12-20"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7626531\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Hawks\\\"]\",\"question\":\"Thunder vs. Hawks\"}]"
     }
   ],
-  "last_updated": "2026-12-11T19:44:13.494603+00:00"
+  "last_updated": "2026-12-11T23:10:00.939496+00:00"
 }
