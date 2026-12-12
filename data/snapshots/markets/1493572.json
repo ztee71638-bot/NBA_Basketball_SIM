@@ -596,7 +596,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526278\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.24\\\", \\\"0.76\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Thunder\\\"]\",\"question\":\"Kings vs. Thunder\"}]"
+    },
+    {
+      "captured_at": "2026-12-12T03:27:05.672153+00:00",
+      "markets": [
+        {
+          "market_id": "7526278",
+          "market_type": "moneyline",
+          "question": "Kings vs. Thunder",
+          "slug": "nba-sac-okc-2026-12-16",
+          "outcomes": "[\"Kings\", \"Thunder\"]",
+          "outcome_prices": "[\"0.245\", \"0.755\"]",
+          "volume_24h": null,
+          "liquidity": "17918.2288",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-okc-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526278\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Thunder\\\"]\",\"question\":\"Kings vs. Thunder\"}]"
     }
   ],
-  "last_updated": "2026-12-12T01:58:33.089258+00:00"
+  "last_updated": "2026-12-12T03:27:05.672153+00:00"
 }
