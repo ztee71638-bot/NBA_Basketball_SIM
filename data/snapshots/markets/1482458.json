@@ -1568,7 +1568,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7469711\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Lakers\\\"]\",\"question\":\"Pelicans vs. Lakers\"}]"
+    },
+    {
+      "captured_at": "2026-12-12T14:51:48.428289+00:00",
+      "markets": [
+        {
+          "market_id": "7469711",
+          "market_type": "moneyline",
+          "question": "Pelicans vs. Lakers",
+          "slug": "nba-nop-lal-2026-12-14",
+          "outcomes": "[\"Pelicans\", \"Lakers\"]",
+          "outcome_prices": "[\"0.21\", \"0.79\"]",
+          "volume_24h": 2166.0817250000005,
+          "liquidity": "10648.256",
+          "end_date": "2026-12-15T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-lal-2026-12-14"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7469711\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.21\\\", \\\"0.79\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Lakers\\\"]\",\"question\":\"Pelicans vs. Lakers\"}]"
     }
   ],
-  "last_updated": "2026-12-12T13:34:31.141234+00:00"
+  "last_updated": "2026-12-12T14:51:48.428289+00:00"
 }
