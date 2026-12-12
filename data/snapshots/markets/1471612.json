@@ -8888,7 +8888,181 @@
         }
       ],
       "signature": "[{\"market_id\":\"7412604\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Grizzlies\\\"]\",\"question\":\"Bucks vs. Grizzlies\"},{\"market_id\":\"7747838\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-10.5)\"},{\"market_id\":\"7747842\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-9.5)\"},{\"market_id\":\"7747851\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-8.5)\"},{\"market_id\":\"7747859\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-7.5)\"},{\"market_id\":\"7747895\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-18.5)\"},{\"market_id\":\"7747899\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-20.5)\"},{\"market_id\":\"7747939\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0465\\\", \\\"0.9535\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-30.5)\"},{\"market_id\":\"7747840\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Grizzlies: O/U 227.5\"},{\"market_id\":\"7747845\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Grizzlies: O/U 225.5\"},{\"market_id\":\"7747861\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Grizzlies: O/U 221.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-12T08:19:12.009945+00:00",
+      "markets": [
+        {
+          "market_id": "7412604",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Grizzlies",
+          "slug": "nba-mil-mem-2026-12-12",
+          "outcomes": "[\"Bucks\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.225\", \"0.775\"]",
+          "volume_24h": 8412.689771,
+          "liquidity": "79951.3474",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747838",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-10.5)",
+          "slug": "nba-mil-mem-2026-12-12-spread-home-10pt5",
+          "outcomes": "[\"Grizzlies\", \"Bucks\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 100,
+          "liquidity": "35490.5816",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747842",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-9.5)",
+          "slug": "nba-mil-mem-2026-12-12-spread-home-9pt5",
+          "outcomes": "[\"Grizzlies\", \"Bucks\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 74.050737,
+          "liquidity": "40666.9623",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747851",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-8.5)",
+          "slug": "nba-mil-mem-2026-12-12-spread-home-8pt5",
+          "outcomes": "[\"Grizzlies\", \"Bucks\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 6239.43182,
+          "liquidity": "40775.1939",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747859",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-7.5)",
+          "slug": "nba-mil-mem-2026-12-12-spread-home-7pt5",
+          "outcomes": "[\"Grizzlies\", \"Bucks\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 571.086669,
+          "liquidity": "36742.8808",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747883",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-4.5)",
+          "slug": "nba-mil-mem-2026-12-12-spread-home-4pt5",
+          "outcomes": "[\"Grizzlies\", \"Bucks\"]",
+          "outcome_prices": "[\"0.66\", \"0.34\"]",
+          "volume_24h": 4.25373,
+          "liquidity": "21469.0211",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747895",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-18.5)",
+          "slug": "nba-mil-mem-2026-12-12-spread-home-18pt5",
+          "outcomes": "[\"Grizzlies\", \"Bucks\"]",
+          "outcome_prices": "[\"0.245\", \"0.755\"]",
+          "volume_24h": 5,
+          "liquidity": "24197.8295",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747899",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-20.5)",
+          "slug": "nba-mil-mem-2026-12-12-spread-home-20pt5",
+          "outcomes": "[\"Grizzlies\", \"Bucks\"]",
+          "outcome_prices": "[\"0.185\", \"0.815\"]",
+          "volume_24h": 364.035712,
+          "liquidity": "18789.6786",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747939",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-30.5)",
+          "slug": "nba-mil-mem-2026-12-12-spread-home-30pt5",
+          "outcomes": "[\"Grizzlies\", \"Bucks\"]",
+          "outcome_prices": "[\"0.0515\", \"0.9485\"]",
+          "volume_24h": 630,
+          "liquidity": "16916.28766",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747947",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-32.5)",
+          "slug": "nba-mil-mem-2026-12-12-spread-home-32pt5",
+          "outcomes": "[\"Grizzlies\", \"Bucks\"]",
+          "outcome_prices": "[\"0.036\", \"0.964\"]",
+          "volume_24h": 2.044908,
+          "liquidity": "15839.21608",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747840",
+          "market_type": "total",
+          "question": "Bucks vs. Grizzlies: O/U 227.5",
+          "slug": "nba-mil-mem-2026-12-12-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 1056.154093,
+          "liquidity": "33508.011",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747845",
+          "market_type": "total",
+          "question": "Bucks vs. Grizzlies: O/U 225.5",
+          "slug": "nba-mil-mem-2026-12-12-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 279.953297,
+          "liquidity": "37248.4351",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747853",
+          "market_type": "total",
+          "question": "Bucks vs. Grizzlies: O/U 223.5",
+          "slug": "nba-mil-mem-2026-12-12-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 70,
+          "liquidity": "33572.3555",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        },
+        {
+          "market_id": "7747861",
+          "market_type": "total",
+          "question": "Bucks vs. Grizzlies: O/U 221.5",
+          "slug": "nba-mil-mem-2026-12-12-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 19,
+          "liquidity": "23846.4637",
+          "end_date": "2026-12-12T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-mem-2026-12-12"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7412604\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Grizzlies\\\"]\",\"question\":\"Bucks vs. Grizzlies\"},{\"market_id\":\"7747838\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-10.5)\"},{\"market_id\":\"7747842\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-9.5)\"},{\"market_id\":\"7747851\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-8.5)\"},{\"market_id\":\"7747859\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-7.5)\"},{\"market_id\":\"7747883\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.66\\\", \\\"0.34\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-4.5)\"},{\"market_id\":\"7747895\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-18.5)\"},{\"market_id\":\"7747899\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-20.5)\"},{\"market_id\":\"7747939\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0515\\\", \\\"0.9485\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-30.5)\"},{\"market_id\":\"7747947\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.036\\\", \\\"0.964\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Grizzlies (-32.5)\"},{\"market_id\":\"7747840\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Grizzlies: O/U 227.5\"},{\"market_id\":\"7747845\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Grizzlies: O/U 225.5\"},{\"market_id\":\"7747853\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Grizzlies: O/U 223.5\"},{\"market_id\":\"7747861\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Grizzlies: O/U 221.5\"}]"
     }
   ],
-  "last_updated": "2026-12-12T06:29:23.203620+00:00"
+  "last_updated": "2026-12-12T08:19:12.009945+00:00"
 }
