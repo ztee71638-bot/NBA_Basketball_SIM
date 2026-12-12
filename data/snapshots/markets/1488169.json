@@ -848,7 +848,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7495618\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.69\\\", \\\"0.31\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spurs vs. Cavaliers\"}]"
+    },
+    {
+      "captured_at": "2026-12-12T04:59:10.489429+00:00",
+      "markets": [
+        {
+          "market_id": "7495618",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Cavaliers",
+          "slug": "nba-sas-cle-2026-12-15",
+          "outcomes": "[\"Spurs\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.625\", \"0.375\"]",
+          "volume_24h": 22,
+          "liquidity": "21372.6609",
+          "end_date": "2026-12-16T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-cle-2026-12-15"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7495618\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.625\\\", \\\"0.375\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spurs vs. Cavaliers\"}]"
     }
   ],
-  "last_updated": "2026-12-12T03:27:05.672153+00:00"
+  "last_updated": "2026-12-12T04:59:10.489429+00:00"
 }
