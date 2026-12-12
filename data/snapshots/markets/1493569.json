@@ -686,7 +686,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526269\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Grizzlies\\\"]\",\"question\":\"Heat vs. Grizzlies\"}]"
+    },
+    {
+      "captured_at": "2026-12-12T01:58:33.089258+00:00",
+      "markets": [
+        {
+          "market_id": "7526269",
+          "market_type": "moneyline",
+          "question": "Heat vs. Grizzlies",
+          "slug": "nba-mia-mem-2026-12-16",
+          "outcomes": "[\"Heat\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": null,
+          "liquidity": "7335.0569",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-mem-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526269\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Grizzlies\\\"]\",\"question\":\"Heat vs. Grizzlies\"}]"
     }
   ],
-  "last_updated": "2026-12-12T00:13:13.925903+00:00"
+  "last_updated": "2026-12-12T01:58:33.089258+00:00"
 }

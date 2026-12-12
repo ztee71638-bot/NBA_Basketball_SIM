@@ -776,7 +776,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526283\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.13\\\", \\\"0.87\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Bucks vs. Rockets\"}]"
+    },
+    {
+      "captured_at": "2026-12-12T01:58:33.089258+00:00",
+      "markets": [
+        {
+          "market_id": "7526283",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Rockets",
+          "slug": "nba-mil-hou-2026-12-16",
+          "outcomes": "[\"Bucks\", \"Rockets\"]",
+          "outcome_prices": "[\"0.135\", \"0.865\"]",
+          "volume_24h": null,
+          "liquidity": "6992.3129",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526283\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Bucks vs. Rockets\"}]"
     }
   ],
-  "last_updated": "2026-12-11T15:09:40.041193+00:00"
+  "last_updated": "2026-12-12T01:58:33.089258+00:00"
 }
