@@ -1,0 +1,190 @@
+{
+  "game_id": "401910096",
+  "game_date": "2026-12-13T02:30Z",
+  "home_team": "UTAH",
+  "away_team": "DEN",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-12T19:35:03.145114+00:00",
+      "minutes_to_tipoff": 414.9,
+      "injuries": [
+        {
+          "athlete_id": "4592427",
+          "name": "Spencer Jones",
+          "team": "DEN",
+          "team_name": "Denver Nuggets",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-02T22:45Z",
+          "return_date": "2026-12-17",
+          "short_comment": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
+          "long_comment": "Jones is dealing with a thumb sprain, and it sounds like Denver wants him to head for further testing. As a result, the swingman could be facing a multi-week absence. Julian Strawther is worth considering in deeper fantasy leagues while Jones is on the mend.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3102530",
+          "name": "Jusuf Nurkic",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "C",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-12T00:10Z",
+          "return_date": "2026-12-12",
+          "short_comment": "Nurkic is questionable for Saturday's game against the Nuggets due to an illness.",
+          "long_comment": "We'll have a better idea on Nurkic's status based on his activity level at shootaround, but if he's forced to the sidelines, Jaxson Hayes would likely return to the starting lineup. There would also be more minutes available for Mo Bamba and Kyle Filipowski.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3133602",
+          "name": "Svi Mykhailiuk",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-12T00:14Z",
+          "return_date": "2026-12-12",
+          "short_comment": "Mykhailiuk (calf) is listed as questionable for Saturday's game against the Nuggets.",
+          "long_comment": "Mykhailiuk has been upgraded to questionable for the first time since he picked up a left calf strain on Nov. 28. He's missed five consecutive outings due to the injury, and if he's forced to miss a sixth one Saturday, Mykhailiuk's next chance to play will come against the Timberwolves on Monday.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4277961",
+          "name": "Jaren Jackson Jr.",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-08T19:08Z",
+          "return_date": "2026-12-23",
+          "short_comment": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+          "long_comment": "It's the first sign of progression for Jackson, who has not yet been cleared for a full return to practice. This still marks a positive step in his recovery from the torn right MCL that was previously expected to sideline him for six-to-eight weeks, and the star big man could still be multiple weeks away from game action. Meanwhile, Jaxson Hayes remains worth holding in most fantasy leagues.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4432811",
+          "name": "Josh Green",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-05T21:34Z",
+          "return_date": "2026-12-16",
+          "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+          "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910096",
+        "date": "2026-12-13T02:30Z",
+        "home_team": "UTA",
+        "away_team": "DEN",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4592427",
+            "name": "Spencer Jones",
+            "team": "DEN",
+            "team_name": "Denver Nuggets",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-02T22:45Z",
+            "return_date": "2026-12-17",
+            "short_comment": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
+            "long_comment": "Jones is dealing with a thumb sprain, and it sounds like Denver wants him to head for further testing. As a result, the swingman could be facing a multi-week absence. Julian Strawther is worth considering in deeper fantasy leagues while Jones is on the mend.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3102530",
+            "name": "Jusuf Nurkic",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "C",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-12T00:10Z",
+            "return_date": "2026-12-12",
+            "short_comment": "Nurkic is questionable for Saturday's game against the Nuggets due to an illness.",
+            "long_comment": "We'll have a better idea on Nurkic's status based on his activity level at shootaround, but if he's forced to the sidelines, Jaxson Hayes would likely return to the starting lineup. There would also be more minutes available for Mo Bamba and Kyle Filipowski.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3133602",
+            "name": "Svi Mykhailiuk",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-12T00:14Z",
+            "return_date": "2026-12-12",
+            "short_comment": "Mykhailiuk (calf) is listed as questionable for Saturday's game against the Nuggets.",
+            "long_comment": "Mykhailiuk has been upgraded to questionable for the first time since he picked up a left calf strain on Nov. 28. He's missed five consecutive outings due to the injury, and if he's forced to miss a sixth one Saturday, Mykhailiuk's next chance to play will come against the Timberwolves on Monday.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4277961",
+            "name": "Jaren Jackson Jr.",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-08T19:08Z",
+            "return_date": "2026-12-23",
+            "short_comment": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+            "long_comment": "It's the first sign of progression for Jackson, who has not yet been cleared for a full return to practice. This still marks a positive step in his recovery from the torn right MCL that was previously expected to sideline him for six-to-eight weeks, and the star big man could still be multiple weeks away from game action. Meanwhile, Jaxson Hayes remains worth holding in most fantasy leagues.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4432811",
+            "name": "Josh Green",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-05T21:34Z",
+            "return_date": "2026-12-16",
+            "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+            "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910096",
+          "date": "2026-12-13T02:30Z",
+          "home_team": "UTA",
+          "away_team": "DEN",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-12T19:35:03.145114+00:00"
+}
