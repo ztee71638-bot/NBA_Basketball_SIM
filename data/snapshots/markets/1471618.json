@@ -11276,7 +11276,217 @@
         }
       ],
       "signature": "[{\"market_id\":\"7412628\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Heat\\\"]\",\"question\":\"Knicks vs. Heat\"},{\"market_id\":\"7747839\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-3.5)\"},{\"market_id\":\"7747843\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-2.5)\"},{\"market_id\":\"7747848\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-4.5)\"},{\"market_id\":\"7747852\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-1.5)\"},{\"market_id\":\"7747856\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-5.5)\"},{\"market_id\":\"7747860\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-6.5)\"},{\"market_id\":\"7747864\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-7.5)\"},{\"market_id\":\"7747872\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-8.5)\"},{\"market_id\":\"7747888\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.24\\\", \\\"0.76\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-11.5)\"},{\"market_id\":\"7747940\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.07\\\", \\\"0.93\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Knicks (-18.5)\"},{\"market_id\":\"7747971\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0735\\\", \\\"0.9265\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Knicks (-22.5)\"},{\"market_id\":\"7747841\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Heat: O/U 226.5\"},{\"market_id\":\"7747846\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Heat: O/U 224.5\"},{\"market_id\":\"7747854\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Heat: O/U 222.5\"},{\"market_id\":\"7748889\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Heat: O/U 225.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-12T10:58:05.298515+00:00",
+      "markets": [
+        {
+          "market_id": "7412628",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Heat",
+          "slug": "nba-nyk-mia-2026-12-12",
+          "outcomes": "[\"Knicks\", \"Heat\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 13710.446226,
+          "liquidity": "54470.5819",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747839",
+          "market_type": "spread",
+          "question": "Spread: Heat (-3.5)",
+          "slug": "nba-nyk-mia-2026-12-12-spread-home-3pt5",
+          "outcomes": "[\"Heat\", \"Knicks\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 1026.092004,
+          "liquidity": "28771.8619",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747843",
+          "market_type": "spread",
+          "question": "Spread: Heat (-2.5)",
+          "slug": "nba-nyk-mia-2026-12-12-spread-home-2pt5",
+          "outcomes": "[\"Heat\", \"Knicks\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 778.177243,
+          "liquidity": "42591.1315",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747848",
+          "market_type": "spread",
+          "question": "Spread: Heat (-4.5)",
+          "slug": "nba-nyk-mia-2026-12-12-spread-home-4pt5",
+          "outcomes": "[\"Heat\", \"Knicks\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 268.189405,
+          "liquidity": "25799.4526",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747852",
+          "market_type": "spread",
+          "question": "Spread: Heat (-1.5)",
+          "slug": "nba-nyk-mia-2026-12-12-spread-home-1pt5",
+          "outcomes": "[\"Heat\", \"Knicks\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 263.02679400000005,
+          "liquidity": "28676.0125",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747856",
+          "market_type": "spread",
+          "question": "Spread: Heat (-5.5)",
+          "slug": "nba-nyk-mia-2026-12-12-spread-home-5pt5",
+          "outcomes": "[\"Heat\", \"Knicks\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 5,
+          "liquidity": "14155.7998",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747860",
+          "market_type": "spread",
+          "question": "Spread: Heat (-6.5)",
+          "slug": "nba-nyk-mia-2026-12-12-spread-home-6pt5",
+          "outcomes": "[\"Heat\", \"Knicks\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 367.931537,
+          "liquidity": "13011.7159",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747864",
+          "market_type": "spread",
+          "question": "Spread: Heat (-7.5)",
+          "slug": "nba-nyk-mia-2026-12-12-spread-home-7pt5",
+          "outcomes": "[\"Heat\", \"Knicks\"]",
+          "outcome_prices": "[\"0.345\", \"0.655\"]",
+          "volume_24h": 716.7605110000001,
+          "liquidity": "13348.9385",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747868",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-1.5)",
+          "slug": "nba-nyk-mia-2026-12-12-spread-away-1pt5",
+          "outcomes": "[\"Knicks\", \"Heat\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 3.603447,
+          "liquidity": "24862.0594",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747872",
+          "market_type": "spread",
+          "question": "Spread: Heat (-8.5)",
+          "slug": "nba-nyk-mia-2026-12-12-spread-home-8pt5",
+          "outcomes": "[\"Heat\", \"Knicks\"]",
+          "outcome_prices": "[\"0.305\", \"0.695\"]",
+          "volume_24h": 5,
+          "liquidity": "11889.088",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747888",
+          "market_type": "spread",
+          "question": "Spread: Heat (-11.5)",
+          "slug": "nba-nyk-mia-2026-12-12-spread-home-11pt5",
+          "outcomes": "[\"Heat\", \"Knicks\"]",
+          "outcome_prices": "[\"0.245\", \"0.755\"]",
+          "volume_24h": 6,
+          "liquidity": "8948.8961",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747940",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-18.5)",
+          "slug": "nba-nyk-mia-2026-12-12-spread-away-18pt5",
+          "outcomes": "[\"Knicks\", \"Heat\"]",
+          "outcome_prices": "[\"0.08\", \"0.92\"]",
+          "volume_24h": 5.15788,
+          "liquidity": "5950.0879",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747971",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-22.5)",
+          "slug": "nba-nyk-mia-2026-12-12-spread-away-22pt5",
+          "outcomes": "[\"Knicks\", \"Heat\"]",
+          "outcome_prices": "[\"0.067\", \"0.933\"]",
+          "volume_24h": 2.0408,
+          "liquidity": "3581.99427",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747841",
+          "market_type": "total",
+          "question": "Knicks vs. Heat: O/U 226.5",
+          "slug": "nba-nyk-mia-2026-12-12-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.44\", \"0.56\"]",
+          "volume_24h": 224,
+          "liquidity": "18954.6005",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747846",
+          "market_type": "total",
+          "question": "Knicks vs. Heat: O/U 224.5",
+          "slug": "nba-nyk-mia-2026-12-12-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 1234.425042,
+          "liquidity": "22016.536",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7747854",
+          "market_type": "total",
+          "question": "Knicks vs. Heat: O/U 222.5",
+          "slug": "nba-nyk-mia-2026-12-12-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 246,
+          "liquidity": "19333.1632",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        },
+        {
+          "market_id": "7748889",
+          "market_type": "total",
+          "question": "Knicks vs. Heat: O/U 225.5",
+          "slug": "nba-nyk-mia-2026-12-12-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 160,
+          "liquidity": "24101.7416",
+          "end_date": "2026-12-13T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-mia-2026-12-12"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7412628\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Heat\\\"]\",\"question\":\"Knicks vs. Heat\"},{\"market_id\":\"7747839\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-3.5)\"},{\"market_id\":\"7747843\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-2.5)\"},{\"market_id\":\"7747848\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-4.5)\"},{\"market_id\":\"7747852\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-1.5)\"},{\"market_id\":\"7747856\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-5.5)\"},{\"market_id\":\"7747860\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-6.5)\"},{\"market_id\":\"7747864\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-7.5)\"},{\"market_id\":\"7747868\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Knicks (-1.5)\"},{\"market_id\":\"7747872\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-8.5)\"},{\"market_id\":\"7747888\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Heat (-11.5)\"},{\"market_id\":\"7747940\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.08\\\", \\\"0.92\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Knicks (-18.5)\"},{\"market_id\":\"7747971\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.067\\\", \\\"0.933\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Knicks (-22.5)\"},{\"market_id\":\"7747841\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Heat: O/U 226.5\"},{\"market_id\":\"7747846\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Heat: O/U 224.5\"},{\"market_id\":\"7747854\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Heat: O/U 222.5\"},{\"market_id\":\"7748889\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Heat: O/U 225.5\"}]"
     }
   ],
-  "last_updated": "2026-12-12T09:53:33.616093+00:00"
+  "last_updated": "2026-12-12T10:58:05.298515+00:00"
 }
