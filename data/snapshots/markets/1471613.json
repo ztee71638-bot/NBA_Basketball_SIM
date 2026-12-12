@@ -8582,7 +8582,241 @@
         }
       ],
       "signature": "[{\"market_id\":\"7412605\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Hornets vs. Wizards\"},{\"market_id\":\"7749204\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-1.5)\"},{\"market_id\":\"7749206\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-2.5)\"},{\"market_id\":\"7749210\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-3.5)\"},{\"market_id\":\"7749212\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-1.5)\"},{\"market_id\":\"7749214\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-4.5)\"},{\"market_id\":\"7749216\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-2.5)\"},{\"market_id\":\"7749218\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-5.5)\"},{\"market_id\":\"7749220\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-3.5)\"},{\"market_id\":\"7749222\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-6.5)\"},{\"market_id\":\"7749224\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-4.5)\"},{\"market_id\":\"7749226\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-7.5)\"},{\"market_id\":\"7749228\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-6.5)\"},{\"market_id\":\"7749230\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-9.5)\"},{\"market_id\":\"7749232\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-8.5)\"},{\"market_id\":\"7749234\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.205\\\", \\\"0.795\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-11.5)\"},{\"market_id\":\"7749236\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-10.5)\"},{\"market_id\":\"7749238\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.17\\\", \\\"0.83\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-13.5)\"},{\"market_id\":\"7749240\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.18\\\", \\\"0.82\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-12.5)\"},{\"market_id\":\"7749242\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.14\\\", \\\"0.86\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-15.5)\"},{\"market_id\":\"7749244\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.14\\\", \\\"0.86\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-14.5)\"},{\"market_id\":\"7749246\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.105\\\", \\\"0.895\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-17.5)\"},{\"market_id\":\"7749248\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.12\\\", \\\"0.88\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-16.5)\"},{\"market_id\":\"7749250\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.075\\\", \\\"0.925\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-19.5)\"},{\"market_id\":\"7749252\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.08\\\", \\\"0.92\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-18.5)\"},{\"market_id\":\"7749254\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-21.5)\"},{\"market_id\":\"7749256\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.06\\\", \\\"0.94\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-20.5)\"},{\"market_id\":\"7749258\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.045\\\", \\\"0.955\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-23.5)\"},{\"market_id\":\"7749260\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.045\\\", \\\"0.955\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-22.5)\"},{\"market_id\":\"7749262\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0285\\\", \\\"0.9715\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-25.5)\"},{\"market_id\":\"7749264\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0405\\\", \\\"0.9595\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-24.5)\"},{\"market_id\":\"7749265\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0235\\\", \\\"0.9765\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-27.5)\"},{\"market_id\":\"7749687\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.032\\\", \\\"0.968\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-26.5)\"},{\"market_id\":\"7749694\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-29.5)\"},{\"market_id\":\"7749205\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 215.5\"},{\"market_id\":\"7749208\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 213.5\"},{\"market_id\":\"7749211\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 217.5\"},{\"market_id\":\"7749213\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 211.5\"},{\"market_id\":\"7749215\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 219.5\"},{\"market_id\":\"7749217\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.65\\\", \\\"0.35\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 209.5\"},{\"market_id\":\"7749219\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 221.5\"},{\"market_id\":\"7749221\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.7\\\", \\\"0.3\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 207.5\"},{\"market_id\":\"7749223\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 223.5\"},{\"market_id\":\"7749225\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.74\\\", \\\"0.26\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 205.5\"},{\"market_id\":\"7749227\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 225.5\"},{\"market_id\":\"7749229\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.77\\\", \\\"0.23\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 203.5\"},{\"market_id\":\"7749231\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 227.5\"},{\"market_id\":\"7749233\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.805\\\", \\\"0.195\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 201.5\"},{\"market_id\":\"7749235\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 229.5\"},{\"market_id\":\"7749237\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.835\\\", \\\"0.165\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 199.5\"},{\"market_id\":\"7749239\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 231.5\"},{\"market_id\":\"7749241\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.87\\\", \\\"0.13\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 197.5\"},{\"market_id\":\"7749243\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.17\\\", \\\"0.83\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 233.5\"},{\"market_id\":\"7749245\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.885\\\", \\\"0.115\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 195.5\"},{\"market_id\":\"7749247\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.14\\\", \\\"0.86\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 235.5\"},{\"market_id\":\"7749249\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.915\\\", \\\"0.085\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 193.5\"},{\"market_id\":\"7749251\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.12\\\", \\\"0.88\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 237.5\"},{\"market_id\":\"7749253\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.925\\\", \\\"0.075\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 191.5\"},{\"market_id\":\"7749255\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 239.5\"},{\"market_id\":\"7749257\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.945\\\", \\\"0.055\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 189.5\"},{\"market_id\":\"7749259\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.08\\\", \\\"0.92\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 241.5\"},{\"market_id\":\"7749261\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.96\\\", \\\"0.04\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 187.5\"},{\"market_id\":\"7749263\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.07\\\", \\\"0.93\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 243.5\"},{\"market_id\":\"7758001\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"AJ Dybantsa: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7758004\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.195\\\", \\\"0.805\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"AJ Dybantsa: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7758007\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.085\\\", \\\"0.915\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"AJ Dybantsa: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7758010\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Kyshawn George: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7758013\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.34\\\", \\\"0.66\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Kyshawn George: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7758016\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.205\\\", \\\"0.795\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Kyshawn George: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7758019\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.13\\\", \\\"0.87\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Kyshawn George: 3-Pointers Made O/U 3.5\"},{\"market_id\":\"7758022\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Kyshawn George: 3-Pointers Made O/U 4.5\"},{\"market_id\":\"7758025\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Trae Young: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7758028\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.34\\\", \\\"0.66\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Trae Young: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7758031\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.205\\\", \\\"0.795\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Trae Young: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7758034\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.12\\\", \\\"0.88\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Trae Young: 3-Pointers Made O/U 3.5\"},{\"market_id\":\"7758037\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.06\\\", \\\"0.94\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Trae Young: 3-Pointers Made O/U 4.5\"},{\"market_id\":\"7758349\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.04\\\", \\\"0.96\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"AJ Dybantsa: 3-Pointers Made O/U 3.5\"},{\"market_id\":\"7758351\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brandon Miller: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7758353\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brandon Miller: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7758355\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brandon Miller: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7758357\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.195\\\", \\\"0.805\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brandon Miller: 3-Pointers Made O/U 3.5\"},{\"market_id\":\"7758359\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.12\\\", \\\"0.88\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brandon Miller: 3-Pointers Made O/U 4.5\"},{\"market_id\":\"7758361\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Coby White: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7758363\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.39\\\", \\\"0.61\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Coby White: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7758365\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Coby White: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7758367\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.175\\\", \\\"0.825\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Coby White: 3-Pointers Made O/U 3.5\"},{\"market_id\":\"7758369\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Coby White: 3-Pointers Made O/U 4.5\"},{\"market_id\":\"7758371\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Grayson Allen: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7758373\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Grayson Allen: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7758375\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Grayson Allen: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7758377\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.155\\\", \\\"0.845\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Grayson Allen: 3-Pointers Made O/U 3.5\"},{\"market_id\":\"7758379\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.075\\\", \\\"0.925\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Grayson Allen: 3-Pointers Made O/U 4.5\"},{\"market_id\":\"7758381\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.145\\\", \\\"0.855\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Kyshawn George: 3-Pointers Made O/U 5.5\"},{\"market_id\":\"7758383\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.13\\\", \\\"0.87\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Kyshawn George: 3-Pointers Made O/U 6.5\"},{\"market_id\":\"7758385\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Naz Reid: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"7758387\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Naz Reid: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"7758389\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Naz Reid: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7758391\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.11\\\", \\\"0.89\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Naz Reid: 3-Pointers Made O/U 3.5\"},{\"market_id\":\"7758393\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Naz Reid: 3-Pointers Made O/U 4.5\"},{\"market_id\":\"7758395\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.15\\\", \\\"0.85\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Naz Reid: 3-Pointers Made O/U 5.5\"},{\"market_id\":\"7758484\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 216.5\"},{\"market_id\":\"7758488\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brandon Miller: 3-Pointers Made O/U 5.5\"},{\"market_id\":\"7758489\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.045\\\", \\\"0.955\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brandon Miller: 3-Pointers Made O/U 6.5\"},{\"market_id\":\"7758490\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Coby White: 3-Pointers Made O/U 5.5\"},{\"market_id\":\"7758491\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.145\\\", \\\"0.855\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Coby White: 3-Pointers Made O/U 6.5\"},{\"market_id\":\"7758492\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Grayson Allen: 3-Pointers Made O/U 5.5\"},{\"market_id\":\"7758493\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.045\\\", \\\"0.955\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Grayson Allen: 3-Pointers Made O/U 6.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-12T06:29:23.203620+00:00",
+      "markets": [
+        {
+          "market_id": "7412605",
+          "market_type": "moneyline",
+          "question": "Hornets vs. Wizards",
+          "slug": "nba-cha-was-2026-12-12",
+          "outcomes": "[\"Hornets\", \"Wizards\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 5861.108408,
+          "liquidity": "73764.713",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749204",
+          "market_type": "spread",
+          "question": "Spread: Wizards (-1.5)",
+          "slug": "nba-cha-was-2026-12-12-spread-home-1pt5",
+          "outcomes": "[\"Wizards\", \"Hornets\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 3118.878964,
+          "liquidity": "45637.136",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749206",
+          "market_type": "spread",
+          "question": "Spread: Wizards (-2.5)",
+          "slug": "nba-cha-was-2026-12-12-spread-home-2pt5",
+          "outcomes": "[\"Wizards\", \"Hornets\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 166.892856,
+          "liquidity": "39152.5091",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749210",
+          "market_type": "spread",
+          "question": "Spread: Wizards (-3.5)",
+          "slug": "nba-cha-was-2026-12-12-spread-home-3pt5",
+          "outcomes": "[\"Wizards\", \"Hornets\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 91.587314,
+          "liquidity": "40777.2144",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749212",
+          "market_type": "spread",
+          "question": "Spread: Hornets (-1.5)",
+          "slug": "nba-cha-was-2026-12-12-spread-away-1pt5",
+          "outcomes": "[\"Hornets\", \"Wizards\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 1060.4772489999998,
+          "liquidity": "39981.7779",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749216",
+          "market_type": "spread",
+          "question": "Spread: Hornets (-2.5)",
+          "slug": "nba-cha-was-2026-12-12-spread-away-2pt5",
+          "outcomes": "[\"Hornets\", \"Wizards\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 58.886364,
+          "liquidity": "40483.4529",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749218",
+          "market_type": "spread",
+          "question": "Spread: Wizards (-5.5)",
+          "slug": "nba-cha-was-2026-12-12-spread-home-5pt5",
+          "outcomes": "[\"Wizards\", \"Hornets\"]",
+          "outcome_prices": "[\"0.345\", \"0.655\"]",
+          "volume_24h": 5,
+          "liquidity": "29037.0795",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749220",
+          "market_type": "spread",
+          "question": "Spread: Hornets (-3.5)",
+          "slug": "nba-cha-was-2026-12-12-spread-away-3pt5",
+          "outcomes": "[\"Hornets\", \"Wizards\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 1.666667,
+          "liquidity": "32776.727",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749222",
+          "market_type": "spread",
+          "question": "Spread: Wizards (-6.5)",
+          "slug": "nba-cha-was-2026-12-12-spread-home-6pt5",
+          "outcomes": "[\"Wizards\", \"Hornets\"]",
+          "outcome_prices": "[\"0.33\", \"0.67\"]",
+          "volume_24h": 50,
+          "liquidity": "27351.592",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749234",
+          "market_type": "spread",
+          "question": "Spread: Wizards (-11.5)",
+          "slug": "nba-cha-was-2026-12-12-spread-home-11pt5",
+          "outcomes": "[\"Wizards\", \"Hornets\"]",
+          "outcome_prices": "[\"0.21\", \"0.79\"]",
+          "volume_24h": 732.447144,
+          "liquidity": "16694.8997",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749238",
+          "market_type": "spread",
+          "question": "Spread: Wizards (-13.5)",
+          "slug": "nba-cha-was-2026-12-12-spread-home-13pt5",
+          "outcomes": "[\"Wizards\", \"Hornets\"]",
+          "outcome_prices": "[\"0.17\", \"0.83\"]",
+          "volume_24h": 51,
+          "liquidity": "20047.1851",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749205",
+          "market_type": "total",
+          "question": "Hornets vs. Wizards: O/U 215.5",
+          "slug": "nba-cha-was-2026-12-12-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.54\", \"0.46\"]",
+          "volume_24h": 538.994092,
+          "liquidity": "38851.6236",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749208",
+          "market_type": "total",
+          "question": "Hornets vs. Wizards: O/U 213.5",
+          "slug": "nba-cha-was-2026-12-12-total-213pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.58\", \"0.42\"]",
+          "volume_24h": 515,
+          "liquidity": "30772.3236",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749211",
+          "market_type": "total",
+          "question": "Hornets vs. Wizards: O/U 217.5",
+          "slug": "nba-cha-was-2026-12-12-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 2588.14385,
+          "liquidity": "48991.3479",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749215",
+          "market_type": "total",
+          "question": "Hornets vs. Wizards: O/U 219.5",
+          "slug": "nba-cha-was-2026-12-12-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.45\", \"0.55\"]",
+          "volume_24h": 6.976745,
+          "liquidity": "38523.7952",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749223",
+          "market_type": "total",
+          "question": "Hornets vs. Wizards: O/U 223.5",
+          "slug": "nba-cha-was-2026-12-12-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.345\", \"0.655\"]",
+          "volume_24h": 5,
+          "liquidity": "29515.2794",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749235",
+          "market_type": "total",
+          "question": "Hornets vs. Wizards: O/U 229.5",
+          "slug": "nba-cha-was-2026-12-12-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.235\", \"0.765\"]",
+          "volume_24h": 156.833334,
+          "liquidity": "28817.4213",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7749253",
+          "market_type": "total",
+          "question": "Hornets vs. Wizards: O/U 191.5",
+          "slug": "nba-cha-was-2026-12-12-total-191pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.925\", \"0.075\"]",
+          "volume_24h": 50.5,
+          "liquidity": "16721.6802",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        },
+        {
+          "market_id": "7758484",
+          "market_type": "total",
+          "question": "Hornets vs. Wizards: O/U 216.5",
+          "slug": "nba-cha-was-2026-12-12-total-216pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.52\", \"0.48\"]",
+          "volume_24h": 9,
+          "liquidity": "23550.7905",
+          "end_date": "2026-12-13T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-was-2026-12-12"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7412605\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Hornets vs. Wizards\"},{\"market_id\":\"7749204\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-1.5)\"},{\"market_id\":\"7749206\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-2.5)\"},{\"market_id\":\"7749210\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-3.5)\"},{\"market_id\":\"7749212\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-1.5)\"},{\"market_id\":\"7749216\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-2.5)\"},{\"market_id\":\"7749218\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-5.5)\"},{\"market_id\":\"7749220\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Hornets (-3.5)\"},{\"market_id\":\"7749222\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-6.5)\"},{\"market_id\":\"7749234\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.21\\\", \\\"0.79\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-11.5)\"},{\"market_id\":\"7749238\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.17\\\", \\\"0.83\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Wizards (-13.5)\"},{\"market_id\":\"7749205\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.54\\\", \\\"0.46\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 215.5\"},{\"market_id\":\"7749208\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 213.5\"},{\"market_id\":\"7749211\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 217.5\"},{\"market_id\":\"7749215\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 219.5\"},{\"market_id\":\"7749223\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 223.5\"},{\"market_id\":\"7749235\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 229.5\"},{\"market_id\":\"7749253\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.925\\\", \\\"0.075\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 191.5\"},{\"market_id\":\"7758484\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hornets vs. Wizards: O/U 216.5\"}]"
     }
   ],
-  "last_updated": "2026-12-12T04:59:10.489429+00:00"
+  "last_updated": "2026-12-12T06:29:23.203620+00:00"
 }
