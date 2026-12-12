@@ -614,7 +614,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526226\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Hornets\\\"]\",\"question\":\"Clippers vs. Hornets\"}]"
+    },
+    {
+      "captured_at": "2026-12-12T15:56:50.864670+00:00",
+      "markets": [
+        {
+          "market_id": "7526226",
+          "market_type": "moneyline",
+          "question": "Clippers vs. Hornets",
+          "slug": "nba-lac-cha-2026-12-16",
+          "outcomes": "[\"Clippers\", \"Hornets\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 33,
+          "liquidity": "8188.4118",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526226\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Hornets\\\"]\",\"question\":\"Clippers vs. Hornets\"}]"
     }
   ],
-  "last_updated": "2026-12-12T14:51:48.428289+00:00"
+  "last_updated": "2026-12-12T15:56:50.864670+00:00"
 }
