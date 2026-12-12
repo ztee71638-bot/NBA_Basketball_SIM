@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T17:02:21.991308+00:00",
+  "last_updated": "2026-12-12T18:13:48.463406+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -356,10 +356,25 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": "Not Specified",
-      "date": "2026-12-11T18:39Z",
+      "date": "2026-12-12T17:50Z",
       "return_date": "2026-12-12",
-      "short_comment": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
-      "long_comment": "Melton could go through pregame warmups before Golden State makes a final decision on his playing status. The likes of Georges Niang, Gui Santos and Brandon Williams would all have an opportunity to step up if Melton sits out.",
+      "short_comment": "Melton (back) is listed as probable for Saturday's game versus the Cavaliers.",
+      "long_comment": "Melton didn't suit up for Thursday's 142-117 win over the Nuggets. He was initially listed as questionable for Saturday's meeting with Cleveland, though it now seems he will be back on the floor after missing one game due to low back tightness. The 28-year-old veteran has appeared in 22 regular-season games for the Warriors in 2026-27, including nine starts, averaging 9.6 points, 3.9 rebounds, 3.2 assists and 1.5 steals over 23.2 minutes per outing.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "6589",
+      "name": "Draymond Green",
+      "team": "GS",
+      "team_name": "Golden State Warriors",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-12T17:43Z",
+      "return_date": "2026-12-14",
+      "short_comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+      "long_comment": "Green was initially listed as questionable for this contest because of a neck issue but has since been downgraded to out due to right shoulder impingement. Charles Bassey (quadriceps), who is questionable, could find himself in the starting lineup for the ninth time this season. However, if Bassey can't suit up, Al Horford and Georges Niang would be the favorites to split time in the middle.",
       "source": "ESPN"
     },
     {
@@ -375,21 +390,6 @@
       "return_date": "2026-12-12",
       "short_comment": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
       "long_comment": "The Warriors are likely to re-evaluate Bassey closer to tipoff Saturday. With Draymond Green (neck) also a question mark for Saturday, Al Horford could log the lion's share of the center minutes for Golden State.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "6589",
-      "name": "Draymond Green",
-      "team": "GS",
-      "team_name": "Golden State Warriors",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Not Specified",
-      "date": "2026-12-11T18:33Z",
-      "return_date": "2026-12-12",
-      "short_comment": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
-      "long_comment": "Green wound up being a late scratch for Thursday's tilt against Denver with the issue. With Charles Bassey (quad) also uncertain for Saturday, Al Horford could play the bulk of the center minutes for the Warriors.",
       "source": "ESPN"
     },
     {
@@ -593,13 +593,13 @@
       "team": "MIA",
       "team_name": "Miami Heat",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-11T21:52Z",
-      "return_date": "2026-12-12",
-      "short_comment": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
-      "long_comment": "Larsson is unlikely to play Saturday due to a lingering ankle sprain. Ryan Conwell and Andrew Wiggins are logical candidates for increased run, though the Heat deployed Myron Gardner as a nominal starter in Larsson's previous absences earlier this year.",
+      "date": "2026-12-12T17:58Z",
+      "return_date": "2026-12-14",
+      "short_comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+      "long_comment": "Larsson was listed as doubtful, though he has since been downgraded to out. His next opportunity to play will come Monday in Chicago. In the meantime, Myron Gardner should be considered the favorite to replace Larsson in the starting lineup versus the defending champs.",
       "source": "ESPN"
     },
     {
@@ -645,6 +645,21 @@
       "return_date": "2027-01-12",
       "short_comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
       "long_comment": "Turner's absence should open additional frontcourt opportunities for Kel'el Ware, who delivered a career-best performance Saturday. Ware is the leading candidate for an expanded role, while Pete Nance and Ousmane Dieng could also benefit from the available minutes.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4432847",
+      "name": "Terrence Shannon Jr.",
+      "team": "MIN",
+      "team_name": "Minnesota Timberwolves",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-12T18:05Z",
+      "return_date": "2026-12-12",
+      "short_comment": "Shannon (knee) is listed as available for Thursday's game against the Kings.",
+      "long_comment": "Shannon is now cleared to play after entering the day as questionable. He's served as Minnesota's de facto point guard in the absence of LaMelo Ball (ankle), with Shannon averaging 16.4 points, 3.2 assists, 3.0 rebounds and 1.0 steals in 31.0 minutes per game over his last five appearances (all starts).",
       "source": "ESPN"
     },
     {
@@ -750,21 +765,6 @@
       "return_date": "2026-12-13",
       "short_comment": "Mathurin (foot) is out for Thursday's game against the Nets.",
       "long_comment": "Mathurin will miss a third straight game due to lingering plantar fasciitis, which has limited him to just six minutes in the Pelicans' last 11 games. His next chance to play will come against the Kings on Sunday.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4683742",
-      "name": "Julian Reese",
-      "team": "NO",
-      "team_name": "New Orleans Pelicans",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-11-25T16:11Z",
-      "return_date": "2026-12-11",
-      "short_comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
-      "long_comment": "Reese dropped a 15-point, 15-rebound double-double in the Squadron's win over the Mexico City Capitanes on Saturday and will return to the parent club ahead of its game Monday. Through five regular-season appearances at the NBA level this season, the big man is averaging 1.2 points and 1.0 rebounds in 5.4 minutes per tilt.",
       "source": "ESPN"
     },
     {
@@ -1016,7 +1016,7 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": null,
-      "date": "2026-12-12T16:46Z",
+      "date": "2026-12-12T18:01Z",
       "return_date": "2026-12-12",
       "short_comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
       "long_comment": "Kennard is in danger of missing a second consecutive game due to cervical thoracic soreness. If he's unable to suit up, Jordan Goodwin and Collin Gillespie would likely divvy up the vacated minutes off the bench.",
@@ -1211,10 +1211,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-11T04:28Z",
+      "date": "2026-12-12T17:10Z",
       "return_date": "2026-12-22",
-      "short_comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports.",
-      "long_comment": "Leonard was assigned to Toronto's G League squad Wednesday to get some work in. The Raptors don't have another scheduled game until Sunday, so he'll return to the NBA club to presumably log a workout or two over the weekend.",
+      "short_comment": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
+      "long_comment": "Leonard recently spent time with the G League's Raptors 905 but was mostly limited to drills with the coaching staff. The multi-time All-Star appears to be trending favorably, though he still has some hurdles to clear before getting on the court for the first time since the 112-102 victory over Washington on Oct. 23. Toronto doesn't practice again until Thursday, so there should be another update on his condition by then.",
       "source": "ESPN"
     },
     {
@@ -1290,6 +1290,21 @@
       "return_date": "2026-12-16",
       "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
       "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4278129",
+      "name": "Deandre Ayton",
+      "team": "WSH",
+      "team_name": "Washington Wizards",
+      "position": "C",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-12T17:33Z",
+      "return_date": "2026-12-12",
+      "short_comment": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets.",
+      "long_comment": "Ayton has been battling an illness. While he was recently removed from the injury report, it appears he's now in jeopardy of missing the meeting with Charlotte. If that happens, Khris Middleton, Will Riley and Tre Johnson could see more minutes.",
       "source": "ESPN"
     },
     {
