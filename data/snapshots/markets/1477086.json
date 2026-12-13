@@ -13604,7 +13604,241 @@
         }
       ],
       "signature": "[{\"market_id\":\"7442264\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Pacers\\\"]\",\"question\":\"Pistons vs. Pacers\"},{\"market_id\":\"7783594\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Pacers (-1.5)\"},{\"market_id\":\"7783606\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Pacers (-2.5)\"},{\"market_id\":\"7783612\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Pacers (-3.5)\"},{\"market_id\":\"7783618\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Pistons (-1.5)\"},{\"market_id\":\"7783630\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Pistons (-2.5)\"},{\"market_id\":\"7783642\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Pistons (-3.5)\"},{\"market_id\":\"7783595\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 216.5\"},{\"market_id\":\"7783615\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 218.5\"},{\"market_id\":\"7783627\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 220.5\"},{\"market_id\":\"7783656\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.73\\\", \\\"0.27\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 206.5\"},{\"market_id\":\"7783955\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 226.5\"},{\"market_id\":\"7784440\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Duncan Robinson: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7786157\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 219.5\"},{\"market_id\":\"7794498\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.54\\\", \\\"0.46\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: 2Q O/U 53.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-13T19:00:19.643828+00:00",
+      "markets": [
+        {
+          "market_id": "7442264",
+          "market_type": "moneyline",
+          "question": "Pistons vs. Pacers",
+          "slug": "nba-det-ind-2026-12-13",
+          "outcomes": "[\"Pistons\", \"Pacers\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 109017.548483,
+          "liquidity": "138648.8681",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783594",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-1.5)",
+          "slug": "nba-det-ind-2026-12-13-spread-home-1pt5",
+          "outcomes": "[\"Pacers\", \"Pistons\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 6143.594601,
+          "liquidity": "79383.4193",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783606",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-2.5)",
+          "slug": "nba-det-ind-2026-12-13-spread-home-2pt5",
+          "outcomes": "[\"Pacers\", \"Pistons\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 746.6246770000001,
+          "liquidity": "55888.9879",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783612",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-3.5)",
+          "slug": "nba-det-ind-2026-12-13-spread-home-3pt5",
+          "outcomes": "[\"Pacers\", \"Pistons\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 53.222767,
+          "liquidity": "52628.2455",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783618",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-1.5)",
+          "slug": "nba-det-ind-2026-12-13-spread-away-1pt5",
+          "outcomes": "[\"Pistons\", \"Pacers\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 469.069654,
+          "liquidity": "51007.9527",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783624",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-4.5)",
+          "slug": "nba-det-ind-2026-12-13-spread-home-4pt5",
+          "outcomes": "[\"Pacers\", \"Pistons\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 16.666667,
+          "liquidity": "49978.1393",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783630",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-2.5)",
+          "slug": "nba-det-ind-2026-12-13-spread-away-2pt5",
+          "outcomes": "[\"Pistons\", \"Pacers\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 48.726667,
+          "liquidity": "40200.9332",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783642",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-3.5)",
+          "slug": "nba-det-ind-2026-12-13-spread-away-3pt5",
+          "outcomes": "[\"Pistons\", \"Pacers\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 3.409835,
+          "liquidity": "33885.4541",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783654",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-4.5)",
+          "slug": "nba-det-ind-2026-12-13-spread-away-4pt5",
+          "outcomes": "[\"Pistons\", \"Pacers\"]",
+          "outcome_prices": "[\"0.345\", \"0.655\"]",
+          "volume_24h": 30,
+          "liquidity": "34333.9804",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783987",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-13.5)",
+          "slug": "nba-det-ind-2026-12-13-spread-home-13pt5",
+          "outcomes": "[\"Pacers\", \"Pistons\"]",
+          "outcome_prices": "[\"0.25\", \"0.75\"]",
+          "volume_24h": 5,
+          "liquidity": "22796.7528",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783595",
+          "market_type": "total",
+          "question": "Pistons vs. Pacers: O/U 216.5",
+          "slug": "nba-det-ind-2026-12-13-total-216pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 14.545454,
+          "liquidity": "38255.0896",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783615",
+          "market_type": "total",
+          "question": "Pistons vs. Pacers: O/U 218.5",
+          "slug": "nba-det-ind-2026-12-13-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 863.602136,
+          "liquidity": "48950.1336",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783627",
+          "market_type": "total",
+          "question": "Pistons vs. Pacers: O/U 220.5",
+          "slug": "nba-det-ind-2026-12-13-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 8.81,
+          "liquidity": "37197.5107",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783656",
+          "market_type": "total",
+          "question": "Pistons vs. Pacers: O/U 206.5",
+          "slug": "nba-det-ind-2026-12-13-total-206pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.75\", \"0.25\"]",
+          "volume_24h": 3.703704,
+          "liquidity": "28136.4296",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783907",
+          "market_type": "total",
+          "question": "Pistons vs. Pacers: O/U 217.5",
+          "slug": "nba-det-ind-2026-12-13-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 408.045528,
+          "liquidity": "49892.919",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7783955",
+          "market_type": "total",
+          "question": "Pistons vs. Pacers: O/U 226.5",
+          "slug": "nba-det-ind-2026-12-13-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.315\", \"0.685\"]",
+          "volume_24h": 7.214286,
+          "liquidity": "29026.452",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7784440",
+          "market_type": "total",
+          "question": "Duncan Robinson: 3-Pointers Made O/U 2.5",
+          "slug": "nba-det-ind-2026-12-13-threes-duncan-robinson-2pt5",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcome_prices": "[\"0.3\", \"0.7\"]",
+          "volume_24h": 28.046875,
+          "liquidity": "465.5029",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7786157",
+          "market_type": "total",
+          "question": "Pistons vs. Pacers: O/U 219.5",
+          "slug": "nba-det-ind-2026-12-13-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 25.246723000000003,
+          "liquidity": "42167.9105",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        },
+        {
+          "market_id": "7794498",
+          "market_type": "total",
+          "question": "Pistons vs. Pacers: 2Q O/U 53.5",
+          "slug": "nba-det-ind-2026-12-13-2q-total-53pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 2476.090908,
+          "liquidity": "17621.7378",
+          "end_date": "2026-12-13T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7442264\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Pacers\\\"]\",\"question\":\"Pistons vs. Pacers\"},{\"market_id\":\"7783594\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Pacers (-1.5)\"},{\"market_id\":\"7783606\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Pacers (-2.5)\"},{\"market_id\":\"7783612\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Pacers (-3.5)\"},{\"market_id\":\"7783618\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Pistons (-1.5)\"},{\"market_id\":\"7783624\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Pacers (-4.5)\"},{\"market_id\":\"7783630\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Pistons (-2.5)\"},{\"market_id\":\"7783642\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Pistons (-3.5)\"},{\"market_id\":\"7783654\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Pistons (-4.5)\"},{\"market_id\":\"7783987\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Pacers (-13.5)\"},{\"market_id\":\"7783595\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 216.5\"},{\"market_id\":\"7783615\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 218.5\"},{\"market_id\":\"7783627\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 220.5\"},{\"market_id\":\"7783656\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.75\\\", \\\"0.25\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 206.5\"},{\"market_id\":\"7783907\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 217.5\"},{\"market_id\":\"7783955\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 226.5\"},{\"market_id\":\"7784440\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Duncan Robinson: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"7786157\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: O/U 219.5\"},{\"market_id\":\"7794498\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pistons vs. Pacers: 2Q O/U 53.5\"}]"
     }
   ],
-  "last_updated": "2026-12-13T17:46:01.551037+00:00"
+  "last_updated": "2026-12-13T19:00:19.643828+00:00"
 }

@@ -740,7 +740,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7597015\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Mavericks\\\"]\",\"question\":\"Bulls vs. Mavericks\"}]"
+    },
+    {
+      "captured_at": "2026-12-13T19:00:19.643828+00:00",
+      "markets": [
+        {
+          "market_id": "7597015",
+          "market_type": "moneyline",
+          "question": "Bulls vs. Mavericks",
+          "slug": "nba-chi-dal-2026-12-19",
+          "outcomes": "[\"Bulls\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.265\", \"0.735\"]",
+          "volume_24h": 32.5,
+          "liquidity": "16783.6674",
+          "end_date": "2026-12-20T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-chi-dal-2026-12-19"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7597015\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Mavericks\\\"]\",\"question\":\"Bulls vs. Mavericks\"}]"
     }
   ],
-  "last_updated": "2026-12-13T06:25:54.247018+00:00"
+  "last_updated": "2026-12-13T19:00:19.643828+00:00"
 }

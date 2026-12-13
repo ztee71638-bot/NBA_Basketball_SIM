@@ -394,7 +394,217 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-13T19:00:19.643828+00:00",
+      "minutes_to_tipoff": 59.7,
+      "injuries": [
+        {
+          "athlete_id": "3150844",
+          "name": "Moritz Wagner",
+          "team": "BKN",
+          "team_name": "Brooklyn Nets",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-09T21:34Z",
+          "return_date": "2026-12-18",
+          "short_comment": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
+          "long_comment": "The Nets are holding the big man out for a sixth consecutive game due to left knee injury management. Wagner can be considered out indefinitely until Brooklyn suggests otherwise.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4702670",
+          "name": "Grant Nelson",
+          "team": "BKN",
+          "team_name": "Brooklyn Nets",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-12T21:49Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
+          "long_comment": "Nelson suffered a right ankle sprain during Brooklyn's most recent game against the Pelicans, and he won't be fully healthy in time to contribute in Sunday's contest. Josh Minott will be the next man up for more minutes while Nelson is out.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5279130",
+          "name": "Nolan Traore",
+          "team": "BKN",
+          "team_name": "Brooklyn Nets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-11-23T15:22Z",
+          "return_date": "2027-01-27",
+          "short_comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+          "long_comment": "Traore had a productive start to his second year in the NBA, though he's now set to miss an extended period after sustaining a hamstring injury in Friday's loss to Orlando. With the 20-year-old point guard sidelined, Egor Demin, Mikel Brown and Keon Ellis are candidates for increased playing time.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4066354",
+          "name": "Payton Pritchard",
+          "team": "BOS",
+          "team_name": "Boston Celtics",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-13T15:25Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+          "long_comment": "Pritchard has been on a roll recently, scoring at least 20 points in his last two appearances. He will miss his first game of the 2026-27 campaign Sunday against the Nets, so his next opportunity to return will be Monday versus the Wizards in the first of back-to-back meetings for the clubs. In the meantime, Baylor Scheierman, Hugo Gonzalez and Jordan Walsh are candidates to see more minutes, and all three could be more involved Sunday if Paul George (rest) and Neemias Queta (rest), who are both questionable, don't suit up.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4251",
+          "name": "Paul George",
+          "team": "BOS",
+          "team_name": "Boston Celtics",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-13T18:50Z",
+          "return_date": "2026-12-14",
+          "short_comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
+          "long_comment": "After dropping 22 points to help the Celtics beat out the Spurs for the NBA Cup on Friday, George could sit out Sunday's contest to help manage his workload -- something he's already done multiple times this year. Baylor Scheierman and Sam Hauser would be in line for more playing time if George is ruled out.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4397424",
+          "name": "Neemias Queta",
+          "team": "BOS",
+          "team_name": "Boston Celtics",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-13T18:50Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
+          "long_comment": "The Celtics are considering resting Queta on the front end of this upcoming back-to-back set, and we'll get official confirmation on his status closer to Sunday's tipoff. If he is forced to the sidelines, Mitchell Robinson would likely draw the start and there would be more minutes available for Luka Garza.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910098",
+        "date": "2026-12-13T20:00Z",
+        "home_team": "BKN",
+        "away_team": "BOS",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3150844",
+            "name": "Moritz Wagner",
+            "team": "BKN",
+            "team_name": "Brooklyn Nets",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-09T21:34Z",
+            "return_date": "2026-12-18",
+            "short_comment": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
+            "long_comment": "The Nets are holding the big man out for a sixth consecutive game due to left knee injury management. Wagner can be considered out indefinitely until Brooklyn suggests otherwise.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4702670",
+            "name": "Grant Nelson",
+            "team": "BKN",
+            "team_name": "Brooklyn Nets",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-12T21:49Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
+            "long_comment": "Nelson suffered a right ankle sprain during Brooklyn's most recent game against the Pelicans, and he won't be fully healthy in time to contribute in Sunday's contest. Josh Minott will be the next man up for more minutes while Nelson is out.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5279130",
+            "name": "Nolan Traore",
+            "team": "BKN",
+            "team_name": "Brooklyn Nets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-11-23T15:22Z",
+            "return_date": "2027-01-27",
+            "short_comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+            "long_comment": "Traore had a productive start to his second year in the NBA, though he's now set to miss an extended period after sustaining a hamstring injury in Friday's loss to Orlando. With the 20-year-old point guard sidelined, Egor Demin, Mikel Brown and Keon Ellis are candidates for increased playing time.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4066354",
+            "name": "Payton Pritchard",
+            "team": "BOS",
+            "team_name": "Boston Celtics",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-13T15:25Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+            "long_comment": "Pritchard has been on a roll recently, scoring at least 20 points in his last two appearances. He will miss his first game of the 2026-27 campaign Sunday against the Nets, so his next opportunity to return will be Monday versus the Wizards in the first of back-to-back meetings for the clubs. In the meantime, Baylor Scheierman, Hugo Gonzalez and Jordan Walsh are candidates to see more minutes, and all three could be more involved Sunday if Paul George (rest) and Neemias Queta (rest), who are both questionable, don't suit up.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4251",
+            "name": "Paul George",
+            "team": "BOS",
+            "team_name": "Boston Celtics",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-13T18:50Z",
+            "return_date": "2026-12-14",
+            "short_comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
+            "long_comment": "After dropping 22 points to help the Celtics beat out the Spurs for the NBA Cup on Friday, George could sit out Sunday's contest to help manage his workload -- something he's already done multiple times this year. Baylor Scheierman and Sam Hauser would be in line for more playing time if George is ruled out.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4397424",
+            "name": "Neemias Queta",
+            "team": "BOS",
+            "team_name": "Boston Celtics",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-13T18:50Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
+            "long_comment": "The Celtics are considering resting Queta on the front end of this upcoming back-to-back set, and we'll get official confirmation on his status closer to Sunday's tipoff. If he is forced to the sidelines, Mitchell Robinson would likely draw the start and there would be more minutes available for Luka Garza.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910098",
+          "date": "2026-12-13T20:00Z",
+          "home_team": "BKN",
+          "away_team": "BOS",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-13T15:40:23.146021+00:00"
+  "last_updated": "2026-12-13T19:00:19.643828+00:00"
 }

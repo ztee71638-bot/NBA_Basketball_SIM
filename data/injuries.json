@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T17:46:01.549648+00:00",
+  "last_updated": "2026-12-13T19:00:19.642548+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -93,6 +93,36 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4397424",
+      "name": "Neemias Queta",
+      "team": "BOS",
+      "team_name": "Boston Celtics",
+      "position": "C",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-13T18:50Z",
+      "return_date": "2026-12-14",
+      "short_comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
+      "long_comment": "The Celtics are considering resting Queta on the front end of this upcoming back-to-back set, and we'll get official confirmation on his status closer to Sunday's tipoff. If he is forced to the sidelines, Mitchell Robinson would likely draw the start and there would be more minutes available for Luka Garza.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4251",
+      "name": "Paul George",
+      "team": "BOS",
+      "team_name": "Boston Celtics",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-13T18:50Z",
+      "return_date": "2026-12-14",
+      "short_comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
+      "long_comment": "After dropping 22 points to help the Celtics beat out the Spurs for the NBA Cup on Friday, George could sit out Sunday's contest to help manage his workload -- something he's already done multiple times this year. Baylor Scheierman and Sam Hauser would be in line for more playing time if George is ruled out.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4066354",
       "name": "Payton Pritchard",
       "team": "BOS",
@@ -105,36 +135,6 @@
       "return_date": "2026-12-14",
       "short_comment": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
       "long_comment": "Pritchard has been on a roll recently, scoring at least 20 points in his last two appearances. He will miss his first game of the 2026-27 campaign Sunday against the Nets, so his next opportunity to return will be Monday versus the Wizards in the first of back-to-back meetings for the clubs. In the meantime, Baylor Scheierman, Hugo Gonzalez and Jordan Walsh are candidates to see more minutes, and all three could be more involved Sunday if Paul George (rest) and Neemias Queta (rest), who are both questionable, don't suit up.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4251",
-      "name": "Paul George",
-      "team": "BOS",
-      "team_name": "Boston Celtics",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-12T21:20Z",
-      "return_date": "2026-12-13",
-      "short_comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
-      "long_comment": "After dropping 22 points to help the Celtics beat out the Spurs for the NBA Cup on Friday, George could sit out Sunday's contest to help manage his workload -- something he's already done multiple times this year. Baylor Scheierman and Sam Hauser would be in line for more playing time if George is ruled out.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4397424",
-      "name": "Neemias Queta",
-      "team": "BOS",
-      "team_name": "Boston Celtics",
-      "position": "C",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-12T21:16Z",
-      "return_date": "2026-12-13",
-      "short_comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
-      "long_comment": "The Celtics are considering resting Queta on the front end of this upcoming back-to-back set, and we'll get official confirmation on his status closer to Sunday's tipoff. If he is forced to the sidelines, Mitchell Robinson would likely draw the start and there would be more minutes available for Luka Garza.",
       "source": "ESPN"
     },
     {
@@ -203,13 +203,13 @@
       "team": "CHI",
       "team_name": "Chicago Bulls",
       "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-12T20:40Z",
-      "return_date": "2026-12-13",
-      "short_comment": "Miller is questionable for Sunday's game against the Rockets due to illness.",
-      "long_comment": "Miller has appeared in just two of Chicago's last nine games, so the team likely wouldn't feel his absence much if he were to sit out Sunday's contest.",
+      "date": "2026-12-13T18:07Z",
+      "return_date": "2026-12-14",
+      "short_comment": "Miller (illness) is listed as out for Sunday's game versus Houston.",
+      "long_comment": "Miller has been sporadically involved during the 2026-27 campaign, most recently logging 12 minutes in the 118-91 loss to Brooklyn on Dec. 7. The 23-year-old has been battling an illness and will miss a second consecutive contest. Miller's next opportunity to play will come Monday versus Miami. In the meantime, Patrick Williams and Noa Essengue are candidates for more playing time.",
       "source": "ESPN"
     },
     {
@@ -1091,7 +1091,7 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-13T17:01Z",
+      "date": "2026-12-13T18:50Z",
       "return_date": "2026-12-14",
       "short_comment": "Kennard (back) won't play in Saturday's game against Minnesota.",
       "long_comment": "Kennard will now miss his second straight outing due to cervical thoracic soreness. Jordan Goodwin and Collin Gillespie should see a boost in minutes off the bench. Kennard's next chance to suit up will come Monday against the Hawks.",
