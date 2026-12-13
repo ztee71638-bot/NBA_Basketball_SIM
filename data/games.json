@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T22:45:21.341553+00:00",
+  "last_updated": "2026-12-13T23:42:57.607453+00:00",
   "source": "ESPN public scoreboard",
   "games": [
     {
@@ -32,22 +32,22 @@
       "date": "2026-12-13T20:30Z",
       "name": "Toronto Raptors at Oklahoma City Thunder",
       "short_name": "TOR @ OKC",
-      "status": "STATUS_IN_PROGRESS",
-      "status_detail": "4:59 - 4th",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "status_detail": "Final",
+      "completed": true,
       "home": {
         "id": "25",
         "name": "Oklahoma City Thunder",
         "abbreviation": "OKC",
-        "score": "102",
-        "winner": null
+        "score": "116",
+        "winner": true
       },
       "away": {
         "id": "28",
         "name": "Toronto Raptors",
         "abbreviation": "TOR",
-        "score": "97",
-        "winner": null
+        "score": "110",
+        "winner": false
       },
       "venue": "Paycom Center",
       "source": "ESPN"
@@ -58,20 +58,20 @@
       "name": "Detroit Pistons at Indiana Pacers",
       "short_name": "DET @ IND",
       "status": "STATUS_IN_PROGRESS",
-      "status_detail": "8:55 - 2nd",
+      "status_detail": "2:56 - 3rd",
       "completed": false,
       "home": {
         "id": "11",
         "name": "Indiana Pacers",
         "abbreviation": "IND",
-        "score": "34",
+        "score": "87",
         "winner": null
       },
       "away": {
         "id": "8",
         "name": "Detroit Pistons",
         "abbreviation": "DET",
-        "score": "31",
+        "score": "76",
         "winner": null
       },
       "venue": "Gainbridge Fieldhouse",
@@ -82,21 +82,21 @@
       "date": "2026-12-13T23:00Z",
       "name": "Houston Rockets at Chicago Bulls",
       "short_name": "HOU @ CHI",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/13 - 6:00 PM EST",
+      "status": "STATUS_IN_PROGRESS",
+      "status_detail": "10:31 - 2nd",
       "completed": false,
       "home": {
         "id": "4",
         "name": "Chicago Bulls",
         "abbreviation": "CHI",
-        "score": "0",
+        "score": "31",
         "winner": null
       },
       "away": {
         "id": "10",
         "name": "Houston Rockets",
         "abbreviation": "HOU",
-        "score": "0",
+        "score": "29",
         "winner": null
       },
       "venue": "United Center",
