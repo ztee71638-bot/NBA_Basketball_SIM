@@ -1,0 +1,26 @@
+{
+  "event_id": "1547939",
+  "event_title": "Trail Blazers vs. Wizards",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-13T04:14:43.906078+00:00",
+      "markets": [
+        {
+          "market_id": "7761735",
+          "market_type": "moneyline",
+          "question": "Trail Blazers vs. Wizards",
+          "slug": "nba-por-was-2026-12-26",
+          "outcomes": "[\"Trail Blazers\", \"Wizards\"]",
+          "outcome_prices": "[\"0.645\", \"0.355\"]",
+          "volume_24h": null,
+          "liquidity": "215.3591",
+          "end_date": "2026-12-26T18:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-was-2026-12-26"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7761735\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Wizards\\\"]\",\"question\":\"Trail Blazers vs. Wizards\"}]"
+    }
+  ],
+  "last_updated": "2026-12-13T04:14:43.906078+00:00"
+}

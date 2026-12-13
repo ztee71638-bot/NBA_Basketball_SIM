@@ -1,0 +1,26 @@
+{
+  "event_id": "1547946",
+  "event_title": "Pistons vs. Bulls",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-13T04:14:43.906078+00:00",
+      "markets": [
+        {
+          "market_id": "7761757",
+          "market_type": "moneyline",
+          "question": "Pistons vs. Bulls",
+          "slug": "nba-det-chi-2026-12-26",
+          "outcomes": "[\"Pistons\", \"Bulls\"]",
+          "outcome_prices": "[\"0.685\", \"0.315\"]",
+          "volume_24h": null,
+          "liquidity": "375.306",
+          "end_date": "2026-12-27T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-chi-2026-12-26"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7761757\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.685\\\", \\\"0.315\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Bulls\\\"]\",\"question\":\"Pistons vs. Bulls\"}]"
+    }
+  ],
+  "last_updated": "2026-12-13T04:14:43.906078+00:00"
+}

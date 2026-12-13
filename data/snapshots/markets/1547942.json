@@ -1,0 +1,26 @@
+{
+  "event_id": "1547942",
+  "event_title": "Pacers vs. Jazz",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-13T04:14:43.906078+00:00",
+      "markets": [
+        {
+          "market_id": "7761748",
+          "market_type": "moneyline",
+          "question": "Pacers vs. Jazz",
+          "slug": "nba-ind-uta-2026-12-26",
+          "outcomes": "[\"Pacers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": null,
+          "liquidity": "174.6991",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7761748\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Pacers vs. Jazz\"}]"
+    }
+  ],
+  "last_updated": "2026-12-13T04:14:43.906078+00:00"
+}

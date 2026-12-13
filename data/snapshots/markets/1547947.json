@@ -1,0 +1,26 @@
+{
+  "event_id": "1547947",
+  "event_title": "Suns vs. Mavericks",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-13T04:14:43.906078+00:00",
+      "markets": [
+        {
+          "market_id": "7761763",
+          "market_type": "moneyline",
+          "question": "Suns vs. Mavericks",
+          "slug": "nba-phx-dal-2026-12-26",
+          "outcomes": "[\"Suns\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": null,
+          "liquidity": "175.8385",
+          "end_date": "2026-12-27T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-dal-2026-12-26"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7761763\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Mavericks\\\"]\",\"question\":\"Suns vs. Mavericks\"}]"
+    }
+  ],
+  "last_updated": "2026-12-13T04:14:43.906078+00:00"
+}
