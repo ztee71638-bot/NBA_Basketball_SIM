@@ -1,0 +1,130 @@
+{
+  "game_id": "401910101",
+  "game_date": "2026-12-13T23:00Z",
+  "home_team": "CHI",
+  "away_team": "HOU",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-13T15:40:23.146021+00:00",
+      "minutes_to_tipoff": 439.6,
+      "injuries": [
+        {
+          "athlete_id": "2595516",
+          "name": "Norman Powell",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-12T20:37Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
+          "long_comment": "Powell will sit out the first leg of this upcoming back-to-back set, but he should return for Monday's meeting with Miami. With Powell on the inactive list, Buddy Hield could get a start, and there will be more minutes available for Tre Jones and Jordan Hawkins.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5044385",
+          "name": "Leonard Miller",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-12T20:40Z",
+          "return_date": "2026-12-13",
+          "short_comment": "Miller is questionable for Sunday's game against the Rockets due to illness.",
+          "long_comment": "Miller has appeared in just two of Chicago's last nine games, so the team likely wouldn't feel his absence much if he were to sit out Sunday's contest.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5095151",
+          "name": "Caleb Wilson",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-10T16:41Z",
+          "return_date": "2026-12-21",
+          "short_comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+          "long_comment": "Wilson hasn't played since Nov. 11 due to a fractured right hand. Considering he has yet to advance to contact work, the rookie No. 4 overall pick can be considered week-to-week until the Bulls provide an update on his progress. Patrick Williams and Noa Essengue will likely continue seeing increased roles for as long as Wilson is sidelined.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910101",
+        "date": "2026-12-13T23:00Z",
+        "home_team": "CHI",
+        "away_team": "HOU",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "2595516",
+            "name": "Norman Powell",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-12T20:37Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
+            "long_comment": "Powell will sit out the first leg of this upcoming back-to-back set, but he should return for Monday's meeting with Miami. With Powell on the inactive list, Buddy Hield could get a start, and there will be more minutes available for Tre Jones and Jordan Hawkins.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5044385",
+            "name": "Leonard Miller",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-12T20:40Z",
+            "return_date": "2026-12-13",
+            "short_comment": "Miller is questionable for Sunday's game against the Rockets due to illness.",
+            "long_comment": "Miller has appeared in just two of Chicago's last nine games, so the team likely wouldn't feel his absence much if he were to sit out Sunday's contest.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5095151",
+            "name": "Caleb Wilson",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-10T16:41Z",
+            "return_date": "2026-12-21",
+            "short_comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+            "long_comment": "Wilson hasn't played since Nov. 11 due to a fractured right hand. Considering he has yet to advance to contact work, the rookie No. 4 overall pick can be considered week-to-week until the Bulls provide an update on his progress. Patrick Williams and Noa Essengue will likely continue seeing increased roles for as long as Wilson is sidelined.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910101",
+          "date": "2026-12-13T23:00Z",
+          "home_team": "CHI",
+          "away_team": "HOU",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-13T15:40:23.146021+00:00"
+}
