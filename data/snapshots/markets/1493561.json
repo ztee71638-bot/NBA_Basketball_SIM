@@ -920,7 +920,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526234\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.38\\\", \\\"0.62\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Pistons\\\"]\",\"question\":\"Suns vs. Pistons\"}]"
+    },
+    {
+      "captured_at": "2026-12-13T21:32:38.622498+00:00",
+      "markets": [
+        {
+          "market_id": "7526234",
+          "market_type": "moneyline",
+          "question": "Suns vs. Pistons",
+          "slug": "nba-phx-det-2026-12-16",
+          "outcomes": "[\"Suns\", \"Pistons\"]",
+          "outcome_prices": "[\"0.36\", \"0.64\"]",
+          "volume_24h": 52.098206,
+          "liquidity": "33803.9748",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-det-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526234\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.36\\\", \\\"0.64\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Pistons\\\"]\",\"question\":\"Suns vs. Pistons\"}]"
     }
   ],
-  "last_updated": "2026-12-13T20:21:20.071277+00:00"
+  "last_updated": "2026-12-13T21:32:38.622498+00:00"
 }

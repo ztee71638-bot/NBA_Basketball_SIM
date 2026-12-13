@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T20:21:20.071175+00:00",
+  "last_updated": "2026-12-13T21:32:38.622375+00:00",
   "source": "ESPN game summaries",
   "games": [
     {
@@ -79,9 +79,71 @@
       "date": "2026-12-13T20:30Z",
       "home_team": "OKC",
       "away_team": "TOR",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "5174983",
+          "name": "Aday Mara",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "2991350",
+          "name": "Alex Caruso",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4278073",
+          "name": "Shai Gilgeous-Alexander",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4683778",
+          "name": "Jared McCain",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4900671",
+          "name": "Ajay Mitchell",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "4395625",
+          "name": "RJ Barrett",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4433134",
+          "name": "Scottie Barnes",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "3134908",
+          "name": "Jakob Poeltl",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "4395724",
+          "name": "Immanuel Quickley",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4684272",
+          "name": "Ja'Kobe Walter",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {
