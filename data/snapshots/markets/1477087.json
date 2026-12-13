@@ -1064,7 +1064,73 @@
         }
       ],
       "signature": "[{\"market_id\":\"7442266\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.765\\\", \\\"0.235\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bulls\\\"]\",\"question\":\"Rockets vs. Bulls\"}]"
+    },
+    {
+      "captured_at": "2026-12-13T02:16:31.679006+00:00",
+      "markets": [
+        {
+          "market_id": "7442266",
+          "market_type": "moneyline",
+          "question": "Rockets vs. Bulls",
+          "slug": "nba-hou-chi-2026-12-13",
+          "outcomes": "[\"Rockets\", \"Bulls\"]",
+          "outcome_prices": "[\"0.795\", \"0.205\"]",
+          "volume_24h": 5902.767923,
+          "liquidity": "55500.7043",
+          "end_date": "2026-12-13T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-chi-2026-12-13"
+        },
+        {
+          "market_id": "7784290",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-11.5)",
+          "slug": "nba-hou-chi-2026-12-13-spread-away-11pt5",
+          "outcomes": "[\"Rockets\", \"Bulls\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 28,
+          "liquidity": "12843.0665",
+          "end_date": "2026-12-13T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-chi-2026-12-13"
+        },
+        {
+          "market_id": "7784311",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-12.5)",
+          "slug": "nba-hou-chi-2026-12-13-spread-away-12pt5",
+          "outcomes": "[\"Rockets\", \"Bulls\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 26,
+          "liquidity": "11261.7474",
+          "end_date": "2026-12-13T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-chi-2026-12-13"
+        },
+        {
+          "market_id": "7784306",
+          "market_type": "total",
+          "question": "Rockets vs. Bulls: O/U 225.5",
+          "slug": "nba-hou-chi-2026-12-13-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 600,
+          "liquidity": "10353.0186",
+          "end_date": "2026-12-13T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-chi-2026-12-13"
+        },
+        {
+          "market_id": "7784644",
+          "market_type": "total",
+          "question": "Rockets vs. Bulls: O/U 224.5",
+          "slug": "nba-hou-chi-2026-12-13-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 10,
+          "liquidity": "10550.4375",
+          "end_date": "2026-12-13T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-chi-2026-12-13"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7442266\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.795\\\", \\\"0.205\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bulls\\\"]\",\"question\":\"Rockets vs. Bulls\"},{\"market_id\":\"7784290\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Rockets (-11.5)\"},{\"market_id\":\"7784311\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Rockets (-12.5)\"},{\"market_id\":\"7784306\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Bulls: O/U 225.5\"},{\"market_id\":\"7784644\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Bulls: O/U 224.5\"}]"
     }
   ],
-  "last_updated": "2026-12-12T01:58:33.089258+00:00"
+  "last_updated": "2026-12-13T02:16:31.679006+00:00"
 }
