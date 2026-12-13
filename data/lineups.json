@@ -1,159 +1,77 @@
 {
-  "last_updated": "2026-12-13T21:32:38.622375+00:00",
+  "last_updated": "2026-12-13T22:45:21.357098+00:00",
   "source": "ESPN game summaries",
   "games": [
-    {
-      "game_id": "401910098",
-      "date": "2026-12-13T20:00Z",
-      "home_team": "BKN",
-      "away_team": "BOS",
-      "home_starters": [
-        {
-          "id": "3064514",
-          "name": "Julius Randle",
-          "position": "F",
-          "starter": true
-        },
-        {
-          "id": "4397688",
-          "name": "Trey Murphy III",
-          "position": "F",
-          "starter": true
-        },
-        {
-          "id": "5107173",
-          "name": "Danny Wolf",
-          "position": "F",
-          "starter": true
-        },
-        {
-          "id": "4432194",
-          "name": "Day'Ron Sharpe",
-          "position": "C",
-          "starter": true
-        },
-        {
-          "id": "5101761",
-          "name": "Mikel Brown Jr.",
-          "position": "G",
-          "starter": true
-        }
-      ],
-      "away_starters": [
-        {
-          "id": "4065648",
-          "name": "Jayson Tatum",
-          "position": "F",
-          "starter": true
-        },
-        {
-          "id": "4351852",
-          "name": "Mitchell Robinson",
-          "position": "C",
-          "starter": true
-        },
-        {
-          "id": "3078576",
-          "name": "Derrick White",
-          "position": "G",
-          "starter": true
-        },
-        {
-          "id": "4397251",
-          "name": "Ron Harper Jr.",
-          "position": "G",
-          "starter": true
-        },
-        {
-          "id": "4683689",
-          "name": "Jordan Walsh",
-          "position": "G",
-          "starter": true
-        }
-      ],
-      "status": "confirmed",
-      "source": "ESPN game summary; starters explicitly flagged"
-    },
-    {
-      "game_id": "401910099",
-      "date": "2026-12-13T20:30Z",
-      "home_team": "OKC",
-      "away_team": "TOR",
-      "home_starters": [
-        {
-          "id": "5174983",
-          "name": "Aday Mara",
-          "position": "C",
-          "starter": true
-        },
-        {
-          "id": "2991350",
-          "name": "Alex Caruso",
-          "position": "G",
-          "starter": true
-        },
-        {
-          "id": "4278073",
-          "name": "Shai Gilgeous-Alexander",
-          "position": "G",
-          "starter": true
-        },
-        {
-          "id": "4683778",
-          "name": "Jared McCain",
-          "position": "G",
-          "starter": true
-        },
-        {
-          "id": "4900671",
-          "name": "Ajay Mitchell",
-          "position": "G",
-          "starter": true
-        }
-      ],
-      "away_starters": [
-        {
-          "id": "4395625",
-          "name": "RJ Barrett",
-          "position": "F",
-          "starter": true
-        },
-        {
-          "id": "4433134",
-          "name": "Scottie Barnes",
-          "position": "F",
-          "starter": true
-        },
-        {
-          "id": "3134908",
-          "name": "Jakob Poeltl",
-          "position": "C",
-          "starter": true
-        },
-        {
-          "id": "4395724",
-          "name": "Immanuel Quickley",
-          "position": "G",
-          "starter": true
-        },
-        {
-          "id": "4684272",
-          "name": "Ja'Kobe Walter",
-          "position": "G",
-          "starter": true
-        }
-      ],
-      "status": "confirmed",
-      "source": "ESPN game summary; starters explicitly flagged"
-    },
     {
       "game_id": "401910100",
       "date": "2026-12-13T22:00Z",
       "home_team": "IND",
       "away_team": "DET",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "3149673",
+          "name": "Pascal Siakam",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4017837",
+          "name": "Ivica Zubac",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "4395712",
+          "name": "Andrew Nembhard",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4396909",
+          "name": "Aaron Nesmith",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "5105854",
+          "name": "Braden Smith",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "3157465",
+          "name": "Duncan Robinson",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "3908845",
+          "name": "John Collins",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4395702",
+          "name": "Isaiah Joe",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4684742",
+          "name": "Ausar Thompson",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "5107199",
+          "name": "Daniss Jenkins",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {

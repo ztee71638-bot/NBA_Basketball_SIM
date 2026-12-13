@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T21:32:38.610503+00:00",
+  "last_updated": "2026-12-13T22:45:21.341553+00:00",
   "source": "ESPN public scoreboard",
   "games": [
     {
@@ -7,22 +7,22 @@
       "date": "2026-12-13T20:00Z",
       "name": "Boston Celtics at Brooklyn Nets",
       "short_name": "BOS @ BKN",
-      "status": "STATUS_IN_PROGRESS",
-      "status_detail": "9:30 - 3rd",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "status_detail": "Final",
+      "completed": true,
       "home": {
         "id": "17",
         "name": "Brooklyn Nets",
         "abbreviation": "BKN",
-        "score": "61",
-        "winner": null
+        "score": "105",
+        "winner": false
       },
       "away": {
         "id": "2",
         "name": "Boston Celtics",
         "abbreviation": "BOS",
-        "score": "58",
-        "winner": null
+        "score": "115",
+        "winner": true
       },
       "venue": "Barclays Center",
       "source": "ESPN"
@@ -33,20 +33,20 @@
       "name": "Toronto Raptors at Oklahoma City Thunder",
       "short_name": "TOR @ OKC",
       "status": "STATUS_IN_PROGRESS",
-      "status_detail": "3:03 - 2nd",
+      "status_detail": "4:59 - 4th",
       "completed": false,
       "home": {
         "id": "25",
         "name": "Oklahoma City Thunder",
         "abbreviation": "OKC",
-        "score": "53",
+        "score": "102",
         "winner": null
       },
       "away": {
         "id": "28",
         "name": "Toronto Raptors",
         "abbreviation": "TOR",
-        "score": "47",
+        "score": "97",
         "winner": null
       },
       "venue": "Paycom Center",
@@ -57,21 +57,21 @@
       "date": "2026-12-13T22:00Z",
       "name": "Detroit Pistons at Indiana Pacers",
       "short_name": "DET @ IND",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/13 - 5:00 PM EST",
+      "status": "STATUS_IN_PROGRESS",
+      "status_detail": "8:55 - 2nd",
       "completed": false,
       "home": {
         "id": "11",
         "name": "Indiana Pacers",
         "abbreviation": "IND",
-        "score": "0",
+        "score": "34",
         "winner": null
       },
       "away": {
         "id": "8",
         "name": "Detroit Pistons",
         "abbreviation": "DET",
-        "score": "0",
+        "score": "31",
         "winner": null
       },
       "venue": "Gainbridge Fieldhouse",
