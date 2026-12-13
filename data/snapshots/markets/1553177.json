@@ -1,0 +1,26 @@
+{
+  "event_id": "1553177",
+  "event_title": "Timberwolves vs. Warriors",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-13T06:25:54.247018+00:00",
+      "markets": [
+        {
+          "market_id": "7788182",
+          "market_type": "moneyline",
+          "question": "Timberwolves vs. Warriors",
+          "slug": "nba-min-gsw-2026-12-27",
+          "outcomes": "[\"Timberwolves\", \"Warriors\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": null,
+          "liquidity": "134.88",
+          "end_date": "2026-12-28T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-min-gsw-2026-12-27"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7788182\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Warriors\\\"]\",\"question\":\"Timberwolves vs. Warriors\"}]"
+    }
+  ],
+  "last_updated": "2026-12-13T06:25:54.247018+00:00"
+}

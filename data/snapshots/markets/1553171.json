@@ -1,0 +1,26 @@
+{
+  "event_id": "1553171",
+  "event_title": "Bucks vs. Magic",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-13T06:25:54.247018+00:00",
+      "markets": [
+        {
+          "market_id": "7788159",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Magic",
+          "slug": "nba-mil-orl-2026-12-27",
+          "outcomes": "[\"Bucks\", \"Magic\"]",
+          "outcome_prices": "[\"0.26\", \"0.74\"]",
+          "volume_24h": null,
+          "liquidity": "148.65",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7788159\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Bucks vs. Magic\"}]"
+    }
+  ],
+  "last_updated": "2026-12-13T06:25:54.247018+00:00"
+}

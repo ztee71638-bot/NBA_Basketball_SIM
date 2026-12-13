@@ -1,0 +1,26 @@
+{
+  "event_id": "1553173",
+  "event_title": "Trail Blazers vs. Pistons",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-13T06:25:54.247018+00:00",
+      "markets": [
+        {
+          "market_id": "7788170",
+          "market_type": "moneyline",
+          "question": "Trail Blazers vs. Pistons",
+          "slug": "nba-por-det-2026-12-27",
+          "outcomes": "[\"Trail Blazers\", \"Pistons\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": null,
+          "liquidity": "131.6",
+          "end_date": "2026-12-28T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-por-det-2026-12-27"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7788170\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Trail Blazers\\\", \\\"Pistons\\\"]\",\"question\":\"Trail Blazers vs. Pistons\"}]"
+    }
+  ],
+  "last_updated": "2026-12-13T06:25:54.247018+00:00"
+}
