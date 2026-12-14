@@ -812,7 +812,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526243\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Magic\\\"]\",\"question\":\"Cavaliers vs. Magic\"}]"
+    },
+    {
+      "captured_at": "2026-12-14T22:55:56.980324+00:00",
+      "markets": [
+        {
+          "market_id": "7526243",
+          "market_type": "moneyline",
+          "question": "Cavaliers vs. Magic",
+          "slug": "nba-cle-orl-2026-12-16",
+          "outcomes": "[\"Cavaliers\", \"Magic\"]",
+          "outcome_prices": "[\"0.45\", \"0.55\"]",
+          "volume_24h": 112.471989,
+          "liquidity": "25750.6616",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-orl-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526243\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Magic\\\"]\",\"question\":\"Cavaliers vs. Magic\"}]"
     }
   ],
-  "last_updated": "2026-12-14T21:36:06.989370+00:00"
+  "last_updated": "2026-12-14T22:55:56.980324+00:00"
 }

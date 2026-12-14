@@ -1010,7 +1010,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7570980\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Hornets\\\"]\",\"question\":\"Thunder vs. Hornets\"}]"
+    },
+    {
+      "captured_at": "2026-12-14T22:55:56.980324+00:00",
+      "markets": [
+        {
+          "market_id": "7570980",
+          "market_type": "moneyline",
+          "question": "Thunder vs. Hornets",
+          "slug": "nba-okc-cha-2026-12-18",
+          "outcomes": "[\"Thunder\", \"Hornets\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 20,
+          "liquidity": "11722.7011",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-cha-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7570980\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Hornets\\\"]\",\"question\":\"Thunder vs. Hornets\"}]"
     }
   ],
-  "last_updated": "2026-12-14T21:36:06.989370+00:00"
+  "last_updated": "2026-12-14T22:55:56.980324+00:00"
 }
