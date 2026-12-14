@@ -956,7 +956,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7552954\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.39\\\", \\\"0.61\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Nuggets\\\"]\",\"question\":\"Hawks vs. Nuggets\"}]"
+    },
+    {
+      "captured_at": "2026-12-14T00:49:52.028901+00:00",
+      "markets": [
+        {
+          "market_id": "7552954",
+          "market_type": "moneyline",
+          "question": "Hawks vs. Nuggets",
+          "slug": "nba-atl-den-2026-12-17",
+          "outcomes": "[\"Hawks\", \"Nuggets\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 25,
+          "liquidity": "24104.8881",
+          "end_date": "2026-12-18T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-den-2026-12-17"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7552954\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Nuggets\\\"]\",\"question\":\"Hawks vs. Nuggets\"}]"
     }
   ],
-  "last_updated": "2026-12-13T23:42:57.619330+00:00"
+  "last_updated": "2026-12-14T00:49:52.028901+00:00"
 }
