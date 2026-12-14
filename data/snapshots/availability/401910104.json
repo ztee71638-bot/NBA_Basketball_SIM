@@ -124,7 +124,157 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-14T18:58:52.138525+00:00",
+      "minutes_to_tipoff": 301.1,
+      "injuries": [
+        {
+          "athlete_id": "5061575",
+          "name": "Kon Knueppel",
+          "team": "CHA",
+          "team_name": "Charlotte Hornets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-10T22:44Z",
+          "return_date": "2026-12-18",
+          "short_comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
+          "long_comment": "Knueppel was cleared to resume individual basketball activities earlier in the week, but it appears he's not yet close to appearing in a game. He'll presumably need to progress to 5-on-5 work before the team considers clearing him.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4395625",
+          "name": "RJ Barrett",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-14T17:51Z",
+          "return_date": "2026-12-16",
+          "short_comment": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
+          "long_comment": "Barrett will be held out of the second leg of this back-to-back set after contributing 16 points, five assists, two rebounds and a steal across 29 minutes in Sunday's loss to the Thunder. With the veteran wing sidelined, Allen Graves, Jamison Battle and Alijah Martin are all candidates to see increased playing time.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4431684",
+          "name": "Trayce Jackson-Davis",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-07T15:38Z",
+          "return_date": "2026-12-22",
+          "short_comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
+          "long_comment": "Jackson-Davis suffered a sprained left ankle in Wednesday's loss to the Spurs and will hit the inactive list for at least the next two weeks. Collin Murray-Boyles could see a slight bump in minutes in Jackson-Davis' stead.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5093267",
+          "name": "Collin Murray-Boyles",
+          "team": "TOR",
+          "team_name": "Toronto Raptors",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Left",
+          "date": "2026-12-14T17:56Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
+          "long_comment": "With RJ Barrett (hamstring) already ruled out, Murray-Boyles could be in line for additional frontcourt minutes if cleared to play. Scottie Barnes' availability should help stabilize Toronto's frontcourt if Murray-Boyles is unable to suit up.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910104",
+        "date": "2026-12-15T00:00Z",
+        "home_team": "CHA",
+        "away_team": "TOR",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "5061575",
+            "name": "Kon Knueppel",
+            "team": "CHA",
+            "team_name": "Charlotte Hornets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-10T22:44Z",
+            "return_date": "2026-12-18",
+            "short_comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
+            "long_comment": "Knueppel was cleared to resume individual basketball activities earlier in the week, but it appears he's not yet close to appearing in a game. He'll presumably need to progress to 5-on-5 work before the team considers clearing him.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4395625",
+            "name": "RJ Barrett",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-14T17:51Z",
+            "return_date": "2026-12-16",
+            "short_comment": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
+            "long_comment": "Barrett will be held out of the second leg of this back-to-back set after contributing 16 points, five assists, two rebounds and a steal across 29 minutes in Sunday's loss to the Thunder. With the veteran wing sidelined, Allen Graves, Jamison Battle and Alijah Martin are all candidates to see increased playing time.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4431684",
+            "name": "Trayce Jackson-Davis",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-07T15:38Z",
+            "return_date": "2026-12-22",
+            "short_comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
+            "long_comment": "Jackson-Davis suffered a sprained left ankle in Wednesday's loss to the Spurs and will hit the inactive list for at least the next two weeks. Collin Murray-Boyles could see a slight bump in minutes in Jackson-Davis' stead.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5093267",
+            "name": "Collin Murray-Boyles",
+            "team": "TOR",
+            "team_name": "Toronto Raptors",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Left",
+            "date": "2026-12-14T17:56Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
+            "long_comment": "With RJ Barrett (hamstring) already ruled out, Murray-Boyles could be in line for additional frontcourt minutes if cleared to play. Scottie Barnes' availability should help stabilize Toronto's frontcourt if Murray-Boyles is unable to suit up.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910104",
+          "date": "2026-12-15T00:00Z",
+          "home_team": "CHA",
+          "away_team": "TOR",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-14T17:30:05.571413+00:00"
+  "last_updated": "2026-12-14T18:58:52.138525+00:00"
 }
