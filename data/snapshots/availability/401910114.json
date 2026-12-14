@@ -1,0 +1,130 @@
+{
+  "game_id": "401910114",
+  "game_date": "2026-12-15T03:00Z",
+  "home_team": "LAL",
+  "away_team": "NO",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-14T20:19:58.908087+00:00",
+      "minutes_to_tipoff": 400.0,
+      "injuries": [
+        {
+          "athlete_id": "3945274",
+          "name": "Luka Doncic",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-14T01:05Z",
+          "return_date": "2026-12-16",
+          "short_comment": "Doncic (calf) is out for Monday's game against the Pelicans.",
+          "long_comment": "Doncic will miss a second consecutive game due to a right calf contusion after he didn't suit up Thursday against the Jazz. Not having Doncic is a huge blow for the Lakers, as the star guard is averaging 35.9 points, 6.8 rebounds and 7.9 assists per game. Quentin Grimes and Collin Sexton will see more playing time, while Austin Reaves will have a bigger role as the primary playmaker.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4683634",
+          "name": "Bennedict Mathurin",
+          "team": "NO",
+          "team_name": "New Orleans Pelicans",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-14T01:08Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Mathurin (foot) is out for Sunday's game against the Kings.",
+          "long_comment": "Mathurin was initially listed as questionable for Sunday's game, but the forward will miss a fourth consecutive game while dealing with a nagging foot injury. His next chance to play will come on the second leg of a back-to-back set against the Lakers on Monday.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4997538",
+          "name": "Karlo Matkovic",
+          "team": "NO",
+          "team_name": "New Orleans Pelicans",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-14T01:07Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
+          "long_comment": "Matkovic was listed as probable heading into the matchup versus Sacramento, but he'll now miss his fourth consecutive game due to left Achilles tendinitis. Derik Queen will handle the majority of the backup minutes at center. It's worth noting this is the first leg of a back-to-back set for the Pelicans, so Matkovic may have a better shot at suiting up Monday in Los Angeles.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910114",
+        "date": "2026-12-15T03:00Z",
+        "home_team": "LAL",
+        "away_team": "NOP",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3945274",
+            "name": "Luka Doncic",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-14T01:05Z",
+            "return_date": "2026-12-16",
+            "short_comment": "Doncic (calf) is out for Monday's game against the Pelicans.",
+            "long_comment": "Doncic will miss a second consecutive game due to a right calf contusion after he didn't suit up Thursday against the Jazz. Not having Doncic is a huge blow for the Lakers, as the star guard is averaging 35.9 points, 6.8 rebounds and 7.9 assists per game. Quentin Grimes and Collin Sexton will see more playing time, while Austin Reaves will have a bigger role as the primary playmaker.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4683634",
+            "name": "Bennedict Mathurin",
+            "team": "NO",
+            "team_name": "New Orleans Pelicans",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-14T01:08Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Mathurin (foot) is out for Sunday's game against the Kings.",
+            "long_comment": "Mathurin was initially listed as questionable for Sunday's game, but the forward will miss a fourth consecutive game while dealing with a nagging foot injury. His next chance to play will come on the second leg of a back-to-back set against the Lakers on Monday.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4997538",
+            "name": "Karlo Matkovic",
+            "team": "NO",
+            "team_name": "New Orleans Pelicans",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-14T01:07Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
+            "long_comment": "Matkovic was listed as probable heading into the matchup versus Sacramento, but he'll now miss his fourth consecutive game due to left Achilles tendinitis. Derik Queen will handle the majority of the backup minutes at center. It's worth noting this is the first leg of a back-to-back set for the Pelicans, so Matkovic may have a better shot at suiting up Monday in Los Angeles.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910114",
+          "date": "2026-12-15T03:00Z",
+          "home_team": "LAL",
+          "away_team": "NOP",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-14T20:19:58.908087+00:00"
+}

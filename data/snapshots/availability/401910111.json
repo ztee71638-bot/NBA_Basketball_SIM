@@ -304,7 +304,217 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-14T20:19:58.908087+00:00",
+      "minutes_to_tipoff": 310.0,
+      "injuries": [
+        {
+          "athlete_id": "2991230",
+          "name": "Fred VanVleet",
+          "team": "HOU",
+          "team_name": "Houston Rockets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-14T19:12Z",
+          "return_date": "2026-12-16",
+          "short_comment": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
+          "long_comment": "VanVleet will sit out the second leg of Houston's back-to-back for right knee injury management. Reed Sheppard should see increased playing time and ball-handling responsibilities in his absence. VanVleet's next opportunity to return will come Wednesday against Milwaukee.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4871144",
+          "name": "Alperen Sengun",
+          "team": "HOU",
+          "team_name": "Houston Rockets",
+          "position": "C",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-14T19:09Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Sengun (illness) is listed as questionable for Monday's game against New York.",
+          "long_comment": "Sengun may take a seat for the second leg of this back-to-back set after posting 18 points, 11 assists, eight rebounds and a steal in 33 minutes during Sunday's loss to Chicago. If the star big man is ultimately ruled out, Jabari Smith will likely spend more time at the five, while Steven Adams and Clint Capela could also see increased minutes.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "2528426",
+          "name": "Jordan Clarkson",
+          "team": "NY",
+          "team_name": "New York Knicks",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-11T21:56Z",
+          "return_date": "2026-12-16",
+          "short_comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+          "long_comment": "With Clarkson set to remain sidelined, he'll miss another game while dealing with the same foot issue that has cost him multiple recent contests. His absence keeps him off the Knicks' bench mix and preserves extra backcourt minutes for Jose Alvarado.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3934672",
+          "name": "Jalen Brunson",
+          "team": "NY",
+          "team_name": "New York Knicks",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Left",
+          "date": "2026-12-14T02:54Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.",
+          "long_comment": "Brunson was a late addition to the injury report, and a final call on his status should be made closer to Monday's 8:30 p.m. ET tipoff. If the star floor general doesn't suit up, the Knicks would be down one of their most dominant offensive players. Names such as Tyler Kolek, Jose Alvarado and Landry Shamet would be in line for bigger roles in the backcourt if Brunson is ruled out.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4431823",
+          "name": "Miles McBride",
+          "team": "NY",
+          "team_name": "New York Knicks",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-14T18:39Z",
+          "return_date": "2026-12-16",
+          "short_comment": "McBride (groin) has been ruled out for Monday's game against the Rockets.",
+          "long_comment": "McBride will remain sidelined for a second consecutive contest, and his next chance to play will come Wednesday at New Orleans. Tyler Kolek and Jose Alvarado are candidates for increased burn in McBride's stead.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "6585",
+          "name": "Andre Drummond",
+          "team": "NY",
+          "team_name": "New York Knicks",
+          "position": "C",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-14T16:32Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.",
+          "long_comment": "Drummond presumably woke up under the weather and is now in danger of missing Monday's contest. If the veteran big man is unable to give it a go, James Wiseman would likely see increased burn behind Karl-Anthony Towns.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910111",
+        "date": "2026-12-15T01:30Z",
+        "home_team": "HOU",
+        "away_team": "NYK",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "2991230",
+            "name": "Fred VanVleet",
+            "team": "HOU",
+            "team_name": "Houston Rockets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-14T19:12Z",
+            "return_date": "2026-12-16",
+            "short_comment": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
+            "long_comment": "VanVleet will sit out the second leg of Houston's back-to-back for right knee injury management. Reed Sheppard should see increased playing time and ball-handling responsibilities in his absence. VanVleet's next opportunity to return will come Wednesday against Milwaukee.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4871144",
+            "name": "Alperen Sengun",
+            "team": "HOU",
+            "team_name": "Houston Rockets",
+            "position": "C",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-14T19:09Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Sengun (illness) is listed as questionable for Monday's game against New York.",
+            "long_comment": "Sengun may take a seat for the second leg of this back-to-back set after posting 18 points, 11 assists, eight rebounds and a steal in 33 minutes during Sunday's loss to Chicago. If the star big man is ultimately ruled out, Jabari Smith will likely spend more time at the five, while Steven Adams and Clint Capela could also see increased minutes.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "2528426",
+            "name": "Jordan Clarkson",
+            "team": "NY",
+            "team_name": "New York Knicks",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-11T21:56Z",
+            "return_date": "2026-12-16",
+            "short_comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+            "long_comment": "With Clarkson set to remain sidelined, he'll miss another game while dealing with the same foot issue that has cost him multiple recent contests. His absence keeps him off the Knicks' bench mix and preserves extra backcourt minutes for Jose Alvarado.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3934672",
+            "name": "Jalen Brunson",
+            "team": "NY",
+            "team_name": "New York Knicks",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Left",
+            "date": "2026-12-14T02:54Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.",
+            "long_comment": "Brunson was a late addition to the injury report, and a final call on his status should be made closer to Monday's 8:30 p.m. ET tipoff. If the star floor general doesn't suit up, the Knicks would be down one of their most dominant offensive players. Names such as Tyler Kolek, Jose Alvarado and Landry Shamet would be in line for bigger roles in the backcourt if Brunson is ruled out.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4431823",
+            "name": "Miles McBride",
+            "team": "NY",
+            "team_name": "New York Knicks",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-14T18:39Z",
+            "return_date": "2026-12-16",
+            "short_comment": "McBride (groin) has been ruled out for Monday's game against the Rockets.",
+            "long_comment": "McBride will remain sidelined for a second consecutive contest, and his next chance to play will come Wednesday at New Orleans. Tyler Kolek and Jose Alvarado are candidates for increased burn in McBride's stead.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "6585",
+            "name": "Andre Drummond",
+            "team": "NY",
+            "team_name": "New York Knicks",
+            "position": "C",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-14T16:32Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.",
+            "long_comment": "Drummond presumably woke up under the weather and is now in danger of missing Monday's contest. If the veteran big man is unable to give it a go, James Wiseman would likely see increased burn behind Karl-Anthony Towns.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910111",
+          "date": "2026-12-15T01:30Z",
+          "home_team": "HOU",
+          "away_team": "NYK",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-14T18:58:52.138525+00:00"
+  "last_updated": "2026-12-14T20:19:58.908087+00:00"
 }
