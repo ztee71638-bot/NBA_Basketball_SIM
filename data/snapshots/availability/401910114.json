@@ -124,7 +124,157 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-14T21:36:06.989370+00:00",
+      "minutes_to_tipoff": 323.9,
+      "injuries": [
+        {
+          "athlete_id": "3945274",
+          "name": "Luka Doncic",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-14T01:05Z",
+          "return_date": "2026-12-16",
+          "short_comment": "Doncic (calf) is out for Monday's game against the Pelicans.",
+          "long_comment": "Doncic will miss a second consecutive game due to a right calf contusion after he didn't suit up Thursday against the Jazz. Not having Doncic is a huge blow for the Lakers, as the star guard is averaging 35.9 points, 6.8 rebounds and 7.9 assists per game. Quentin Grimes and Collin Sexton will see more playing time, while Austin Reaves will have a bigger role as the primary playmaker.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4683774",
+          "name": "Bronny James",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-14T21:04Z",
+          "return_date": "2026-12-16",
+          "short_comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
+          "long_comment": "James was a late addition to the injury report, though his absence shouldn't impact the rotation. His next chance to suit up will come Wednesday at Minnesota.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4683634",
+          "name": "Bennedict Mathurin",
+          "team": "NO",
+          "team_name": "New Orleans Pelicans",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-14T20:51Z",
+          "return_date": "2026-12-16",
+          "short_comment": "Mathurin (foot) has been ruled out for Monday's game against the Lakers.",
+          "long_comment": "Mathurin will remain on the inactive list for a fifth consecutive contest due to plantar fasciitis. His next chance to play will come Wednesday against New York, though his absence shouldn't cause any significant waves in the rotation.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4997538",
+          "name": "Karlo Matkovic",
+          "team": "NO",
+          "team_name": "New Orleans Pelicans",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-14T20:48Z",
+          "return_date": "2026-12-16",
+          "short_comment": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
+          "long_comment": "Matkovic hasn't seen game action since Nov. 30. During his absence, the backup big man has popped up on the injury report as probable a few times, but he ultimately doesn't get clearance. Even when he's available, Matkovic isn't guaranteed a major role.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910114",
+        "date": "2026-12-15T03:00Z",
+        "home_team": "LAL",
+        "away_team": "NOP",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3945274",
+            "name": "Luka Doncic",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-14T01:05Z",
+            "return_date": "2026-12-16",
+            "short_comment": "Doncic (calf) is out for Monday's game against the Pelicans.",
+            "long_comment": "Doncic will miss a second consecutive game due to a right calf contusion after he didn't suit up Thursday against the Jazz. Not having Doncic is a huge blow for the Lakers, as the star guard is averaging 35.9 points, 6.8 rebounds and 7.9 assists per game. Quentin Grimes and Collin Sexton will see more playing time, while Austin Reaves will have a bigger role as the primary playmaker.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4683774",
+            "name": "Bronny James",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-14T21:04Z",
+            "return_date": "2026-12-16",
+            "short_comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
+            "long_comment": "James was a late addition to the injury report, though his absence shouldn't impact the rotation. His next chance to suit up will come Wednesday at Minnesota.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4683634",
+            "name": "Bennedict Mathurin",
+            "team": "NO",
+            "team_name": "New Orleans Pelicans",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-14T20:51Z",
+            "return_date": "2026-12-16",
+            "short_comment": "Mathurin (foot) has been ruled out for Monday's game against the Lakers.",
+            "long_comment": "Mathurin will remain on the inactive list for a fifth consecutive contest due to plantar fasciitis. His next chance to play will come Wednesday against New York, though his absence shouldn't cause any significant waves in the rotation.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4997538",
+            "name": "Karlo Matkovic",
+            "team": "NO",
+            "team_name": "New Orleans Pelicans",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-14T20:48Z",
+            "return_date": "2026-12-16",
+            "short_comment": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
+            "long_comment": "Matkovic hasn't seen game action since Nov. 30. During his absence, the backup big man has popped up on the injury report as probable a few times, but he ultimately doesn't get clearance. Even when he's available, Matkovic isn't guaranteed a major role.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910114",
+          "date": "2026-12-15T03:00Z",
+          "home_team": "LAL",
+          "away_team": "NOP",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-14T20:19:58.908087+00:00"
+  "last_updated": "2026-12-14T21:36:06.989370+00:00"
 }
