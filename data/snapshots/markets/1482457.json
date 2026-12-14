@@ -1640,7 +1640,217 @@
         }
       ],
       "signature": "[{\"market_id\":\"7469706\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.635\\\", \\\"0.365\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Timberwolves vs. Jazz\"},{\"market_id\":\"7809151\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-5.5)\"},{\"market_id\":\"7809160\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-6.5)\"},{\"market_id\":\"7809176\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-4.5)\"},{\"market_id\":\"7809192\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-7.5)\"},{\"market_id\":\"7809207\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-3.5)\"},{\"market_id\":\"7809229\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-2.5)\"},{\"market_id\":\"7809152\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 222.5\"},{\"market_id\":\"7809168\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 220.5\"},{\"market_id\":\"7809184\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 224.5\"},{\"market_id\":\"7809213\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 226.5\"},{\"market_id\":\"7809354\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.195\\\", \\\"0.805\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 240.5\"},{\"market_id\":\"7809511\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 223.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-14T11:49:54.557063+00:00",
+      "markets": [
+        {
+          "market_id": "7469706",
+          "market_type": "moneyline",
+          "question": "Timberwolves vs. Jazz",
+          "slug": "nba-min-uta-2026-12-14",
+          "outcomes": "[\"Timberwolves\", \"Jazz\"]",
+          "outcome_prices": "[\"0.635\", \"0.365\"]",
+          "volume_24h": 15360.058671999997,
+          "liquidity": "85330.81015954",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809151",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-5.5)",
+          "slug": "nba-min-uta-2026-12-14-spread-away-5pt5",
+          "outcomes": "[\"Timberwolves\", \"Jazz\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 71.428572,
+          "liquidity": "39146.7966101",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809160",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-6.5)",
+          "slug": "nba-min-uta-2026-12-14-spread-away-6pt5",
+          "outcomes": "[\"Timberwolves\", \"Jazz\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 210.293572,
+          "liquidity": "26387.3218",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809176",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-4.5)",
+          "slug": "nba-min-uta-2026-12-14-spread-away-4pt5",
+          "outcomes": "[\"Timberwolves\", \"Jazz\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 200,
+          "liquidity": "48991.1428",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809192",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-7.5)",
+          "slug": "nba-min-uta-2026-12-14-spread-away-7pt5",
+          "outcomes": "[\"Timberwolves\", \"Jazz\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 204.816667,
+          "liquidity": "27532.8452",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809207",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-3.5)",
+          "slug": "nba-min-uta-2026-12-14-spread-away-3pt5",
+          "outcomes": "[\"Timberwolves\", \"Jazz\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 57,
+          "liquidity": "26802.0651",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809229",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-2.5)",
+          "slug": "nba-min-uta-2026-12-14-spread-away-2pt5",
+          "outcomes": "[\"Timberwolves\", \"Jazz\"]",
+          "outcome_prices": "[\"0.585\", \"0.415\"]",
+          "volume_24h": 420.87,
+          "liquidity": "26859.8897",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809239",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-9.5)",
+          "slug": "nba-min-uta-2026-12-14-spread-away-9pt5",
+          "outcomes": "[\"Timberwolves\", \"Jazz\"]",
+          "outcome_prices": "[\"0.355\", \"0.645\"]",
+          "volume_24h": 91,
+          "liquidity": "11729.2151",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809152",
+          "market_type": "total",
+          "question": "Timberwolves vs. Jazz: O/U 222.5",
+          "slug": "nba-min-uta-2026-12-14-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 3846.3958829999992,
+          "liquidity": "19248.5876",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809168",
+          "market_type": "total",
+          "question": "Timberwolves vs. Jazz: O/U 220.5",
+          "slug": "nba-min-uta-2026-12-14-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.585\", \"0.415\"]",
+          "volume_24h": 3655.8816930000003,
+          "liquidity": "12452.9886",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809184",
+          "market_type": "total",
+          "question": "Timberwolves vs. Jazz: O/U 224.5",
+          "slug": "nba-min-uta-2026-12-14-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 1064.4897039999998,
+          "liquidity": "24771.50838951",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809200",
+          "market_type": "total",
+          "question": "Timberwolves vs. Jazz: O/U 218.5",
+          "slug": "nba-min-uta-2026-12-14-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.645\", \"0.355\"]",
+          "volume_24h": 7.575758,
+          "liquidity": "11204.9594",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809213",
+          "market_type": "total",
+          "question": "Timberwolves vs. Jazz: O/U 226.5",
+          "slug": "nba-min-uta-2026-12-14-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 96.345053,
+          "liquidity": "20125.8459",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809354",
+          "market_type": "total",
+          "question": "Timberwolves vs. Jazz: O/U 240.5",
+          "slug": "nba-min-uta-2026-12-14-total-240pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.195\", \"0.805\"]",
+          "volume_24h": 148.761905,
+          "liquidity": "8611.9324",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809364",
+          "market_type": "total",
+          "question": "Timberwolves vs. Jazz: O/U 202.5",
+          "slug": "nba-min-uta-2026-12-14-total-202pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.89\", \"0.11\"]",
+          "volume_24h": 392.076087,
+          "liquidity": "7396.9399",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809424",
+          "market_type": "total",
+          "question": "Timberwolves vs. Jazz: O/U 196.5",
+          "slug": "nba-min-uta-2026-12-14-total-196pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.94\", \"0.06\"]",
+          "volume_24h": 423.062475,
+          "liquidity": "7320.1465",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        },
+        {
+          "market_id": "7809511",
+          "market_type": "total",
+          "question": "Timberwolves vs. Jazz: O/U 223.5",
+          "slug": "nba-min-uta-2026-12-14-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 369,
+          "liquidity": "17536.1381",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-uta-2026-12-14"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7469706\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.635\\\", \\\"0.365\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Timberwolves vs. Jazz\"},{\"market_id\":\"7809151\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-5.5)\"},{\"market_id\":\"7809160\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-6.5)\"},{\"market_id\":\"7809176\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-4.5)\"},{\"market_id\":\"7809192\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-7.5)\"},{\"market_id\":\"7809207\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-3.5)\"},{\"market_id\":\"7809229\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-2.5)\"},{\"market_id\":\"7809239\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Timberwolves (-9.5)\"},{\"market_id\":\"7809152\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 222.5\"},{\"market_id\":\"7809168\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 220.5\"},{\"market_id\":\"7809184\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 224.5\"},{\"market_id\":\"7809200\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 218.5\"},{\"market_id\":\"7809213\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 226.5\"},{\"market_id\":\"7809354\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.195\\\", \\\"0.805\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 240.5\"},{\"market_id\":\"7809364\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.89\\\", \\\"0.11\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 202.5\"},{\"market_id\":\"7809424\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.94\\\", \\\"0.06\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 196.5\"},{\"market_id\":\"7809511\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Timberwolves vs. Jazz: O/U 223.5\"}]"
     }
   ],
-  "last_updated": "2026-12-14T09:46:28.452520+00:00"
+  "last_updated": "2026-12-14T11:49:54.557063+00:00"
 }

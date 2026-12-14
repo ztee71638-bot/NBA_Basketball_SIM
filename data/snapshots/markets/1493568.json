@@ -1028,7 +1028,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526263\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Jazz vs. Bulls\"}]"
+    },
+    {
+      "captured_at": "2026-12-14T11:49:54.557063+00:00",
+      "markets": [
+        {
+          "market_id": "7526263",
+          "market_type": "moneyline",
+          "question": "Jazz vs. Bulls",
+          "slug": "nba-uta-chi-2026-12-16",
+          "outcomes": "[\"Jazz\", \"Bulls\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 536.1626600000001,
+          "liquidity": "13522.4054",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526263\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Jazz vs. Bulls\"}]"
     }
   ],
-  "last_updated": "2026-12-14T09:46:28.452520+00:00"
+  "last_updated": "2026-12-14T11:49:54.557063+00:00"
 }

@@ -1100,7 +1100,157 @@
         }
       ],
       "signature": "[{\"market_id\":\"7469697\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Rockets\\\"]\",\"question\":\"Knicks vs. Rockets\"},{\"market_id\":\"7807603\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Rockets (-4.5)\"},{\"market_id\":\"7807611\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Rockets (-3.5)\"},{\"market_id\":\"7807651\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Rockets (-6.5)\"},{\"market_id\":\"7808138\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Rockets (-32.5)\"},{\"market_id\":\"7807605\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Rockets: O/U 211.5\"},{\"market_id\":\"7807632\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Rockets: O/U 213.5\"},{\"market_id\":\"7807656\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Rockets: O/U 215.5\"},{\"market_id\":\"7807676\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Rockets: O/U 217.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-14T11:49:54.557063+00:00",
+      "markets": [
+        {
+          "market_id": "7469697",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Rockets",
+          "slug": "nba-nyk-hou-2026-12-14",
+          "outcomes": "[\"Knicks\", \"Rockets\"]",
+          "outcome_prices": "[\"0.385\", \"0.615\"]",
+          "volume_24h": 19844.153068,
+          "liquidity": "75670.48950164",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        },
+        {
+          "market_id": "7807603",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-4.5)",
+          "slug": "nba-nyk-hou-2026-12-14-spread-home-4pt5",
+          "outcomes": "[\"Rockets\", \"Knicks\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 2998.497741,
+          "liquidity": "70260.17091818",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        },
+        {
+          "market_id": "7807611",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-3.5)",
+          "slug": "nba-nyk-hou-2026-12-14-spread-home-3pt5",
+          "outcomes": "[\"Rockets\", \"Knicks\"]",
+          "outcome_prices": "[\"0.53\", \"0.47\"]",
+          "volume_24h": 146,
+          "liquidity": "33029.3865",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        },
+        {
+          "market_id": "7807639",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-2.5)",
+          "slug": "nba-nyk-hou-2026-12-14-spread-home-2pt5",
+          "outcomes": "[\"Rockets\", \"Knicks\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 101.454546,
+          "liquidity": "27647.0877",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        },
+        {
+          "market_id": "7807651",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-6.5)",
+          "slug": "nba-nyk-hou-2026-12-14-spread-home-6pt5",
+          "outcomes": "[\"Rockets\", \"Knicks\"]",
+          "outcome_prices": "[\"0.42\", \"0.58\"]",
+          "volume_24h": 165.34,
+          "liquidity": "27992.4708",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        },
+        {
+          "market_id": "7807661",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-1.5)",
+          "slug": "nba-nyk-hou-2026-12-14-spread-home-1pt5",
+          "outcomes": "[\"Rockets\", \"Knicks\"]",
+          "outcome_prices": "[\"0.59\", \"0.41\"]",
+          "volume_24h": 20,
+          "liquidity": "15112.6353",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        },
+        {
+          "market_id": "7807701",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-1.5)",
+          "slug": "nba-nyk-hou-2026-12-14-spread-away-1pt5",
+          "outcomes": "[\"Knicks\", \"Rockets\"]",
+          "outcome_prices": "[\"0.36\", \"0.64\"]",
+          "volume_24h": 3.461537,
+          "liquidity": "9429.3757",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        },
+        {
+          "market_id": "7808138",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-32.5)",
+          "slug": "nba-nyk-hou-2026-12-14-spread-home-32pt5",
+          "outcomes": "[\"Rockets\", \"Knicks\"]",
+          "outcome_prices": "[\"0.27\", \"0.73\"]",
+          "volume_24h": 11.4646,
+          "liquidity": "1241.7258",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        },
+        {
+          "market_id": "7807605",
+          "market_type": "total",
+          "question": "Knicks vs. Rockets: O/U 211.5",
+          "slug": "nba-nyk-hou-2026-12-14-total-211pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 2747.621183,
+          "liquidity": "21256.8698",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        },
+        {
+          "market_id": "7807632",
+          "market_type": "total",
+          "question": "Knicks vs. Rockets: O/U 213.5",
+          "slug": "nba-nyk-hou-2026-12-14-total-213pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 2645.070654,
+          "liquidity": "27288.47387032",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        },
+        {
+          "market_id": "7807656",
+          "market_type": "total",
+          "question": "Knicks vs. Rockets: O/U 215.5",
+          "slug": "nba-nyk-hou-2026-12-14-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.44\", \"0.56\"]",
+          "volume_24h": 2.222223,
+          "liquidity": "16208.1608",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        },
+        {
+          "market_id": "7807676",
+          "market_type": "total",
+          "question": "Knicks vs. Rockets: O/U 217.5",
+          "slug": "nba-nyk-hou-2026-12-14-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 25.216508,
+          "liquidity": "13633.8497",
+          "end_date": "2026-12-15T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-hou-2026-12-14"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7469697\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Rockets\\\"]\",\"question\":\"Knicks vs. Rockets\"},{\"market_id\":\"7807603\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Rockets (-4.5)\"},{\"market_id\":\"7807611\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.53\\\", \\\"0.47\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Rockets (-3.5)\"},{\"market_id\":\"7807639\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Rockets (-2.5)\"},{\"market_id\":\"7807651\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.42\\\", \\\"0.58\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Rockets (-6.5)\"},{\"market_id\":\"7807661\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Rockets (-1.5)\"},{\"market_id\":\"7807701\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.36\\\", \\\"0.64\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Knicks (-1.5)\"},{\"market_id\":\"7808138\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.27\\\", \\\"0.73\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Rockets (-32.5)\"},{\"market_id\":\"7807605\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Rockets: O/U 211.5\"},{\"market_id\":\"7807632\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Rockets: O/U 213.5\"},{\"market_id\":\"7807656\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Rockets: O/U 215.5\"},{\"market_id\":\"7807676\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Rockets: O/U 217.5\"}]"
     }
   ],
-  "last_updated": "2026-12-14T09:46:28.452520+00:00"
+  "last_updated": "2026-12-14T11:49:54.557063+00:00"
 }
