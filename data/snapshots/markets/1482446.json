@@ -1208,7 +1208,121 @@
         }
       ],
       "signature": "[{\"market_id\":\"7469667\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pistons\\\"]\",\"question\":\"Nets vs. Pistons\"}]"
+    },
+    {
+      "captured_at": "2026-12-14T07:01:37.871427+00:00",
+      "markets": [
+        {
+          "market_id": "7469667",
+          "market_type": "moneyline",
+          "question": "Nets vs. Pistons",
+          "slug": "nba-bkn-det-2026-12-14",
+          "outcomes": "[\"Nets\", \"Pistons\"]",
+          "outcome_prices": "[\"0.265\", \"0.735\"]",
+          "volume_24h": 13873.767830000003,
+          "liquidity": "32925.308",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-det-2026-12-14"
+        },
+        {
+          "market_id": "7808102",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-7.5)",
+          "slug": "nba-bkn-det-2026-12-14-spread-home-7pt5",
+          "outcomes": "[\"Pistons\", \"Nets\"]",
+          "outcome_prices": "[\"0.53\", \"0.47\"]",
+          "volume_24h": 686.934748,
+          "liquidity": "4438.7729",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-det-2026-12-14"
+        },
+        {
+          "market_id": "7808118",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-6.5)",
+          "slug": "nba-bkn-det-2026-12-14-spread-home-6pt5",
+          "outcomes": "[\"Pistons\", \"Nets\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 640.255601,
+          "liquidity": "4394.411",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-det-2026-12-14"
+        },
+        {
+          "market_id": "7808126",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-10.5)",
+          "slug": "nba-bkn-det-2026-12-14-spread-home-10pt5",
+          "outcomes": "[\"Pistons\", \"Nets\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 956.679815,
+          "liquidity": "3930.5995",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-det-2026-12-14"
+        },
+        {
+          "market_id": "7808133",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-5.5)",
+          "slug": "nba-bkn-det-2026-12-14-spread-home-5pt5",
+          "outcomes": "[\"Pistons\", \"Nets\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 14.285715,
+          "liquidity": "2135.0167",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-det-2026-12-14"
+        },
+        {
+          "market_id": "7808140",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-11.5)",
+          "slug": "nba-bkn-det-2026-12-14-spread-home-11pt5",
+          "outcomes": "[\"Pistons\", \"Nets\"]",
+          "outcome_prices": "[\"0.385\", \"0.615\"]",
+          "volume_24h": 67.758065,
+          "liquidity": "2209.0354",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-det-2026-12-14"
+        },
+        {
+          "market_id": "7807601",
+          "market_type": "total",
+          "question": "Nets vs. Pistons: O/U 211.5",
+          "slug": "nba-bkn-det-2026-12-14-total-211pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.52\", \"0.48\"]",
+          "volume_24h": 102.376621,
+          "liquidity": "6931.3244",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-det-2026-12-14"
+        },
+        {
+          "market_id": "7807614",
+          "market_type": "total",
+          "question": "Nets vs. Pistons: O/U 213.5",
+          "slug": "nba-bkn-det-2026-12-14-total-213pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 2814.076736,
+          "liquidity": "6211.9058",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-det-2026-12-14"
+        },
+        {
+          "market_id": "7807628",
+          "market_type": "total",
+          "question": "Nets vs. Pistons: O/U 215.5",
+          "slug": "nba-bkn-det-2026-12-14-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.42\", \"0.58\"]",
+          "volume_24h": 759.1283549999999,
+          "liquidity": "2458.9836",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-det-2026-12-14"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7469667\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pistons\\\"]\",\"question\":\"Nets vs. Pistons\"},{\"market_id\":\"7808102\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.53\\\", \\\"0.47\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pistons (-7.5)\"},{\"market_id\":\"7808118\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pistons (-6.5)\"},{\"market_id\":\"7808126\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pistons (-10.5)\"},{\"market_id\":\"7808133\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pistons (-5.5)\"},{\"market_id\":\"7808140\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Pistons (-11.5)\"},{\"market_id\":\"7807601\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Pistons: O/U 211.5\"},{\"market_id\":\"7807614\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Pistons: O/U 213.5\"},{\"market_id\":\"7807628\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.42\\\", \\\"0.58\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Pistons: O/U 215.5\"}]"
     }
   ],
-  "last_updated": "2026-12-14T04:46:01.989232+00:00"
+  "last_updated": "2026-12-14T07:01:37.871427+00:00"
 }

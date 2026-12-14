@@ -1352,7 +1352,265 @@
         }
       ],
       "signature": "[{\"market_id\":\"7469683\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.725\\\", \\\"0.275\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Heat vs. Bulls\"},{\"market_id\":\"7806906\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.51\\\", \\\"0.49\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-7.5)\"},{\"market_id\":\"7806912\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.47\\\", \\\"0.53\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-8.5)\"},{\"market_id\":\"7806921\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-6.5)\"},{\"market_id\":\"7806926\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-9.5)\"},{\"market_id\":\"7806930\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-5.5)\"},{\"market_id\":\"7806934\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-10.5)\"},{\"market_id\":\"7806938\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-4.5)\"},{\"market_id\":\"7806942\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-11.5)\"},{\"market_id\":\"7806946\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.635\\\", \\\"0.365\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-3.5)\"},{\"market_id\":\"7806950\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-12.5)\"},{\"market_id\":\"7806954\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.675\\\", \\\"0.325\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-2.5)\"},{\"market_id\":\"7806958\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-13.5)\"},{\"market_id\":\"7806962\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.7\\\", \\\"0.3\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-1.5)\"},{\"market_id\":\"7806966\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.28\\\", \\\"0.72\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-15.5)\"},{\"market_id\":\"7806970\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.24\\\", \\\"0.76\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-17.5)\"},{\"market_id\":\"7806974\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.22\\\", \\\"0.78\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Bulls (-2.5)\"},{\"market_id\":\"7806978\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-19.5)\"},{\"market_id\":\"7806982\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Bulls (-4.5)\"},{\"market_id\":\"7806984\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.165\\\", \\\"0.835\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-21.5)\"},{\"market_id\":\"7806986\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.145\\\", \\\"0.855\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Bulls (-6.5)\"},{\"market_id\":\"7806988\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-23.5)\"},{\"market_id\":\"7806990\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.13\\\", \\\"0.87\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Bulls (-8.5)\"},{\"market_id\":\"7806992\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.11\\\", \\\"0.89\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-25.5)\"},{\"market_id\":\"7806994\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Bulls (-10.5)\"},{\"market_id\":\"7806996\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.07\\\", \\\"0.93\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-27.5)\"},{\"market_id\":\"7806998\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Bulls (-12.5)\"},{\"market_id\":\"7807000\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.08\\\", \\\"0.92\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-29.5)\"},{\"market_id\":\"7807002\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Bulls (-14.5)\"},{\"market_id\":\"7807004\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.07\\\", \\\"0.93\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-31.5)\"},{\"market_id\":\"7807006\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0395\\\", \\\"0.9605\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Bulls (-16.5)\"},{\"market_id\":\"7807007\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.04\\\", \\\"0.96\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-33.5)\"},{\"market_id\":\"7807060\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Bulls (-18.5)\"},{\"market_id\":\"7807063\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-35.5)\"},{\"market_id\":\"7807065\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.195\\\", \\\"0.805\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Heat\\\"]\",\"question\":\"Spread: Bulls (-20.5)\"},{\"market_id\":\"7806909\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 235.5\"},{\"market_id\":\"7806917\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 233.5\"},{\"market_id\":\"7806924\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 237.5\"},{\"market_id\":\"7806928\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.57\\\", \\\"0.43\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 231.5\"},{\"market_id\":\"7806932\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.39\\\", \\\"0.61\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 239.5\"},{\"market_id\":\"7806936\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 229.5\"},{\"market_id\":\"7806940\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 241.5\"},{\"market_id\":\"7806944\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.655\\\", \\\"0.345\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 227.5\"},{\"market_id\":\"7806948\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 243.5\"},{\"market_id\":\"7806952\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.7\\\", \\\"0.3\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 225.5\"},{\"market_id\":\"7806956\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 245.5\"},{\"market_id\":\"7806960\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.75\\\", \\\"0.25\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 223.5\"},{\"market_id\":\"7806964\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.24\\\", \\\"0.76\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 247.5\"},{\"market_id\":\"7806968\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.77\\\", \\\"0.23\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 221.5\"},{\"market_id\":\"7806972\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.21\\\", \\\"0.79\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 249.5\"},{\"market_id\":\"7806976\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.8\\\", \\\"0.2\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 219.5\"},{\"market_id\":\"7806980\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.19\\\", \\\"0.81\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 251.5\"},{\"market_id\":\"7806983\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.835\\\", \\\"0.165\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 217.5\"},{\"market_id\":\"7806985\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.145\\\", \\\"0.855\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 253.5\"},{\"market_id\":\"7806987\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.875\\\", \\\"0.125\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 215.5\"},{\"market_id\":\"7806989\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.14\\\", \\\"0.86\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 255.5\"},{\"market_id\":\"7806991\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.885\\\", \\\"0.115\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 213.5\"},{\"market_id\":\"7806993\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.11\\\", \\\"0.89\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 257.5\"},{\"market_id\":\"7806995\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.905\\\", \\\"0.095\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 211.5\"},{\"market_id\":\"7806997\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.09\\\", \\\"0.91\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 259.5\"},{\"market_id\":\"7806999\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.92\\\", \\\"0.08\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 209.5\"},{\"market_id\":\"7807001\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.075\\\", \\\"0.925\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 261.5\"},{\"market_id\":\"7807003\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 207.5\"},{\"market_id\":\"7807005\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.06\\\", \\\"0.94\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 263.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-14T07:01:37.871427+00:00",
+      "markets": [
+        {
+          "market_id": "7469683",
+          "market_type": "moneyline",
+          "question": "Heat vs. Bulls",
+          "slug": "nba-mia-chi-2026-12-14",
+          "outcomes": "[\"Heat\", \"Bulls\"]",
+          "outcome_prices": "[\"0.725\", \"0.275\"]",
+          "volume_24h": 6400.945358000001,
+          "liquidity": "23353.2695",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806906",
+          "market_type": "spread",
+          "question": "Spread: Heat (-7.5)",
+          "slug": "nba-mia-chi-2026-12-14-spread-away-7pt5",
+          "outcomes": "[\"Heat\", \"Bulls\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": 442,
+          "liquidity": "10054.6686",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806912",
+          "market_type": "spread",
+          "question": "Spread: Heat (-8.5)",
+          "slug": "nba-mia-chi-2026-12-14-spread-away-8pt5",
+          "outcomes": "[\"Heat\", \"Bulls\"]",
+          "outcome_prices": "[\"0.46\", \"0.54\"]",
+          "volume_24h": 265.63,
+          "liquidity": "4372.042",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806921",
+          "market_type": "spread",
+          "question": "Spread: Heat (-6.5)",
+          "slug": "nba-mia-chi-2026-12-14-spread-away-6pt5",
+          "outcomes": "[\"Heat\", \"Bulls\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 508.79999999999995,
+          "liquidity": "5761.3421",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806926",
+          "market_type": "spread",
+          "question": "Spread: Heat (-9.5)",
+          "slug": "nba-mia-chi-2026-12-14-spread-away-9pt5",
+          "outcomes": "[\"Heat\", \"Bulls\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 51.19,
+          "liquidity": "5563.3132",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806930",
+          "market_type": "spread",
+          "question": "Spread: Heat (-5.5)",
+          "slug": "nba-mia-chi-2026-12-14-spread-away-5pt5",
+          "outcomes": "[\"Heat\", \"Bulls\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 2430.086199,
+          "liquidity": "6852.7798",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806942",
+          "market_type": "spread",
+          "question": "Spread: Heat (-11.5)",
+          "slug": "nba-mia-chi-2026-12-14-spread-away-11pt5",
+          "outcomes": "[\"Heat\", \"Bulls\"]",
+          "outcome_prices": "[\"0.38\", \"0.62\"]",
+          "volume_24h": 5,
+          "liquidity": "2696.0372",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806950",
+          "market_type": "spread",
+          "question": "Spread: Heat (-12.5)",
+          "slug": "nba-mia-chi-2026-12-14-spread-away-12pt5",
+          "outcomes": "[\"Heat\", \"Bulls\"]",
+          "outcome_prices": "[\"0.35\", \"0.65\"]",
+          "volume_24h": 5,
+          "liquidity": "2752.3264",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806970",
+          "market_type": "spread",
+          "question": "Spread: Heat (-17.5)",
+          "slug": "nba-mia-chi-2026-12-14-spread-away-17pt5",
+          "outcomes": "[\"Heat\", \"Bulls\"]",
+          "outcome_prices": "[\"0.23\", \"0.77\"]",
+          "volume_24h": 17,
+          "liquidity": "2536.7767",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806909",
+          "market_type": "total",
+          "question": "Heat vs. Bulls: O/U 235.5",
+          "slug": "nba-mia-chi-2026-12-14-total-235pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.48\", \"0.52\"]",
+          "volume_24h": 740.9990860000001,
+          "liquidity": "5821.4954",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806917",
+          "market_type": "total",
+          "question": "Heat vs. Bulls: O/U 233.5",
+          "slug": "nba-mia-chi-2026-12-14-total-233pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 437.34,
+          "liquidity": "6601.3588",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806924",
+          "market_type": "total",
+          "question": "Heat vs. Bulls: O/U 237.5",
+          "slug": "nba-mia-chi-2026-12-14-total-237pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 28.363637,
+          "liquidity": "6617.0952",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806928",
+          "market_type": "total",
+          "question": "Heat vs. Bulls: O/U 231.5",
+          "slug": "nba-mia-chi-2026-12-14-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.56\", \"0.44\"]",
+          "volume_24h": 248,
+          "liquidity": "9608.4609",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806936",
+          "market_type": "total",
+          "question": "Heat vs. Bulls: O/U 229.5",
+          "slug": "nba-mia-chi-2026-12-14-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 198.3,
+          "liquidity": "2762.3163",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806940",
+          "market_type": "total",
+          "question": "Heat vs. Bulls: O/U 241.5",
+          "slug": "nba-mia-chi-2026-12-14-total-241pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.335\", \"0.665\"]",
+          "volume_24h": 174.089551,
+          "liquidity": "5570.4464",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806944",
+          "market_type": "total",
+          "question": "Heat vs. Bulls: O/U 227.5",
+          "slug": "nba-mia-chi-2026-12-14-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.645\", \"0.355\"]",
+          "volume_24h": 79.428572,
+          "liquidity": "2885.6041",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806948",
+          "market_type": "total",
+          "question": "Heat vs. Bulls: O/U 243.5",
+          "slug": "nba-mia-chi-2026-12-14-total-243pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.305\", \"0.695\"]",
+          "volume_24h": 37.084506,
+          "liquidity": "2968.3462",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806952",
+          "market_type": "total",
+          "question": "Heat vs. Bulls: O/U 225.5",
+          "slug": "nba-mia-chi-2026-12-14-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.69\", \"0.31\"]",
+          "volume_24h": 292.375,
+          "liquidity": "3022.0388",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806964",
+          "market_type": "total",
+          "question": "Heat vs. Bulls: O/U 247.5",
+          "slug": "nba-mia-chi-2026-12-14-total-247pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.24\", \"0.76\"]",
+          "volume_24h": 18.115381,
+          "liquidity": "2475.829",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806972",
+          "market_type": "total",
+          "question": "Heat vs. Bulls: O/U 249.5",
+          "slug": "nba-mia-chi-2026-12-14-total-249pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.22\", \"0.78\"]",
+          "volume_24h": 18.098762999999998,
+          "liquidity": "2286.4336",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        },
+        {
+          "market_id": "7806980",
+          "market_type": "total",
+          "question": "Heat vs. Bulls: O/U 251.5",
+          "slug": "nba-mia-chi-2026-12-14-total-251pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.19\", \"0.81\"]",
+          "volume_24h": 7.095237,
+          "liquidity": "7309.1924",
+          "end_date": "2026-12-15T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-chi-2026-12-14"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7469683\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.725\\\", \\\"0.275\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Heat vs. Bulls\"},{\"market_id\":\"7806906\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-7.5)\"},{\"market_id\":\"7806912\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.46\\\", \\\"0.54\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-8.5)\"},{\"market_id\":\"7806921\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-6.5)\"},{\"market_id\":\"7806926\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-9.5)\"},{\"market_id\":\"7806930\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-5.5)\"},{\"market_id\":\"7806942\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.38\\\", \\\"0.62\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-11.5)\"},{\"market_id\":\"7806950\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-12.5)\"},{\"market_id\":\"7806970\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Heat (-17.5)\"},{\"market_id\":\"7806909\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 235.5\"},{\"market_id\":\"7806917\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 233.5\"},{\"market_id\":\"7806924\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 237.5\"},{\"market_id\":\"7806928\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.56\\\", \\\"0.44\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 231.5\"},{\"market_id\":\"7806936\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 229.5\"},{\"market_id\":\"7806940\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 241.5\"},{\"market_id\":\"7806944\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 227.5\"},{\"market_id\":\"7806948\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 243.5\"},{\"market_id\":\"7806952\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.69\\\", \\\"0.31\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 225.5\"},{\"market_id\":\"7806964\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.24\\\", \\\"0.76\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 247.5\"},{\"market_id\":\"7806972\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.22\\\", \\\"0.78\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 249.5\"},{\"market_id\":\"7806980\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.19\\\", \\\"0.81\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Heat vs. Bulls: O/U 251.5\"}]"
     }
   ],
-  "last_updated": "2026-12-14T04:46:01.989232+00:00"
+  "last_updated": "2026-12-14T07:01:37.871427+00:00"
 }
