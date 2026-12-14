@@ -3110,7 +3110,265 @@
         }
       ],
       "signature": "[{\"market_id\":\"7469698\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Hawks vs. Suns\"},{\"market_id\":\"7806715\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-3.5)\"},{\"market_id\":\"7806721\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-2.5)\"},{\"market_id\":\"7806728\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-4.5)\"},{\"market_id\":\"7806734\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.51\\\", \\\"0.49\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-1.5)\"},{\"market_id\":\"7806740\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-5.5)\"},{\"market_id\":\"7806746\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-6.5)\"},{\"market_id\":\"7806752\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-7.5)\"},{\"market_id\":\"7806758\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-1.5)\"},{\"market_id\":\"7806764\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-8.5)\"},{\"market_id\":\"7806770\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-2.5)\"},{\"market_id\":\"7806776\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-9.5)\"},{\"market_id\":\"7806782\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-4.5)\"},{\"market_id\":\"7806788\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.22\\\", \\\"0.78\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-11.5)\"},{\"market_id\":\"7806794\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-6.5)\"},{\"market_id\":\"7806800\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-13.5)\"},{\"market_id\":\"7806805\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-8.5)\"},{\"market_id\":\"7806809\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.145\\\", \\\"0.855\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-15.5)\"},{\"market_id\":\"7806813\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.21\\\", \\\"0.79\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-10.5)\"},{\"market_id\":\"7806817\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.115\\\", \\\"0.885\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-17.5)\"},{\"market_id\":\"7806821\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.165\\\", \\\"0.835\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-12.5)\"},{\"market_id\":\"7806825\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.085\\\", \\\"0.915\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-19.5)\"},{\"market_id\":\"7806829\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-14.5)\"},{\"market_id\":\"7806833\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-21.5)\"},{\"market_id\":\"7806837\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.1\\\", \\\"0.9\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-16.5)\"},{\"market_id\":\"7806841\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.045\\\", \\\"0.955\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-23.5)\"},{\"market_id\":\"7806845\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.075\\\", \\\"0.925\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-18.5)\"},{\"market_id\":\"7806849\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0445\\\", \\\"0.9555\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-25.5)\"},{\"market_id\":\"7806853\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-20.5)\"},{\"market_id\":\"7806857\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.024\\\", \\\"0.976\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-27.5)\"},{\"market_id\":\"7806861\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.048\\\", \\\"0.952\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-22.5)\"},{\"market_id\":\"7806863\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.016\\\", \\\"0.984\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-29.5)\"},{\"market_id\":\"7806717\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 221.5\"},{\"market_id\":\"7806725\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 219.5\"},{\"market_id\":\"7806731\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 223.5\"},{\"market_id\":\"7806737\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.62\\\", \\\"0.38\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 217.5\"},{\"market_id\":\"7806743\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 225.5\"},{\"market_id\":\"7806749\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.67\\\", \\\"0.33\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 215.5\"},{\"market_id\":\"7806755\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 227.5\"},{\"market_id\":\"7806761\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.71\\\", \\\"0.29\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 213.5\"},{\"market_id\":\"7806767\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.36\\\", \\\"0.64\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 229.5\"},{\"market_id\":\"7806773\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.73\\\", \\\"0.27\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 211.5\"},{\"market_id\":\"7806779\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 231.5\"},{\"market_id\":\"7806785\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.77\\\", \\\"0.23\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 209.5\"},{\"market_id\":\"7806791\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 233.5\"},{\"market_id\":\"7806797\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.8\\\", \\\"0.2\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 207.5\"},{\"market_id\":\"7806803\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 235.5\"},{\"market_id\":\"7806807\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.835\\\", \\\"0.165\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 205.5\"},{\"market_id\":\"7806811\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.215\\\", \\\"0.785\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 237.5\"},{\"market_id\":\"7806815\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.875\\\", \\\"0.125\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 203.5\"},{\"market_id\":\"7806819\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 239.5\"},{\"market_id\":\"7806823\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.895\\\", \\\"0.105\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 201.5\"},{\"market_id\":\"7806827\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.155\\\", \\\"0.845\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 241.5\"},{\"market_id\":\"7806831\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.915\\\", \\\"0.085\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 199.5\"},{\"market_id\":\"7806835\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 243.5\"},{\"market_id\":\"7806839\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.935\\\", \\\"0.065\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 197.5\"},{\"market_id\":\"7806843\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.115\\\", \\\"0.885\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 245.5\"},{\"market_id\":\"7806847\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.945\\\", \\\"0.055\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 195.5\"},{\"market_id\":\"7806851\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.09\\\", \\\"0.91\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 247.5\"},{\"market_id\":\"7806855\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.9545\\\", \\\"0.0455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 193.5\"},{\"market_id\":\"7806859\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.075\\\", \\\"0.925\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 249.5\"},{\"market_id\":\"7807057\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.46\\\", \\\"0.54\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 224.5\"},{\"market_id\":\"7807440\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 222.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-14T15:50:13.904648+00:00",
+      "markets": [
+        {
+          "market_id": "7469698",
+          "market_type": "moneyline",
+          "question": "Hawks vs. Suns",
+          "slug": "nba-atl-phx-2026-12-14",
+          "outcomes": "[\"Hawks\", \"Suns\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 54691.6427,
+          "liquidity": "129591.40214479",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806715",
+          "market_type": "spread",
+          "question": "Spread: Suns (-3.5)",
+          "slug": "nba-atl-phx-2026-12-14-spread-home-3pt5",
+          "outcomes": "[\"Suns\", \"Hawks\"]",
+          "outcome_prices": "[\"0.44\", \"0.56\"]",
+          "volume_24h": 387.568776,
+          "liquidity": "25388.3517",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806721",
+          "market_type": "spread",
+          "question": "Spread: Suns (-2.5)",
+          "slug": "nba-atl-phx-2026-12-14-spread-home-2pt5",
+          "outcomes": "[\"Suns\", \"Hawks\"]",
+          "outcome_prices": "[\"0.48\", \"0.52\"]",
+          "volume_24h": 843.9959650000001,
+          "liquidity": "30087.3007212",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806728",
+          "market_type": "spread",
+          "question": "Spread: Suns (-4.5)",
+          "slug": "nba-atl-phx-2026-12-14-spread-home-4pt5",
+          "outcomes": "[\"Suns\", \"Hawks\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 3239.023746,
+          "liquidity": "23960.27852408",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806734",
+          "market_type": "spread",
+          "question": "Spread: Suns (-1.5)",
+          "slug": "nba-atl-phx-2026-12-14-spread-home-1pt5",
+          "outcomes": "[\"Suns\", \"Hawks\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 417.325287,
+          "liquidity": "78296.84226241",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806752",
+          "market_type": "spread",
+          "question": "Spread: Suns (-7.5)",
+          "slug": "nba-atl-phx-2026-12-14-spread-home-7pt5",
+          "outcomes": "[\"Suns\", \"Hawks\"]",
+          "outcome_prices": "[\"0.32\", \"0.68\"]",
+          "volume_24h": 49.999999,
+          "liquidity": "24787.0171",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806758",
+          "market_type": "spread",
+          "question": "Spread: Hawks (-1.5)",
+          "slug": "nba-atl-phx-2026-12-14-spread-away-1pt5",
+          "outcomes": "[\"Hawks\", \"Suns\"]",
+          "outcome_prices": "[\"0.44\", \"0.56\"]",
+          "volume_24h": 161.585902,
+          "liquidity": "21062.0694",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806770",
+          "market_type": "spread",
+          "question": "Spread: Hawks (-2.5)",
+          "slug": "nba-atl-phx-2026-12-14-spread-away-2pt5",
+          "outcomes": "[\"Hawks\", \"Suns\"]",
+          "outcome_prices": "[\"0.41\", \"0.59\"]",
+          "volume_24h": 519.573771,
+          "liquidity": "21747.0765",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806782",
+          "market_type": "spread",
+          "question": "Spread: Hawks (-4.5)",
+          "slug": "nba-atl-phx-2026-12-14-spread-away-4pt5",
+          "outcomes": "[\"Hawks\", \"Suns\"]",
+          "outcome_prices": "[\"0.35\", \"0.65\"]",
+          "volume_24h": 820.960733,
+          "liquidity": "21138.2235",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806829",
+          "market_type": "spread",
+          "question": "Spread: Hawks (-14.5)",
+          "slug": "nba-atl-phx-2026-12-14-spread-away-14pt5",
+          "outcomes": "[\"Hawks\", \"Suns\"]",
+          "outcome_prices": "[\"0.125\", \"0.875\"]",
+          "volume_24h": 7.692308,
+          "liquidity": "18563.2194",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806857",
+          "market_type": "spread",
+          "question": "Spread: Suns (-27.5)",
+          "slug": "nba-atl-phx-2026-12-14-spread-home-27pt5",
+          "outcomes": "[\"Suns\", \"Hawks\"]",
+          "outcome_prices": "[\"0.0245\", \"0.9755\"]",
+          "volume_24h": 391.836604,
+          "liquidity": "14592.98551",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806863",
+          "market_type": "spread",
+          "question": "Spread: Suns (-29.5)",
+          "slug": "nba-atl-phx-2026-12-14-spread-home-29pt5",
+          "outcomes": "[\"Suns\", \"Hawks\"]",
+          "outcome_prices": "[\"0.016\", \"0.984\"]",
+          "volume_24h": 243.139045,
+          "liquidity": "17248.6187",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806717",
+          "market_type": "total",
+          "question": "Hawks vs. Suns: O/U 221.5",
+          "slug": "nba-atl-phx-2026-12-14-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 1856.423207,
+          "liquidity": "25367.23712832",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806725",
+          "market_type": "total",
+          "question": "Hawks vs. Suns: O/U 219.5",
+          "slug": "nba-atl-phx-2026-12-14-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.58\", \"0.42\"]",
+          "volume_24h": 75,
+          "liquidity": "23854.9536",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806731",
+          "market_type": "total",
+          "question": "Hawks vs. Suns: O/U 223.5",
+          "slug": "nba-atl-phx-2026-12-14-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 1129.4810300000001,
+          "liquidity": "23581.8448",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806743",
+          "market_type": "total",
+          "question": "Hawks vs. Suns: O/U 225.5",
+          "slug": "nba-atl-phx-2026-12-14-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 197.695144,
+          "liquidity": "22862.6138",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806755",
+          "market_type": "total",
+          "question": "Hawks vs. Suns: O/U 227.5",
+          "slug": "nba-atl-phx-2026-12-14-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 9.694914,
+          "liquidity": "24538.87728526",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806767",
+          "market_type": "total",
+          "question": "Hawks vs. Suns: O/U 229.5",
+          "slug": "nba-atl-phx-2026-12-14-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.36\", \"0.64\"]",
+          "volume_24h": 7.575758,
+          "liquidity": "24291.7578",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7806779",
+          "market_type": "total",
+          "question": "Hawks vs. Suns: O/U 231.5",
+          "slug": "nba-atl-phx-2026-12-14-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.32\", \"0.68\"]",
+          "volume_24h": 3.030304,
+          "liquidity": "22984.6858",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7807057",
+          "market_type": "total",
+          "question": "Hawks vs. Suns: O/U 224.5",
+          "slug": "nba-atl-phx-2026-12-14-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 75,
+          "liquidity": "26206.2128",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        },
+        {
+          "market_id": "7807440",
+          "market_type": "total",
+          "question": "Hawks vs. Suns: O/U 222.5",
+          "slug": "nba-atl-phx-2026-12-14-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 49.354832,
+          "liquidity": "26157.5239206",
+          "end_date": "2026-12-15T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-phx-2026-12-14"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7469698\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Hawks vs. Suns\"},{\"market_id\":\"7806715\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-3.5)\"},{\"market_id\":\"7806721\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-2.5)\"},{\"market_id\":\"7806728\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-4.5)\"},{\"market_id\":\"7806734\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-1.5)\"},{\"market_id\":\"7806752\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-7.5)\"},{\"market_id\":\"7806758\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-1.5)\"},{\"market_id\":\"7806770\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-2.5)\"},{\"market_id\":\"7806782\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-4.5)\"},{\"market_id\":\"7806829\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Hawks (-14.5)\"},{\"market_id\":\"7806857\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0245\\\", \\\"0.9755\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-27.5)\"},{\"market_id\":\"7806863\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.016\\\", \\\"0.984\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Hawks\\\"]\",\"question\":\"Spread: Suns (-29.5)\"},{\"market_id\":\"7806717\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 221.5\"},{\"market_id\":\"7806725\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 219.5\"},{\"market_id\":\"7806731\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 223.5\"},{\"market_id\":\"7806743\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 225.5\"},{\"market_id\":\"7806755\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 227.5\"},{\"market_id\":\"7806767\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.36\\\", \\\"0.64\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 229.5\"},{\"market_id\":\"7806779\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 231.5\"},{\"market_id\":\"7807057\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 224.5\"},{\"market_id\":\"7807440\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Hawks vs. Suns: O/U 222.5\"}]"
     }
   ],
-  "last_updated": "2026-12-14T13:46:03.039425+00:00"
+  "last_updated": "2026-12-14T15:50:13.904648+00:00"
 }
