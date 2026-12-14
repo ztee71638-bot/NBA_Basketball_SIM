@@ -3128,7 +3128,277 @@
         }
       ],
       "signature": "[{\"market_id\":\"7469659\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Raptors vs. Hornets\"},{\"market_id\":\"7806446\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-1.5)\"},{\"market_id\":\"7806448\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-2.5)\"},{\"market_id\":\"7806450\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-3.5)\"},{\"market_id\":\"7806452\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-4.5)\"},{\"market_id\":\"7806454\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Hornets (-1.5)\"},{\"market_id\":\"7806456\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-5.5)\"},{\"market_id\":\"7806458\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Hornets (-2.5)\"},{\"market_id\":\"7806460\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-6.5)\"},{\"market_id\":\"7806462\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Hornets (-3.5)\"},{\"market_id\":\"7806464\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-7.5)\"},{\"market_id\":\"7806468\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-9.5)\"},{\"market_id\":\"7806472\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.21\\\", \\\"0.79\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-11.5)\"},{\"market_id\":\"7806476\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.17\\\", \\\"0.83\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-13.5)\"},{\"market_id\":\"7806492\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.18\\\", \\\"0.82\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-21.5)\"},{\"market_id\":\"7806447\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Hornets: O/U 208.5\"},{\"market_id\":\"7806451\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Hornets: O/U 210.5\"},{\"market_id\":\"7806453\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Hornets: O/U 204.5\"},{\"market_id\":\"7806455\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Hornets: O/U 212.5\"},{\"market_id\":\"7806567\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Hornets: O/U 209.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-14T09:46:28.452520+00:00",
+      "markets": [
+        {
+          "market_id": "7469659",
+          "market_type": "moneyline",
+          "question": "Raptors vs. Hornets",
+          "slug": "nba-tor-cha-2026-12-14",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 12179.248106,
+          "liquidity": "61909.91446916",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806446",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-1.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-away-1pt5",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 245.982157,
+          "liquidity": "19906.6873",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806448",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-2.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-away-2pt5",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 352.555556,
+          "liquidity": "16467.05114424",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806450",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-3.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-away-3pt5",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 246.79,
+          "liquidity": "14163.0433",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806452",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-4.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-away-4pt5",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.385\", \"0.615\"]",
+          "volume_24h": 69,
+          "liquidity": "17854.0166",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806454",
+          "market_type": "spread",
+          "question": "Spread: Hornets (-1.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-home-1pt5",
+          "outcomes": "[\"Hornets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 2452.8852420000007,
+          "liquidity": "15151.16881745",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806456",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-5.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-away-5pt5",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 151,
+          "liquidity": "10147.7306",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806458",
+          "market_type": "spread",
+          "question": "Spread: Hornets (-2.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-home-2pt5",
+          "outcomes": "[\"Hornets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 483,
+          "liquidity": "14762.4125",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806460",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-6.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-away-6pt5",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.345\", \"0.655\"]",
+          "volume_24h": 511.339888,
+          "liquidity": "11654.6767",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806462",
+          "market_type": "spread",
+          "question": "Spread: Hornets (-3.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-home-3pt5",
+          "outcomes": "[\"Hornets\", \"Raptors\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 5,
+          "liquidity": "10260.8562",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806464",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-7.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-away-7pt5",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.32\", \"0.68\"]",
+          "volume_24h": 504.03875600000003,
+          "liquidity": "10759.4113",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806468",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-9.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-away-9pt5",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.255\", \"0.745\"]",
+          "volume_24h": 148.333332,
+          "liquidity": "10821.6991",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806472",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-11.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-away-11pt5",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.205\", \"0.795\"]",
+          "volume_24h": 5,
+          "liquidity": "6631.3869",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806476",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-13.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-away-13pt5",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.165\", \"0.835\"]",
+          "volume_24h": 5,
+          "liquidity": "8362.8494",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806492",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-21.5)",
+          "slug": "nba-tor-cha-2026-12-14-spread-away-21pt5",
+          "outcomes": "[\"Raptors\", \"Hornets\"]",
+          "outcome_prices": "[\"0.06\", \"0.94\"]",
+          "volume_24h": 162,
+          "liquidity": "11890.3104",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806447",
+          "market_type": "total",
+          "question": "Raptors vs. Hornets: O/U 208.5",
+          "slug": "nba-tor-cha-2026-12-14-total-208pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 170.536429,
+          "liquidity": "16226.2541",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806449",
+          "market_type": "total",
+          "question": "Raptors vs. Hornets: O/U 206.5",
+          "slug": "nba-tor-cha-2026-12-14-total-206pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.605\", \"0.395\"]",
+          "volume_24h": 8.064515,
+          "liquidity": "12443.6048843",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806451",
+          "market_type": "total",
+          "question": "Raptors vs. Hornets: O/U 210.5",
+          "slug": "nba-tor-cha-2026-12-14-total-210pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 82.549022,
+          "liquidity": "20536.66116378",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806453",
+          "market_type": "total",
+          "question": "Raptors vs. Hornets: O/U 204.5",
+          "slug": "nba-tor-cha-2026-12-14-total-204pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.65\", \"0.35\"]",
+          "volume_24h": 255.232866,
+          "liquidity": "11731.6885",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806455",
+          "market_type": "total",
+          "question": "Raptors vs. Hornets: O/U 212.5",
+          "slug": "nba-tor-cha-2026-12-14-total-212pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 578.934784,
+          "liquidity": "23580.4335",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806459",
+          "market_type": "total",
+          "question": "Raptors vs. Hornets: O/U 214.5",
+          "slug": "nba-tor-cha-2026-12-14-total-214pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 6.724138,
+          "liquidity": "13190.65746204",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        },
+        {
+          "market_id": "7806567",
+          "market_type": "total",
+          "question": "Raptors vs. Hornets: O/U 209.5",
+          "slug": "nba-tor-cha-2026-12-14-total-209pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 382.012001,
+          "liquidity": "11085.9258",
+          "end_date": "2026-12-15T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-cha-2026-12-14"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7469659\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Raptors vs. Hornets\"},{\"market_id\":\"7806446\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-1.5)\"},{\"market_id\":\"7806448\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-2.5)\"},{\"market_id\":\"7806450\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-3.5)\"},{\"market_id\":\"7806452\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-4.5)\"},{\"market_id\":\"7806454\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Hornets (-1.5)\"},{\"market_id\":\"7806456\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-5.5)\"},{\"market_id\":\"7806458\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Hornets (-2.5)\"},{\"market_id\":\"7806460\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-6.5)\"},{\"market_id\":\"7806462\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Hornets (-3.5)\"},{\"market_id\":\"7806464\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-7.5)\"},{\"market_id\":\"7806468\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-9.5)\"},{\"market_id\":\"7806472\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.205\\\", \\\"0.795\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-11.5)\"},{\"market_id\":\"7806476\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.165\\\", \\\"0.835\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-13.5)\"},{\"market_id\":\"7806492\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.06\\\", \\\"0.94\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Raptors (-21.5)\"},{\"market_id\":\"7806447\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Hornets: O/U 208.5\"},{\"market_id\":\"7806449\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Hornets: O/U 206.5\"},{\"market_id\":\"7806451\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Hornets: O/U 210.5\"},{\"market_id\":\"7806453\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.65\\\", \\\"0.35\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Hornets: O/U 204.5\"},{\"market_id\":\"7806455\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Hornets: O/U 212.5\"},{\"market_id\":\"7806459\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Hornets: O/U 214.5\"},{\"market_id\":\"7806567\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Hornets: O/U 209.5\"}]"
     }
   ],
-  "last_updated": "2026-12-14T07:01:37.871427+00:00"
+  "last_updated": "2026-12-14T09:46:28.452520+00:00"
 }
