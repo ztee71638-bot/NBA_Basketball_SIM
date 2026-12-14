@@ -1,0 +1,130 @@
+{
+  "game_id": "401910108",
+  "game_date": "2026-12-15T01:00Z",
+  "home_team": "CHI",
+  "away_team": "MIA",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-14T17:30:05.571413+00:00",
+      "minutes_to_tipoff": 449.9,
+      "injuries": [
+        {
+          "athlete_id": "5044385",
+          "name": "Leonard Miller",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-14T16:57Z",
+          "return_date": "2026-12-16",
+          "short_comment": "Miller (illness) is doubtful for Monday's game against the Heat.",
+          "long_comment": "Miller is in danger of missing his second consecutive contest after sitting out Sunday's win over Houston. His potential absence could open additional frontcourt minutes for Matas Buzelis and Jalen Smith. Miller has averaged just 13.5 minutes this season.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5095151",
+          "name": "Caleb Wilson",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-10T16:41Z",
+          "return_date": "2026-12-21",
+          "short_comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+          "long_comment": "Wilson hasn't played since Nov. 11 due to a fractured right hand. Considering he has yet to advance to contact work, the rookie No. 4 overall pick can be considered week-to-week until the Bulls provide an update on his progress. Patrick Williams and Noa Essengue will likely continue seeing increased roles for as long as Wilson is sidelined.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4601025",
+          "name": "Pelle Larsson",
+          "team": "MIA",
+          "team_name": "Miami Heat",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-13T22:14Z",
+          "return_date": "2026-12-14",
+          "short_comment": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
+          "long_comment": "Larsson didn't play in Saturday's win over the Knicks, and the questionable tag leaves the door open regarding the guard's availability for Monday. If he's unable to suit up, Myron Gardner could remain in the starting lineup as his replacement.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910108",
+        "date": "2026-12-15T01:00Z",
+        "home_team": "CHI",
+        "away_team": "MIA",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "5044385",
+            "name": "Leonard Miller",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-14T16:57Z",
+            "return_date": "2026-12-16",
+            "short_comment": "Miller (illness) is doubtful for Monday's game against the Heat.",
+            "long_comment": "Miller is in danger of missing his second consecutive contest after sitting out Sunday's win over Houston. His potential absence could open additional frontcourt minutes for Matas Buzelis and Jalen Smith. Miller has averaged just 13.5 minutes this season.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5095151",
+            "name": "Caleb Wilson",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-10T16:41Z",
+            "return_date": "2026-12-21",
+            "short_comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+            "long_comment": "Wilson hasn't played since Nov. 11 due to a fractured right hand. Considering he has yet to advance to contact work, the rookie No. 4 overall pick can be considered week-to-week until the Bulls provide an update on his progress. Patrick Williams and Noa Essengue will likely continue seeing increased roles for as long as Wilson is sidelined.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4601025",
+            "name": "Pelle Larsson",
+            "team": "MIA",
+            "team_name": "Miami Heat",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-13T22:14Z",
+            "return_date": "2026-12-14",
+            "short_comment": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
+            "long_comment": "Larsson didn't play in Saturday's win over the Knicks, and the questionable tag leaves the door open regarding the guard's availability for Monday. If he's unable to suit up, Myron Gardner could remain in the starting lineup as his replacement.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910108",
+          "date": "2026-12-15T01:00Z",
+          "home_team": "CHI",
+          "away_team": "MIA",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-14T17:30:05.571413+00:00"
+}

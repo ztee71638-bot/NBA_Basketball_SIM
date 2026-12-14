@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T15:50:13.903274+00:00",
+  "last_updated": "2026-12-14T17:30:05.570007+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -143,11 +143,11 @@
       "team": "BKN",
       "team_name": "Brooklyn Nets",
       "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
       "side": "Right",
-      "date": "2026-12-14T15:08Z",
-      "return_date": "2026-12-16",
+      "date": "2026-12-14T16:26Z",
+      "return_date": "2026-12-14",
       "short_comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
       "long_comment": "Nelson suffered a right ankle sprain during Brooklyn's most recent game against the Pelicans, and he won't be fully healthy in time to contribute in Sunday's contest. Josh Minott will be the next man up for more minutes while Nelson is out.",
       "source": "ESPN"
@@ -206,25 +206,10 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": null,
-      "date": "2026-12-14T15:14Z",
-      "return_date": "2026-12-14",
-      "short_comment": "Miller (illness) is listed as out for Sunday's game versus Houston.",
-      "long_comment": "Miller has been sporadically involved during the 2026-27 campaign, most recently logging 12 minutes in the 118-91 loss to Brooklyn on Dec. 7. The 23-year-old has been battling an illness and will miss a second consecutive contest. Miller's next opportunity to play will come Monday versus Miami. In the meantime, Patrick Williams and Noa Essengue are candidates for more playing time.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "2595516",
-      "name": "Norman Powell",
-      "team": "CHI",
-      "team_name": "Chicago Bulls",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-14T15:13Z",
-      "return_date": "2026-12-14",
-      "short_comment": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
-      "long_comment": "Powell will sit out the first leg of this upcoming back-to-back set, but he should return for Monday's meeting with Miami. With Powell on the inactive list, Buddy Hield could get a start, and there will be more minutes available for Tre Jones and Jordan Hawkins.",
+      "date": "2026-12-14T16:57Z",
+      "return_date": "2026-12-16",
+      "short_comment": "Miller (illness) is doubtful for Monday's game against the Heat.",
+      "long_comment": "Miller is in danger of missing his second consecutive contest after sitting out Sunday's win over Houston. His potential absence could open additional frontcourt minutes for Matas Buzelis and Jalen Smith. Miller has averaged just 13.5 minutes this season.",
       "source": "ESPN"
     },
     {
@@ -618,6 +603,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "5231919",
+      "name": "Karim Lopez",
+      "team": "MEM",
+      "team_name": "Memphis Grizzlies",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-14T16:08Z",
+      "return_date": "2026-12-16",
+      "short_comment": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
+      "long_comment": "Lopez will miss a second consecutive contest due to a right hamstring strain. His next chance to play will come Wednesday against the Heat.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4065733",
       "name": "Ty Jerome",
       "team": "MEM",
@@ -690,21 +690,6 @@
       "return_date": "2026-12-14",
       "short_comment": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
       "long_comment": "Larsson didn't play in Saturday's win over the Knicks, and the questionable tag leaves the door open regarding the guard's availability for Monday. If he's unable to suit up, Myron Gardner could remain in the starting lineup as his replacement.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "5214640",
-      "name": "Kasparas Jakucionis",
-      "team": "MIL",
-      "team_name": "Milwaukee Bucks",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": null,
-      "date": "2026-12-14T14:59Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
-      "long_comment": "Jakucionis has appeared in 19 contests for Milwaukee during the 2026-27 campaign. In those games, the 20-year-old has averaged 8.3 points, 2.4 rebounds and 3.1 assists over 16.8 minutes per outing.",
       "source": "ESPN"
     },
     {
@@ -870,6 +855,21 @@
       "return_date": "2026-12-14",
       "short_comment": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
       "long_comment": "Matkovic was listed as probable heading into the matchup versus Sacramento, but he'll now miss his fourth consecutive game due to left Achilles tendinitis. Derik Queen will handle the majority of the backup minutes at center. It's worth noting this is the first leg of a back-to-back set for the Pelicans, so Matkovic may have a better shot at suiting up Monday in Los Angeles.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "6585",
+      "name": "Andre Drummond",
+      "team": "NY",
+      "team_name": "New York Knicks",
+      "position": "C",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-14T16:32Z",
+      "return_date": "2026-12-14",
+      "short_comment": "Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets.",
+      "long_comment": "Drummond presumably woke up under the weather and is now in danger of missing Monday's contest. If the veteran big man is unable to give it a go, James Wiseman would likely see increased burn behind Karl-Anthony Towns.",
       "source": "ESPN"
     },
     {
@@ -1136,7 +1136,7 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-14T15:35Z",
+      "date": "2026-12-14T17:27Z",
       "return_date": "2026-12-16",
       "short_comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
       "long_comment": "Kennard is set to miss his third consecutive game due to a cervical thoracic sprain, and it's not a great sign for the Suns to rule him out a full day in advance. Jordan Goodwin and Collin Gillespie should continue earning additional opportunities with Kennard sidelined.",
@@ -1407,7 +1407,7 @@
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
       "date": "2026-12-02T20:48Z",
-      "return_date": "2026-12-14",
+      "return_date": "2026-12-16",
       "short_comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
       "long_comment": "Vukcevic has yet to make his season debut due to a left hip injury and remains without a clear timetable to return to game action. He can be considered week-to-week moving forward.",
       "source": "ESPN"
