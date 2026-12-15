@@ -1046,7 +1046,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526284\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Lakers vs. Timberwolves\"}]"
+    },
+    {
+      "captured_at": "2026-12-15T05:21:18.502914+00:00",
+      "markets": [
+        {
+          "market_id": "7526284",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Timberwolves",
+          "slug": "nba-lal-min-2026-12-16",
+          "outcomes": "[\"Lakers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 1232.445557,
+          "liquidity": "25124.6442",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526284\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Lakers vs. Timberwolves\"}]"
     }
   ],
-  "last_updated": "2026-12-15T03:32:57.885012+00:00"
+  "last_updated": "2026-12-15T05:21:18.502914+00:00"
 }

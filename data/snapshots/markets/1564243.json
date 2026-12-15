@@ -1,0 +1,26 @@
+{
+  "event_id": "1564243",
+  "event_title": "Rockets vs. Lakers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-15T05:21:18.502914+00:00",
+      "markets": [
+        {
+          "market_id": "7830998",
+          "market_type": "moneyline",
+          "question": "Rockets vs. Lakers",
+          "slug": "nba-hou-lal-2026-12-29",
+          "outcomes": "[\"Rockets\", \"Lakers\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": null,
+          "liquidity": "60.1",
+          "end_date": "2026-12-30T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-hou-lal-2026-12-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7830998\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Lakers\\\"]\",\"question\":\"Rockets vs. Lakers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-15T05:21:18.502914+00:00"
+}
