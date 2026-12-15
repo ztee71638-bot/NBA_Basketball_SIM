@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-14T22:55:56.978696+00:00",
+  "last_updated": "2026-12-15T00:05:10.724108+00:00",
   "source": "ESPN public injury report",
   "injuries": [
+    {
+      "athlete_id": "4701230",
+      "name": "Jalen Johnson",
+      "team": "ATL",
+      "team_name": "Atlanta Hawks",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-14T23:24Z",
+      "return_date": "2026-12-26",
+      "short_comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
+      "long_comment": "Johnson suffered the ankle injury in Saturday's win over Portland and is set to join CJ McCollum (calf), Mouhamed Gueye (foot) and Asa Newell (toe) on the inactive list for the time being. Luguentz Dort (shoulder), Aaron Wiggins and Zuby Ejiofor are all candidates for increased playing time in Johnson's stead.",
+      "source": "ESPN"
+    },
     {
       "athlete_id": "4397020",
       "name": "Luguentz Dort",
@@ -15,21 +30,6 @@
       "return_date": "2026-12-14",
       "short_comment": "Dort (shoulder) is listed as questionable for Monday's game against the Suns.",
       "long_comment": "Dort has missed the previous two games due to an AC joint sprain in his left shoulder. On Dec. 7, Atlanta stated he would be re-evaluated in seven to 10 days, so there's a good chance the team will provide a firm update on Dort's status and recovery in the very near future.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4701230",
-      "name": "Jalen Johnson",
-      "team": "ATL",
-      "team_name": "Atlanta Hawks",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-14T00:06Z",
-      "return_date": "2026-12-17",
-      "short_comment": "Johnson (ankle) won't play in Monday's game against the Suns.",
-      "long_comment": "Johnson will his fourth outing of the season due to a sprained left ankle he sustained during Saturday's 121-114 win over Portland. With the one-time All-Star sidelined, Aaron Wiggins and Corey Kispert should divvy up the vacated minutes, with the former the likely candidate to join the starting lineup in Johnson's stead.",
       "source": "ESPN"
     },
     {
@@ -243,33 +243,18 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4701208",
-      "name": "Moussa Cisse",
-      "team": "DAL",
-      "team_name": "Dallas Mavericks",
-      "position": "C",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-14T22:05Z",
-      "return_date": "2026-12-14",
-      "short_comment": "Cisse (shoulder) has been upgraded to probable for Monday's game against the Bucks.",
-      "long_comment": "Cisse was initially listed as questionable due to a right shoulder sprain but is now trending in the right direction Monday. However, his presence wouldn't significantly impact the rotation.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "6442",
       "name": "Kyrie Irving",
       "team": "DAL",
       "team_name": "Dallas Mavericks",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-13T23:28Z",
-      "return_date": "2026-12-14",
-      "short_comment": "Irving (thumb) is doubtful for Monday's game against the Bucks.",
-      "long_comment": "While Irving hasn't been ruled out for Monday's game, his chances of playing look slim right now. The star floor general suffered a fractured left thumb in Thursday's 129-95 win over Portland, but he's expected to play through the injury, according to head coach Dustin May. If Irving doesn't play Monday, Max Christie and Walter Clayton would be i line for more minutes, while Cooper Flagg would handle a bigger role in playmaking.",
+      "date": "2026-12-14T23:04Z",
+      "return_date": "2026-12-16",
+      "short_comment": "Irving (thumb) has been ruled out for Monday's game against Milwaukee.",
+      "long_comment": "As expected, Irving will miss Monday's contest with the fractured left thumb he sustained in Thursday's win over Portland. With the veteran floor general on the shelf, Cooper Flagg figures to see increased ballhandling duties, while Walter Clayton and Marcus Sasser are candidates for increased playing time.",
       "source": "ESPN"
     },
     {
@@ -348,6 +333,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4433621",
+      "name": "Jalen Duren",
+      "team": "DET",
+      "team_name": "Detroit Pistons",
+      "position": "C",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-14T22:39Z",
+      "return_date": "2026-12-16",
+      "short_comment": "Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.",
+      "long_comment": "While Duren is inching closer to a return, he won't be on the floor against the Nets. With Paul Reed (ankle) sidelined, John Collins is expected to remain in the starting lineup at the five spot. Tolu Smith should also see more action from the bench.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "2596112",
       "name": "Javonte Green",
       "team": "DET",
@@ -378,21 +378,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4433621",
-      "name": "Jalen Duren",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
-      "position": "C",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-14T18:20Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Duren (hamstring, ankle) is doubtful for Monday's game against the Nets.",
-      "long_comment": "Despite being cleared to resume on-court basketball activities Friday, Duren is unlikely to return Monday. John Collins should continue to shoulder a significant frontcourt workload if Duren remains sidelined. Detroit next hosts Phoenix on Wednesday.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "4432166",
       "name": "Cade Cunningham",
       "team": "DET",
@@ -420,21 +405,6 @@
       "return_date": "2026-12-27",
       "short_comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
       "long_comment": "Prince last appeared in a game for Detroit on Nov. 14 and is now set to miss an extended period as he recovers from knee surgery. However, the veteran forward's absence shouldn't significantly impact Detroit's rotation.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3134903",
-      "name": "Gary Payton II",
-      "team": "GS",
-      "team_name": "Golden State Warriors",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-13T22:35Z",
-      "return_date": "2026-12-14",
-      "short_comment": "Payton is questionable for Monday's game against the Grizzlies due to left knee swelling.",
-      "long_comment": "Payton has missed just three games all season, but he hasn't been very effective when he's been available either. Through 21 games, the veteran guard is averaging just 4.6 points, 2.1 rebounds and 0.7 assists in 13.9 minutes per contest.",
       "source": "ESPN"
     },
     {
@@ -903,21 +873,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "3934672",
-      "name": "Jalen Brunson",
-      "team": "NY",
-      "team_name": "New York Knicks",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-14T02:54Z",
-      "return_date": "2026-12-14",
-      "short_comment": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.",
-      "long_comment": "Brunson was a late addition to the injury report, and a final call on his status should be made closer to Monday's 8:30 p.m. ET tipoff. If the star floor general doesn't suit up, the Knicks would be down one of their most dominant offensive players. Names such as Tyler Kolek, Jose Alvarado and Landry Shamet would be in line for bigger roles in the backcourt if Brunson is ruled out.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "2528426",
       "name": "Jordan Clarkson",
       "team": "NY",
@@ -1098,36 +1053,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "3059318",
-      "name": "Joel Embiid",
-      "team": "PHI",
-      "team_name": "Philadelphia 76ers",
-      "position": "C",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-14T17:18Z",
-      "return_date": "2026-12-14",
-      "short_comment": "Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports.",
-      "long_comment": "Embiid was a late addition to the injury report due to left hip soreness, though he still appears likely to suit up Monday. The star center has appeared in four of Philadelphia's last five games, averaging 16.5 points, 9.3 rebounds, 6.3 assists, 1.8 blocks and 1.3 steals in 33.0 minutes per contest during that time.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4870562",
-      "name": "Dominick Barlow",
-      "team": "PHI",
-      "team_name": "Philadelphia 76ers",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-13T22:16Z",
-      "return_date": "2026-12-14",
-      "short_comment": "Barlow (knee) is listed as probable for Monday's game against the Magic.",
-      "long_comment": "Barlow is dealing with a sprained right knee, but a probable designation signals he'll likely be good to go unless he suffers a setback during shootaround.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "3912848",
       "name": "Dean Wade",
       "team": "PHI",
@@ -1166,7 +1091,7 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-14T22:36Z",
+      "date": "2026-12-14T23:47Z",
       "return_date": "2026-12-16",
       "short_comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
       "long_comment": "Kennard is set to miss his third consecutive game due to a cervical thoracic sprain, and it's not a great sign for the Suns to rule him out a full day in advance. Jordan Goodwin and Collin Gillespie should continue earning additional opportunities with Kennard sidelined.",
@@ -1376,10 +1301,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-14T22:36Z",
+      "date": "2026-12-14T22:38Z",
       "return_date": "2026-12-16",
-      "short_comment": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
-      "long_comment": "With RJ Barrett (hamstring) already ruled out, Murray-Boyles could be in line for additional frontcourt minutes if cleared to play. Scottie Barnes' availability should help stabilize Toronto's frontcourt if Murray-Boyles is unable to suit up.",
+      "short_comment": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.",
+      "long_comment": "Murray-Boyles will miss his second consecutive outing due to a lower-leg contusion. Nate Bittle and Jamison Battle should see a boost in opportunities off the Raptors' bench. Murray-Boyles' next chance to play will come against the Spurs on Wednesday.",
       "source": "ESPN"
     },
     {
@@ -1440,21 +1365,6 @@
       "return_date": "2026-12-16",
       "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
       "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "5174563",
-      "name": "Kyshawn George",
-      "team": "WSH",
-      "team_name": "Washington Wizards",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-13T21:58Z",
-      "return_date": "2026-12-14",
-      "short_comment": "George (wrist) is listed as questionable for Monday's game against the Celtics.",
-      "long_comment": "George has yet to miss a game this season, though he's in jeopardy of sitting out Monday's road tilt due to a left wrist contusion. Across 25 outings (all starts) in 2026-27, he's averaging 17.8 points, 4.8 rebounds, 4.4 assists, 0.9 steals, 1.3 blocks and 2.6 three-pointers in 33.8 minutes. If George is unable to suit up, Bilal Coulibaly, Khris Middleton and Will Riley could all earn additional opportunities.",
       "source": "ESPN"
     },
     {
