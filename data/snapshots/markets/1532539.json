@@ -470,7 +470,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7697944\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.65\\\", \\\"0.35\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Kings\\\"]\",\"question\":\"Mavericks vs. Kings\"}]"
+    },
+    {
+      "captured_at": "2026-12-15T09:20:16.007770+00:00",
+      "markets": [
+        {
+          "market_id": "7697944",
+          "market_type": "moneyline",
+          "question": "Mavericks vs. Kings",
+          "slug": "nba-dal-sac-2026-12-23",
+          "outcomes": "[\"Mavericks\", \"Kings\"]",
+          "outcome_prices": "[\"0.625\", \"0.375\"]",
+          "volume_24h": null,
+          "liquidity": "13033.9596",
+          "end_date": "2026-12-24T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-dal-sac-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697944\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.625\\\", \\\"0.375\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Kings\\\"]\",\"question\":\"Mavericks vs. Kings\"}]"
     }
   ],
-  "last_updated": "2026-12-15T07:12:52.314871+00:00"
+  "last_updated": "2026-12-15T09:20:16.007770+00:00"
 }
