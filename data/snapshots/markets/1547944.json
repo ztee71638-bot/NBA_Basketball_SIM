@@ -200,7 +200,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7761751\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Magic\\\"]\",\"question\":\"Raptors vs. Magic\"}]"
+    },
+    {
+      "captured_at": "2026-12-15T19:40:33.673005+00:00",
+      "markets": [
+        {
+          "market_id": "7761751",
+          "market_type": "moneyline",
+          "question": "Raptors vs. Magic",
+          "slug": "nba-tor-orl-2026-12-26",
+          "outcomes": "[\"Raptors\", \"Magic\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": null,
+          "liquidity": "210.23",
+          "end_date": "2026-12-27T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-orl-2026-12-26"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7761751\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Magic\\\"]\",\"question\":\"Raptors vs. Magic\"}]"
     }
   ],
-  "last_updated": "2026-12-15T18:03:04.139575+00:00"
+  "last_updated": "2026-12-15T19:40:33.673005+00:00"
 }
