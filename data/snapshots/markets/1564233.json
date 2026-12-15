@@ -110,7 +110,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7830968\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Hawks\\\"]\",\"question\":\"Bulls vs. Hawks\"}]"
+    },
+    {
+      "captured_at": "2026-12-15T20:53:54.288727+00:00",
+      "markets": [
+        {
+          "market_id": "7830968",
+          "market_type": "moneyline",
+          "question": "Bulls vs. Hawks",
+          "slug": "nba-chi-atl-2026-12-29",
+          "outcomes": "[\"Bulls\", \"Hawks\"]",
+          "outcome_prices": "[\"0.25\", \"0.75\"]",
+          "volume_24h": null,
+          "liquidity": "304.64",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-chi-atl-2026-12-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7830968\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Hawks\\\"]\",\"question\":\"Bulls vs. Hawks\"}]"
     }
   ],
-  "last_updated": "2026-12-15T19:40:33.673005+00:00"
+  "last_updated": "2026-12-15T20:53:54.288727+00:00"
 }
