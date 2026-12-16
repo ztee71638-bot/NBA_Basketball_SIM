@@ -146,7 +146,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7739339\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.36\\\", \\\"0.64\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Celtics\\\"]\",\"question\":\"Heat vs. Celtics\"}]"
+    },
+    {
+      "captured_at": "2026-12-16T06:23:58.690226+00:00",
+      "markets": [
+        {
+          "market_id": "7739339",
+          "market_type": "moneyline",
+          "question": "Heat vs. Celtics",
+          "slug": "nba-mia-bos-2026-12-25",
+          "outcomes": "[\"Heat\", \"Celtics\"]",
+          "outcome_prices": "[\"0.365\", \"0.635\"]",
+          "volume_24h": 52.560976,
+          "liquidity": "8233.68692416",
+          "end_date": "2026-12-25T19:30:00Z",
+          "url": "https://polymarket.com/event/nba-mia-bos-2026-12-25"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7739339\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Celtics\\\"]\",\"question\":\"Heat vs. Celtics\"}]"
     }
   ],
-  "last_updated": "2026-12-15T18:03:04.139575+00:00"
+  "last_updated": "2026-12-16T06:23:58.690226+00:00"
 }
