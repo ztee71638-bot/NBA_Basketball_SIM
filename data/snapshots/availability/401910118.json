@@ -1,0 +1,160 @@
+{
+  "game_id": "401910118",
+  "game_date": "2026-12-17T00:00Z",
+  "home_team": "CHA",
+  "away_team": "LAC",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-16T16:38:05.203800+00:00",
+      "minutes_to_tipoff": 441.9,
+      "injuries": [
+        {
+          "athlete_id": "5061575",
+          "name": "Kon Knueppel",
+          "team": "CHA",
+          "team_name": "Charlotte Hornets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-10T22:44Z",
+          "return_date": "2026-12-18",
+          "short_comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
+          "long_comment": "Knueppel was cleared to resume individual basketball activities earlier in the week, but it appears he's not yet close to appearing in a game. He'll presumably need to progress to 5-on-5 work before the team considers clearing him.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4396818",
+          "name": "Jordan Miller",
+          "team": "LAC",
+          "team_name": "LA Clippers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-08-26T20:04Z",
+          "return_date": "2027-03-02",
+          "short_comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
+          "long_comment": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5108024",
+          "name": "Yanic Konan Niederhauser",
+          "team": "LAC",
+          "team_name": "LA Clippers",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-16T15:57Z",
+          "return_date": "2026-12-18",
+          "short_comment": "The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
+          "long_comment": "Niederhauser remains unavailable for Wednesday's game against Charlotte despite being back with the parent team. However, the center could be nearing a return to the rotation following his involvement in Tuesday's G League clash against the Rip City Remix. During that contest, he came off the bench for 18 minutes of play and racked up six points, six rebounds, one assist and one block. Once he's ready to play at the NBA level, he'll add depth behind  Brook Lopez and Isaiah Jackson.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "6580",
+          "name": "Bradley Beal",
+          "team": "LAC",
+          "team_name": "LA Clippers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-10-15T01:03Z",
+          "return_date": "2026-12-31",
+          "short_comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
+          "long_comment": "Beal is dealing with knee inflammation that will keep him sidelined for Opening Night. While it's unclear how long the Clippers will be without the veteran guard, Darius Garland, Keaton Wagler and Kris Dunn should dominate the backcourt minutes in his absence. Beal's 2025-26 campaign was cut short by a hip injury after he averaged 8.2 points and 1.7 assists in 20.6 minutes across just six regular-season appearances.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910118",
+        "date": "2026-12-17T00:00Z",
+        "home_team": "CHA",
+        "away_team": "LAC",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "5061575",
+            "name": "Kon Knueppel",
+            "team": "CHA",
+            "team_name": "Charlotte Hornets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-10T22:44Z",
+            "return_date": "2026-12-18",
+            "short_comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
+            "long_comment": "Knueppel was cleared to resume individual basketball activities earlier in the week, but it appears he's not yet close to appearing in a game. He'll presumably need to progress to 5-on-5 work before the team considers clearing him.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4396818",
+            "name": "Jordan Miller",
+            "team": "LAC",
+            "team_name": "LA Clippers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-08-26T20:04Z",
+            "return_date": "2027-03-02",
+            "short_comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
+            "long_comment": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5108024",
+            "name": "Yanic Konan Niederhauser",
+            "team": "LAC",
+            "team_name": "LA Clippers",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-16T15:57Z",
+            "return_date": "2026-12-18",
+            "short_comment": "The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
+            "long_comment": "Niederhauser remains unavailable for Wednesday's game against Charlotte despite being back with the parent team. However, the center could be nearing a return to the rotation following his involvement in Tuesday's G League clash against the Rip City Remix. During that contest, he came off the bench for 18 minutes of play and racked up six points, six rebounds, one assist and one block. Once he's ready to play at the NBA level, he'll add depth behind  Brook Lopez and Isaiah Jackson.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "6580",
+            "name": "Bradley Beal",
+            "team": "LAC",
+            "team_name": "LA Clippers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-10-15T01:03Z",
+            "return_date": "2026-12-31",
+            "short_comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
+            "long_comment": "Beal is dealing with knee inflammation that will keep him sidelined for Opening Night. While it's unclear how long the Clippers will be without the veteran guard, Darius Garland, Keaton Wagler and Kris Dunn should dominate the backcourt minutes in his absence. Beal's 2025-26 campaign was cut short by a hip injury after he averaged 8.2 points and 1.7 assists in 20.6 minutes across just six regular-season appearances.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910118",
+          "date": "2026-12-17T00:00Z",
+          "home_team": "CHA",
+          "away_team": "LAC",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-16T16:38:05.203800+00:00"
+}
