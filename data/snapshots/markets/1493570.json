@@ -5348,7 +5348,217 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526270\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.685\\\", \\\"0.315\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Knicks vs. Pelicans\"},{\"market_id\":\"7848211\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-6.5)\"},{\"market_id\":\"7848222\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-5.5)\"},{\"market_id\":\"7848226\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-8.5)\"},{\"market_id\":\"7848230\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-4.5)\"},{\"market_id\":\"7848238\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-3.5)\"},{\"market_id\":\"7848286\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-20.5)\"},{\"market_id\":\"7848213\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 223.5\"},{\"market_id\":\"7848220\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 221.5\"},{\"market_id\":\"7848224\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 225.5\"},{\"market_id\":\"7848228\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.6\\\", \\\"0.4\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 219.5\"},{\"market_id\":\"7848236\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.65\\\", \\\"0.35\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 217.5\"},{\"market_id\":\"7848272\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 237.5\"},{\"market_id\":\"7850580\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 224.5\"},{\"market_id\":\"7850787\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 220.5\"},{\"market_id\":\"7853438\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 222.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-16T07:33:59.016435+00:00",
+      "markets": [
+        {
+          "market_id": "7526270",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Pelicans",
+          "slug": "nba-nyk-nop-2026-12-16",
+          "outcomes": "[\"Knicks\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.685\", \"0.315\"]",
+          "volume_24h": 2976.515875,
+          "liquidity": "75249.4651",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848211",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-6.5)",
+          "slug": "nba-nyk-nop-2026-12-16-spread-away-6pt5",
+          "outcomes": "[\"Knicks\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 45.538463,
+          "liquidity": "40055.85800736",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848217",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-7.5)",
+          "slug": "nba-nyk-nop-2026-12-16-spread-away-7pt5",
+          "outcomes": "[\"Knicks\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 623,
+          "liquidity": "39746.6833",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848222",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-5.5)",
+          "slug": "nba-nyk-nop-2026-12-16-spread-away-5pt5",
+          "outcomes": "[\"Knicks\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 240,
+          "liquidity": "37733.932",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848226",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-8.5)",
+          "slug": "nba-nyk-nop-2026-12-16-spread-away-8pt5",
+          "outcomes": "[\"Knicks\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 157.075867,
+          "liquidity": "37182.1497",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848230",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-4.5)",
+          "slug": "nba-nyk-nop-2026-12-16-spread-away-4pt5",
+          "outcomes": "[\"Knicks\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 67,
+          "liquidity": "33808.7369",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848238",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-3.5)",
+          "slug": "nba-nyk-nop-2026-12-16-spread-away-3pt5",
+          "outcomes": "[\"Knicks\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 14.634147,
+          "liquidity": "33586.9009",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848286",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-20.5)",
+          "slug": "nba-nyk-nop-2026-12-16-spread-away-20pt5",
+          "outcomes": "[\"Knicks\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.125\", \"0.875\"]",
+          "volume_24h": 7.5,
+          "liquidity": "11150.3124",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848213",
+          "market_type": "total",
+          "question": "Knicks vs. Pelicans: O/U 223.5",
+          "slug": "nba-nyk-nop-2026-12-16-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 1016.067608,
+          "liquidity": "35975.74576214",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848220",
+          "market_type": "total",
+          "question": "Knicks vs. Pelicans: O/U 221.5",
+          "slug": "nba-nyk-nop-2026-12-16-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 1185.411888,
+          "liquidity": "35103.7901",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848224",
+          "market_type": "total",
+          "question": "Knicks vs. Pelicans: O/U 225.5",
+          "slug": "nba-nyk-nop-2026-12-16-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 105,
+          "liquidity": "34832.7743",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848228",
+          "market_type": "total",
+          "question": "Knicks vs. Pelicans: O/U 219.5",
+          "slug": "nba-nyk-nop-2026-12-16-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 94.503988,
+          "liquidity": "27045.2993",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848236",
+          "market_type": "total",
+          "question": "Knicks vs. Pelicans: O/U 217.5",
+          "slug": "nba-nyk-nop-2026-12-16-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.64\", \"0.36\"]",
+          "volume_24h": 1120,
+          "liquidity": "22880.3198",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7848272",
+          "market_type": "total",
+          "question": "Knicks vs. Pelicans: O/U 237.5",
+          "slug": "nba-nyk-nop-2026-12-16-total-237pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.22\", \"0.78\"]",
+          "volume_24h": 10,
+          "liquidity": "18142.4895",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7850580",
+          "market_type": "total",
+          "question": "Knicks vs. Pelicans: O/U 224.5",
+          "slug": "nba-nyk-nop-2026-12-16-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 456.68512,
+          "liquidity": "33944.1871",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7850787",
+          "market_type": "total",
+          "question": "Knicks vs. Pelicans: O/U 220.5",
+          "slug": "nba-nyk-nop-2026-12-16-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 2931.100691,
+          "liquidity": "29327.1709",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        },
+        {
+          "market_id": "7853438",
+          "market_type": "total",
+          "question": "Knicks vs. Pelicans: O/U 222.5",
+          "slug": "nba-nyk-nop-2026-12-16-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 1072.867287,
+          "liquidity": "30267.13610905",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-nop-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526270\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.685\\\", \\\"0.315\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Knicks vs. Pelicans\"},{\"market_id\":\"7848211\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-6.5)\"},{\"market_id\":\"7848217\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-7.5)\"},{\"market_id\":\"7848222\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-5.5)\"},{\"market_id\":\"7848226\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-8.5)\"},{\"market_id\":\"7848230\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-4.5)\"},{\"market_id\":\"7848238\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-3.5)\"},{\"market_id\":\"7848286\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Knicks (-20.5)\"},{\"market_id\":\"7848213\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 223.5\"},{\"market_id\":\"7848220\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 221.5\"},{\"market_id\":\"7848224\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 225.5\"},{\"market_id\":\"7848228\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 219.5\"},{\"market_id\":\"7848236\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.64\\\", \\\"0.36\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 217.5\"},{\"market_id\":\"7848272\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.22\\\", \\\"0.78\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 237.5\"},{\"market_id\":\"7850580\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 224.5\"},{\"market_id\":\"7850787\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 220.5\"},{\"market_id\":\"7853438\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Pelicans: O/U 222.5\"}]"
     }
   ],
-  "last_updated": "2026-12-16T06:23:58.690226+00:00"
+  "last_updated": "2026-12-16T07:33:59.016435+00:00"
 }

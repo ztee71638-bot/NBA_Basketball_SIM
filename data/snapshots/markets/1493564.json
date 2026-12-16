@@ -1076,7 +1076,109 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526243\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Magic\\\"]\",\"question\":\"Cavaliers vs. Magic\"},{\"market_id\":\"7856630\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Magic (-5.5)\"}]"
+    },
+    {
+      "captured_at": "2026-12-16T07:33:59.016435+00:00",
+      "markets": [
+        {
+          "market_id": "7526243",
+          "market_type": "moneyline",
+          "question": "Cavaliers vs. Magic",
+          "slug": "nba-cle-orl-2026-12-16",
+          "outcomes": "[\"Cavaliers\", \"Magic\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 11333.274783,
+          "liquidity": "71626.2190302",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-orl-2026-12-16"
+        },
+        {
+          "market_id": "7856566",
+          "market_type": "spread",
+          "question": "Spread: Magic (-3.5)",
+          "slug": "nba-cle-orl-2026-12-16-spread-home-3pt5",
+          "outcomes": "[\"Magic\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 3423.03642,
+          "liquidity": "19806.565",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-orl-2026-12-16"
+        },
+        {
+          "market_id": "7856630",
+          "market_type": "spread",
+          "question": "Spread: Magic (-5.5)",
+          "slug": "nba-cle-orl-2026-12-16-spread-home-5pt5",
+          "outcomes": "[\"Magic\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 6.976745,
+          "liquidity": "15038.5287",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-orl-2026-12-16"
+        },
+        {
+          "market_id": "7856567",
+          "market_type": "total",
+          "question": "Cavaliers vs. Magic: O/U 217.5",
+          "slug": "nba-cle-orl-2026-12-16-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 2453.962404,
+          "liquidity": "15446.9217",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-orl-2026-12-16"
+        },
+        {
+          "market_id": "7856581",
+          "market_type": "total",
+          "question": "Cavaliers vs. Magic: O/U 215.5",
+          "slug": "nba-cle-orl-2026-12-16-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 1107.341624,
+          "liquidity": "11970.26048962",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-orl-2026-12-16"
+        },
+        {
+          "market_id": "7856601",
+          "market_type": "total",
+          "question": "Cavaliers vs. Magic: O/U 219.5",
+          "slug": "nba-cle-orl-2026-12-16-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.44\", \"0.56\"]",
+          "volume_24h": 1608.497128,
+          "liquidity": "12504.25194634",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-orl-2026-12-16"
+        },
+        {
+          "market_id": "7856639",
+          "market_type": "total",
+          "question": "Cavaliers vs. Magic: O/U 221.5",
+          "slug": "nba-cle-orl-2026-12-16-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.4\", \"0.6\"]",
+          "volume_24h": 7.5,
+          "liquidity": "2499.7924",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-orl-2026-12-16"
+        },
+        {
+          "market_id": "7857104",
+          "market_type": "total",
+          "question": "Cavaliers vs. Magic: O/U 218.5",
+          "slug": "nba-cle-orl-2026-12-16-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 5,
+          "liquidity": "10293.0728",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-orl-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526243\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Magic\\\"]\",\"question\":\"Cavaliers vs. Magic\"},{\"market_id\":\"7856566\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Magic (-3.5)\"},{\"market_id\":\"7856630\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Magic (-5.5)\"},{\"market_id\":\"7856567\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Magic: O/U 217.5\"},{\"market_id\":\"7856581\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Magic: O/U 215.5\"},{\"market_id\":\"7856601\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Magic: O/U 219.5\"},{\"market_id\":\"7856639\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Magic: O/U 221.5\"},{\"market_id\":\"7857104\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Magic: O/U 218.5\"}]"
     }
   ],
-  "last_updated": "2026-12-16T06:23:58.690226+00:00"
+  "last_updated": "2026-12-16T07:33:59.016435+00:00"
 }

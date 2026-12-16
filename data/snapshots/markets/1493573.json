@@ -4754,7 +4754,277 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526283\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Bucks vs. Rockets\"},{\"market_id\":\"7852178\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-14.5)\"},{\"market_id\":\"7852181\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-13.5)\"},{\"market_id\":\"7852187\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-15.5)\"},{\"market_id\":\"7852191\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-12.5)\"},{\"market_id\":\"7852195\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-16.5)\"},{\"market_id\":\"7852199\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-11.5)\"},{\"market_id\":\"7852203\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-17.5)\"},{\"market_id\":\"7852207\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.64\\\", \\\"0.36\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-10.5)\"},{\"market_id\":\"7852211\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-18.5)\"},{\"market_id\":\"7852215\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.67\\\", \\\"0.33\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-9.5)\"},{\"market_id\":\"7852219\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-19.5)\"},{\"market_id\":\"7852223\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.695\\\", \\\"0.305\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-8.5)\"},{\"market_id\":\"7852227\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-20.5)\"},{\"market_id\":\"7852231\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.75\\\", \\\"0.25\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-6.5)\"},{\"market_id\":\"7852235\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-22.5)\"},{\"market_id\":\"7852239\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.805\\\", \\\"0.195\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-4.5)\"},{\"market_id\":\"7852243\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-24.5)\"},{\"market_id\":\"7852247\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.845\\\", \\\"0.155\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-2.5)\"},{\"market_id\":\"7852251\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.22\\\", \\\"0.78\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-26.5)\"},{\"market_id\":\"7852255\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.18\\\", \\\"0.82\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-28.5)\"},{\"market_id\":\"7852259\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Bucks (-1.5)\"},{\"market_id\":\"7852263\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.16\\\", \\\"0.84\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-30.5)\"},{\"market_id\":\"7852267\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.085\\\", \\\"0.915\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Bucks (-3.5)\"},{\"market_id\":\"7852271\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-32.5)\"},{\"market_id\":\"7852275\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.07\\\", \\\"0.93\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Bucks (-5.5)\"},{\"market_id\":\"7852279\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.1\\\", \\\"0.9\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-34.5)\"},{\"market_id\":\"7852283\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.045\\\", \\\"0.955\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Bucks (-7.5)\"},{\"market_id\":\"7852287\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.085\\\", \\\"0.915\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-36.5)\"},{\"market_id\":\"7852291\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.038\\\", \\\"0.962\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Bucks (-9.5)\"},{\"market_id\":\"7852295\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-38.5)\"},{\"market_id\":\"7852297\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0475\\\", \\\"0.9525\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Bucks (-11.5)\"},{\"market_id\":\"7852357\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.049\\\", \\\"0.951\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-40.5)\"},{\"market_id\":\"7852359\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Bucks (-13.5)\"},{\"market_id\":\"7852361\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-42.5)\"},{\"market_id\":\"7852179\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 229.5\"},{\"market_id\":\"7852184\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 227.5\"},{\"market_id\":\"7852189\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 231.5\"},{\"market_id\":\"7852193\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 225.5\"},{\"market_id\":\"7852197\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 233.5\"},{\"market_id\":\"7852201\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 223.5\"},{\"market_id\":\"7852205\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 235.5\"},{\"market_id\":\"7852209\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.66\\\", \\\"0.34\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 221.5\"},{\"market_id\":\"7852213\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 237.5\"},{\"market_id\":\"7852217\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.7\\\", \\\"0.3\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 219.5\"},{\"market_id\":\"7852221\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 239.5\"},{\"market_id\":\"7852225\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.72\\\", \\\"0.28\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 217.5\"},{\"market_id\":\"7852229\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 241.5\"},{\"market_id\":\"7852233\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.75\\\", \\\"0.25\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 215.5\"},{\"market_id\":\"7852237\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 243.5\"},{\"market_id\":\"7852241\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.7\\\", \\\"0.3\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 213.5\"},{\"market_id\":\"7852245\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 245.5\"},{\"market_id\":\"7852249\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.735\\\", \\\"0.265\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 211.5\"},{\"market_id\":\"7852253\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 247.5\"},{\"market_id\":\"7852257\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.74\\\", \\\"0.26\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 209.5\"},{\"market_id\":\"7852261\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 249.5\"},{\"market_id\":\"7852265\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.745\\\", \\\"0.255\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 207.5\"},{\"market_id\":\"7852269\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 251.5\"},{\"market_id\":\"7852273\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.745\\\", \\\"0.255\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 205.5\"},{\"market_id\":\"7852277\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 253.5\"},{\"market_id\":\"7852281\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.74\\\", \\\"0.26\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 203.5\"},{\"market_id\":\"7852285\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 255.5\"},{\"market_id\":\"7852289\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.74\\\", \\\"0.26\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 201.5\"},{\"market_id\":\"7852293\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 257.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-16T07:33:59.016435+00:00",
+      "markets": [
+        {
+          "market_id": "7526283",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Rockets",
+          "slug": "nba-mil-hou-2026-12-16",
+          "outcomes": "[\"Bucks\", \"Rockets\"]",
+          "outcome_prices": "[\"0.115\", \"0.885\"]",
+          "volume_24h": 13859.757519,
+          "liquidity": "108150.23803726",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852181",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-13.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-13pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 1037.45716,
+          "liquidity": "36133.8692",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852187",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-15.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-15pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 30,
+          "liquidity": "35873.3953",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852191",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-12.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-12pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.585\", \"0.415\"]",
+          "volume_24h": 327.857143,
+          "liquidity": "36028.1867",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852195",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-16.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-16pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 606.607144,
+          "liquidity": "35048.3652",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852203",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-17.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-17pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 214,
+          "liquidity": "34825.9069",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852223",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-8.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-8pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.69\", \"0.31\"]",
+          "volume_24h": 5,
+          "liquidity": "17798.0902",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852231",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-6.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-6pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.745\", \"0.255\"]",
+          "volume_24h": 15,
+          "liquidity": "12689.6103",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852239",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-4.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-4pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.81\", \"0.19\"]",
+          "volume_24h": 59,
+          "liquidity": "9980.283",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852247",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-2.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-2pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.84\", \"0.16\"]",
+          "volume_24h": 14,
+          "liquidity": "11475.0032",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852251",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-26.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-26pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.2\", \"0.8\"]",
+          "volume_24h": 5,
+          "liquidity": "16178.582",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852263",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-30.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-30pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.125\", \"0.875\"]",
+          "volume_24h": 15.987952,
+          "liquidity": "12623.0155",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852271",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-32.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-32pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.1\", \"0.9\"]",
+          "volume_24h": 76.5,
+          "liquidity": "11656.1116",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852275",
+          "market_type": "spread",
+          "question": "Spread: Bucks (-5.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-away-5pt5",
+          "outcomes": "[\"Bucks\", \"Rockets\"]",
+          "outcome_prices": "[\"0.06\", \"0.94\"]",
+          "volume_24h": 108,
+          "liquidity": "12477.0375",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852279",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-34.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-34pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.08\", \"0.92\"]",
+          "volume_24h": 381,
+          "liquidity": "12805.3523",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852287",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-36.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-36pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.055\", \"0.945\"]",
+          "volume_24h": 393,
+          "liquidity": "11173.4786",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852291",
+          "market_type": "spread",
+          "question": "Spread: Bucks (-9.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-away-9pt5",
+          "outcomes": "[\"Bucks\", \"Rockets\"]",
+          "outcome_prices": "[\"0.033\", \"0.967\"]",
+          "volume_24h": 1.01109,
+          "liquidity": "10715.00141",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852297",
+          "market_type": "spread",
+          "question": "Spread: Bucks (-11.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-away-11pt5",
+          "outcomes": "[\"Bucks\", \"Rockets\"]",
+          "outcome_prices": "[\"0.0245\", \"0.9755\"]",
+          "volume_24h": 455.716116,
+          "liquidity": "11101.71376",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852357",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-40.5)",
+          "slug": "nba-mil-hou-2026-12-16-spread-home-40pt5",
+          "outcomes": "[\"Rockets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.0215\", \"0.9785\"]",
+          "volume_24h": 1876.147359,
+          "liquidity": "12446.73569",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852179",
+          "market_type": "total",
+          "question": "Bucks vs. Rockets: O/U 229.5",
+          "slug": "nba-mil-hou-2026-12-16-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 3348.743056,
+          "liquidity": "24783.8015",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852184",
+          "market_type": "total",
+          "question": "Bucks vs. Rockets: O/U 227.5",
+          "slug": "nba-mil-hou-2026-12-16-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 629.152437,
+          "liquidity": "20056.45030341",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        },
+        {
+          "market_id": "7852189",
+          "market_type": "total",
+          "question": "Bucks vs. Rockets: O/U 231.5",
+          "slug": "nba-mil-hou-2026-12-16-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 1242.979187,
+          "liquidity": "24269.3753",
+          "end_date": "2026-12-17T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mil-hou-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526283\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.115\\\", \\\"0.885\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Bucks vs. Rockets\"},{\"market_id\":\"7852181\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-13.5)\"},{\"market_id\":\"7852187\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-15.5)\"},{\"market_id\":\"7852191\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-12.5)\"},{\"market_id\":\"7852195\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-16.5)\"},{\"market_id\":\"7852203\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-17.5)\"},{\"market_id\":\"7852223\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.69\\\", \\\"0.31\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-8.5)\"},{\"market_id\":\"7852231\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.745\\\", \\\"0.255\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-6.5)\"},{\"market_id\":\"7852239\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.81\\\", \\\"0.19\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-4.5)\"},{\"market_id\":\"7852247\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.84\\\", \\\"0.16\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-2.5)\"},{\"market_id\":\"7852251\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-26.5)\"},{\"market_id\":\"7852263\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-30.5)\"},{\"market_id\":\"7852271\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.1\\\", \\\"0.9\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-32.5)\"},{\"market_id\":\"7852275\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.06\\\", \\\"0.94\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Bucks (-5.5)\"},{\"market_id\":\"7852279\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.08\\\", \\\"0.92\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-34.5)\"},{\"market_id\":\"7852287\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-36.5)\"},{\"market_id\":\"7852291\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.033\\\", \\\"0.967\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Bucks (-9.5)\"},{\"market_id\":\"7852297\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0245\\\", \\\"0.9755\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Bucks (-11.5)\"},{\"market_id\":\"7852357\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0215\\\", \\\"0.9785\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Rockets (-40.5)\"},{\"market_id\":\"7852179\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 229.5\"},{\"market_id\":\"7852184\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 227.5\"},{\"market_id\":\"7852189\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Rockets: O/U 231.5\"}]"
     }
   ],
-  "last_updated": "2026-12-16T06:23:58.690226+00:00"
+  "last_updated": "2026-12-16T07:33:59.016435+00:00"
 }
