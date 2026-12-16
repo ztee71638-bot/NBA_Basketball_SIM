@@ -1,0 +1,160 @@
+{
+  "game_id": "401910124",
+  "game_date": "2026-12-17T01:00Z",
+  "home_team": "CHI",
+  "away_team": "UTAH",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-16T17:19:15.116734+00:00",
+      "minutes_to_tipoff": 460.7,
+      "injuries": [
+        {
+          "athlete_id": "5044385",
+          "name": "Leonard Miller",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-15T20:21Z",
+          "return_date": "2026-12-16",
+          "short_comment": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
+          "long_comment": "Miller remains under the weather Tuesday. His status could ultimately come down to game-time decision following Wednesday's pregame warmups.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5095151",
+          "name": "Caleb Wilson",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-10T16:41Z",
+          "return_date": "2026-12-21",
+          "short_comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+          "long_comment": "Wilson hasn't played since Nov. 11 due to a fractured right hand. Considering he has yet to advance to contact work, the rookie No. 4 overall pick can be considered week-to-week until the Bulls provide an update on his progress. Patrick Williams and Noa Essengue will likely continue seeing increased roles for as long as Wilson is sidelined.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4432811",
+          "name": "Josh Green",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-05T21:34Z",
+          "return_date": "2026-12-23",
+          "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+          "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5041955",
+          "name": "Darryn Peterson",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-15T17:32Z",
+          "return_date": "2026-12-23",
+          "short_comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+          "long_comment": "Peterson suffered the groin injury after logging 10 minutes in Monday's loss to Minnesota, and he's set to miss at least the next three games. This is a significant blow to a Utah team that just got Jaren Jackson and Lauri Markkanen back from their respective injuries. With Peterson sidelined, Brice Sensabaugh, Svi Mykhailiuk and Cam Thomas could see increased playing time.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910124",
+        "date": "2026-12-17T01:00Z",
+        "home_team": "CHI",
+        "away_team": "UTA",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "5044385",
+            "name": "Leonard Miller",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-15T20:21Z",
+            "return_date": "2026-12-16",
+            "short_comment": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
+            "long_comment": "Miller remains under the weather Tuesday. His status could ultimately come down to game-time decision following Wednesday's pregame warmups.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5095151",
+            "name": "Caleb Wilson",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-10T16:41Z",
+            "return_date": "2026-12-21",
+            "short_comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+            "long_comment": "Wilson hasn't played since Nov. 11 due to a fractured right hand. Considering he has yet to advance to contact work, the rookie No. 4 overall pick can be considered week-to-week until the Bulls provide an update on his progress. Patrick Williams and Noa Essengue will likely continue seeing increased roles for as long as Wilson is sidelined.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4432811",
+            "name": "Josh Green",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-05T21:34Z",
+            "return_date": "2026-12-23",
+            "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+            "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5041955",
+            "name": "Darryn Peterson",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-15T17:32Z",
+            "return_date": "2026-12-23",
+            "short_comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+            "long_comment": "Peterson suffered the groin injury after logging 10 minutes in Monday's loss to Minnesota, and he's set to miss at least the next three games. This is a significant blow to a Utah team that just got Jaren Jackson and Lauri Markkanen back from their respective injuries. With Peterson sidelined, Brice Sensabaugh, Svi Mykhailiuk and Cam Thomas could see increased playing time.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910124",
+          "date": "2026-12-17T01:00Z",
+          "home_team": "CHI",
+          "away_team": "UTA",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-16T17:19:15.116734+00:00"
+}
