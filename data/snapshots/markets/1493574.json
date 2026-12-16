@@ -7580,7 +7580,241 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526284\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Lakers vs. Timberwolves\"},{\"market_id\":\"7851506\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-2.5)\"},{\"market_id\":\"7851511\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-1.5)\"},{\"market_id\":\"7851517\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-3.5)\"},{\"market_id\":\"7851523\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-4.5)\"},{\"market_id\":\"7851529\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-5.5)\"},{\"market_id\":\"7851534\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Lakers (-1.5)\"},{\"market_id\":\"7851560\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-14.5)\"},{\"market_id\":\"7851508\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 223.5\"},{\"market_id\":\"7851514\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.6\\\", \\\"0.4\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 221.5\"},{\"market_id\":\"7851520\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 225.5\"},{\"market_id\":\"7851532\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 227.5\"},{\"market_id\":\"7851545\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 231.5\"},{\"market_id\":\"7851549\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.325\\\", \\\"0.675\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 233.5\"},{\"market_id\":\"7851561\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.215\\\", \\\"0.785\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 239.5\"},{\"market_id\":\"7851565\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 241.5\"},{\"market_id\":\"7851573\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 245.5\"},{\"market_id\":\"7851581\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.1\\\", \\\"0.9\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 249.5\"},{\"market_id\":\"7852355\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 224.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-16T10:32:20.450698+00:00",
+      "markets": [
+        {
+          "market_id": "7526284",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Timberwolves",
+          "slug": "nba-lal-min-2026-12-16",
+          "outcomes": "[\"Lakers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 15528.014575,
+          "liquidity": "90740.48681712",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851506",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-2.5)",
+          "slug": "nba-lal-min-2026-12-16-spread-home-2pt5",
+          "outcomes": "[\"Timberwolves\", \"Lakers\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 190.737378,
+          "liquidity": "64649.64104886",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851511",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-1.5)",
+          "slug": "nba-lal-min-2026-12-16-spread-home-1pt5",
+          "outcomes": "[\"Timberwolves\", \"Lakers\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 37,
+          "liquidity": "37215.4208",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851517",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-3.5)",
+          "slug": "nba-lal-min-2026-12-16-spread-home-3pt5",
+          "outcomes": "[\"Timberwolves\", \"Lakers\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 265.895834,
+          "liquidity": "38807.6792",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851523",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-4.5)",
+          "slug": "nba-lal-min-2026-12-16-spread-home-4pt5",
+          "outcomes": "[\"Timberwolves\", \"Lakers\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 25,
+          "liquidity": "34313.2141",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851529",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-5.5)",
+          "slug": "nba-lal-min-2026-12-16-spread-home-5pt5",
+          "outcomes": "[\"Timberwolves\", \"Lakers\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 16.22,
+          "liquidity": "29000.4722",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851534",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-1.5)",
+          "slug": "nba-lal-min-2026-12-16-spread-away-1pt5",
+          "outcomes": "[\"Lakers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.4\", \"0.6\"]",
+          "volume_24h": 18,
+          "liquidity": "31846.3091",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851560",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-14.5)",
+          "slug": "nba-lal-min-2026-12-16-spread-home-14pt5",
+          "outcomes": "[\"Timberwolves\", \"Lakers\"]",
+          "outcome_prices": "[\"0.185\", \"0.815\"]",
+          "volume_24h": 5,
+          "liquidity": "14827.1293",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851508",
+          "market_type": "total",
+          "question": "Lakers vs. Timberwolves: O/U 223.5",
+          "slug": "nba-lal-min-2026-12-16-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.55\", \"0.45\"]",
+          "volume_24h": 4126.413952,
+          "liquidity": "29009.758",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851514",
+          "market_type": "total",
+          "question": "Lakers vs. Timberwolves: O/U 221.5",
+          "slug": "nba-lal-min-2026-12-16-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.59\", \"0.41\"]",
+          "volume_24h": 145.654972,
+          "liquidity": "23561.7576",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851520",
+          "market_type": "total",
+          "question": "Lakers vs. Timberwolves: O/U 225.5",
+          "slug": "nba-lal-min-2026-12-16-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 2283.197079,
+          "liquidity": "33362.8991",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851532",
+          "market_type": "total",
+          "question": "Lakers vs. Timberwolves: O/U 227.5",
+          "slug": "nba-lal-min-2026-12-16-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 991.442863,
+          "liquidity": "29562.47803436",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851545",
+          "market_type": "total",
+          "question": "Lakers vs. Timberwolves: O/U 231.5",
+          "slug": "nba-lal-min-2026-12-16-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.365\", \"0.635\"]",
+          "volume_24h": 6,
+          "liquidity": "21414.6497",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851549",
+          "market_type": "total",
+          "question": "Lakers vs. Timberwolves: O/U 233.5",
+          "slug": "nba-lal-min-2026-12-16-total-233pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.325\", \"0.675\"]",
+          "volume_24h": 5,
+          "liquidity": "15872.5452",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851561",
+          "market_type": "total",
+          "question": "Lakers vs. Timberwolves: O/U 239.5",
+          "slug": "nba-lal-min-2026-12-16-total-239pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.215\", \"0.785\"]",
+          "volume_24h": 293.303794,
+          "liquidity": "21057.4825",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851565",
+          "market_type": "total",
+          "question": "Lakers vs. Timberwolves: O/U 241.5",
+          "slug": "nba-lal-min-2026-12-16-total-241pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.185\", \"0.815\"]",
+          "volume_24h": 5,
+          "liquidity": "14854.8527",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851573",
+          "market_type": "total",
+          "question": "Lakers vs. Timberwolves: O/U 245.5",
+          "slug": "nba-lal-min-2026-12-16-total-245pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.135\", \"0.865\"]",
+          "volume_24h": 15.681816,
+          "liquidity": "14720.5966",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7851581",
+          "market_type": "total",
+          "question": "Lakers vs. Timberwolves: O/U 249.5",
+          "slug": "nba-lal-min-2026-12-16-total-249pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.1\", \"0.9\"]",
+          "volume_24h": 9.09091,
+          "liquidity": "14958.8179901",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        },
+        {
+          "market_id": "7852355",
+          "market_type": "total",
+          "question": "Lakers vs. Timberwolves: O/U 224.5",
+          "slug": "nba-lal-min-2026-12-16-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 4114.694379,
+          "liquidity": "27033.1773",
+          "end_date": "2026-12-17T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526284\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Lakers vs. Timberwolves\"},{\"market_id\":\"7851506\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-2.5)\"},{\"market_id\":\"7851511\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-1.5)\"},{\"market_id\":\"7851517\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-3.5)\"},{\"market_id\":\"7851523\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-4.5)\"},{\"market_id\":\"7851529\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-5.5)\"},{\"market_id\":\"7851534\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Lakers (-1.5)\"},{\"market_id\":\"7851560\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-14.5)\"},{\"market_id\":\"7851508\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.55\\\", \\\"0.45\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 223.5\"},{\"market_id\":\"7851514\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 221.5\"},{\"market_id\":\"7851520\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 225.5\"},{\"market_id\":\"7851532\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 227.5\"},{\"market_id\":\"7851545\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 231.5\"},{\"market_id\":\"7851549\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.325\\\", \\\"0.675\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 233.5\"},{\"market_id\":\"7851561\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.215\\\", \\\"0.785\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 239.5\"},{\"market_id\":\"7851565\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 241.5\"},{\"market_id\":\"7851573\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 245.5\"},{\"market_id\":\"7851581\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.1\\\", \\\"0.9\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 249.5\"},{\"market_id\":\"7852355\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Lakers vs. Timberwolves: O/U 224.5\"}]"
     }
   ],
-  "last_updated": "2026-12-16T09:36:33.542139+00:00"
+  "last_updated": "2026-12-16T10:32:20.450698+00:00"
 }
