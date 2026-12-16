@@ -14894,7 +14894,265 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526263\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Jazz vs. Bulls\"},{\"market_id\":\"7848663\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-2.5)\"},{\"market_id\":\"7848668\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-1.5)\"},{\"market_id\":\"7848675\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-3.5)\"},{\"market_id\":\"7848680\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-4.5)\"},{\"market_id\":\"7848684\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-5.5)\"},{\"market_id\":\"7848688\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Jazz (-1.5)\"},{\"market_id\":\"7848692\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.36\\\", \\\"0.64\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-6.5)\"},{\"market_id\":\"7848696\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Jazz (-2.5)\"},{\"market_id\":\"7848700\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.325\\\", \\\"0.675\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-7.5)\"},{\"market_id\":\"7848704\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.39\\\", \\\"0.61\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Jazz (-3.5)\"},{\"market_id\":\"7848756\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Jazz (-15.5)\"},{\"market_id\":\"7848790\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.046\\\", \\\"0.954\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Jazz (-23.5)\"},{\"market_id\":\"7848665\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 235.5\"},{\"market_id\":\"7848672\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 233.5\"},{\"market_id\":\"7848678\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 237.5\"},{\"market_id\":\"7848686\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 239.5\"},{\"market_id\":\"7848732\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.82\\\", \\\"0.18\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 219.5\"},{\"market_id\":\"7848745\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.17\\\", \\\"0.83\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 253.5\"},{\"market_id\":\"7852177\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 236.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-16T14:24:03.492580+00:00",
+      "markets": [
+        {
+          "market_id": "7526263",
+          "market_type": "moneyline",
+          "question": "Jazz vs. Bulls",
+          "slug": "nba-uta-chi-2026-12-16",
+          "outcomes": "[\"Jazz\", \"Bulls\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 34781.87205,
+          "liquidity": "133559.8229712",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848663",
+          "market_type": "spread",
+          "question": "Spread: Bulls (-2.5)",
+          "slug": "nba-uta-chi-2026-12-16-spread-home-2pt5",
+          "outcomes": "[\"Bulls\", \"Jazz\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 286.673077,
+          "liquidity": "52878.9495",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848668",
+          "market_type": "spread",
+          "question": "Spread: Bulls (-1.5)",
+          "slug": "nba-uta-chi-2026-12-16-spread-home-1pt5",
+          "outcomes": "[\"Bulls\", \"Jazz\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 1866.443648,
+          "liquidity": "64848.0138",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848675",
+          "market_type": "spread",
+          "question": "Spread: Bulls (-3.5)",
+          "slug": "nba-uta-chi-2026-12-16-spread-home-3pt5",
+          "outcomes": "[\"Bulls\", \"Jazz\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 295.007938,
+          "liquidity": "30775.6762",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848680",
+          "market_type": "spread",
+          "question": "Spread: Bulls (-4.5)",
+          "slug": "nba-uta-chi-2026-12-16-spread-home-4pt5",
+          "outcomes": "[\"Bulls\", \"Jazz\"]",
+          "outcome_prices": "[\"0.385\", \"0.615\"]",
+          "volume_24h": 220.41,
+          "liquidity": "21850.2826",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848684",
+          "market_type": "spread",
+          "question": "Spread: Bulls (-5.5)",
+          "slug": "nba-uta-chi-2026-12-16-spread-home-5pt5",
+          "outcomes": "[\"Bulls\", \"Jazz\"]",
+          "outcome_prices": "[\"0.37\", \"0.63\"]",
+          "volume_24h": 160.887097,
+          "liquidity": "23586.6616",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848688",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-1.5)",
+          "slug": "nba-uta-chi-2026-12-16-spread-away-1pt5",
+          "outcomes": "[\"Jazz\", \"Bulls\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 276.105455,
+          "liquidity": "53179.2814",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848692",
+          "market_type": "spread",
+          "question": "Spread: Bulls (-6.5)",
+          "slug": "nba-uta-chi-2026-12-16-spread-home-6pt5",
+          "outcomes": "[\"Bulls\", \"Jazz\"]",
+          "outcome_prices": "[\"0.335\", \"0.665\"]",
+          "volume_24h": 76,
+          "liquidity": "24063.9854",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848696",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-2.5)",
+          "slug": "nba-uta-chi-2026-12-16-spread-away-2pt5",
+          "outcomes": "[\"Jazz\", \"Bulls\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 501.57143,
+          "liquidity": "50826.4504708",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848700",
+          "market_type": "spread",
+          "question": "Spread: Bulls (-7.5)",
+          "slug": "nba-uta-chi-2026-12-16-spread-home-7pt5",
+          "outcomes": "[\"Bulls\", \"Jazz\"]",
+          "outcome_prices": "[\"0.305\", \"0.695\"]",
+          "volume_24h": 218.279411,
+          "liquidity": "24223.6205",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848704",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-3.5)",
+          "slug": "nba-uta-chi-2026-12-16-spread-away-3pt5",
+          "outcomes": "[\"Jazz\", \"Bulls\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 909.631184,
+          "liquidity": "50961.77351624",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848756",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-15.5)",
+          "slug": "nba-uta-chi-2026-12-16-spread-away-15pt5",
+          "outcomes": "[\"Jazz\", \"Bulls\"]",
+          "outcome_prices": "[\"0.145\", \"0.855\"]",
+          "volume_24h": 7.5,
+          "liquidity": "12599.1148",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848790",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-23.5)",
+          "slug": "nba-uta-chi-2026-12-16-spread-away-23pt5",
+          "outcomes": "[\"Jazz\", \"Bulls\"]",
+          "outcome_prices": "[\"0.05\", \"0.95\"]",
+          "volume_24h": 1.0204,
+          "liquidity": "10319.9103",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848665",
+          "market_type": "total",
+          "question": "Jazz vs. Bulls: O/U 235.5",
+          "slug": "nba-uta-chi-2026-12-16-total-235pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 621.932728,
+          "liquidity": "29999.7078",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848672",
+          "market_type": "total",
+          "question": "Jazz vs. Bulls: O/U 233.5",
+          "slug": "nba-uta-chi-2026-12-16-total-233pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 1588.156917,
+          "liquidity": "28713.6352",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848678",
+          "market_type": "total",
+          "question": "Jazz vs. Bulls: O/U 237.5",
+          "slug": "nba-uta-chi-2026-12-16-total-237pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 1267.884838,
+          "liquidity": "31463.9586",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848686",
+          "market_type": "total",
+          "question": "Jazz vs. Bulls: O/U 239.5",
+          "slug": "nba-uta-chi-2026-12-16-total-239pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 3601.631818,
+          "liquidity": "22780.9975",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848694",
+          "market_type": "total",
+          "question": "Jazz vs. Bulls: O/U 241.5",
+          "slug": "nba-uta-chi-2026-12-16-total-241pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.37\", \"0.63\"]",
+          "volume_24h": 153.923077,
+          "liquidity": "20558.9415",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848732",
+          "market_type": "total",
+          "question": "Jazz vs. Bulls: O/U 219.5",
+          "slug": "nba-uta-chi-2026-12-16-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.83\", \"0.17\"]",
+          "volume_24h": 5.6,
+          "liquidity": "11752.9017",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848745",
+          "market_type": "total",
+          "question": "Jazz vs. Bulls: O/U 253.5",
+          "slug": "nba-uta-chi-2026-12-16-total-253pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.165\", \"0.835\"]",
+          "volume_24h": 645.388889,
+          "liquidity": "14351.506",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7852177",
+          "market_type": "total",
+          "question": "Jazz vs. Bulls: O/U 236.5",
+          "slug": "nba-uta-chi-2026-12-16-total-236pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 7396.215439,
+          "liquidity": "52856.8096",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526263\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Jazz vs. Bulls\"},{\"market_id\":\"7848663\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-2.5)\"},{\"market_id\":\"7848668\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-1.5)\"},{\"market_id\":\"7848675\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-3.5)\"},{\"market_id\":\"7848680\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-4.5)\"},{\"market_id\":\"7848684\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-5.5)\"},{\"market_id\":\"7848688\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Jazz (-1.5)\"},{\"market_id\":\"7848692\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-6.5)\"},{\"market_id\":\"7848696\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Jazz (-2.5)\"},{\"market_id\":\"7848700\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Bulls (-7.5)\"},{\"market_id\":\"7848704\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Jazz (-3.5)\"},{\"market_id\":\"7848756\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.145\\\", \\\"0.855\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Jazz (-15.5)\"},{\"market_id\":\"7848790\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.05\\\", \\\"0.95\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Spread: Jazz (-23.5)\"},{\"market_id\":\"7848665\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 235.5\"},{\"market_id\":\"7848672\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 233.5\"},{\"market_id\":\"7848678\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 237.5\"},{\"market_id\":\"7848686\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 239.5\"},{\"market_id\":\"7848694\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 241.5\"},{\"market_id\":\"7848732\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.83\\\", \\\"0.17\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 219.5\"},{\"market_id\":\"7848745\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.165\\\", \\\"0.835\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 253.5\"},{\"market_id\":\"7852177\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 236.5\"}]"
     }
   ],
-  "last_updated": "2026-12-16T13:30:10.145659+00:00"
+  "last_updated": "2026-12-16T14:24:03.492580+00:00"
 }
