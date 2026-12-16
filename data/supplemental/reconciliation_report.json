@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-15T11:26:01.348216+00:00",
+  "generated_at": "2026-12-16T10:40:04.284839+00:00",
   "source": "BoxScore Lab (upstream attribution: NBA Stats)",
   "license": "CC BY 4.0",
   "team_games": {
-    "source_rows": 10578,
-    "matched_rows": 10578,
+    "source_rows": 10600,
+    "matched_rows": 10600,
     "unmatched_rows": 0,
     "score_or_key_mismatches": 0,
     "duplicate_source_rows": 0,
-    "advanced_rows_added": 4,
-    "advanced_fields_filled": 20,
+    "advanced_rows_added": 10,
+    "advanced_fields_filled": 50,
     "by_season": {
       "2022-23": {
         "source_rows": 2460,
@@ -44,12 +44,12 @@
         "advanced_fields_filled": 0
       },
       "2026-27": {
-        "source_rows": 738,
-        "matched_rows": 738,
+        "source_rows": 760,
+        "matched_rows": 760,
         "unmatched_rows": 0,
         "score_or_key_mismatches": 0,
-        "advanced_rows_added": 4,
-        "advanced_fields_filled": 20
+        "advanced_rows_added": 10,
+        "advanced_fields_filled": 50
       }
     },
     "unmatched_samples": [],
@@ -57,8 +57,8 @@
     "duplicate_canonical_rows": 0
   },
   "player_totals": {
-    "source_rows": 2757,
-    "matched_rows": 1881,
+    "source_rows": 2760,
+    "matched_rows": 1884,
     "unmatched_rows": 876,
     "by_season": {
       "2022-23": {
@@ -82,8 +82,8 @@
         "unmatched_rows": 139
       },
       "2026-27": {
-        "source_rows": 495,
-        "matched_rows": 488,
+        "source_rows": 498,
+        "matched_rows": 491,
         "unmatched_rows": 7
       }
     },
