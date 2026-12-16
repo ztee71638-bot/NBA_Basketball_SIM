@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T23:03:27.503329+00:00",
+  "last_updated": "2026-12-16T23:44:29.023305+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -101,10 +101,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-09T21:34Z",
+      "date": "2026-12-16T22:59Z",
       "return_date": "2026-12-18",
-      "short_comment": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
-      "long_comment": "The Nets are holding the big man out for a sixth consecutive game due to left knee injury management. Wagner can be considered out indefinitely until Brooklyn suggests otherwise.",
+      "short_comment": "Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports.",
+      "long_comment": "Wagner participated in his first practice with contact since sustaining a left knee injury Nov. 25. Grant Nelson will likely continue seeing increased burn for as long as Wagner is sidelined.",
       "source": "ESPN"
     },
     {
@@ -168,6 +168,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4278078",
+      "name": "P.J. Washington",
+      "team": "DAL",
+      "team_name": "Dallas Mavericks",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-16T23:07Z",
+      "return_date": "2026-12-26",
+      "short_comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
+      "long_comment": "After being diagnosed with a left finger sprain, Washington could be sidelined for as many as 10 days. With the 28-year-old in line to sit out at least Dallas' next five games, the likes of Caleb Martin, Zaccharie Risacher and Naji Marshall should all compete for streaming attention in fantasy leagues.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "5106040",
       "name": "Tobi Lawal",
       "team": "DAL",
@@ -210,21 +225,6 @@
       "return_date": "2026-12-17",
       "short_comment": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
       "long_comment": "De Larrea hasn't played since Oct. 26 due to a right knee sprain but participated in three-on-three drills Saturday. The rookie guard is progressing in his recovery, though Dallas has yet to establish a firm timetable for his return.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4278078",
-      "name": "P.J. Washington",
-      "team": "DAL",
-      "team_name": "Dallas Mavericks",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-16T17:36Z",
-      "return_date": "2026-12-17",
-      "short_comment": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.",
-      "long_comment": "Washington sustained a sprained finger on his left hand before being ejected from Monday's win over the Bucks, and he'll miss his third game of the season Wednesday. With the veteran forward unavailable for the front end of this back-to-back set, Naji Marshall, Morez Johnson and Santi Aldama are candidates for expanded roles.",
       "source": "ESPN"
     },
     {
@@ -278,13 +278,13 @@
       "team": "DET",
       "team_name": "Detroit Pistons",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-16T21:21Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Joe (illness) is questionable for Wednesday's game versus Phoenix.",
-      "long_comment": "Joe is now carrying a questionable tag due to an illness, his availability is less certain heading into Wednesday's contest after previously being deemed probable. If he can't go, Detroit would be without a guard who has recently handled a sizable role and likely task Kevin Huerter with a larger chunk of the backcourt playing time.",
+      "date": "2026-12-16T23:08Z",
+      "return_date": "2026-12-18",
+      "short_comment": "Joe (illness) has been ruled out for Wednesday's game against the Suns.",
+      "long_comment": "Joe popped up on the injury report earlier Wednesday, and he's now officially been ruled out after being downgraded to questionable. He's been an important part of the rotation during his first season in Detroit, and with Joe sidelined, Kevin Huerter will likely pick up the slack off the bench. Jalen Duren (ankle/hamstring) is set to return from a lengthy absence, so there's at least a silver lining for the injury-riddled Pistons.",
       "source": "ESPN"
     },
     {
@@ -318,21 +318,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4433621",
-      "name": "Jalen Duren",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
-      "position": "C",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-15T22:13Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.",
-      "long_comment": "Duren has been sidelined since Oct. 25 due to hamstring and ankle injuries, though he seems to be nearing a return to the court after being upgraded to questionable for Wednesday's home tilt. Paul Reed (ankle) is dealing with a sprained right ankle, leaving John Collins and Tolu Smith to hold down the minutes at center in the meantime.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "4432166",
       "name": "Cade Cunningham",
       "team": "DET",
@@ -360,6 +345,21 @@
       "return_date": "2026-12-27",
       "short_comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
       "long_comment": "Prince last appeared in a game for Detroit on Nov. 14 and is now set to miss an extended period as he recovers from knee surgery. However, the veteran forward's absence shouldn't significantly impact Detroit's rotation.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4066436",
+      "name": "De'Anthony Melton",
+      "team": "GS",
+      "team_name": "Golden State Warriors",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-16T23:18Z",
+      "return_date": "2026-12-18",
+      "short_comment": "Melton (knee) has been downgraded to questionable for Wednesday's game against the Pacers.",
+      "long_comment": "Melton is dealing with left knee soreness and could join Stephen Curry (elbow) on the inactive list. If Melton is ruled out, Will Richard and LJ Cryer would be candidates for increased playing time.",
       "source": "ESPN"
     },
     {
@@ -1166,7 +1166,7 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-16T22:51Z",
+      "date": "2026-12-16T23:21Z",
       "return_date": "2026-12-18",
       "short_comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
       "long_comment": "Kennard will miss his fourth consecutive outing due to a cervical thoracic sprain. He was listed as doubtful coming into Wednesday's matchup, so his absence doesn't come as much of a surprise. Jordan Goodwin will continue earning additional opportunities off the bench.",
@@ -1413,6 +1413,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4431893",
+      "name": "Jamison Battle",
+      "team": "TOR",
+      "team_name": "Toronto Raptors",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-16T23:13Z",
+      "return_date": "2026-12-18",
+      "short_comment": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
+      "long_comment": "Battle will miss his first outing of the season due to tightness in his lower back. Allen Graves and Kyle Anderson could get extra burn versus San Antonio, with the former the top candidate to join the starting lineup.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "5093267",
       "name": "Collin Murray-Boyles",
       "team": "TOR",
@@ -1421,25 +1436,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-16T22:50Z",
+      "date": "2026-12-16T22:51Z",
       "return_date": "2026-12-18",
-      "short_comment": "Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site.",
-      "long_comment": "With Murray-Boyles having missed Toronto's last two games, another questionable tag keeps his status unsettled heading into Wednesday. If he remains sidelined, the Raptors could again need to cover his frontcourt minutes via the likes of Jamison Battle and Allen Graves.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4431893",
-      "name": "Jamison Battle",
-      "team": "TOR",
-      "team_name": "Toronto Raptors",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-16T18:15Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Battle (back) is questionable for Wednesday's game against the Spurs due to lower back tightness, Josh Lewenberg of TSN reports.",
-      "long_comment": "Battle is coming off a double-double against Charlotte and has averaged 13.8 points, 5.8 rebounds and 3.0 three-pointers in 25.0 minutes over his last five appearances. Ja'Kobe Walter could see increased playing time if Battle is sidelined.",
+      "short_comment": "Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",
+      "long_comment": "This will be Murray-Boyles' third straight game on the inactive list, and for now, he should be considered questionable for Friday's meeting with the Warriors. His absence will open up minutes for Allen Graves and Kyle Anderson.",
       "source": "ESPN"
     },
     {
