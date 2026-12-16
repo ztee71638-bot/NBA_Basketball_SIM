@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T18:57:08.932472+00:00",
+  "last_updated": "2026-12-16T19:33:31.300471+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -146,10 +146,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-12-10T16:41Z",
+      "date": "2026-12-16T18:57Z",
       "return_date": "2026-12-21",
-      "short_comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
-      "long_comment": "Wilson hasn't played since Nov. 11 due to a fractured right hand. Considering he has yet to advance to contact work, the rookie No. 4 overall pick can be considered week-to-week until the Bulls provide an update on his progress. Patrick Williams and Noa Essengue will likely continue seeing increased roles for as long as Wilson is sidelined.",
+      "short_comment": "Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per Joe Cowley of the Chicago Sun-Times.",
+      "long_comment": "With Wilson still working back from a fractured right hand, this assignment suggests he's nearing a return to game action for Chicago. A stint with the Bulls' G League affiliate should help the rookie forward ramp up before rejoining the parent club, but it's unknown if Wilson will travel for the team's upcoming four-game road trip that begins Friday in San Antonio.",
       "source": "ESPN"
     },
     {
@@ -738,6 +738,36 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4432847",
+      "name": "Terrence Shannon Jr.",
+      "team": "MIN",
+      "team_name": "Minnesota Timberwolves",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-16T19:21Z",
+      "return_date": "2026-12-18",
+      "short_comment": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
+      "long_comment": "Shannon will miss his third consecutive game due to a left wrist contusion. With Anthony Edwards (knee) also sidelined and Bones Hyland (shin) questionable, Ayo Dosunmu and Cody Williams could see increased playing time. Shannon's next opportunity to play comes Friday against the Lakers.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4592492",
+      "name": "Bones Hyland",
+      "team": "MIN",
+      "team_name": "Minnesota Timberwolves",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-16T19:20Z",
+      "return_date": "2026-12-16",
+      "short_comment": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
+      "long_comment": "The red-hot combo guard is a late addition to the injury report, which is an ominous sign regarding his chances of playing. Hyland has put up at least 15 points in eight consecutive appearances, so his absence would open up plenty of playmaking chances for LaMelo Ball and Ayo Dosunmu in the backcourt.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "5279133",
       "name": "Joan Beringer",
       "team": "MIN",
@@ -750,21 +780,6 @@
       "return_date": "2026-12-25",
       "short_comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
       "long_comment": "Beringer suffered the knee injury in Monday's win over Utah and is now set to miss at least the next four games for Minnesota. With the second-year center sidelined, Rudy Gobert and Trey Lyles are candidates for increased burn, while Johni Broome could remain in the rotation for the time being.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4432847",
-      "name": "Terrence Shannon Jr.",
-      "team": "MIN",
-      "team_name": "Minnesota Timberwolves",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-15T23:12Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.",
-      "long_comment": "Shannon has sat out the past two games due to a bruised left wrist, but perhaps he'll be able to get back out there for Wednesday's game. If Shannon is cleared to return, Bones Hyland's minutes will dip.",
       "source": "ESPN"
     },
     {
@@ -1106,7 +1121,7 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-16T18:47Z",
+      "date": "2026-12-16T19:18Z",
       "return_date": "2026-12-16",
       "short_comment": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
       "long_comment": "With Kennard coming off multiple missed games due to a back issue, another likely absence would keep Phoenix without one of its reserve backcourt shooting options. His next chance to play is set to come Friday in Milwaukee, while Jordan Goodwin has a chance to maintain a larger role Wednesday.",
@@ -1248,6 +1263,36 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "3064560",
+      "name": "Luke Kornet",
+      "team": "SA",
+      "team_name": "San Antonio Spurs",
+      "position": "C",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-16T18:50Z",
+      "return_date": "2026-12-18",
+      "short_comment": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
+      "long_comment": "Kornet remains away from the team while attending to a personal matter. With Victor Wembanyama (glute) iffy for Wednesday, Tarris Reed and Carter Bryant could be in line to split the center minutes for the Spurs.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "6440",
+      "name": "Tobias Harris",
+      "team": "SA",
+      "team_name": "San Antonio Spurs",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-16T18:48Z",
+      "return_date": "2026-12-18",
+      "short_comment": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
+      "long_comment": "It's the second half of a back-to-back for the Spurs, and Harris just got back Sunday from a preseason calf strain. His absence means Harrison Barnes should maintain a notable role in the frontcourt Wednesday.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "5037871",
       "name": "Dylan Harper",
       "team": "SA",
@@ -1275,21 +1320,6 @@
       "return_date": "2026-12-16",
       "short_comment": "Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic.",
       "long_comment": "With San Antonio on the second leg of a back-to-back, Wembanyama's status will be one to watch. If the MVP candidate is unable to suit up, Tarris Reed would be in line for a larger role in the frontcourt.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3064560",
-      "name": "Luke Kornet",
-      "team": "SA",
-      "team_name": "San Antonio Spurs",
-      "position": "C",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-16T15:02Z",
-      "return_date": "2026-12-18",
-      "short_comment": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-      "long_comment": "Kornet will miss Tuesday's road tilt in Cleveland due to personal reasons. He missed two games last week, including Friday's NBA Cup championship game, for personal reasons as well. Kornet's next chance to suit up will arrive Wednesday in Toronto. Tarris Reed should see an uptick in minutes off the bench in the meantime.",
       "source": "ESPN"
     },
     {
