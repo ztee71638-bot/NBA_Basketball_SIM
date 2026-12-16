@@ -1832,7 +1832,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526263\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Jazz vs. Bulls\"},{\"market_id\":\"7848665\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 235.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-16T00:37:12.881208+00:00",
+      "markets": [
+        {
+          "market_id": "7526263",
+          "market_type": "moneyline",
+          "question": "Jazz vs. Bulls",
+          "slug": "nba-uta-chi-2026-12-16",
+          "outcomes": "[\"Jazz\", \"Bulls\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 921.534382,
+          "liquidity": "28715.1739178",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        },
+        {
+          "market_id": "7848665",
+          "market_type": "total",
+          "question": "Jazz vs. Bulls: O/U 235.5",
+          "slug": "nba-uta-chi-2026-12-16-total-235pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": 5,
+          "liquidity": "12413.6088",
+          "end_date": "2026-12-17T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-chi-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526263\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Bulls\\\"]\",\"question\":\"Jazz vs. Bulls\"},{\"market_id\":\"7848665\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Jazz vs. Bulls: O/U 235.5\"}]"
     }
   ],
-  "last_updated": "2026-12-15T23:29:59.423098+00:00"
+  "last_updated": "2026-12-16T00:37:12.881208+00:00"
 }

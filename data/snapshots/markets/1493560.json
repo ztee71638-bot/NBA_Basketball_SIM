@@ -1838,7 +1838,157 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526226\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Hornets\\\"]\",\"question\":\"Clippers vs. Hornets\"},{\"market_id\":\"7847900\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.155\\\", \\\"0.845\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Hornets (-17.5)\"},{\"market_id\":\"7847865\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.47\\\", \\\"0.53\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Hornets: O/U 213.5\"},{\"market_id\":\"7847919\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.94\\\", \\\"0.06\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Hornets: O/U 185.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-16T00:37:12.881208+00:00",
+      "markets": [
+        {
+          "market_id": "7526226",
+          "market_type": "moneyline",
+          "question": "Clippers vs. Hornets",
+          "slug": "nba-lac-cha-2026-12-16",
+          "outcomes": "[\"Clippers\", \"Hornets\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 4986.319238,
+          "liquidity": "35287.1043",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        },
+        {
+          "market_id": "7847866",
+          "market_type": "spread",
+          "question": "Spread: Hornets (-2.5)",
+          "slug": "nba-lac-cha-2026-12-16-spread-home-2pt5",
+          "outcomes": "[\"Hornets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.52\", \"0.48\"]",
+          "volume_24h": 4.081633,
+          "liquidity": "11153.2881",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        },
+        {
+          "market_id": "7847900",
+          "market_type": "spread",
+          "question": "Spread: Hornets (-17.5)",
+          "slug": "nba-lac-cha-2026-12-16-spread-home-17pt5",
+          "outcomes": "[\"Hornets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.15\", \"0.85\"]",
+          "volume_24h": 5,
+          "liquidity": "10025.0196",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        },
+        {
+          "market_id": "7847865",
+          "market_type": "total",
+          "question": "Clippers vs. Hornets: O/U 213.5",
+          "slug": "nba-lac-cha-2026-12-16-total-213pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 176,
+          "liquidity": "13056.5319",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        },
+        {
+          "market_id": "7847867",
+          "market_type": "total",
+          "question": "Clippers vs. Hornets: O/U 211.5",
+          "slug": "nba-lac-cha-2026-12-16-total-211pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 689.72,
+          "liquidity": "13939.7555",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        },
+        {
+          "market_id": "7847871",
+          "market_type": "total",
+          "question": "Clippers vs. Hornets: O/U 209.5",
+          "slug": "nba-lac-cha-2026-12-16-total-209pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.56\", \"0.44\"]",
+          "volume_24h": 5,
+          "liquidity": "9220.1887",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        },
+        {
+          "market_id": "7847873",
+          "market_type": "total",
+          "question": "Clippers vs. Hornets: O/U 217.5",
+          "slug": "nba-lac-cha-2026-12-16-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 9.671875,
+          "liquidity": "9200.7476",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        },
+        {
+          "market_id": "7847877",
+          "market_type": "total",
+          "question": "Clippers vs. Hornets: O/U 219.5",
+          "slug": "nba-lac-cha-2026-12-16-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.335\", \"0.665\"]",
+          "volume_24h": 85,
+          "liquidity": "8955.4626",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        },
+        {
+          "market_id": "7847881",
+          "market_type": "total",
+          "question": "Clippers vs. Hornets: O/U 221.5",
+          "slug": "nba-lac-cha-2026-12-16-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.295\", \"0.705\"]",
+          "volume_24h": 26,
+          "liquidity": "8537.8054",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        },
+        {
+          "market_id": "7847889",
+          "market_type": "total",
+          "question": "Clippers vs. Hornets: O/U 225.5",
+          "slug": "nba-lac-cha-2026-12-16-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.235\", \"0.765\"]",
+          "volume_24h": 10.2,
+          "liquidity": "8282.1876",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        },
+        {
+          "market_id": "7847893",
+          "market_type": "total",
+          "question": "Clippers vs. Hornets: O/U 227.5",
+          "slug": "nba-lac-cha-2026-12-16-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.205\", \"0.795\"]",
+          "volume_24h": 5,
+          "liquidity": "10478.4381",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        },
+        {
+          "market_id": "7847919",
+          "market_type": "total",
+          "question": "Clippers vs. Hornets: O/U 185.5",
+          "slug": "nba-lac-cha-2026-12-16-total-185pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.95\", \"0.05\"]",
+          "volume_24h": 1.0101,
+          "liquidity": "6942.247",
+          "end_date": "2026-12-17T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cha-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526226\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Hornets\\\"]\",\"question\":\"Clippers vs. Hornets\"},{\"market_id\":\"7847866\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Hornets (-2.5)\"},{\"market_id\":\"7847900\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.15\\\", \\\"0.85\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Hornets (-17.5)\"},{\"market_id\":\"7847865\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Hornets: O/U 213.5\"},{\"market_id\":\"7847867\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Hornets: O/U 211.5\"},{\"market_id\":\"7847871\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.56\\\", \\\"0.44\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Hornets: O/U 209.5\"},{\"market_id\":\"7847873\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Hornets: O/U 217.5\"},{\"market_id\":\"7847877\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Hornets: O/U 219.5\"},{\"market_id\":\"7847881\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Hornets: O/U 221.5\"},{\"market_id\":\"7847889\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Hornets: O/U 225.5\"},{\"market_id\":\"7847893\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.205\\\", \\\"0.795\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Hornets: O/U 227.5\"},{\"market_id\":\"7847919\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.95\\\", \\\"0.05\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Hornets: O/U 185.5\"}]"
     }
   ],
-  "last_updated": "2026-12-15T23:29:59.423098+00:00"
+  "last_updated": "2026-12-16T00:37:12.881208+00:00"
 }
