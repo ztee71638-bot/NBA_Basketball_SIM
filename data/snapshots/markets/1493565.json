@@ -3422,7 +3422,217 @@
         }
       ],
       "signature": "[{\"market_id\":\"7526254\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Mavericks vs. Nets\"},{\"market_id\":\"7852907\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-3.5)\"},{\"market_id\":\"7852909\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-4.5)\"},{\"market_id\":\"7852913\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-2.5)\"},{\"market_id\":\"7852916\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-5.5)\"},{\"market_id\":\"7852918\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-1.5)\"},{\"market_id\":\"7852928\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-9.5)\"},{\"market_id\":\"7852930\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Nets (-2.5)\"},{\"market_id\":\"7852934\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Nets (-4.5)\"},{\"market_id\":\"7852948\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.1\\\", \\\"0.9\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-19.5)\"},{\"market_id\":\"7852908\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Mavericks vs. Nets: O/U 225.5\"},{\"market_id\":\"7852911\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Mavericks vs. Nets: O/U 223.5\"},{\"market_id\":\"7852919\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Mavericks vs. Nets: O/U 229.5\"},{\"market_id\":\"7852967\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.06\\\", \\\"0.94\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Mavericks vs. Nets: O/U 253.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-16T12:16:31.846446+00:00",
+      "markets": [
+        {
+          "market_id": "7526254",
+          "market_type": "moneyline",
+          "question": "Mavericks vs. Nets",
+          "slug": "nba-dal-bkn-2026-12-16",
+          "outcomes": "[\"Mavericks\", \"Nets\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 5884.530496,
+          "liquidity": "90011.98379",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852907",
+          "market_type": "spread",
+          "question": "Spread: Mavericks (-3.5)",
+          "slug": "nba-dal-bkn-2026-12-16-spread-away-3pt5",
+          "outcomes": "[\"Mavericks\", \"Nets\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 3109.418434,
+          "liquidity": "79916.55665644",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852909",
+          "market_type": "spread",
+          "question": "Spread: Mavericks (-4.5)",
+          "slug": "nba-dal-bkn-2026-12-16-spread-away-4pt5",
+          "outcomes": "[\"Mavericks\", \"Nets\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 197.310622,
+          "liquidity": "32809.5370945",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852913",
+          "market_type": "spread",
+          "question": "Spread: Mavericks (-2.5)",
+          "slug": "nba-dal-bkn-2026-12-16-spread-away-2pt5",
+          "outcomes": "[\"Mavericks\", \"Nets\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 29,
+          "liquidity": "39705.3315",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852916",
+          "market_type": "spread",
+          "question": "Spread: Mavericks (-5.5)",
+          "slug": "nba-dal-bkn-2026-12-16-spread-away-5pt5",
+          "outcomes": "[\"Mavericks\", \"Nets\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 400.67944,
+          "liquidity": "29696.73056204",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852918",
+          "market_type": "spread",
+          "question": "Spread: Mavericks (-1.5)",
+          "slug": "nba-dal-bkn-2026-12-16-spread-away-1pt5",
+          "outcomes": "[\"Mavericks\", \"Nets\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 88.08,
+          "liquidity": "25882.6706",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852928",
+          "market_type": "spread",
+          "question": "Spread: Mavericks (-9.5)",
+          "slug": "nba-dal-bkn-2026-12-16-spread-away-9pt5",
+          "outcomes": "[\"Mavericks\", \"Nets\"]",
+          "outcome_prices": "[\"0.31\", \"0.69\"]",
+          "volume_24h": 18,
+          "liquidity": "21599.8594",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852930",
+          "market_type": "spread",
+          "question": "Spread: Nets (-2.5)",
+          "slug": "nba-dal-bkn-2026-12-16-spread-home-2pt5",
+          "outcomes": "[\"Nets\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.355\", \"0.645\"]",
+          "volume_24h": 62,
+          "liquidity": "20120.0517",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852934",
+          "market_type": "spread",
+          "question": "Spread: Nets (-4.5)",
+          "slug": "nba-dal-bkn-2026-12-16-spread-home-4pt5",
+          "outcomes": "[\"Nets\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.3\", \"0.7\"]",
+          "volume_24h": 74,
+          "liquidity": "22193.4206",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852948",
+          "market_type": "spread",
+          "question": "Spread: Mavericks (-19.5)",
+          "slug": "nba-dal-bkn-2026-12-16-spread-away-19pt5",
+          "outcomes": "[\"Mavericks\", \"Nets\"]",
+          "outcome_prices": "[\"0.1\", \"0.9\"]",
+          "volume_24h": 8.076924,
+          "liquidity": "14185.8456",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852908",
+          "market_type": "total",
+          "question": "Mavericks vs. Nets: O/U 225.5",
+          "slug": "nba-dal-bkn-2026-12-16-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 2486.932523,
+          "liquidity": "32084.7931",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852911",
+          "market_type": "total",
+          "question": "Mavericks vs. Nets: O/U 223.5",
+          "slug": "nba-dal-bkn-2026-12-16-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 135.13643,
+          "liquidity": "30464.5053894",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852915",
+          "market_type": "total",
+          "question": "Mavericks vs. Nets: O/U 227.5",
+          "slug": "nba-dal-bkn-2026-12-16-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 127,
+          "liquidity": "26925.4677",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852917",
+          "market_type": "total",
+          "question": "Mavericks vs. Nets: O/U 221.5",
+          "slug": "nba-dal-bkn-2026-12-16-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.57\", \"0.43\"]",
+          "volume_24h": 67,
+          "liquidity": "29787.296",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852919",
+          "market_type": "total",
+          "question": "Mavericks vs. Nets: O/U 229.5",
+          "slug": "nba-dal-bkn-2026-12-16-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.39\", \"0.61\"]",
+          "volume_24h": 8.19672,
+          "liquidity": "22263.3843",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852929",
+          "market_type": "total",
+          "question": "Mavericks vs. Nets: O/U 215.5",
+          "slug": "nba-dal-bkn-2026-12-16-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.7\", \"0.3\"]",
+          "volume_24h": 140,
+          "liquidity": "22511.5316",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        },
+        {
+          "market_id": "7852967",
+          "market_type": "total",
+          "question": "Mavericks vs. Nets: O/U 253.5",
+          "slug": "nba-dal-bkn-2026-12-16-total-253pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.06\", \"0.94\"]",
+          "volume_24h": 5,
+          "liquidity": "17595.2787",
+          "end_date": "2026-12-17T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-bkn-2026-12-16"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7526254\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Mavericks vs. Nets\"},{\"market_id\":\"7852907\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-3.5)\"},{\"market_id\":\"7852909\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-4.5)\"},{\"market_id\":\"7852913\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-2.5)\"},{\"market_id\":\"7852916\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-5.5)\"},{\"market_id\":\"7852918\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-1.5)\"},{\"market_id\":\"7852928\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-9.5)\"},{\"market_id\":\"7852930\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Nets (-2.5)\"},{\"market_id\":\"7852934\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Nets (-4.5)\"},{\"market_id\":\"7852948\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.1\\\", \\\"0.9\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Mavericks (-19.5)\"},{\"market_id\":\"7852908\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Mavericks vs. Nets: O/U 225.5\"},{\"market_id\":\"7852911\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Mavericks vs. Nets: O/U 223.5\"},{\"market_id\":\"7852915\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Mavericks vs. Nets: O/U 227.5\"},{\"market_id\":\"7852917\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.57\\\", \\\"0.43\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Mavericks vs. Nets: O/U 221.5\"},{\"market_id\":\"7852919\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.39\\\", \\\"0.61\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Mavericks vs. Nets: O/U 229.5\"},{\"market_id\":\"7852929\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.7\\\", \\\"0.3\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Mavericks vs. Nets: O/U 215.5\"},{\"market_id\":\"7852967\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.06\\\", \\\"0.94\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Mavericks vs. Nets: O/U 253.5\"}]"
     }
   ],
-  "last_updated": "2026-12-16T11:28:51.558121+00:00"
+  "last_updated": "2026-12-16T12:16:31.846446+00:00"
 }
