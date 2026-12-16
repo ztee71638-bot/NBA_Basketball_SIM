@@ -506,7 +506,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7697915\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.285\\\", \\\"0.715\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Knicks\\\"]\",\"question\":\"Jazz vs. Knicks\"}]"
+    },
+    {
+      "captured_at": "2026-12-16T04:11:55.251267+00:00",
+      "markets": [
+        {
+          "market_id": "7697915",
+          "market_type": "moneyline",
+          "question": "Jazz vs. Knicks",
+          "slug": "nba-uta-nyk-2026-12-23",
+          "outcomes": "[\"Jazz\", \"Knicks\"]",
+          "outcome_prices": "[\"0.245\", \"0.755\"]",
+          "volume_24h": null,
+          "liquidity": "12970.7531",
+          "end_date": "2026-12-24T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-uta-nyk-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697915\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Knicks\\\"]\",\"question\":\"Jazz vs. Knicks\"}]"
     }
   ],
-  "last_updated": "2026-12-16T01:48:38.122728+00:00"
+  "last_updated": "2026-12-16T04:11:55.251267+00:00"
 }
