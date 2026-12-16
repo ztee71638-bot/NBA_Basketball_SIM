@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T17:19:15.115575+00:00",
+  "last_updated": "2026-12-16T18:02:03.181479+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -78,33 +78,18 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4066354",
-      "name": "Payton Pritchard",
-      "team": "BOS",
-      "team_name": "Boston Celtics",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-15T20:10Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Pritchard (personal) is listed as probable for Wednesday's game against Washington, per Zack Cox of the Boston Herald.",
-      "long_comment": "After sitting out Boston's last two contests for personal reasons, Pritchard appears on track to rejoin the backcourt rotation Wednesday. His likely return would restore a key reserve guard for the Celtics, and Pritchard could be thrust into a rare start in Derrick White's (rest) likely absence.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "3078576",
       "name": "Derrick White",
       "team": "BOS",
       "team_name": "Boston Celtics",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-15T20:03Z",
-      "return_date": "2026-12-16",
-      "short_comment": "White (rest) is listed as doubtful for Wednesday's game against Washington, per Justin Turpin of WEEI.com.",
-      "long_comment": "White appears unlikely to suit up after posting 23 points and nine assists against Washington on Monday. His likely absence would leave the Celtics short a key backcourt contributor and could free up more minutes for Payton Pritchard (personal), who's expected to play.",
+      "date": "2026-12-16T17:52Z",
+      "return_date": "2026-12-18",
+      "short_comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
+      "long_comment": "White will miss just his second game of the season Wednesday due to rest purposes. With the veteran guard sidelined, Payton Pritchard and Mike Conley are candidates for increased playing time. White's next chance to play will come Friday against Utah.",
       "source": "ESPN"
     },
     {
@@ -168,21 +153,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "5044385",
-      "name": "Leonard Miller",
-      "team": "CHI",
-      "team_name": "Chicago Bulls",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": null,
-      "date": "2026-12-15T20:21Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
-      "long_comment": "Miller remains under the weather Tuesday. His status could ultimately come down to game-time decision following Wednesday's pregame warmups.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "5095151",
       "name": "Caleb Wilson",
       "team": "CHI",
@@ -213,6 +183,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "5105806",
+      "name": "Jett Howard",
+      "team": "DAL",
+      "team_name": "Dallas Mavericks",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-16T17:46Z",
+      "return_date": "2026-12-17",
+      "short_comment": "Howard (calf) is available for Saturday's game against the Spurs.",
+      "long_comment": "Howard had been listed as probable in the latest update, so it's not surprising to see him available for this contest. He was ruled out for the first two games of the season, and it remains to be seen whether he'll get any meaningful minutes here.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "5279129",
       "name": "Sergio de Larrea",
       "team": "DAL",
@@ -221,10 +206,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-12-15T22:37Z",
-      "return_date": "2026-12-16",
-      "short_comment": "De Larrea (knee) is doubtful to play Wednesday in Brooklyn.",
-      "long_comment": "De Larrea is progressing in his on-court work, per Noah Weber of TheSmokingCuban.com. He's inching toward his return from nearly a two-month layoff with a back strain.",
+      "date": "2026-12-16T17:41Z",
+      "return_date": "2026-12-17",
+      "short_comment": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
+      "long_comment": "De Larrea hasn't played since Oct. 26 due to a right knee sprain but participated in three-on-three drills Saturday. The rookie guard is progressing in his recovery, though Dallas has yet to establish a firm timetable for his return.",
       "source": "ESPN"
     },
     {
@@ -233,43 +218,13 @@
       "team": "DAL",
       "team_name": "Dallas Mavericks",
       "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Not Specified",
-      "date": "2026-12-15T21:38Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Washington (finger) is doubtful for Wednesday's game against the Nets.",
-      "long_comment": "After leaving early Monday, Washington is dealing with a finger sprain and expected to miss at least one contest. Santi Aldama and Morez Johnson are candidates for increased burn in Washinton's likely absence.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "6442",
-      "name": "Kyrie Irving",
-      "team": "DAL",
-      "team_name": "Dallas Mavericks",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-15T21:36Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Irving (thumb) is questionable for Wednesday's game against the Nets.",
-      "long_comment": "The star guard is looking to play through a fractured left thumb Wednesday. Walter Clayton and Zaccharie Risacher would likely lose playing time if Irving is cleared to suit up Wednesday.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "5105806",
-      "name": "Jett Howard",
-      "team": "DAL",
-      "team_name": "Dallas Mavericks",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-13T16:32Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Howard (calf) is available for Saturday's game against the Spurs.",
-      "long_comment": "Howard had been listed as probable in the latest update, so it's not surprising to see him available for this contest. He was ruled out for the first two games of the season, and it remains to be seen whether he'll get any meaningful minutes here.",
+      "date": "2026-12-16T17:36Z",
+      "return_date": "2026-12-17",
+      "short_comment": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.",
+      "long_comment": "Washington sustained a sprained finger on his left hand before being ejected from Monday's win over the Bucks, and he'll miss his third game of the season Wednesday. With the veteran forward unavailable for the front end of this back-to-back set, Naji Marshall, Morez Johnson and Santi Aldama are candidates for expanded roles.",
       "source": "ESPN"
     },
     {
@@ -783,6 +738,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "5279133",
+      "name": "Joan Beringer",
+      "team": "MIN",
+      "team_name": "Minnesota Timberwolves",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-16T17:45Z",
+      "return_date": "2026-12-25",
+      "short_comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
+      "long_comment": "Beringer suffered the knee injury in Monday's win over Utah and is now set to miss at least the next four games for Minnesota. With the second-year center sidelined, Rudy Gobert and Trey Lyles are candidates for increased burn, while Johni Broome could remain in the rotation for the time being.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4432847",
       "name": "Terrence Shannon Jr.",
       "team": "MIN",
@@ -813,21 +783,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "5279133",
-      "name": "Joan Beringer",
-      "team": "MIN",
-      "team_name": "Minnesota Timberwolves",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-15T23:08Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
-      "long_comment": "Beringer left early Monday versus Utah and was diagnosed with a left knee sprain. Trey Lyles would likely step into a bigger role in the frontcourt is Beringer is unavailable.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "3934673",
       "name": "Donte DiVincenzo",
       "team": "MIN",
@@ -855,6 +810,21 @@
       "return_date": "2026-12-21",
       "short_comment": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
       "long_comment": "Edwards underwent debridement surgery in Minnesota, though the team did not provide a timetable for his return. The star guard is expected to make a full recovery, with additional updates coming as he progresses through rehabilitation. Based on previous reporting from ESPN's Shams Charania, Edwards could miss up to two months. Edwards was off to a scorching start this season, averaging 33.3 points, 4.8 rebounds, 3.5 assists and 2.0 steals across four appearances.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "5170947",
+      "name": "AJ Johnson",
+      "team": "NO",
+      "team_name": "New Orleans Pelicans",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Right",
+      "date": "2026-12-16T17:28Z",
+      "return_date": "2026-12-27",
+      "short_comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
+      "long_comment": "Johnson is now available for the Pelicans' upcoming contests, coming off a nine-point and four-assist G League performance against the Mexico City Capitanes. The guard has failed to see meaningful action at the NBA level this season, serving as a second-unit option in all of his seven outings, so playing time is still far from guaranteed in the short term.",
       "source": "ESPN"
     },
     {
@@ -1136,7 +1106,7 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-16T17:05Z",
+      "date": "2026-12-16T17:52Z",
       "return_date": "2026-12-16",
       "short_comment": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
       "long_comment": "With Kennard coming off multiple missed games due to a back issue, another likely absence would keep Phoenix without one of its reserve backcourt shooting options. His next chance to play is set to come Friday in Milwaukee, while Jordan Goodwin has a chance to maintain a larger role Wednesday.",
@@ -1440,21 +1410,6 @@
       "return_date": "2026-12-23",
       "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
       "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "5160992",
-      "name": "Alex Sarr",
-      "team": "WSH",
-      "team_name": "Washington Wizards",
-      "position": "C",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-15T21:48Z",
-      "return_date": "2026-12-16",
-      "short_comment": "Sarr (foot) is questionable for Wednesday's game against the Celtics.",
-      "long_comment": "Sarr is at risk of sitting out for the first time since Nov. 2 due to left foot soreness. An absence for the third-year big man would likely result in a spot start at center for Deandre Ayton on Wednesday.",
       "source": "ESPN"
     },
     {
