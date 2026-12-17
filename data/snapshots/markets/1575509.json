@@ -1,0 +1,26 @@
+{
+  "event_id": "1575509",
+  "event_title": "Nets vs. Kings",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-17T05:28:08.694426+00:00",
+      "markets": [
+        {
+          "market_id": "7876379",
+          "market_type": "moneyline",
+          "question": "Nets vs. Kings",
+          "slug": "nba-bkn-sac-2026-12-31",
+          "outcomes": "[\"Nets\", \"Kings\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": null,
+          "liquidity": "65.66",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7876379\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Kings\\\"]\",\"question\":\"Nets vs. Kings\"}]"
+    }
+  ],
+  "last_updated": "2026-12-17T05:28:08.694426+00:00"
+}
