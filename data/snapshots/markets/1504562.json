@@ -1532,7 +1532,121 @@
         }
       ],
       "signature": "[{\"market_id\":\"7571024\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Lakers vs. Timberwolves\"}]"
+    },
+    {
+      "captured_at": "2026-12-17T23:02:31.755352+00:00",
+      "markets": [
+        {
+          "market_id": "7571024",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Timberwolves",
+          "slug": "nba-lal-min-2026-12-18",
+          "outcomes": "[\"Lakers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 20019.02403,
+          "liquidity": "43387.25638384",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-18"
+        },
+        {
+          "market_id": "7885663",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-1.5)",
+          "slug": "nba-lal-min-2026-12-18-spread-away-1pt5",
+          "outcomes": "[\"Lakers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 454,
+          "liquidity": "18245.7355",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-18"
+        },
+        {
+          "market_id": "7885665",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-2.5)",
+          "slug": "nba-lal-min-2026-12-18-spread-away-2pt5",
+          "outcomes": "[\"Lakers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 5,
+          "liquidity": "17754.4586",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-18"
+        },
+        {
+          "market_id": "7885667",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-3.5)",
+          "slug": "nba-lal-min-2026-12-18-spread-away-3pt5",
+          "outcomes": "[\"Lakers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 5,
+          "liquidity": "17327.6594",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-18"
+        },
+        {
+          "market_id": "7885673",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-5.5)",
+          "slug": "nba-lal-min-2026-12-18-spread-away-5pt5",
+          "outcomes": "[\"Lakers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.355\", \"0.645\"]",
+          "volume_24h": 5,
+          "liquidity": "12591.6134",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-18"
+        },
+        {
+          "market_id": "7885679",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-3.5)",
+          "slug": "nba-lal-min-2026-12-18-spread-home-3pt5",
+          "outcomes": "[\"Timberwolves\", \"Lakers\"]",
+          "outcome_prices": "[\"0.41\", \"0.59\"]",
+          "volume_24h": 5,
+          "liquidity": "16460.0494",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-18"
+        },
+        {
+          "market_id": "7885697",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-15.5)",
+          "slug": "nba-lal-min-2026-12-18-spread-away-15pt5",
+          "outcomes": "[\"Lakers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.195\", \"0.805\"]",
+          "volume_24h": 5,
+          "liquidity": "9420.6545",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-18"
+        },
+        {
+          "market_id": "7885701",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-17.5)",
+          "slug": "nba-lal-min-2026-12-18-spread-away-17pt5",
+          "outcomes": "[\"Lakers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.17\", \"0.83\"]",
+          "volume_24h": 5,
+          "liquidity": "11107.1145",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-18"
+        },
+        {
+          "market_id": "7885703",
+          "market_type": "spread",
+          "question": "Spread: Timberwolves (-14.5)",
+          "slug": "nba-lal-min-2026-12-18-spread-home-14pt5",
+          "outcomes": "[\"Timberwolves\", \"Lakers\"]",
+          "outcome_prices": "[\"0.125\", \"0.875\"]",
+          "volume_24h": 5,
+          "liquidity": "10247.9045",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-min-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7571024\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Lakers vs. Timberwolves\"},{\"market_id\":\"7885663\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Lakers (-1.5)\"},{\"market_id\":\"7885665\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Lakers (-2.5)\"},{\"market_id\":\"7885667\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Lakers (-3.5)\"},{\"market_id\":\"7885673\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Lakers (-5.5)\"},{\"market_id\":\"7885679\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-3.5)\"},{\"market_id\":\"7885697\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.195\\\", \\\"0.805\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Lakers (-15.5)\"},{\"market_id\":\"7885701\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.17\\\", \\\"0.83\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Spread: Lakers (-17.5)\"},{\"market_id\":\"7885703\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Lakers\\\"]\",\"question\":\"Spread: Timberwolves (-14.5)\"}]"
     }
   ],
-  "last_updated": "2026-12-17T19:38:32.978618+00:00"
+  "last_updated": "2026-12-17T23:02:31.755352+00:00"
 }
