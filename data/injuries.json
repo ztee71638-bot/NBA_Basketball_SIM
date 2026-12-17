@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T21:07:50.644999+00:00",
+  "last_updated": "2026-12-17T21:49:45.775254+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -131,10 +131,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-16T22:59Z",
+      "date": "2026-12-17T21:04Z",
       "return_date": "2026-12-18",
-      "short_comment": "Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports.",
-      "long_comment": "Wagner participated in his first practice with contact since sustaining a left knee injury Nov. 25. Grant Nelson will likely continue seeing increased burn for as long as Wagner is sidelined.",
+      "short_comment": "Wagner (left knee injury management) is probable for Friday's game against the Magic.",
+      "long_comment": "The Nets have held Wagner out for roughly three weeks to manage his surgically repaired left knee, but it looks like Brooklyn is ready to welcome the veteran big man back into the fray. Grant Nelson has been working as the team's primary backup center, but he could be removed from the rotation altogether in Wagner's anticipated return.",
       "source": "ESPN"
     },
     {
@@ -402,7 +402,7 @@
       "type": "INJURY_STATUS_OUT",
       "side": "Right",
       "date": "2026-12-15T22:16Z",
-      "return_date": "2026-12-18",
+      "return_date": "2026-12-20",
       "short_comment": "Reed (ankle) won't play in Wednesday's game against the Suns.",
       "long_comment": "Reed will miss his fourth straight game due to a sprained right ankle. Jalen Duren (ankle/hamstring) is questionable to play, and if he's ruled out again, John Collins and Tolu Smith will continue splitting minutes at the center position.",
       "source": "ESPN"
@@ -1316,7 +1316,7 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-17T20:35Z",
+      "date": "2026-12-17T21:44Z",
       "return_date": "2026-12-18",
       "short_comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
       "long_comment": "Kennard will miss his fourth consecutive outing due to a cervical thoracic sprain. He was listed as doubtful coming into Wednesday's matchup, so his absence doesn't come as much of a surprise. Jordan Goodwin will continue earning additional opportunities off the bench.",
@@ -1533,18 +1533,48 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4433134",
-      "name": "Scottie Barnes",
+      "athlete_id": "5093267",
+      "name": "Collin Murray-Boyles",
+      "team": "TOR",
+      "team_name": "Toronto Raptors",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-17T21:22Z",
+      "return_date": "2026-12-18",
+      "short_comment": "Murray-Boyles (shin) is questionable for Friday's game against the Warriors.",
+      "long_comment": "Murray-Boyles is aiming to put a left shin bruise in the rear-view mirror Friday. With Scottie Barnes (knee) on the shelf, Murray-Boyles could be forced into a starting role if he's given the green light to play.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4431893",
+      "name": "Jamison Battle",
       "team": "TOR",
       "team_name": "Toronto Raptors",
       "position": "F",
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-17T20:16Z",
+      "side": null,
+      "date": "2026-12-17T21:20Z",
       "return_date": "2026-12-18",
-      "short_comment": "Barnes (knee) is feeling better Thursday, Josh Lewenberg of TSN.ca reports.",
-      "long_comment": "Barnes, who exited Wednesday's loss to the Spurs with a bruised right knee, is dealing with some pain and stiffness but sounds to have dodged a worst-case scenario. The Raptors are sending the star forward for a precautionary MRI on Thursday to rule out any structural damage, per Michael Grange of Sportsnet.ca, and it's worth noting Barnes did sit out Thursday's practice session.",
+      "short_comment": "Battle (back) is questionable for Friday's game against the Warriors.",
+      "long_comment": "Battle is trying to move past lower-back tightness Friday. With Scottie Barnes (knee) on the mend, Battle could be pressed into a larger frontcourt role if he's able to give it a go.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4433134",
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "team_name": "Toronto Raptors",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-17T21:18Z",
+      "return_date": "2026-12-20",
+      "short_comment": "Barnes (knee) is out for Friday's game against the Warriors.",
+      "long_comment": "Toronto is calling it a right knee bone bruise for the star forward, who can be deemed day-to-day ahead of Friday's tilt versus Houston. The short-handed Raptors will need Ja'Kobe Walter and Allen Graves to step up for as long as Barnes is sidelined.",
       "source": "ESPN"
     },
     {
@@ -1575,36 +1605,6 @@
       "return_date": "2026-12-20",
       "short_comment": "McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards.",
       "long_comment": "McCullar missed Raptors 905's last three games due to an illness, though the two-way player is back with the parent club and has been cleared to play in the second leg of its back-to-back set. He has yet to make his Raptors debut and isn't guaranteed to do so Wednesday.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4431893",
-      "name": "Jamison Battle",
-      "team": "TOR",
-      "team_name": "Toronto Raptors",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-17T14:53Z",
-      "return_date": "2026-12-18",
-      "short_comment": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
-      "long_comment": "Battle will miss his first outing of the season due to tightness in his lower back. Allen Graves and Kyle Anderson could get extra burn versus San Antonio, with the former the top candidate to join the starting lineup.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "5093267",
-      "name": "Collin Murray-Boyles",
-      "team": "TOR",
-      "team_name": "Toronto Raptors",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-16T22:51Z",
-      "return_date": "2026-12-18",
-      "short_comment": "Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",
-      "long_comment": "This will be Murray-Boyles' third straight game on the inactive list, and for now, he should be considered questionable for Friday's meeting with the Warriors. His absence will open up minutes for Allen Graves and Kyle Anderson.",
       "source": "ESPN"
     },
     {
