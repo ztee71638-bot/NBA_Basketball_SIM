@@ -1586,7 +1586,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7571037\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Spurs\\\"]\",\"question\":\"Bulls vs. Spurs\"}]"
+    },
+    {
+      "captured_at": "2026-12-17T02:26:20.541129+00:00",
+      "markets": [
+        {
+          "market_id": "7571037",
+          "market_type": "moneyline",
+          "question": "Bulls vs. Spurs",
+          "slug": "nba-chi-sas-2026-12-18",
+          "outcomes": "[\"Bulls\", \"Spurs\"]",
+          "outcome_prices": "[\"0.23\", \"0.77\"]",
+          "volume_24h": 32.265823,
+          "liquidity": "25141.0543",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-chi-sas-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7571037\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Spurs\\\"]\",\"question\":\"Bulls vs. Spurs\"}]"
     }
   ],
-  "last_updated": "2026-12-17T01:31:12.946177+00:00"
+  "last_updated": "2026-12-17T02:26:20.541129+00:00"
 }
