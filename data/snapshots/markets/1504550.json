@@ -1460,7 +1460,85 @@
         }
       ],
       "signature": "[{\"market_id\":\"7570980\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Hornets\\\"]\",\"question\":\"Thunder vs. Hornets\"}]"
+    },
+    {
+      "captured_at": "2026-12-17T22:29:07.856644+00:00",
+      "markets": [
+        {
+          "market_id": "7570980",
+          "market_type": "moneyline",
+          "question": "Thunder vs. Hornets",
+          "slug": "nba-okc-cha-2026-12-18",
+          "outcomes": "[\"Thunder\", \"Hornets\"]",
+          "outcome_prices": "[\"0.605\", \"0.395\"]",
+          "volume_24h": 4095.163008,
+          "liquidity": "42122.52621763",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-cha-2026-12-18"
+        },
+        {
+          "market_id": "7887297",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-2.5)",
+          "slug": "nba-okc-cha-2026-12-18-spread-away-2pt5",
+          "outcomes": "[\"Thunder\", \"Hornets\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 10,
+          "liquidity": "5324.2",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-cha-2026-12-18"
+        },
+        {
+          "market_id": "7887364",
+          "market_type": "spread",
+          "question": "Spread: Hornets (-2.5)",
+          "slug": "nba-okc-cha-2026-12-18-spread-home-2pt5",
+          "outcomes": "[\"Hornets\", \"Thunder\"]",
+          "outcome_prices": "[\"0.345\", \"0.655\"]",
+          "volume_24h": 5,
+          "liquidity": "5569.46",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-cha-2026-12-18"
+        },
+        {
+          "market_id": "7887380",
+          "market_type": "spread",
+          "question": "Spread: Hornets (-4.5)",
+          "slug": "nba-okc-cha-2026-12-18-spread-home-4pt5",
+          "outcomes": "[\"Hornets\", \"Thunder\"]",
+          "outcome_prices": "[\"0.255\", \"0.745\"]",
+          "volume_24h": 5,
+          "liquidity": "4413.21",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-cha-2026-12-18"
+        },
+        {
+          "market_id": "7887396",
+          "market_type": "spread",
+          "question": "Spread: Hornets (-6.5)",
+          "slug": "nba-okc-cha-2026-12-18-spread-home-6pt5",
+          "outcomes": "[\"Hornets\", \"Thunder\"]",
+          "outcome_prices": "[\"0.235\", \"0.765\"]",
+          "volume_24h": 5.067565,
+          "liquidity": "3579.88",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-cha-2026-12-18"
+        },
+        {
+          "market_id": "7887304",
+          "market_type": "total",
+          "question": "Thunder vs. Hornets: O/U 214.5",
+          "slug": "nba-okc-cha-2026-12-18-total-214pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.44\", \"0.56\"]",
+          "volume_24h": 145,
+          "liquidity": "8884.448",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-cha-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7570980\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Hornets\\\"]\",\"question\":\"Thunder vs. Hornets\"},{\"market_id\":\"7887297\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Hornets\\\"]\",\"question\":\"Spread: Thunder (-2.5)\"},{\"market_id\":\"7887364\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Thunder\\\"]\",\"question\":\"Spread: Hornets (-2.5)\"},{\"market_id\":\"7887380\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Thunder\\\"]\",\"question\":\"Spread: Hornets (-4.5)\"},{\"market_id\":\"7887396\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Thunder\\\"]\",\"question\":\"Spread: Hornets (-6.5)\"},{\"market_id\":\"7887304\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Hornets: O/U 214.5\"}]"
     }
   ],
-  "last_updated": "2026-12-17T13:33:54.565047+00:00"
+  "last_updated": "2026-12-17T22:29:07.856644+00:00"
 }
