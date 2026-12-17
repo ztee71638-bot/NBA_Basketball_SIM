@@ -1226,7 +1226,49 @@
         }
       ],
       "signature": "[{\"market_id\":\"7570997\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Nets\\\"]\",\"question\":\"Magic vs. Nets\"}]"
+    },
+    {
+      "captured_at": "2026-12-17T21:07:50.646248+00:00",
+      "markets": [
+        {
+          "market_id": "7570997",
+          "market_type": "moneyline",
+          "question": "Magic vs. Nets",
+          "slug": "nba-orl-bkn-2026-12-18",
+          "outcomes": "[\"Magic\", \"Nets\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 869.536344,
+          "liquidity": "40154.49650845",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-orl-bkn-2026-12-18"
+        },
+        {
+          "market_id": "7886682",
+          "market_type": "total",
+          "question": "Magic vs. Nets: O/U 215.5",
+          "slug": "nba-orl-bkn-2026-12-18-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.48\", \"0.52\"]",
+          "volume_24h": 1050,
+          "liquidity": "16382.211",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-orl-bkn-2026-12-18"
+        },
+        {
+          "market_id": "7887272",
+          "market_type": "total",
+          "question": "Magic vs. Nets: O/U 214.5",
+          "slug": "nba-orl-bkn-2026-12-18-total-214pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 1463,
+          "liquidity": "2169.7353",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-orl-bkn-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7570997\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Nets\\\"]\",\"question\":\"Magic vs. Nets\"},{\"market_id\":\"7886682\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Magic vs. Nets: O/U 215.5\"},{\"market_id\":\"7887272\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Magic vs. Nets: O/U 214.5\"}]"
     }
   ],
-  "last_updated": "2026-12-17T20:16:15.858007+00:00"
+  "last_updated": "2026-12-17T21:07:50.646248+00:00"
 }

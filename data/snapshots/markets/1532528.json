@@ -866,7 +866,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7697913\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Heat\\\"]\",\"question\":\"Bulls vs. Heat\"}]"
+    },
+    {
+      "captured_at": "2026-12-17T21:07:50.646248+00:00",
+      "markets": [
+        {
+          "market_id": "7697913",
+          "market_type": "moneyline",
+          "question": "Bulls vs. Heat",
+          "slug": "nba-chi-mia-2026-12-23",
+          "outcomes": "[\"Bulls\", \"Heat\"]",
+          "outcome_prices": "[\"0.275\", \"0.725\"]",
+          "volume_24h": 9.294118,
+          "liquidity": "6309.1529",
+          "end_date": "2026-12-24T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-chi-mia-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697913\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Heat\\\"]\",\"question\":\"Bulls vs. Heat\"}]"
     }
   ],
-  "last_updated": "2026-12-17T19:38:32.978618+00:00"
+  "last_updated": "2026-12-17T21:07:50.646248+00:00"
 }
