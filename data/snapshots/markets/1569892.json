@@ -1,0 +1,26 @@
+{
+  "event_id": "1569892",
+  "event_title": "76ers vs. Suns",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-17T01:31:12.946177+00:00",
+      "markets": [
+        {
+          "market_id": "7855049",
+          "market_type": "moneyline",
+          "question": "76ers vs. Suns",
+          "slug": "nba-phi-phx-2026-12-30",
+          "outcomes": "[\"76ers\", \"Suns\"]",
+          "outcome_prices": "[\"0.44\", \"0.56\"]",
+          "volume_24h": null,
+          "liquidity": "210.0384",
+          "end_date": "2026-12-31T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-phx-2026-12-30"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7855049\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Suns\\\"]\",\"question\":\"76ers vs. Suns\"}]"
+    }
+  ],
+  "last_updated": "2026-12-17T01:31:12.946177+00:00"
+}

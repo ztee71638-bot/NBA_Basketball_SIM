@@ -236,7 +236,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7788142\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Rockets\\\"]\",\"question\":\"Thunder vs. Rockets\"}]"
+    },
+    {
+      "captured_at": "2026-12-17T01:31:12.946177+00:00",
+      "markets": [
+        {
+          "market_id": "7788142",
+          "market_type": "moneyline",
+          "question": "Thunder vs. Rockets",
+          "slug": "nba-okc-hou-2026-12-27",
+          "outcomes": "[\"Thunder\", \"Rockets\"]",
+          "outcome_prices": "[\"0.37\", \"0.63\"]",
+          "volume_24h": null,
+          "liquidity": "188.167",
+          "end_date": "2026-12-27T20:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-hou-2026-12-27"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7788142\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Rockets\\\"]\",\"question\":\"Thunder vs. Rockets\"}]"
     }
   ],
-  "last_updated": "2026-12-16T04:11:55.251267+00:00"
+  "last_updated": "2026-12-17T01:31:12.946177+00:00"
 }

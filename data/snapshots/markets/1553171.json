@@ -290,7 +290,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7788159\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.27\\\", \\\"0.73\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Bucks vs. Magic\"}]"
+    },
+    {
+      "captured_at": "2026-12-17T01:31:12.946177+00:00",
+      "markets": [
+        {
+          "market_id": "7788159",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Magic",
+          "slug": "nba-mil-orl-2026-12-27",
+          "outcomes": "[\"Bucks\", \"Magic\"]",
+          "outcome_prices": "[\"0.275\", \"0.725\"]",
+          "volume_24h": null,
+          "liquidity": "176.8284",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7788159\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Bucks vs. Magic\"}]"
     }
   ],
-  "last_updated": "2026-12-16T04:11:55.251267+00:00"
+  "last_updated": "2026-12-17T01:31:12.946177+00:00"
 }

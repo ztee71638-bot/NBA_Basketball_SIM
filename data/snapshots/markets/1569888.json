@@ -1,0 +1,26 @@
+{
+  "event_id": "1569888",
+  "event_title": "Pelicans vs. Pistons",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-17T01:31:12.946177+00:00",
+      "markets": [
+        {
+          "market_id": "7855038",
+          "market_type": "moneyline",
+          "question": "Pelicans vs. Pistons",
+          "slug": "nba-nop-det-2026-12-30",
+          "outcomes": "[\"Pelicans\", \"Pistons\"]",
+          "outcome_prices": "[\"0.295\", \"0.705\"]",
+          "volume_24h": null,
+          "liquidity": "208.5485",
+          "end_date": "2026-12-31T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-det-2026-12-30"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7855038\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Pistons\\\"]\",\"question\":\"Pelicans vs. Pistons\"}]"
+    }
+  ],
+  "last_updated": "2026-12-17T01:31:12.946177+00:00"
+}
