@@ -128,7 +128,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7830969\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Hornets\\\"]\",\"question\":\"Magic vs. Hornets\"}]"
+    },
+    {
+      "captured_at": "2026-12-17T04:43:21.366736+00:00",
+      "markets": [
+        {
+          "market_id": "7830969",
+          "market_type": "moneyline",
+          "question": "Magic vs. Hornets",
+          "slug": "nba-orl-cha-2026-12-29",
+          "outcomes": "[\"Magic\", \"Hornets\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": null,
+          "liquidity": "210.1483",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-orl-cha-2026-12-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7830969\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Hornets\\\"]\",\"question\":\"Magic vs. Hornets\"}]"
     }
   ],
-  "last_updated": "2026-12-17T01:31:12.946177+00:00"
+  "last_updated": "2026-12-17T04:43:21.366736+00:00"
 }
