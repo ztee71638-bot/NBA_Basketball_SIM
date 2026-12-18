@@ -1,0 +1,160 @@
+{
+  "game_id": "401910136",
+  "game_date": "2026-12-19T00:30Z",
+  "home_team": "BOS",
+  "away_team": "UTAH",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-18T16:30:53.398215+00:00",
+      "minutes_to_tipoff": 479.1,
+      "injuries": [
+        {
+          "athlete_id": "4066354",
+          "name": "Payton Pritchard",
+          "team": "BOS",
+          "team_name": "Boston Celtics",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-17T22:14Z",
+          "return_date": "2026-12-18",
+          "short_comment": "Pritchard (personal) is listed as questionable ahead of Friday's game against Utah.",
+          "long_comment": "Pritchard has missed the last three regular-season games due to personal reasons. If the 28-year-old can't get back on the floor Friday versus the Jazz, Mike Conley should continue to see increased action off the bench.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4593841",
+          "name": "Baylor Scheierman",
+          "team": "BOS",
+          "team_name": "Boston Celtics",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-17T22:17Z",
+          "return_date": "2026-12-18",
+          "short_comment": "Scheierman (rest) is listed as questionable for Friday's game against the Jazz.",
+          "long_comment": "Scheierman has appeared in all 27 regular-season games for the Celtics, and he's been busy recently, averaging 28.7 minutes over the last three contests. During that span, Scheierman put up 17.0 points, 8.7 rebounds, 3.3 assists, 1.3 steals and 3.7 threes on superb splits of 54.8/57.9/100.0. He's taken advantage of additional opportunities due to absences of several Boston players, but the third-year pro should remain a key piece of the rotation when they're fully healthy.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4432811",
+          "name": "Josh Green",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-05T21:34Z",
+          "return_date": "2026-12-23",
+          "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+          "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5041955",
+          "name": "Darryn Peterson",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-15T17:32Z",
+          "return_date": "2026-12-23",
+          "short_comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+          "long_comment": "Peterson suffered the groin injury after logging 10 minutes in Monday's loss to Minnesota, and he's set to miss at least the next three games. This is a significant blow to a Utah team that just got Jaren Jackson and Lauri Markkanen back from their respective injuries. With Peterson sidelined, Brice Sensabaugh, Svi Mykhailiuk and Cam Thomas could see increased playing time.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910136",
+        "date": "2026-12-19T00:30Z",
+        "home_team": "BOS",
+        "away_team": "UTA",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4066354",
+            "name": "Payton Pritchard",
+            "team": "BOS",
+            "team_name": "Boston Celtics",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-17T22:14Z",
+            "return_date": "2026-12-18",
+            "short_comment": "Pritchard (personal) is listed as questionable ahead of Friday's game against Utah.",
+            "long_comment": "Pritchard has missed the last three regular-season games due to personal reasons. If the 28-year-old can't get back on the floor Friday versus the Jazz, Mike Conley should continue to see increased action off the bench.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4593841",
+            "name": "Baylor Scheierman",
+            "team": "BOS",
+            "team_name": "Boston Celtics",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-17T22:17Z",
+            "return_date": "2026-12-18",
+            "short_comment": "Scheierman (rest) is listed as questionable for Friday's game against the Jazz.",
+            "long_comment": "Scheierman has appeared in all 27 regular-season games for the Celtics, and he's been busy recently, averaging 28.7 minutes over the last three contests. During that span, Scheierman put up 17.0 points, 8.7 rebounds, 3.3 assists, 1.3 steals and 3.7 threes on superb splits of 54.8/57.9/100.0. He's taken advantage of additional opportunities due to absences of several Boston players, but the third-year pro should remain a key piece of the rotation when they're fully healthy.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4432811",
+            "name": "Josh Green",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-05T21:34Z",
+            "return_date": "2026-12-23",
+            "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+            "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5041955",
+            "name": "Darryn Peterson",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-15T17:32Z",
+            "return_date": "2026-12-23",
+            "short_comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+            "long_comment": "Peterson suffered the groin injury after logging 10 minutes in Monday's loss to Minnesota, and he's set to miss at least the next three games. This is a significant blow to a Utah team that just got Jaren Jackson and Lauri Markkanen back from their respective injuries. With Peterson sidelined, Brice Sensabaugh, Svi Mykhailiuk and Cam Thomas could see increased playing time.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910136",
+          "date": "2026-12-19T00:30Z",
+          "home_team": "BOS",
+          "away_team": "UTA",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-18T16:30:53.398215+00:00"
+}
