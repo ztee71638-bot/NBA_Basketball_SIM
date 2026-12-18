@@ -2990,7 +2990,265 @@
         }
       ],
       "signature": "[{\"market_id\":\"7571014\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Rockets vs. Grizzlies\"},{\"market_id\":\"7887274\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-4.5)\"},{\"market_id\":\"7887285\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-5.5)\"},{\"market_id\":\"7887300\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-3.5)\"},{\"market_id\":\"7887311\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-6.5)\"},{\"market_id\":\"7887319\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-2.5)\"},{\"market_id\":\"7887335\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-1.5)\"},{\"market_id\":\"7887375\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-12.5)\"},{\"market_id\":\"7887495\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.045\\\", \\\"0.955\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Grizzlies (-17.5)\"},{\"market_id\":\"7887279\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 223.5\"},{\"market_id\":\"7887293\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 221.5\"},{\"market_id\":\"7887307\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 225.5\"},{\"market_id\":\"7887315\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 219.5\"},{\"market_id\":\"7887443\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.885\\\", \\\"0.115\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 203.5\"},{\"market_id\":\"7887459\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.9\\\", \\\"0.1\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 201.5\"},{\"market_id\":\"7887475\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.905\\\", \\\"0.095\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 199.5\"},{\"market_id\":\"7897094\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Tari Eason: 3-Pointers Made O/U 2.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-18T09:16:58.227608+00:00",
+      "markets": [
+        {
+          "market_id": "7571014",
+          "market_type": "moneyline",
+          "question": "Rockets vs. Grizzlies",
+          "slug": "nba-hou-mem-2026-12-18",
+          "outcomes": "[\"Rockets\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.615\", \"0.385\"]",
+          "volume_24h": 3983.724782,
+          "liquidity": "56425.83122993",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887274",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-4.5)",
+          "slug": "nba-hou-mem-2026-12-18-spread-away-4pt5",
+          "outcomes": "[\"Rockets\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 1333.442017,
+          "liquidity": "39322.04539275",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887285",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-5.5)",
+          "slug": "nba-hou-mem-2026-12-18-spread-away-5pt5",
+          "outcomes": "[\"Rockets\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 370.322097,
+          "liquidity": "32108.21538536",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887300",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-3.5)",
+          "slug": "nba-hou-mem-2026-12-18-spread-away-3pt5",
+          "outcomes": "[\"Rockets\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 741.970127,
+          "liquidity": "36104.41606632",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887311",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-6.5)",
+          "slug": "nba-hou-mem-2026-12-18-spread-away-6pt5",
+          "outcomes": "[\"Rockets\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.415\", \"0.585\"]",
+          "volume_24h": 98.75,
+          "liquidity": "29643.6314",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887319",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-2.5)",
+          "slug": "nba-hou-mem-2026-12-18-spread-away-2pt5",
+          "outcomes": "[\"Rockets\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 231,
+          "liquidity": "31508.3207",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887335",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-1.5)",
+          "slug": "nba-hou-mem-2026-12-18-spread-away-1pt5",
+          "outcomes": "[\"Rockets\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 20.32,
+          "liquidity": "35616.5374",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887367",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-1.5)",
+          "slug": "nba-hou-mem-2026-12-18-spread-home-1pt5",
+          "outcomes": "[\"Grizzlies\", \"Rockets\"]",
+          "outcome_prices": "[\"0.37\", \"0.63\"]",
+          "volume_24h": 6,
+          "liquidity": "21714.7411",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887375",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-12.5)",
+          "slug": "nba-hou-mem-2026-12-18-spread-away-12pt5",
+          "outcomes": "[\"Rockets\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.25\", \"0.75\"]",
+          "volume_24h": 45.481482,
+          "liquidity": "22376.6844",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887383",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-3.5)",
+          "slug": "nba-hou-mem-2026-12-18-spread-home-3pt5",
+          "outcomes": "[\"Grizzlies\", \"Rockets\"]",
+          "outcome_prices": "[\"0.32\", \"0.68\"]",
+          "volume_24h": 245.220304,
+          "liquidity": "21901.0798",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887399",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-5.5)",
+          "slug": "nba-hou-mem-2026-12-18-spread-home-5pt5",
+          "outcomes": "[\"Grizzlies\", \"Rockets\"]",
+          "outcome_prices": "[\"0.285\", \"0.715\"]",
+          "volume_24h": 1516.039999,
+          "liquidity": "37819.1338004",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887495",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-17.5)",
+          "slug": "nba-hou-mem-2026-12-18-spread-home-17pt5",
+          "outcomes": "[\"Grizzlies\", \"Rockets\"]",
+          "outcome_prices": "[\"0.045\", \"0.955\"]",
+          "volume_24h": 348.67,
+          "liquidity": "16130.5722",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887279",
+          "market_type": "total",
+          "question": "Rockets vs. Grizzlies: O/U 223.5",
+          "slug": "nba-hou-mem-2026-12-18-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 3495.652104,
+          "liquidity": "27301.18687727",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887293",
+          "market_type": "total",
+          "question": "Rockets vs. Grizzlies: O/U 221.5",
+          "slug": "nba-hou-mem-2026-12-18-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 180.674675,
+          "liquidity": "24460.0441",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887307",
+          "market_type": "total",
+          "question": "Rockets vs. Grizzlies: O/U 225.5",
+          "slug": "nba-hou-mem-2026-12-18-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.48\", \"0.52\"]",
+          "volume_24h": 3583.5507,
+          "liquidity": "26561.71853739",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887315",
+          "market_type": "total",
+          "question": "Rockets vs. Grizzlies: O/U 219.5",
+          "slug": "nba-hou-mem-2026-12-18-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.615\", \"0.385\"]",
+          "volume_24h": 5,
+          "liquidity": "20870.6381",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887339",
+          "market_type": "total",
+          "question": "Rockets vs. Grizzlies: O/U 229.5",
+          "slug": "nba-hou-mem-2026-12-18-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 3.809524,
+          "liquidity": "20289.1522",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887443",
+          "market_type": "total",
+          "question": "Rockets vs. Grizzlies: O/U 203.5",
+          "slug": "nba-hou-mem-2026-12-18-total-203pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.89\", \"0.11\"]",
+          "volume_24h": 5,
+          "liquidity": "11451.648",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887459",
+          "market_type": "total",
+          "question": "Rockets vs. Grizzlies: O/U 201.5",
+          "slug": "nba-hou-mem-2026-12-18-total-201pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.915\", \"0.085\"]",
+          "volume_24h": 18.913971,
+          "liquidity": "12853.9717",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887475",
+          "market_type": "total",
+          "question": "Rockets vs. Grizzlies: O/U 199.5",
+          "slug": "nba-hou-mem-2026-12-18-total-199pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.935\", \"0.065\"]",
+          "volume_24h": 357.099875,
+          "liquidity": "12697.7924",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7897094",
+          "market_type": "total",
+          "question": "Tari Eason: 3-Pointers Made O/U 2.5",
+          "slug": "nba-hou-mem-2026-12-18-threes-tari-eason-2pt5",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcome_prices": "[\"0.09\", \"0.91\"]",
+          "volume_24h": 105.526316,
+          "liquidity": "840.6016",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7571014\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Rockets vs. Grizzlies\"},{\"market_id\":\"7887274\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-4.5)\"},{\"market_id\":\"7887285\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-5.5)\"},{\"market_id\":\"7887300\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-3.5)\"},{\"market_id\":\"7887311\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-6.5)\"},{\"market_id\":\"7887319\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-2.5)\"},{\"market_id\":\"7887335\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-1.5)\"},{\"market_id\":\"7887367\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Grizzlies (-1.5)\"},{\"market_id\":\"7887375\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-12.5)\"},{\"market_id\":\"7887383\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Grizzlies (-3.5)\"},{\"market_id\":\"7887399\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.285\\\", \\\"0.715\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Grizzlies (-5.5)\"},{\"market_id\":\"7887495\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.045\\\", \\\"0.955\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Rockets\\\"]\",\"question\":\"Spread: Grizzlies (-17.5)\"},{\"market_id\":\"7887279\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 223.5\"},{\"market_id\":\"7887293\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 221.5\"},{\"market_id\":\"7887307\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 225.5\"},{\"market_id\":\"7887315\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 219.5\"},{\"market_id\":\"7887339\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 229.5\"},{\"market_id\":\"7887443\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.89\\\", \\\"0.11\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 203.5\"},{\"market_id\":\"7887459\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.915\\\", \\\"0.085\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 201.5\"},{\"market_id\":\"7887475\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.935\\\", \\\"0.065\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Rockets vs. Grizzlies: O/U 199.5\"},{\"market_id\":\"7897094\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.09\\\", \\\"0.91\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Tari Eason: 3-Pointers Made O/U 2.5\"}]"
     }
   ],
-  "last_updated": "2026-12-18T08:22:50.118311+00:00"
+  "last_updated": "2026-12-18T09:16:58.227608+00:00"
 }

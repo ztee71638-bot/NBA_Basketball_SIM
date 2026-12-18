@@ -4004,7 +4004,277 @@
         }
       ],
       "signature": "[{\"market_id\":\"7571022\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.685\\\", \\\"0.315\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Suns vs. Bucks\"},{\"market_id\":\"7886679\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-6.5)\"},{\"market_id\":\"7886691\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-7.5)\"},{\"market_id\":\"7886704\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-5.5)\"},{\"market_id\":\"7886720\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-4.5)\"},{\"market_id\":\"7886768\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.655\\\", \\\"0.345\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-1.5)\"},{\"market_id\":\"7886776\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-12.5)\"},{\"market_id\":\"7886784\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-14.5)\"},{\"market_id\":\"7886792\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Bucks (-1.5)\"},{\"market_id\":\"7886800\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.22\\\", \\\"0.78\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-16.5)\"},{\"market_id\":\"7887294\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.13\\\", \\\"0.87\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-34.5)\"},{\"market_id\":\"7886683\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Bucks: O/U 229.5\"},{\"market_id\":\"7886698\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Bucks: O/U 227.5\"},{\"market_id\":\"7886716\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Bucks: O/U 225.5\"},{\"market_id\":\"7886732\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Bucks: O/U 223.5\"},{\"market_id\":\"7886916\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.16\\\", \\\"0.84\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Bucks: O/U 257.5\"},{\"market_id\":\"7887275\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Bucks: O/U 228.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-18T09:16:58.227608+00:00",
+      "markets": [
+        {
+          "market_id": "7571022",
+          "market_type": "moneyline",
+          "question": "Suns vs. Bucks",
+          "slug": "nba-phx-mil-2026-12-18",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.685\", \"0.315\"]",
+          "volume_24h": 14835.31294,
+          "liquidity": "58046.6504283",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886679",
+          "market_type": "spread",
+          "question": "Spread: Suns (-6.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-6pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 714.413632,
+          "liquidity": "48847.20388336",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886691",
+          "market_type": "spread",
+          "question": "Spread: Suns (-7.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-7pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 584.29,
+          "liquidity": "41069.5281",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886704",
+          "market_type": "spread",
+          "question": "Spread: Suns (-5.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-5pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 133.318183,
+          "liquidity": "35061.6461",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886720",
+          "market_type": "spread",
+          "question": "Spread: Suns (-4.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-4pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 23.860496,
+          "liquidity": "42919.8276",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886728",
+          "market_type": "spread",
+          "question": "Spread: Suns (-9.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-9pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 48,
+          "liquidity": "39734.5988",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886736",
+          "market_type": "spread",
+          "question": "Spread: Suns (-3.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-3pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.59\", \"0.41\"]",
+          "volume_24h": 1.694914,
+          "liquidity": "23613.3218",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886768",
+          "market_type": "spread",
+          "question": "Spread: Suns (-1.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-1pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.645\", \"0.355\"]",
+          "volume_24h": 83,
+          "liquidity": "21982.6129",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886776",
+          "market_type": "spread",
+          "question": "Spread: Suns (-12.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-12pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.305\", \"0.695\"]",
+          "volume_24h": 12,
+          "liquidity": "21469.346",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886784",
+          "market_type": "spread",
+          "question": "Spread: Suns (-14.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-14pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.26\", \"0.74\"]",
+          "volume_24h": 5,
+          "liquidity": "22915.5032",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886792",
+          "market_type": "spread",
+          "question": "Spread: Bucks (-1.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-home-1pt5",
+          "outcomes": "[\"Bucks\", \"Suns\"]",
+          "outcome_prices": "[\"0.3\", \"0.7\"]",
+          "volume_24h": 248,
+          "liquidity": "22323.7006",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886800",
+          "market_type": "spread",
+          "question": "Spread: Suns (-16.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-16pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.215\", \"0.785\"]",
+          "volume_24h": 28.217392,
+          "liquidity": "22780.5444",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886816",
+          "market_type": "spread",
+          "question": "Spread: Suns (-18.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-18pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.175\", \"0.825\"]",
+          "volume_24h": 71,
+          "liquidity": "17149.2633",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886872",
+          "market_type": "spread",
+          "question": "Spread: Bucks (-11.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-home-11pt5",
+          "outcomes": "[\"Bucks\", \"Suns\"]",
+          "outcome_prices": "[\"0.095\", \"0.905\"]",
+          "volume_24h": 13.636364,
+          "liquidity": "16107.83553604",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886880",
+          "market_type": "spread",
+          "question": "Spread: Suns (-26.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-26pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.075\", \"0.925\"]",
+          "volume_24h": 72,
+          "liquidity": "17293.1677",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7887294",
+          "market_type": "spread",
+          "question": "Spread: Suns (-34.5)",
+          "slug": "nba-phx-mil-2026-12-18-spread-away-34pt5",
+          "outcomes": "[\"Suns\", \"Bucks\"]",
+          "outcome_prices": "[\"0.13\", \"0.87\"]",
+          "volume_24h": 10,
+          "liquidity": "10749.9976",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886683",
+          "market_type": "total",
+          "question": "Suns vs. Bucks: O/U 229.5",
+          "slug": "nba-phx-mil-2026-12-18-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 5,
+          "liquidity": "21404.3665",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886698",
+          "market_type": "total",
+          "question": "Suns vs. Bucks: O/U 227.5",
+          "slug": "nba-phx-mil-2026-12-18-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 4531.309301,
+          "liquidity": "26546.39587822",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886716",
+          "market_type": "total",
+          "question": "Suns vs. Bucks: O/U 225.5",
+          "slug": "nba-phx-mil-2026-12-18-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 313.863008,
+          "liquidity": "28854.1954",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886732",
+          "market_type": "total",
+          "question": "Suns vs. Bucks: O/U 223.5",
+          "slug": "nba-phx-mil-2026-12-18-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.585\", \"0.415\"]",
+          "volume_24h": 150,
+          "liquidity": "21789.479",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7886916",
+          "market_type": "total",
+          "question": "Suns vs. Bucks: O/U 257.5",
+          "slug": "nba-phx-mil-2026-12-18-total-257pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.065\", \"0.935\"]",
+          "volume_24h": 5,
+          "liquidity": "11277.2309",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        },
+        {
+          "market_id": "7887275",
+          "market_type": "total",
+          "question": "Suns vs. Bucks: O/U 228.5",
+          "slug": "nba-phx-mil-2026-12-18-total-228pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 3094.136584,
+          "liquidity": "33239.47243316",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mil-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7571022\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.685\\\", \\\"0.315\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Suns vs. Bucks\"},{\"market_id\":\"7886679\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-6.5)\"},{\"market_id\":\"7886691\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-7.5)\"},{\"market_id\":\"7886704\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-5.5)\"},{\"market_id\":\"7886720\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-4.5)\"},{\"market_id\":\"7886728\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-9.5)\"},{\"market_id\":\"7886736\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-3.5)\"},{\"market_id\":\"7886768\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-1.5)\"},{\"market_id\":\"7886776\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-12.5)\"},{\"market_id\":\"7886784\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-14.5)\"},{\"market_id\":\"7886792\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Bucks (-1.5)\"},{\"market_id\":\"7886800\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.215\\\", \\\"0.785\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-16.5)\"},{\"market_id\":\"7886816\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.175\\\", \\\"0.825\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-18.5)\"},{\"market_id\":\"7886872\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Bucks (-11.5)\"},{\"market_id\":\"7886880\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.075\\\", \\\"0.925\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-26.5)\"},{\"market_id\":\"7887294\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.13\\\", \\\"0.87\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Suns (-34.5)\"},{\"market_id\":\"7886683\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Bucks: O/U 229.5\"},{\"market_id\":\"7886698\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Bucks: O/U 227.5\"},{\"market_id\":\"7886716\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Bucks: O/U 225.5\"},{\"market_id\":\"7886732\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Bucks: O/U 223.5\"},{\"market_id\":\"7886916\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Bucks: O/U 257.5\"},{\"market_id\":\"7887275\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Bucks: O/U 228.5\"}]"
     }
   ],
-  "last_updated": "2026-12-18T08:22:50.118311+00:00"
+  "last_updated": "2026-12-18T09:16:58.227608+00:00"
 }

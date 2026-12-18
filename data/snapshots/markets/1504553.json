@@ -10508,7 +10508,265 @@
         }
       ],
       "signature": "[{\"market_id\":\"7570988\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.695\\\", \\\"0.305\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Knicks vs. Wizards\"},{\"market_id\":\"7886422\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-7.5)\"},{\"market_id\":\"7886431\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-8.5)\"},{\"market_id\":\"7886438\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-6.5)\"},{\"market_id\":\"7886442\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-9.5)\"},{\"market_id\":\"7886446\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-5.5)\"},{\"market_id\":\"7886450\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-10.5)\"},{\"market_id\":\"7886454\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-4.5)\"},{\"market_id\":\"7886462\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-3.5)\"},{\"market_id\":\"7886466\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-12.5)\"},{\"market_id\":\"7886474\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.28\\\", \\\"0.72\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-13.5)\"},{\"market_id\":\"7886478\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.665\\\", \\\"0.335\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-1.5)\"},{\"market_id\":\"7886482\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.24\\\", \\\"0.76\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-15.5)\"},{\"market_id\":\"7886486\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.19\\\", \\\"0.81\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-17.5)\"},{\"market_id\":\"7886510\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-23.5)\"},{\"market_id\":\"7886428\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Wizards: O/U 219.5\"},{\"market_id\":\"7886435\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Wizards: O/U 217.5\"},{\"market_id\":\"7886440\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Wizards: O/U 221.5\"},{\"market_id\":\"7886444\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Wizards: O/U 215.5\"},{\"market_id\":\"7886448\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Wizards: O/U 223.5\"},{\"market_id\":\"7887270\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Wizards: O/U 218.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-18T09:16:58.227608+00:00",
+      "markets": [
+        {
+          "market_id": "7570988",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Wizards",
+          "slug": "nba-nyk-was-2026-12-18",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.695\", \"0.305\"]",
+          "volume_24h": 16237.720506,
+          "liquidity": "67039.24701718",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886422",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-7.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-7pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 1711.854743,
+          "liquidity": "41390.9761",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886431",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-8.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-8pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 992.288891,
+          "liquidity": "36369.8255",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886438",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-6.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-6pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 108.434664,
+          "liquidity": "43969.05621373",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886442",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-9.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-9pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.41\", \"0.59\"]",
+          "volume_24h": 57.380953,
+          "liquidity": "18983.62214726",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886446",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-5.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-5pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 903.311689,
+          "liquidity": "39352.8658",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886450",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-10.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-10pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 45,
+          "liquidity": "22184.8869",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886454",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-4.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-4pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.585\", \"0.415\"]",
+          "volume_24h": 5,
+          "liquidity": "35042.0842",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886462",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-3.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-3pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.615\", \"0.385\"]",
+          "volume_24h": 20.83,
+          "liquidity": "22446.5778",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886466",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-12.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-12pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.31\", \"0.69\"]",
+          "volume_24h": 185.363637,
+          "liquidity": "26853.73",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886474",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-13.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-13pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.285\", \"0.715\"]",
+          "volume_24h": 221,
+          "liquidity": "21959.829",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886478",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-1.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-1pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.67\", \"0.33\"]",
+          "volume_24h": 16,
+          "liquidity": "23012.7946",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886482",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-15.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-15pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.24\", \"0.76\"]",
+          "volume_24h": 5,
+          "liquidity": "24952.3762",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886486",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-17.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-17pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.2\", \"0.8\"]",
+          "volume_24h": 188,
+          "liquidity": "14825.3155",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886510",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-23.5)",
+          "slug": "nba-nyk-was-2026-12-18-spread-away-23pt5",
+          "outcomes": "[\"Knicks\", \"Wizards\"]",
+          "outcome_prices": "[\"0.105\", \"0.895\"]",
+          "volume_24h": 8.75,
+          "liquidity": "20149.3865",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886428",
+          "market_type": "total",
+          "question": "Knicks vs. Wizards: O/U 219.5",
+          "slug": "nba-nyk-was-2026-12-18-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 15243.550283,
+          "liquidity": "25264.98449902",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886435",
+          "market_type": "total",
+          "question": "Knicks vs. Wizards: O/U 217.5",
+          "slug": "nba-nyk-was-2026-12-18-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 1377.447175,
+          "liquidity": "27028.6566905",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886440",
+          "market_type": "total",
+          "question": "Knicks vs. Wizards: O/U 221.5",
+          "slug": "nba-nyk-was-2026-12-18-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 868.993914,
+          "liquidity": "27188.8433",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886444",
+          "market_type": "total",
+          "question": "Knicks vs. Wizards: O/U 215.5",
+          "slug": "nba-nyk-was-2026-12-18-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.59\", \"0.41\"]",
+          "volume_24h": 5,
+          "liquidity": "20386.9521",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7886448",
+          "market_type": "total",
+          "question": "Knicks vs. Wizards: O/U 223.5",
+          "slug": "nba-nyk-was-2026-12-18-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.42\", \"0.58\"]",
+          "volume_24h": 5,
+          "liquidity": "19820.5921",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        },
+        {
+          "market_id": "7887270",
+          "market_type": "total",
+          "question": "Knicks vs. Wizards: O/U 218.5",
+          "slug": "nba-nyk-was-2026-12-18-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 3226.626687,
+          "liquidity": "50614.003",
+          "end_date": "2026-12-19T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-was-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7570988\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.695\\\", \\\"0.305\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Knicks vs. Wizards\"},{\"market_id\":\"7886422\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-7.5)\"},{\"market_id\":\"7886431\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-8.5)\"},{\"market_id\":\"7886438\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-6.5)\"},{\"market_id\":\"7886442\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-9.5)\"},{\"market_id\":\"7886446\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-5.5)\"},{\"market_id\":\"7886450\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-10.5)\"},{\"market_id\":\"7886454\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.585\\\", \\\"0.415\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-4.5)\"},{\"market_id\":\"7886462\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-3.5)\"},{\"market_id\":\"7886466\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-12.5)\"},{\"market_id\":\"7886474\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.285\\\", \\\"0.715\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-13.5)\"},{\"market_id\":\"7886478\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.67\\\", \\\"0.33\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-1.5)\"},{\"market_id\":\"7886482\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.24\\\", \\\"0.76\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-15.5)\"},{\"market_id\":\"7886486\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-17.5)\"},{\"market_id\":\"7886510\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.105\\\", \\\"0.895\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Knicks (-23.5)\"},{\"market_id\":\"7886428\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Wizards: O/U 219.5\"},{\"market_id\":\"7886435\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Wizards: O/U 217.5\"},{\"market_id\":\"7886440\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Wizards: O/U 221.5\"},{\"market_id\":\"7886444\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Wizards: O/U 215.5\"},{\"market_id\":\"7886448\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.42\\\", \\\"0.58\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Wizards: O/U 223.5\"},{\"market_id\":\"7887270\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Wizards: O/U 218.5\"}]"
     }
   ],
-  "last_updated": "2026-12-18T08:22:50.118311+00:00"
+  "last_updated": "2026-12-18T09:16:58.227608+00:00"
 }
