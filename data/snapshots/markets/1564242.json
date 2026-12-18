@@ -470,7 +470,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7830996\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.735\\\", \\\"0.265\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"76ers vs. Kings\"}]"
+    },
+    {
+      "captured_at": "2026-12-18T20:11:45.885050+00:00",
+      "markets": [
+        {
+          "market_id": "7830996",
+          "market_type": "moneyline",
+          "question": "76ers vs. Kings",
+          "slug": "nba-phi-sac-2026-12-29",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.75\", \"0.25\"]",
+          "volume_24h": 10.049179,
+          "liquidity": "223.1371",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7830996\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.75\\\", \\\"0.25\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"76ers vs. Kings\"}]"
     }
   ],
-  "last_updated": "2026-12-18T18:45:28.690442+00:00"
+  "last_updated": "2026-12-18T20:11:45.885050+00:00"
 }
