@@ -1,82 +1,7 @@
 {
-  "last_updated": "2026-12-17T23:42:53.042025+00:00",
+  "last_updated": "2026-12-18T00:15:02.731869+00:00",
   "source": "ESPN public scoreboard",
   "games": [
-    {
-      "id": "401910130",
-      "date": "2026-12-18T00:00Z",
-      "name": "Portland Trail Blazers at Indiana Pacers",
-      "short_name": "POR @ IND",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/17 - 7:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "11",
-        "name": "Indiana Pacers",
-        "abbreviation": "IND",
-        "score": "0",
-        "winner": null
-      },
-      "away": {
-        "id": "22",
-        "name": "Portland Trail Blazers",
-        "abbreviation": "POR",
-        "score": "0",
-        "winner": null
-      },
-      "venue": "Gainbridge Fieldhouse",
-      "source": "ESPN"
-    },
-    {
-      "id": "401910131",
-      "date": "2026-12-18T00:00Z",
-      "name": "Dallas Mavericks at Philadelphia 76ers",
-      "short_name": "DAL @ PHI",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/17 - 7:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "20",
-        "name": "Philadelphia 76ers",
-        "abbreviation": "PHI",
-        "score": "0",
-        "winner": null
-      },
-      "away": {
-        "id": "6",
-        "name": "Dallas Mavericks",
-        "abbreviation": "DAL",
-        "score": "0",
-        "winner": null
-      },
-      "venue": "Xfinity Mobile Arena",
-      "source": "ESPN"
-    },
-    {
-      "id": "401910132",
-      "date": "2026-12-18T02:00Z",
-      "name": "Atlanta Hawks at Denver Nuggets",
-      "short_name": "ATL @ DEN",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/17 - 9:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "7",
-        "name": "Denver Nuggets",
-        "abbreviation": "DEN",
-        "score": "0",
-        "winner": null
-      },
-      "away": {
-        "id": "1",
-        "name": "Atlanta Hawks",
-        "abbreviation": "ATL",
-        "score": "0",
-        "winner": null
-      },
-      "venue": "Ball Arena",
-      "source": "ESPN"
-    },
     {
       "id": "401910133",
       "date": "2026-12-19T00:00Z",
@@ -475,6 +400,256 @@
         "winner": null
       },
       "venue": "Ball Arena",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910149",
+      "date": "2026-12-20T20:00Z",
+      "name": "Washington Wizards at Brooklyn Nets",
+      "short_name": "WSH @ BKN",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "12/20 - 3:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "17",
+        "name": "Brooklyn Nets",
+        "abbreviation": "BKN",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "27",
+        "name": "Washington Wizards",
+        "abbreviation": "WSH",
+        "score": "0",
+        "winner": null
+      },
+      "venue": "Barclays Center",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910150",
+      "date": "2026-12-20T20:30Z",
+      "name": "Houston Rockets at Toronto Raptors",
+      "short_name": "HOU @ TOR",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "12/20 - 3:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "28",
+        "name": "Toronto Raptors",
+        "abbreviation": "TOR",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "10",
+        "name": "Houston Rockets",
+        "abbreviation": "HOU",
+        "score": "0",
+        "winner": null
+      },
+      "venue": "Scotiabank Arena",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910151",
+      "date": "2026-12-20T21:00Z",
+      "name": "Phoenix Suns at Memphis Grizzlies",
+      "short_name": "PHX @ MEM",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "12/20 - 4:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "29",
+        "name": "Memphis Grizzlies",
+        "abbreviation": "MEM",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "21",
+        "name": "Phoenix Suns",
+        "abbreviation": "PHX",
+        "score": "0",
+        "winner": null
+      },
+      "venue": "FedExForum",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910152",
+      "date": "2026-12-20T23:00Z",
+      "name": "Utah Jazz at Cleveland Cavaliers",
+      "short_name": "UTAH @ CLE",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "12/20 - 6:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "5",
+        "name": "Cleveland Cavaliers",
+        "abbreviation": "CLE",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "26",
+        "name": "Utah Jazz",
+        "abbreviation": "UTAH",
+        "score": "0",
+        "winner": null
+      },
+      "venue": "Rocket Arena",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910153",
+      "date": "2026-12-20T23:00Z",
+      "name": "Sacramento Kings at Miami Heat",
+      "short_name": "SAC @ MIA",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "12/20 - 6:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "14",
+        "name": "Miami Heat",
+        "abbreviation": "MIA",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "23",
+        "name": "Sacramento Kings",
+        "abbreviation": "SAC",
+        "score": "0",
+        "winner": null
+      },
+      "venue": "Kaseya Center",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910154",
+      "date": "2026-12-21T00:00Z",
+      "name": "Oklahoma City Thunder at Atlanta Hawks",
+      "short_name": "OKC @ ATL",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "12/20 - 7:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "1",
+        "name": "Atlanta Hawks",
+        "abbreviation": "ATL",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "25",
+        "name": "Oklahoma City Thunder",
+        "abbreviation": "OKC",
+        "score": "0",
+        "winner": null
+      },
+      "venue": "State Farm Arena",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910155",
+      "date": "2026-12-21T00:00Z",
+      "name": "San Antonio Spurs at New Orleans Pelicans",
+      "short_name": "SA @ NO",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "12/20 - 7:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "3",
+        "name": "New Orleans Pelicans",
+        "abbreviation": "NO",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "abbreviation": "SA",
+        "score": "0",
+        "winner": null
+      },
+      "venue": "Smoothie King Center",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910156",
+      "date": "2026-12-21T01:00Z",
+      "name": "Detroit Pistons at Boston Celtics",
+      "short_name": "DET @ BOS",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "12/20 - 8:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "2",
+        "name": "Boston Celtics",
+        "abbreviation": "BOS",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "8",
+        "name": "Detroit Pistons",
+        "abbreviation": "DET",
+        "score": "0",
+        "winner": null
+      },
+      "venue": "TD Garden",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910157",
+      "date": "2026-12-21T01:00Z",
+      "name": "Golden State Warriors at Milwaukee Bucks",
+      "short_name": "GS @ MIL",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "12/20 - 8:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "15",
+        "name": "Milwaukee Bucks",
+        "abbreviation": "MIL",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "9",
+        "name": "Golden State Warriors",
+        "abbreviation": "GS",
+        "score": "0",
+        "winner": null
+      },
+      "venue": "Fiserv Forum",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910158",
+      "date": "2026-12-21T03:00Z",
+      "name": "Indiana Pacers at LA Clippers",
+      "short_name": "IND @ LAC",
+      "status": "STATUS_SCHEDULED",
+      "status_detail": "12/20 - 10:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "12",
+        "name": "LA Clippers",
+        "abbreviation": "LAC",
+        "score": "0",
+        "winner": null
+      },
+      "away": {
+        "id": "11",
+        "name": "Indiana Pacers",
+        "abbreviation": "IND",
+        "score": "0",
+        "winner": null
+      },
+      "venue": "Intuit Dome",
       "source": "ESPN"
     }
   ]
