@@ -1064,7 +1064,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7626525\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.175\\\", \\\"0.825\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Heat\\\"]\",\"question\":\"Kings vs. Heat\"}]"
+    },
+    {
+      "captured_at": "2026-12-18T17:18:40.573353+00:00",
+      "markets": [
+        {
+          "market_id": "7626525",
+          "market_type": "moneyline",
+          "question": "Kings vs. Heat",
+          "slug": "nba-sac-mia-2026-12-20",
+          "outcomes": "[\"Kings\", \"Heat\"]",
+          "outcome_prices": "[\"0.185\", \"0.815\"]",
+          "volume_24h": 7.70218,
+          "liquidity": "20646.77584202",
+          "end_date": "2026-12-20T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-mia-2026-12-20"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7626525\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Heat\\\"]\",\"question\":\"Kings vs. Heat\"}]"
     }
   ],
-  "last_updated": "2026-12-18T15:52:58.703037+00:00"
+  "last_updated": "2026-12-18T17:18:40.573353+00:00"
 }

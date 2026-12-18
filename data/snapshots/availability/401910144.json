@@ -1,0 +1,190 @@
+{
+  "game_id": "401910144",
+  "game_date": "2026-12-19T01:00Z",
+  "home_team": "SA",
+  "away_team": "CHI",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-18T17:18:40.573353+00:00",
+      "minutes_to_tipoff": 461.3,
+      "injuries": [
+        {
+          "athlete_id": "5095151",
+          "name": "Caleb Wilson",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-16T22:07Z",
+          "return_date": "2027-01-02",
+          "short_comment": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",
+          "long_comment": "Wilson joined the G League Bulls for practice Wednesday and is ramping up his on-court work ahead of a return to game action. Until he's cleared to return for the parent club, Noa Essengue and Patrick Williams will likely continue seeing increased minutes.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5242496",
+          "name": "Noa Essengue",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-17T18:33Z",
+          "return_date": "2026-12-18",
+          "short_comment": "Essengue (neck) is probable to play Friday against the Spurs.",
+          "long_comment": "Essengue left early Wednesday but isn't expected to miss more time. The Bulls should confirm his status closer to Friday's tipoff.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4066259",
+          "name": "De'Aaron Fox",
+          "team": "SA",
+          "team_name": "San Antonio Spurs",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-14T17:28Z",
+          "return_date": "2027-01-06",
+          "short_comment": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+          "long_comment": "Fox suffered the hamstring injury in Friday's NBA Cup Championship loss to the Celtics and is now set for an extended stint on the inactive list. With the veteran point guard sidelined, Dylan Harper (ankle) and Stephon Castle will likely see increased on-ball duties, while Jordan McLaughlin and Ja'Kobi Gillespie could both see increased playing time.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4395723",
+          "name": "Keldon Johnson",
+          "team": "SA",
+          "team_name": "San Antonio Spurs",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-10T16:22Z",
+          "return_date": "2027-01-01",
+          "short_comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+          "long_comment": "Johnson sustained the hamstring injury in the final quarter of Tuesday's win over Memphis and is set to miss an extended period. The 2025-26 Sixth Man of the Year has averaged 8.3 points, 5.2 rebounds and 2.2 assists in 23.3 minutes per game this season, and his absence will leave more minutes for guys like Julian Champagnie, Jordan McLaughlin and Carter Bryant, especially if Dylan Harper (ankle) misses additional time.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5101845",
+          "name": "Jayden Quaintance",
+          "team": "SA",
+          "team_name": "San Antonio Spurs",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-14T22:27Z",
+          "return_date": "2027-01-01",
+          "short_comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+          "long_comment": "Quaintance remains without a timetable to return after undergoing right knee surgery in mid-July. The rookie big man can be considered week-to-week until the Spurs offer an update on his progress.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910144",
+        "date": "2026-12-19T01:00Z",
+        "home_team": "SAS",
+        "away_team": "CHI",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "5095151",
+            "name": "Caleb Wilson",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-16T22:07Z",
+            "return_date": "2027-01-02",
+            "short_comment": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",
+            "long_comment": "Wilson joined the G League Bulls for practice Wednesday and is ramping up his on-court work ahead of a return to game action. Until he's cleared to return for the parent club, Noa Essengue and Patrick Williams will likely continue seeing increased minutes.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5242496",
+            "name": "Noa Essengue",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-17T18:33Z",
+            "return_date": "2026-12-18",
+            "short_comment": "Essengue (neck) is probable to play Friday against the Spurs.",
+            "long_comment": "Essengue left early Wednesday but isn't expected to miss more time. The Bulls should confirm his status closer to Friday's tipoff.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4066259",
+            "name": "De'Aaron Fox",
+            "team": "SA",
+            "team_name": "San Antonio Spurs",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-14T17:28Z",
+            "return_date": "2027-01-06",
+            "short_comment": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+            "long_comment": "Fox suffered the hamstring injury in Friday's NBA Cup Championship loss to the Celtics and is now set for an extended stint on the inactive list. With the veteran point guard sidelined, Dylan Harper (ankle) and Stephon Castle will likely see increased on-ball duties, while Jordan McLaughlin and Ja'Kobi Gillespie could both see increased playing time.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4395723",
+            "name": "Keldon Johnson",
+            "team": "SA",
+            "team_name": "San Antonio Spurs",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-10T16:22Z",
+            "return_date": "2027-01-01",
+            "short_comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+            "long_comment": "Johnson sustained the hamstring injury in the final quarter of Tuesday's win over Memphis and is set to miss an extended period. The 2025-26 Sixth Man of the Year has averaged 8.3 points, 5.2 rebounds and 2.2 assists in 23.3 minutes per game this season, and his absence will leave more minutes for guys like Julian Champagnie, Jordan McLaughlin and Carter Bryant, especially if Dylan Harper (ankle) misses additional time.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5101845",
+            "name": "Jayden Quaintance",
+            "team": "SA",
+            "team_name": "San Antonio Spurs",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-14T22:27Z",
+            "return_date": "2027-01-01",
+            "short_comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+            "long_comment": "Quaintance remains without a timetable to return after undergoing right knee surgery in mid-July. The rookie big man can be considered week-to-week until the Spurs offer an update on his progress.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910144",
+          "date": "2026-12-19T01:00Z",
+          "home_team": "SAS",
+          "away_team": "CHI",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-18T17:18:40.573353+00:00"
+}
