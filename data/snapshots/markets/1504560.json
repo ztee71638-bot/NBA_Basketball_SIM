@@ -1982,7 +1982,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7571014\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Rockets vs. Grizzlies\"},{\"market_id\":\"7887274\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-4.5)\"}]"
+    },
+    {
+      "captured_at": "2026-12-18T02:13:26.491456+00:00",
+      "markets": [
+        {
+          "market_id": "7571014",
+          "market_type": "moneyline",
+          "question": "Rockets vs. Grizzlies",
+          "slug": "nba-hou-mem-2026-12-18",
+          "outcomes": "[\"Rockets\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.605\", \"0.395\"]",
+          "volume_24h": 832.062772,
+          "liquidity": "52989.1308",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        },
+        {
+          "market_id": "7887274",
+          "market_type": "spread",
+          "question": "Spread: Rockets (-4.5)",
+          "slug": "nba-hou-mem-2026-12-18-spread-away-4pt5",
+          "outcomes": "[\"Rockets\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 509.433963,
+          "liquidity": "23481.10453739",
+          "end_date": "2026-12-19T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-mem-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7571014\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Rockets vs. Grizzlies\"},{\"market_id\":\"7887274\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spread: Rockets (-4.5)\"}]"
     }
   ],
-  "last_updated": "2026-12-18T01:22:05.906055+00:00"
+  "last_updated": "2026-12-18T02:13:26.491456+00:00"
 }
