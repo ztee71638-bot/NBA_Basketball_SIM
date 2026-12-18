@@ -274,7 +274,217 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-18T18:45:28.690442+00:00",
+      "minutes_to_tipoff": 374.5,
+      "injuries": [
+        {
+          "athlete_id": "3945274",
+          "name": "Luka Doncic",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-17T23:10Z",
+          "return_date": "2026-12-18",
+          "short_comment": "Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per Thuc Nhi Nguyen of the Los Angeles Times.",
+          "long_comment": "Doncic just returned from a two-game absence Wednesday and erupted for 42 points against Minnesota, but his status will be a key one to monitor ahead of the rematch. If the Lakers are without their superstar guard again, they would need to redistribute a significant share of the offense to Austin Reaves and Quentin Grimes.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4683774",
+          "name": "Bronny James",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-17T23:06Z",
+          "return_date": "2026-12-19",
+          "short_comment": "James (illness) is listed as out for Friday's game in Minnesota.",
+          "long_comment": "James has been battling an illness, so he will miss another game Friday. However, since the 22-year-old has averaged only 2.7 minutes per contest this season, his absence won't have much of an impact on the rotation.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3934673",
+          "name": "Donte DiVincenzo",
+          "team": "MIN",
+          "team_name": "Minnesota Timberwolves",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-07T20:00Z",
+          "return_date": "2027-01-03",
+          "short_comment": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+          "long_comment": "With DiVincenzo having been assigned to Iowa earlier Monday, this move suggests the veteran guard is back with the Timberwolves following a G League practice. He remains in recovery from a ruptured right Achilles, and DiVincenzo remains at least several weeks away from making his season debut.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4432847",
+          "name": "Terrence Shannon Jr.",
+          "team": "MIN",
+          "team_name": "Minnesota Timberwolves",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-18T17:57Z",
+          "return_date": "2026-12-21",
+          "short_comment": "Shannon (wrist) has been ruled out for Friday's game against the Lakers.",
+          "long_comment": "Shannon will miss a fourth consecutive contest due to a left wrist contusion, and his next opportunity to play will come Monday against Phoenix. With the third-year swingman sidelined, Bones Hyland and Zyon Pullin could see increased minutes Friday.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4594268",
+          "name": "Anthony Edwards",
+          "team": "MIN",
+          "team_name": "Minnesota Timberwolves",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-10-29T18:33Z",
+          "return_date": "2026-12-21",
+          "short_comment": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
+          "long_comment": "Edwards underwent debridement surgery in Minnesota, though the team did not provide a timetable for his return. The star guard is expected to make a full recovery, with additional updates coming as he progresses through rehabilitation. Based on previous reporting from ESPN's Shams Charania, Edwards could miss up to two months. Edwards was off to a scorching start this season, averaging 33.3 points, 4.8 rebounds, 3.5 assists and 2.0 steals across four appearances.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5279133",
+          "name": "Joan Beringer",
+          "team": "MIN",
+          "team_name": "Minnesota Timberwolves",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-16T17:45Z",
+          "return_date": "2026-12-25",
+          "short_comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
+          "long_comment": "Beringer suffered the knee injury in Monday's win over Utah and is now set to miss at least the next four games for Minnesota. With the second-year center sidelined, Rudy Gobert and Trey Lyles are candidates for increased burn, while Johni Broome could remain in the rotation for the time being.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910142",
+        "date": "2026-12-19T01:00Z",
+        "home_team": "MIN",
+        "away_team": "LAL",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3945274",
+            "name": "Luka Doncic",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-17T23:10Z",
+            "return_date": "2026-12-18",
+            "short_comment": "Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per Thuc Nhi Nguyen of the Los Angeles Times.",
+            "long_comment": "Doncic just returned from a two-game absence Wednesday and erupted for 42 points against Minnesota, but his status will be a key one to monitor ahead of the rematch. If the Lakers are without their superstar guard again, they would need to redistribute a significant share of the offense to Austin Reaves and Quentin Grimes.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4683774",
+            "name": "Bronny James",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-17T23:06Z",
+            "return_date": "2026-12-19",
+            "short_comment": "James (illness) is listed as out for Friday's game in Minnesota.",
+            "long_comment": "James has been battling an illness, so he will miss another game Friday. However, since the 22-year-old has averaged only 2.7 minutes per contest this season, his absence won't have much of an impact on the rotation.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3934673",
+            "name": "Donte DiVincenzo",
+            "team": "MIN",
+            "team_name": "Minnesota Timberwolves",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-07T20:00Z",
+            "return_date": "2027-01-03",
+            "short_comment": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+            "long_comment": "With DiVincenzo having been assigned to Iowa earlier Monday, this move suggests the veteran guard is back with the Timberwolves following a G League practice. He remains in recovery from a ruptured right Achilles, and DiVincenzo remains at least several weeks away from making his season debut.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4432847",
+            "name": "Terrence Shannon Jr.",
+            "team": "MIN",
+            "team_name": "Minnesota Timberwolves",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-18T17:57Z",
+            "return_date": "2026-12-21",
+            "short_comment": "Shannon (wrist) has been ruled out for Friday's game against the Lakers.",
+            "long_comment": "Shannon will miss a fourth consecutive contest due to a left wrist contusion, and his next opportunity to play will come Monday against Phoenix. With the third-year swingman sidelined, Bones Hyland and Zyon Pullin could see increased minutes Friday.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4594268",
+            "name": "Anthony Edwards",
+            "team": "MIN",
+            "team_name": "Minnesota Timberwolves",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-10-29T18:33Z",
+            "return_date": "2026-12-21",
+            "short_comment": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
+            "long_comment": "Edwards underwent debridement surgery in Minnesota, though the team did not provide a timetable for his return. The star guard is expected to make a full recovery, with additional updates coming as he progresses through rehabilitation. Based on previous reporting from ESPN's Shams Charania, Edwards could miss up to two months. Edwards was off to a scorching start this season, averaging 33.3 points, 4.8 rebounds, 3.5 assists and 2.0 steals across four appearances.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5279133",
+            "name": "Joan Beringer",
+            "team": "MIN",
+            "team_name": "Minnesota Timberwolves",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-16T17:45Z",
+            "return_date": "2026-12-25",
+            "short_comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
+            "long_comment": "Beringer suffered the knee injury in Monday's win over Utah and is now set to miss at least the next four games for Minnesota. With the second-year center sidelined, Rudy Gobert and Trey Lyles are candidates for increased burn, while Johni Broome could remain in the rotation for the time being.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910142",
+          "date": "2026-12-19T01:00Z",
+          "home_team": "MIN",
+          "away_team": "LAL",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-18T17:18:40.573353+00:00"
+  "last_updated": "2026-12-18T18:45:28.690442+00:00"
 }

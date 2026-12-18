@@ -154,7 +154,217 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-18T18:45:28.690442+00:00",
+      "minutes_to_tipoff": 374.5,
+      "injuries": [
+        {
+          "athlete_id": "3064290",
+          "name": "Aaron Gordon",
+          "team": "LAC",
+          "team_name": "LA Clippers",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-17T22:15Z",
+          "return_date": "2026-12-20",
+          "short_comment": "Gordon is out for Friday's game against Miami, per Tomer Azarly of ClutchPoints.com.",
+          "long_comment": "With Gordon unavailable, his Clippers debut will be delayed by at least one game following Wednesday's reported trade. Kobe Sanders is a candidate to start Friday at power forward.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4396818",
+          "name": "Jordan Miller",
+          "team": "LAC",
+          "team_name": "LA Clippers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-08-26T20:04Z",
+          "return_date": "2027-03-02",
+          "short_comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
+          "long_comment": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4431690",
+          "name": "Zeke Nnaji",
+          "team": "LAC",
+          "team_name": "LA Clippers",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-17T22:16Z",
+          "return_date": "2026-12-20",
+          "short_comment": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
+          "long_comment": "With Nnaji recently acquired by the Clippers in a trade from Denver, his absence means he won't be available for a potential team debut Friday. He hadn't been part of a regular rotation role before the move, so his short-term fantasy impact remains limited.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "6580",
+          "name": "Bradley Beal",
+          "team": "LAC",
+          "team_name": "LA Clippers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-10-15T01:03Z",
+          "return_date": "2026-12-31",
+          "short_comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
+          "long_comment": "Beal is dealing with knee inflammation that will keep him sidelined for Opening Night. While it's unclear how long the Clippers will be without the veteran guard, Darius Garland, Keaton Wagler and Kris Dunn should dominate the backcourt minutes in his absence. Beal's 2025-26 campaign was cut short by a hip injury after he averaged 8.2 points and 1.7 assists in 20.6 minutes across just six regular-season appearances.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3059319",
+          "name": "Andrew Wiggins",
+          "team": "MIA",
+          "team_name": "Miami Heat",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-18T18:06Z",
+          "return_date": "2026-12-20",
+          "short_comment": "Wiggins (personal) is out for Friday's game against the Clippers.",
+          "long_comment": "The veteran wing is away from the Heat for at least one contest for personal reasons. Nikola Jovic should see a rise in playing time in the frontcourt Friday.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4278053",
+          "name": "Davion Mitchell",
+          "team": "MIA",
+          "team_name": "Miami Heat",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-18T18:04Z",
+          "return_date": "2026-12-18",
+          "short_comment": "Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.",
+          "long_comment": "The upstart point guard is expected to miss his first outing of the campaign Friday. Ryan Conwell stands out as a prime candidate to replace Mitchell in the starting lineup.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910134",
+        "date": "2026-12-19T01:00Z",
+        "home_team": "MIA",
+        "away_team": "LAC",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3064290",
+            "name": "Aaron Gordon",
+            "team": "LAC",
+            "team_name": "LA Clippers",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-17T22:15Z",
+            "return_date": "2026-12-20",
+            "short_comment": "Gordon is out for Friday's game against Miami, per Tomer Azarly of ClutchPoints.com.",
+            "long_comment": "With Gordon unavailable, his Clippers debut will be delayed by at least one game following Wednesday's reported trade. Kobe Sanders is a candidate to start Friday at power forward.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4396818",
+            "name": "Jordan Miller",
+            "team": "LAC",
+            "team_name": "LA Clippers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-08-26T20:04Z",
+            "return_date": "2027-03-02",
+            "short_comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
+            "long_comment": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4431690",
+            "name": "Zeke Nnaji",
+            "team": "LAC",
+            "team_name": "LA Clippers",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-17T22:16Z",
+            "return_date": "2026-12-20",
+            "short_comment": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
+            "long_comment": "With Nnaji recently acquired by the Clippers in a trade from Denver, his absence means he won't be available for a potential team debut Friday. He hadn't been part of a regular rotation role before the move, so his short-term fantasy impact remains limited.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "6580",
+            "name": "Bradley Beal",
+            "team": "LAC",
+            "team_name": "LA Clippers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-10-15T01:03Z",
+            "return_date": "2026-12-31",
+            "short_comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
+            "long_comment": "Beal is dealing with knee inflammation that will keep him sidelined for Opening Night. While it's unclear how long the Clippers will be without the veteran guard, Darius Garland, Keaton Wagler and Kris Dunn should dominate the backcourt minutes in his absence. Beal's 2025-26 campaign was cut short by a hip injury after he averaged 8.2 points and 1.7 assists in 20.6 minutes across just six regular-season appearances.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3059319",
+            "name": "Andrew Wiggins",
+            "team": "MIA",
+            "team_name": "Miami Heat",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-18T18:06Z",
+            "return_date": "2026-12-20",
+            "short_comment": "Wiggins (personal) is out for Friday's game against the Clippers.",
+            "long_comment": "The veteran wing is away from the Heat for at least one contest for personal reasons. Nikola Jovic should see a rise in playing time in the frontcourt Friday.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4278053",
+            "name": "Davion Mitchell",
+            "team": "MIA",
+            "team_name": "Miami Heat",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-18T18:04Z",
+            "return_date": "2026-12-18",
+            "short_comment": "Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.",
+            "long_comment": "The upstart point guard is expected to miss his first outing of the campaign Friday. Ryan Conwell stands out as a prime candidate to replace Mitchell in the starting lineup.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910134",
+          "date": "2026-12-19T01:00Z",
+          "home_team": "MIA",
+          "away_team": "LAC",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-18T17:18:40.573353+00:00"
+  "last_updated": "2026-12-18T18:45:28.690442+00:00"
 }

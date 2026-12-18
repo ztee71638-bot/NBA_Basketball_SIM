@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:59:31.126171+00:00",
+  "last_updated": "2026-12-18T18:45:28.688660+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -393,6 +393,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "2596112",
+      "name": "Javonte Green",
+      "team": "DET",
+      "team_name": "Detroit Pistons",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-18T18:12Z",
+      "return_date": "2026-12-20",
+      "short_comment": "Green (adductor) has been ruled out for Friday's game against the Cavaliers.",
+      "long_comment": "Green was downgraded from doubtful to out and will miss his fifth consecutive contest due to a left adductor strain. The veteran forward's next opportunity to return will come Sunday against Boston.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4278562",
       "name": "Paul Reed",
       "team": "DET",
@@ -401,10 +416,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-12-17T22:13Z",
-      "return_date": "2026-12-18",
-      "short_comment": "Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per Hunter Patterson of The Athletic.",
-      "long_comment": "With Reed carrying a doubtful tag after missing Detroit's last four games, the Pistons may again need to cover center minutes without him. His continued absence would likely keep Tolu Smith in the rotation.",
+      "date": "2026-12-18T18:00Z",
+      "return_date": "2026-12-20",
+      "short_comment": "Reed (ankle) has been ruled out for Friday's game against the Cavaliers.",
+      "long_comment": "As expected, Reed has been downgraded from doubtful to out due to a right ankle sprain. His next chance to return to action will come Sunday at Boston. With the backup center sidelined, Tolu Smith could continue seeing increased burn.",
       "source": "ESPN"
     },
     {
@@ -420,21 +435,6 @@
       "return_date": "2026-12-18",
       "short_comment": "Joe (illness) is listed as questionable for Friday's game against the Cavaliers.",
       "long_comment": "Joe sat out Wednesday's loss to Phoenix due to an illness, but a questionable designation still gives him a chance to suit up at home versus the Cavs. If he's unable to play, Kevin Huerter and Chaz Lanier would likely earn additional opportunities off the bench.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "2596112",
-      "name": "Javonte Green",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-17T22:07Z",
-      "return_date": "2026-12-18",
-      "short_comment": "Green (adductor) is listed as doubtful for Friday's game against Cleveland.",
-      "long_comment": "Green is in danger of missing his fifth consecutive contest due to a left adductor strain. Kevin Huerter and Chaz Lanier would be in line for extra minutes if Green can't play.",
       "source": "ESPN"
     },
     {
@@ -828,6 +828,36 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "3059319",
+      "name": "Andrew Wiggins",
+      "team": "MIA",
+      "team_name": "Miami Heat",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-18T18:06Z",
+      "return_date": "2026-12-20",
+      "short_comment": "Wiggins (personal) is out for Friday's game against the Clippers.",
+      "long_comment": "The veteran wing is away from the Heat for at least one contest for personal reasons. Nikola Jovic should see a rise in playing time in the frontcourt Friday.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4278053",
+      "name": "Davion Mitchell",
+      "team": "MIA",
+      "team_name": "Miami Heat",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-18T18:04Z",
+      "return_date": "2026-12-18",
+      "short_comment": "Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.",
+      "long_comment": "The upstart point guard is expected to miss his first outing of the campaign Friday. Ryan Conwell stands out as a prime candidate to replace Mitchell in the starting lineup.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4395725",
       "name": "Tyler Herro",
       "team": "MIL",
@@ -911,40 +941,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-17T23:14Z",
-      "return_date": "2026-12-18",
-      "short_comment": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
-      "long_comment": "Shannon is in jeopardy of missing his fourth straight game due to a left wrist contusion. If that is indeed the case, Zyon Pullin and Jaylen Clark could earn extra minutes, especially if Bones Hyland (ankle), who's listed as questionable, is sidelined again.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4433247",
-      "name": "Jonathan Kuminga",
-      "team": "MIN",
-      "team_name": "Minnesota Timberwolves",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-17T23:11Z",
-      "return_date": "2026-12-18",
-      "short_comment": "Kuminga (foot) is listed as questionable for Friday's game against the Lakers.",
-      "long_comment": "Kuminga is in danger of missing his second game of the 2026-27 campaign. If the foot inflammation keeps him off the floor for Friday's meeting with the Lakers, Trey Lyles is a favorite to enter the starting lineup.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4592492",
-      "name": "Bones Hyland",
-      "team": "MIN",
-      "team_name": "Minnesota Timberwolves",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-17T23:10Z",
-      "return_date": "2026-12-18",
-      "short_comment": "Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-      "long_comment": "Hyland was sidelined for Wednesday's loss to the Lakers, and he's now questionable for the rematch on Friday due to a right ankle sprain. If he's forced to miss a second straight contest, Zyon Pullin and Jaylen Clark would get extra burn off Minnesota's bench.",
+      "date": "2026-12-18T17:57Z",
+      "return_date": "2026-12-21",
+      "short_comment": "Shannon (wrist) has been ruled out for Friday's game against the Lakers.",
+      "long_comment": "Shannon will miss a fourth consecutive contest due to a left wrist contusion, and his next opportunity to play will come Monday against Phoenix. With the third-year swingman sidelined, Bones Hyland and Zyon Pullin could see increased minutes Friday.",
       "source": "ESPN"
     },
     {
@@ -993,6 +993,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4576086",
+      "name": "Bryce McGowens",
+      "team": "NO",
+      "team_name": "New Orleans Pelicans",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-18T18:33Z",
+      "return_date": "2026-12-20",
+      "short_comment": "McGowens (illness) is out for Friday's game against the Kings.",
+      "long_comment": "McGowens is unable to overcome flu-like symptoms to suit up Friday. His next chance to play comes Sunday, when the Pelicans face the Spurs on the first half of a back-to-back set.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4683634",
       "name": "Bennedict Mathurin",
       "team": "NO",
@@ -1020,21 +1035,6 @@
       "return_date": "2026-12-26",
       "short_comment": "Matkovic (Achilles) has been ruled out for Friday's game against the Kings.",
       "long_comment": "Left Achilles tendinitis continues to plague Matkovic, who's facing a seventh consecutive absence for the Pelicans. The big man can be labeled out indefinitely until New Orleans suggests otherwise.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4576086",
-      "name": "Bryce McGowens",
-      "team": "NO",
-      "team_name": "New Orleans Pelicans",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-17T20:32Z",
-      "return_date": "2026-12-18",
-      "short_comment": "McGowens (illness) is questionable for Friday's game against the Kings.",
-      "long_comment": "McGowens is battling flu-like symptoms. The Pelicans are likely to check back in with the guard at some point closer to Friday's tipoff.",
       "source": "ESPN"
     },
     {
@@ -1301,7 +1301,7 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-18T17:33Z",
+      "date": "2026-12-18T18:32Z",
       "return_date": "2026-12-18",
       "short_comment": "Kennard (back) won't play in Friday's game against the Bucks.",
       "long_comment": "Kennard is set to miss his fifth straight game due to a cervical thoracic sprain, and his next chance to play will come against the Grizzlies on Sunday. Jordan Goodwin and Jamaree Bouyea should continue to see the majority of the vacated minutes.",
@@ -1631,10 +1631,10 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": null,
-      "date": "2026-12-18T17:54Z",
+      "date": "2026-12-18T17:55Z",
       "return_date": "2026-12-18",
-      "short_comment": "Sarr (foot) is available for Wednesday's game at Boston.",
-      "long_comment": "Sarr will ditch his questionable tag due to inflammation and soreness in his left foot. The third-year big man has scored 13-plus points in back-to-back outings following a six-game stretch in which he failed to reach double figures. Over five appearances in December, he's averaged 8.4 points, 4.8 rebounds, 2.4 assists and 1.8 blocks while shooting 47.4 percent from the floor in 27.0 minutes per contest.",
+      "short_comment": "Sarr (illness) has been downgraded to questionable for Friday's game against the Knicks.",
+      "long_comment": "Sarr presumably woke up under the weather before being a late addition to the injury report. If the third-year center is unable to give it a go, Deandre Ayton and Will Riley would be candidates for increased playing time.",
       "source": "ESPN"
     },
     {
