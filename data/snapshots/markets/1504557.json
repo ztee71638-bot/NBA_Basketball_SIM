@@ -11228,7 +11228,265 @@
         }
       ],
       "signature": "[{\"market_id\":\"7571006\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pistons\\\"]\",\"question\":\"Cavaliers vs. Pistons\"},{\"market_id\":\"7887273\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-2.5)\"},{\"market_id\":\"7887284\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-1.5)\"},{\"market_id\":\"7887299\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-3.5)\"},{\"market_id\":\"7887310\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-4.5)\"},{\"market_id\":\"7887318\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.36\\\", \\\"0.64\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-5.5)\"},{\"market_id\":\"7887326\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Cavaliers (-1.5)\"},{\"market_id\":\"7887334\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-6.5)\"},{\"market_id\":\"7887342\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Cavaliers (-2.5)\"},{\"market_id\":\"7887374\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Cavaliers (-5.5)\"},{\"market_id\":\"7887382\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-10.5)\"},{\"market_id\":\"7887278\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 224.5\"},{\"market_id\":\"7887292\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 222.5\"},{\"market_id\":\"7887314\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 220.5\"},{\"market_id\":\"7887330\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 218.5\"},{\"market_id\":\"7887338\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 230.5\"},{\"market_id\":\"7887346\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.65\\\", \\\"0.35\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 216.5\"},{\"market_id\":\"7887362\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.68\\\", \\\"0.32\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 214.5\"},{\"market_id\":\"7890146\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 223.5\"},{\"market_id\":\"7891020\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 221.5\"},{\"market_id\":\"7896556\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.0675\\\", \\\"0.9325\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Jalen Duren: 3-Pointers Made O/U 1.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-18T10:59:28.824742+00:00",
+      "markets": [
+        {
+          "market_id": "7571006",
+          "market_type": "moneyline",
+          "question": "Cavaliers vs. Pistons",
+          "slug": "nba-cle-det-2026-12-18",
+          "outcomes": "[\"Cavaliers\", \"Pistons\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 23459.728609,
+          "liquidity": "78787.45497424",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887273",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-2.5)",
+          "slug": "nba-cle-det-2026-12-18-spread-home-2pt5",
+          "outcomes": "[\"Pistons\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 22.22,
+          "liquidity": "42050.7497",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887284",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-1.5)",
+          "slug": "nba-cle-det-2026-12-18-spread-home-1pt5",
+          "outcomes": "[\"Pistons\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 401.3125,
+          "liquidity": "42939.4437",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887299",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-3.5)",
+          "slug": "nba-cle-det-2026-12-18-spread-home-3pt5",
+          "outcomes": "[\"Pistons\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 189.116596,
+          "liquidity": "43204.1024",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887310",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-4.5)",
+          "slug": "nba-cle-det-2026-12-18-spread-home-4pt5",
+          "outcomes": "[\"Pistons\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 23.372094,
+          "liquidity": "20129.1021",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887318",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-5.5)",
+          "slug": "nba-cle-det-2026-12-18-spread-home-5pt5",
+          "outcomes": "[\"Pistons\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.37\", \"0.63\"]",
+          "volume_24h": 28.809524,
+          "liquidity": "19723.9306",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887326",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-1.5)",
+          "slug": "nba-cle-det-2026-12-18-spread-away-1pt5",
+          "outcomes": "[\"Cavaliers\", \"Pistons\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 122.669424,
+          "liquidity": "39693.0234",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887334",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-6.5)",
+          "slug": "nba-cle-det-2026-12-18-spread-home-6pt5",
+          "outcomes": "[\"Pistons\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.33\", \"0.67\"]",
+          "volume_24h": 80.718953,
+          "liquidity": "19447.6792",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887342",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-2.5)",
+          "slug": "nba-cle-det-2026-12-18-spread-away-2pt5",
+          "outcomes": "[\"Cavaliers\", \"Pistons\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 545,
+          "liquidity": "40513.8208",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887374",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-5.5)",
+          "slug": "nba-cle-det-2026-12-18-spread-away-5pt5",
+          "outcomes": "[\"Cavaliers\", \"Pistons\"]",
+          "outcome_prices": "[\"0.365\", \"0.635\"]",
+          "volume_24h": 14.779412,
+          "liquidity": "19066.7214",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887382",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-10.5)",
+          "slug": "nba-cle-det-2026-12-18-spread-home-10pt5",
+          "outcomes": "[\"Pistons\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.225\", \"0.775\"]",
+          "volume_24h": 5,
+          "liquidity": "13898.5156",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887278",
+          "market_type": "total",
+          "question": "Cavaliers vs. Pistons: O/U 224.5",
+          "slug": "nba-cle-det-2026-12-18-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 719.531868,
+          "liquidity": "23302.75520082",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887292",
+          "market_type": "total",
+          "question": "Cavaliers vs. Pistons: O/U 222.5",
+          "slug": "nba-cle-det-2026-12-18-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 462.760802,
+          "liquidity": "28286.51670003",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887314",
+          "market_type": "total",
+          "question": "Cavaliers vs. Pistons: O/U 220.5",
+          "slug": "nba-cle-det-2026-12-18-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 250.2775,
+          "liquidity": "21499.1253",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887330",
+          "market_type": "total",
+          "question": "Cavaliers vs. Pistons: O/U 218.5",
+          "slug": "nba-cle-det-2026-12-18-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.61\", \"0.39\"]",
+          "volume_24h": 1353.590636,
+          "liquidity": "15011.5583",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887338",
+          "market_type": "total",
+          "question": "Cavaliers vs. Pistons: O/U 230.5",
+          "slug": "nba-cle-det-2026-12-18-total-230pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.33\", \"0.67\"]",
+          "volume_24h": 15.789474,
+          "liquidity": "18022.0175",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887346",
+          "market_type": "total",
+          "question": "Cavaliers vs. Pistons: O/U 216.5",
+          "slug": "nba-cle-det-2026-12-18-total-216pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.635\", \"0.365\"]",
+          "volume_24h": 160.604093,
+          "liquidity": "14048.0177",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7887362",
+          "market_type": "total",
+          "question": "Cavaliers vs. Pistons: O/U 214.5",
+          "slug": "nba-cle-det-2026-12-18-total-214pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.68\", \"0.32\"]",
+          "volume_24h": 140.915493,
+          "liquidity": "18184.4182",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7890146",
+          "market_type": "total",
+          "question": "Cavaliers vs. Pistons: O/U 223.5",
+          "slug": "nba-cle-det-2026-12-18-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 3637.462427,
+          "liquidity": "28708.1601152",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7891020",
+          "market_type": "total",
+          "question": "Cavaliers vs. Pistons: O/U 221.5",
+          "slug": "nba-cle-det-2026-12-18-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 7484.524223,
+          "liquidity": "28664.2728",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        },
+        {
+          "market_id": "7896556",
+          "market_type": "total",
+          "question": "Jalen Duren: 3-Pointers Made O/U 1.5",
+          "slug": "nba-cle-det-2026-12-18-threes-jalen-duren-1pt5",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcome_prices": "[\"0.0675\", \"0.9325\"]",
+          "volume_24h": 2659,
+          "liquidity": "207.7904",
+          "end_date": "2026-12-19T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-det-2026-12-18"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7571006\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pistons\\\"]\",\"question\":\"Cavaliers vs. Pistons\"},{\"market_id\":\"7887273\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-2.5)\"},{\"market_id\":\"7887284\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-1.5)\"},{\"market_id\":\"7887299\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-3.5)\"},{\"market_id\":\"7887310\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-4.5)\"},{\"market_id\":\"7887318\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-5.5)\"},{\"market_id\":\"7887326\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Cavaliers (-1.5)\"},{\"market_id\":\"7887334\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-6.5)\"},{\"market_id\":\"7887342\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Cavaliers (-2.5)\"},{\"market_id\":\"7887374\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Pistons\\\"]\",\"question\":\"Spread: Cavaliers (-5.5)\"},{\"market_id\":\"7887382\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Pistons (-10.5)\"},{\"market_id\":\"7887278\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 224.5\"},{\"market_id\":\"7887292\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 222.5\"},{\"market_id\":\"7887314\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 220.5\"},{\"market_id\":\"7887330\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 218.5\"},{\"market_id\":\"7887338\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 230.5\"},{\"market_id\":\"7887346\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.635\\\", \\\"0.365\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 216.5\"},{\"market_id\":\"7887362\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.68\\\", \\\"0.32\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 214.5\"},{\"market_id\":\"7890146\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 223.5\"},{\"market_id\":\"7891020\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Cavaliers vs. Pistons: O/U 221.5\"},{\"market_id\":\"7896556\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.0675\\\", \\\"0.9325\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Jalen Duren: 3-Pointers Made O/U 1.5\"}]"
     }
   ],
-  "last_updated": "2026-12-18T10:14:43.468362+00:00"
+  "last_updated": "2026-12-18T10:59:28.824742+00:00"
 }
