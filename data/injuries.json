@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T22:05:41.384331+00:00",
+  "last_updated": "2026-12-18T22:45:28.819321+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -8,13 +8,13 @@
       "team": "ATL",
       "team_name": "Atlanta Hawks",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-18T04:43Z",
-      "return_date": "2026-12-19",
-      "short_comment": "Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes.",
-      "long_comment": "Wiggins had been on a roll entering this one, scoring at least 16 points in four of his last five appearances. However, it was not a good game for the 27-year-old from a production standpoint, and his night got even worse when he was ruled out for the remainder of the contest due to left Achilles tendinitis. Wiggins will likely appear on the injury report ahead of Saturday's meeting with Orlando. While he is off the floor, RayJ Dennis may see more minutes.",
+      "date": "2026-12-18T22:07Z",
+      "return_date": "2026-12-20",
+      "short_comment": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
+      "long_comment": "After departing early Thursday against Denver, Wiggins is missing the front end of this back-to-back set with left Achilles tendinitis. His absence should increase the streaming appeal of Luguentz Dort and Corey Kispert in fantasy leagues.",
       "source": "ESPN"
     },
     {
@@ -161,10 +161,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-17T22:18Z",
+      "date": "2026-12-18T22:30Z",
       "return_date": "2026-12-19",
-      "short_comment": "White (left calf) is out for Friday's game against the Thunder.",
-      "long_comment": "With White unavailable, Charlotte will be without one of its hottest scorers. He had topped 20 points in seven of his last eight appearances, so his absence removes a key backcourt option from the Hornets' rotation Friday and should allow Dennis Schroder to return to the starting lineup.",
+      "short_comment": "Head coach Charles Lee said that White (calf injury management), who has been ruled out for Friday's game against the Thunder, will play Saturday against Portland, Will Palaszczuk of Sports Radio WFNZ reports.",
+      "long_comment": "White is sitting out the front end of this back-to-back set, though he'll return to action Saturday. With the 26-year-old guard sidelined Friday, Dennis Schroder and Christian Anderson both figure to see increased playing time.",
       "source": "ESPN"
     },
     {
@@ -468,6 +468,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4066436",
+      "name": "De'Anthony Melton",
+      "team": "GS",
+      "team_name": "Golden State Warriors",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-18T22:19Z",
+      "return_date": "2026-12-20",
+      "short_comment": "Melton (knee) has been ruled out for Friday's game at Toronto.",
+      "long_comment": "Melton will remain sidelined for a second straight game due to left knee soreness, and his next opportunity to play will come Sunday at Milwaukee. With the veteran guard sidelined, Will Richard, Gary Payton and LJ Cryer are all candidates for increased minutes, especially if Stephen Curry (elbow) is downgraded from questionable to out.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "6589",
       "name": "Draymond Green",
       "team": "GS",
@@ -480,21 +495,6 @@
       "return_date": "2026-12-20",
       "short_comment": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
       "long_comment": "Green was initially listed as questionable before being downgraded to out. Al Horford and Charles Bassey should see increased opportunities in his absence. Green's next chance to suit up will come Sunday against Milwaukee.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4066436",
-      "name": "De'Anthony Melton",
-      "team": "GS",
-      "team_name": "Golden State Warriors",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-17T21:48Z",
-      "return_date": "2026-12-18",
-      "short_comment": "Melton (left knee soreness) is questionable for Friday's game against Toronto, Luca Evans of the San Francisco Chronicle reports.",
-      "long_comment": "After missing Wednesday's game as a late scratch, Melton carries a questionable tag for the Warriors' next matchup. His status will be worth monitoring for Golden State's backcourt depth Friday, especially with Stephen Curry (elbow) also questionable to suit up.",
       "source": "ESPN"
     },
     {
@@ -1301,7 +1301,7 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-18T22:00Z",
+      "date": "2026-12-18T22:26Z",
       "return_date": "2026-12-18",
       "short_comment": "Kennard (back) won't play in Friday's game against the Bucks.",
       "long_comment": "Kennard is set to miss his fifth straight game due to a cervical thoracic sprain, and his next chance to play will come against the Grizzlies on Sunday. Jordan Goodwin and Jamaree Bouyea should continue to see the majority of the vacated minutes.",
@@ -1353,21 +1353,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "3995",
-      "name": "Jrue Holiday",
-      "team": "POR",
-      "team_name": "Portland Trail Blazers",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-17T22:30Z",
-      "return_date": "2026-12-19",
-      "short_comment": "Holiday (shoulder) is listed as out for Thursday's game versus the Pacers.",
-      "long_comment": "Holiday will miss a fifth consecutive contest because of a shoulder injury. With Damian Lillard (calf) also sidelined, Jayson Kent may remain in the starting lineup. Sidy Cissoko and Scoot Henderson should continue to be candidates for additional minutes.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "5217746",
       "name": "Yang Hansen",
       "team": "POR",
@@ -1376,10 +1361,25 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-16T22:03Z",
+      "date": "2026-12-18T22:08Z",
       "return_date": "2026-12-19",
-      "short_comment": "Hansen (ankle) won't play in Thursday's game against the Pacers.",
-      "long_comment": "Hansen remains sidelined due to a left ankle sprain, but even when he's active, he's had trouble cracking Portland's rotation. His next chance to suit up will come against the Hornets on Saturday.",
+      "short_comment": "Hansen (ankle) is questionable for Saturday's game against Charlotte.",
+      "long_comment": "Hansen could land on the inactive list for a third straight game due to a sprained ankle. Even if he's cleared to play, the second-year center isn't guaranteed to see the floor.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "3995",
+      "name": "Jrue Holiday",
+      "team": "POR",
+      "team_name": "Portland Trail Blazers",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-18T22:04Z",
+      "return_date": "2026-12-19",
+      "short_comment": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
+      "long_comment": "Holiday has missed the past five games due to a shoulder injury, but this is the first time he's received the questionable tag since going down, indicating progress. If he's cleared to return, Scoot Henderson and Sidy Cissoko's minutes would likely dip.",
       "source": "ESPN"
     },
     {
@@ -1503,33 +1503,18 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "5093267",
-      "name": "Collin Murray-Boyles",
-      "team": "TOR",
-      "team_name": "Toronto Raptors",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-17T21:22Z",
-      "return_date": "2026-12-18",
-      "short_comment": "Murray-Boyles (shin) is questionable for Friday's game against the Warriors.",
-      "long_comment": "Murray-Boyles is aiming to put a left shin bruise in the rear-view mirror Friday. With Scottie Barnes (knee) on the shelf, Murray-Boyles could be forced into a starting role if he's given the green light to play.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "4431893",
       "name": "Jamison Battle",
       "team": "TOR",
       "team_name": "Toronto Raptors",
       "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-17T21:20Z",
-      "return_date": "2026-12-18",
-      "short_comment": "Battle (back) is questionable for Friday's game against the Warriors.",
-      "long_comment": "Battle is trying to move past lower-back tightness Friday. With Scottie Barnes (knee) on the mend, Battle could be pressed into a larger frontcourt role if he's able to give it a go.",
+      "date": "2026-12-18T22:25Z",
+      "return_date": "2026-12-20",
+      "short_comment": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",
+      "long_comment": "Battle is missing a second consecutive contest due to lower-back tightness. Allen Graves and Ja'Kobe Walter should both push for minutes in the 30s for the short-handed Raptors on Friday and make for viable streaming options in fantasy leagues.",
       "source": "ESPN"
     },
     {
