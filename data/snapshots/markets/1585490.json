@@ -1,0 +1,26 @@
+{
+  "event_id": "1585490",
+  "event_title": "Kings vs. Suns",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-19T07:02:01.659716+00:00",
+      "markets": [
+        {
+          "market_id": "7917914",
+          "market_type": "moneyline",
+          "question": "Kings vs. Suns",
+          "slug": "nba-sac-phx-2027-01-02",
+          "outcomes": "[\"Kings\", \"Suns\"]",
+          "outcome_prices": "[\"0.23\", \"0.77\"]",
+          "volume_24h": null,
+          "liquidity": "145.79",
+          "end_date": "2027-01-03T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-phx-2027-01-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7917914\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Suns\\\"]\",\"question\":\"Kings vs. Suns\"}]"
+    }
+  ],
+  "last_updated": "2026-12-19T07:02:01.659716+00:00"
+}

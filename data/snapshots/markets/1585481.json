@@ -1,0 +1,26 @@
+{
+  "event_id": "1585481",
+  "event_title": "Mavericks vs. Hawks",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-19T07:02:01.659716+00:00",
+      "markets": [
+        {
+          "market_id": "7917895",
+          "market_type": "moneyline",
+          "question": "Mavericks vs. Hawks",
+          "slug": "nba-dal-atl-2027-01-02",
+          "outcomes": "[\"Mavericks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.325\", \"0.675\"]",
+          "volume_24h": null,
+          "liquidity": "140.76",
+          "end_date": "2027-01-03T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-atl-2027-01-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7917895\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.325\\\", \\\"0.675\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Hawks\\\"]\",\"question\":\"Mavericks vs. Hawks\"}]"
+    }
+  ],
+  "last_updated": "2026-12-19T07:02:01.659716+00:00"
+}

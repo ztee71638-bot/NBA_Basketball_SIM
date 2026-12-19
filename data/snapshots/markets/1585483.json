@@ -1,0 +1,26 @@
+{
+  "event_id": "1585483",
+  "event_title": "Lakers vs. Bulls",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-19T07:02:01.659716+00:00",
+      "markets": [
+        {
+          "market_id": "7917897",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Bulls",
+          "slug": "nba-lal-chi-2027-01-02",
+          "outcomes": "[\"Lakers\", \"Bulls\"]",
+          "outcome_prices": "[\"0.705\", \"0.295\"]",
+          "volume_24h": null,
+          "liquidity": "146.34",
+          "end_date": "2027-01-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-chi-2027-01-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7917897\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.705\\\", \\\"0.295\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Bulls\\\"]\",\"question\":\"Lakers vs. Bulls\"}]"
+    }
+  ],
+  "last_updated": "2026-12-19T07:02:01.659716+00:00"
+}
