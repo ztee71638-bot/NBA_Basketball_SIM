@@ -1,0 +1,26 @@
+{
+  "event_id": "1583722",
+  "event_title": "Magic vs. Pacers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-19T01:44:49.881527+00:00",
+      "markets": [
+        {
+          "market_id": "7908805",
+          "market_type": "moneyline",
+          "question": "Magic vs. Pacers",
+          "slug": "nba-orl-ind-2026-12-31",
+          "outcomes": "[\"Magic\", \"Pacers\"]",
+          "outcome_prices": "[\"0.42\", \"0.58\"]",
+          "volume_24h": null,
+          "liquidity": "186.148",
+          "end_date": "2026-12-31T20:00:00Z",
+          "url": "https://polymarket.com/event/nba-orl-ind-2026-12-31"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908805\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.42\\\", \\\"0.58\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Pacers\\\"]\",\"question\":\"Magic vs. Pacers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-19T01:44:49.881527+00:00"
+}

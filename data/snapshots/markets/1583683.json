@@ -1,0 +1,26 @@
+{
+  "event_id": "1583683",
+  "event_title": "Bucks vs. Hawks",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-19T01:44:49.881527+00:00",
+      "markets": [
+        {
+          "market_id": "7908706",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Hawks",
+          "slug": "nba-mil-atl-2026-12-31",
+          "outcomes": "[\"Bucks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.21\", \"0.79\"]",
+          "volume_24h": null,
+          "liquidity": "188.7371",
+          "end_date": "2026-12-31T20:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-atl-2026-12-31"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908706\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.21\\\", \\\"0.79\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Hawks\\\"]\",\"question\":\"Bucks vs. Hawks\"}]"
+    }
+  ],
+  "last_updated": "2026-12-19T01:44:49.881527+00:00"
+}

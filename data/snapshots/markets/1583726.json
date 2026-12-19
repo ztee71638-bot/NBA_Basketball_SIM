@@ -1,0 +1,26 @@
+{
+  "event_id": "1583726",
+  "event_title": "Heat vs. Thunder",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-19T01:44:49.881527+00:00",
+      "markets": [
+        {
+          "market_id": "7908830",
+          "market_type": "moneyline",
+          "question": "Heat vs. Thunder",
+          "slug": "nba-mia-okc-2026-12-31",
+          "outcomes": "[\"Heat\", \"Thunder\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": null,
+          "liquidity": "185.2983",
+          "end_date": "2027-01-01T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-okc-2026-12-31"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908830\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Thunder\\\"]\",\"question\":\"Heat vs. Thunder\"}]"
+    }
+  ],
+  "last_updated": "2026-12-19T01:44:49.881527+00:00"
+}
