@@ -1,0 +1,190 @@
+{
+  "game_id": "401910148",
+  "game_date": "2026-12-20T02:00Z",
+  "home_team": "DEN",
+  "away_team": "LAL",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-19T20:58:22.190822+00:00",
+      "minutes_to_tipoff": 301.6,
+      "injuries": [
+        {
+          "athlete_id": "4698719",
+          "name": "Trevon Brazile",
+          "team": "DEN",
+          "team_name": "Denver Nuggets",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-19T00:20Z",
+          "return_date": "2026-12-21",
+          "short_comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
+          "long_comment": "Brazile flirted with a double-double while starting Thursday's game against the Hawks, posting 11 points and nine rebounds, but his thumb will keep him from building momentum. His next chance to play will come Monday against the Clippers.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3907498",
+          "name": "Matisse Thybulle",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Right",
+          "date": "2026-12-19T20:14Z",
+          "return_date": "2026-12-19",
+          "short_comment": "Thybulle (knee) is questionable for Saturday's game against Denver, Dave McMenamin of ESPN.com reports.",
+          "long_comment": "Thybulle made an early exit from Friday's game after suffering a knee contusion, and it remains to be seen whether he'll suit up for Saturday's contest.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3945274",
+          "name": "Luka Doncic",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-19T20:10Z",
+          "return_date": "2026-12-21",
+          "short_comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+          "long_comment": "Doncic has given the Lakers 42 points in each of his last two appearances, but a bruised calf will keep him from playing in the second half of this back-to-back set. Collin Sexton and Quentin Grimes should see additional minutes as a result; meanwhile, Austin Reaves figures to take over as the main playmaker.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4683774",
+          "name": "Bronny James",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-19T20:13Z",
+          "return_date": "2026-12-21",
+          "short_comment": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
+          "long_comment": "This will be James' fourth straight game on the inactive list due to an illness. His next chance to play will come Monday against the Pacers.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5060631",
+          "name": "Adou Thiero",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-19T20:17Z",
+          "return_date": "2026-12-19",
+          "short_comment": "Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports.",
+          "long_comment": "With this game being the second in a back-to-back set, the Lakers won't host a shootaround, so Thiero will essentially be a game-time call. If he's ruled out, Ziare Williams could see a marginal bump in minutes.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910148",
+        "date": "2026-12-20T02:00Z",
+        "home_team": "DEN",
+        "away_team": "LAL",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4698719",
+            "name": "Trevon Brazile",
+            "team": "DEN",
+            "team_name": "Denver Nuggets",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-19T00:20Z",
+            "return_date": "2026-12-21",
+            "short_comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
+            "long_comment": "Brazile flirted with a double-double while starting Thursday's game against the Hawks, posting 11 points and nine rebounds, but his thumb will keep him from building momentum. His next chance to play will come Monday against the Clippers.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3907498",
+            "name": "Matisse Thybulle",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Right",
+            "date": "2026-12-19T20:14Z",
+            "return_date": "2026-12-19",
+            "short_comment": "Thybulle (knee) is questionable for Saturday's game against Denver, Dave McMenamin of ESPN.com reports.",
+            "long_comment": "Thybulle made an early exit from Friday's game after suffering a knee contusion, and it remains to be seen whether he'll suit up for Saturday's contest.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3945274",
+            "name": "Luka Doncic",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-19T20:10Z",
+            "return_date": "2026-12-21",
+            "short_comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+            "long_comment": "Doncic has given the Lakers 42 points in each of his last two appearances, but a bruised calf will keep him from playing in the second half of this back-to-back set. Collin Sexton and Quentin Grimes should see additional minutes as a result; meanwhile, Austin Reaves figures to take over as the main playmaker.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4683774",
+            "name": "Bronny James",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-19T20:13Z",
+            "return_date": "2026-12-21",
+            "short_comment": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
+            "long_comment": "This will be James' fourth straight game on the inactive list due to an illness. His next chance to play will come Monday against the Pacers.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5060631",
+            "name": "Adou Thiero",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-19T20:17Z",
+            "return_date": "2026-12-19",
+            "short_comment": "Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports.",
+            "long_comment": "With this game being the second in a back-to-back set, the Lakers won't host a shootaround, so Thiero will essentially be a game-time call. If he's ruled out, Ziare Williams could see a marginal bump in minutes.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910148",
+          "date": "2026-12-20T02:00Z",
+          "home_team": "DEN",
+          "away_team": "LAL",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-19T20:58:22.190822+00:00"
+}
