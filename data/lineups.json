@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T20:58:22.190583+00:00",
+  "last_updated": "2026-12-19T23:49:35.334874+00:00",
   "source": "ESPN game summaries",
   "games": [
     {
@@ -7,9 +7,71 @@
       "date": "2026-12-19T23:00Z",
       "home_team": "CHA",
       "away_team": "POR",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "4433249",
+          "name": "Moussa Diabate",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4433287",
+          "name": "Brandon Miller",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4396971",
+          "name": "Naz Reid",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "3135045",
+          "name": "Grayson Allen",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4395651",
+          "name": "Coby White",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "4431736",
+          "name": "Toumani Camara",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4683021",
+          "name": "Deni Avdija",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "5105565",
+          "name": "Donovan Clingan",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "4279888",
+          "name": "Ja Morant",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4703889",
+          "name": "Jayson Kent",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {

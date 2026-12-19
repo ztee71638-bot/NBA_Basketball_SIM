@@ -920,7 +920,49 @@
         }
       ],
       "signature": "[{\"market_id\":\"7626516\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Grizzlies\\\"]\",\"question\":\"Suns vs. Grizzlies\"}]"
+    },
+    {
+      "captured_at": "2026-12-19T23:49:35.334990+00:00",
+      "markets": [
+        {
+          "market_id": "7626516",
+          "market_type": "moneyline",
+          "question": "Suns vs. Grizzlies",
+          "slug": "nba-phx-mem-2026-12-20",
+          "outcomes": "[\"Suns\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.385\", \"0.615\"]",
+          "volume_24h": 1757.410296,
+          "liquidity": "40402.15194545",
+          "end_date": "2026-12-20T21:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mem-2026-12-20"
+        },
+        {
+          "market_id": "7931012",
+          "market_type": "total",
+          "question": "Suns vs. Grizzlies: O/U 222.5",
+          "slug": "nba-phx-mem-2026-12-20-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 27.91,
+          "liquidity": "4196.9788",
+          "end_date": "2026-12-20T21:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mem-2026-12-20"
+        },
+        {
+          "market_id": "7931036",
+          "market_type": "total",
+          "question": "Suns vs. Grizzlies: O/U 220.5",
+          "slug": "nba-phx-mem-2026-12-20-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.48\", \"0.52\"]",
+          "volume_24h": 1956,
+          "liquidity": "4125.94",
+          "end_date": "2026-12-20T21:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-mem-2026-12-20"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7626516\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Grizzlies\\\"]\",\"question\":\"Suns vs. Grizzlies\"},{\"market_id\":\"7931012\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Grizzlies: O/U 222.5\"},{\"market_id\":\"7931036\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Grizzlies: O/U 220.5\"}]"
     }
   ],
-  "last_updated": "2026-12-19T01:44:49.881527+00:00"
+  "last_updated": "2026-12-19T23:49:35.334990+00:00"
 }
