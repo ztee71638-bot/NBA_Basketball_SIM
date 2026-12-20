@@ -524,7 +524,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7697892\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Hawks\\\"]\",\"question\":\"Pistons vs. Hawks\"}]"
+    },
+    {
+      "captured_at": "2026-12-20T19:38:08.605253+00:00",
+      "markets": [
+        {
+          "market_id": "7697892",
+          "market_type": "moneyline",
+          "question": "Pistons vs. Hawks",
+          "slug": "nba-det-atl-2026-12-23",
+          "outcomes": "[\"Pistons\", \"Hawks\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 57.787235,
+          "liquidity": "20270.0107",
+          "end_date": "2026-12-24T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-atl-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697892\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Hawks\\\"]\",\"question\":\"Pistons vs. Hawks\"}]"
     }
   ],
-  "last_updated": "2026-12-20T15:42:19.760072+00:00"
+  "last_updated": "2026-12-20T19:38:08.605253+00:00"
 }
