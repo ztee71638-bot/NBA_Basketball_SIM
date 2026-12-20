@@ -92,7 +92,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7908861\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.725\\\", \\\"0.275\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Jazz\\\"]\",\"question\":\"Celtics vs. Jazz\"}]"
+    },
+    {
+      "captured_at": "2026-12-20T03:59:55.199510+00:00",
+      "markets": [
+        {
+          "market_id": "7908861",
+          "market_type": "moneyline",
+          "question": "Celtics vs. Jazz",
+          "slug": "nba-bos-uta-2027-01-01",
+          "outcomes": "[\"Celtics\", \"Jazz\"]",
+          "outcome_prices": "[\"0.71\", \"0.29\"]",
+          "volume_24h": 64.997984,
+          "liquidity": "497.3542",
+          "end_date": "2027-01-02T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-bos-uta-2027-01-01"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908861\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.71\\\", \\\"0.29\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Jazz\\\"]\",\"question\":\"Celtics vs. Jazz\"}]"
     }
   ],
-  "last_updated": "2026-12-19T23:49:35.334990+00:00"
+  "last_updated": "2026-12-20T03:59:55.199510+00:00"
 }

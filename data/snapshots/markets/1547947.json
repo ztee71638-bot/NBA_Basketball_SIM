@@ -308,7 +308,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7761763\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Mavericks\\\"]\",\"question\":\"Suns vs. Mavericks\"}]"
+    },
+    {
+      "captured_at": "2026-12-20T03:59:55.199510+00:00",
+      "markets": [
+        {
+          "market_id": "7761763",
+          "market_type": "moneyline",
+          "question": "Suns vs. Mavericks",
+          "slug": "nba-phx-dal-2026-12-26",
+          "outcomes": "[\"Suns\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": null,
+          "liquidity": "599.3552",
+          "end_date": "2026-12-27T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-dal-2026-12-26"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7761763\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Mavericks\\\"]\",\"question\":\"Suns vs. Mavericks\"}]"
     }
   ],
-  "last_updated": "2026-12-19T07:02:01.659716+00:00"
+  "last_updated": "2026-12-20T03:59:55.199510+00:00"
 }

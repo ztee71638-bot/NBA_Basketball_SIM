@@ -20,7 +20,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7908837\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Pistons\\\"]\",\"question\":\"Magic vs. Pistons\"}]"
+    },
+    {
+      "captured_at": "2026-12-20T03:59:55.199510+00:00",
+      "markets": [
+        {
+          "market_id": "7908837",
+          "market_type": "moneyline",
+          "question": "Magic vs. Pistons",
+          "slug": "nba-orl-det-2027-01-01",
+          "outcomes": "[\"Magic\", \"Pistons\"]",
+          "outcome_prices": "[\"0.35\", \"0.65\"]",
+          "volume_24h": null,
+          "liquidity": "283.4784",
+          "end_date": "2027-01-02T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-orl-det-2027-01-01"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908837\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Pistons\\\"]\",\"question\":\"Magic vs. Pistons\"}]"
     }
   ],
-  "last_updated": "2026-12-19T01:44:49.881527+00:00"
+  "last_updated": "2026-12-20T03:59:55.199510+00:00"
 }

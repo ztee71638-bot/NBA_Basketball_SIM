@@ -38,7 +38,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7917895\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Hawks\\\"]\",\"question\":\"Mavericks vs. Hawks\"}]"
+    },
+    {
+      "captured_at": "2026-12-20T03:59:55.199510+00:00",
+      "markets": [
+        {
+          "market_id": "7917895",
+          "market_type": "moneyline",
+          "question": "Mavericks vs. Hawks",
+          "slug": "nba-dal-atl-2027-01-02",
+          "outcomes": "[\"Mavericks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.335\", \"0.665\"]",
+          "volume_24h": null,
+          "liquidity": "393.3738",
+          "end_date": "2027-01-03T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-dal-atl-2027-01-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7917895\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Mavericks\\\", \\\"Hawks\\\"]\",\"question\":\"Mavericks vs. Hawks\"}]"
     }
   ],
-  "last_updated": "2026-12-19T13:15:57.301373+00:00"
+  "last_updated": "2026-12-20T03:59:55.199510+00:00"
 }

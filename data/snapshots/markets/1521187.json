@@ -1226,7 +1226,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7651731\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Lakers\\\"]\",\"question\":\"Pacers vs. Lakers\"}]"
+    },
+    {
+      "captured_at": "2026-12-20T03:59:55.199510+00:00",
+      "markets": [
+        {
+          "market_id": "7651731",
+          "market_type": "moneyline",
+          "question": "Pacers vs. Lakers",
+          "slug": "nba-ind-lal-2026-12-21",
+          "outcomes": "[\"Pacers\", \"Lakers\"]",
+          "outcome_prices": "[\"0.27\", \"0.73\"]",
+          "volume_24h": 230.38204,
+          "liquidity": "34376.585",
+          "end_date": "2026-12-22T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-lal-2026-12-21"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7651731\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.27\\\", \\\"0.73\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Lakers\\\"]\",\"question\":\"Pacers vs. Lakers\"}]"
     }
   ],
-  "last_updated": "2026-12-19T23:49:35.334990+00:00"
+  "last_updated": "2026-12-20T03:59:55.199510+00:00"
 }
