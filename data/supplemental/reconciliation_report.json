@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19T10:22:08.473053+00:00",
+  "generated_at": "2026-12-20T15:34:17.725852+00:00",
   "source": "BoxScore Lab (upstream attribution: NBA Stats)",
   "license": "CC BY 4.0",
   "team_games": {
-    "source_rows": 10636,
-    "matched_rows": 10636,
+    "source_rows": 10668,
+    "matched_rows": 10668,
     "unmatched_rows": 0,
     "score_or_key_mismatches": 0,
     "duplicate_source_rows": 0,
-    "advanced_rows_added": 0,
-    "advanced_fields_filled": 0,
+    "advanced_rows_added": 10,
+    "advanced_fields_filled": 50,
     "by_season": {
       "2022-23": {
         "source_rows": 2460,
@@ -44,12 +44,12 @@
         "advanced_fields_filled": 0
       },
       "2026-27": {
-        "source_rows": 796,
-        "matched_rows": 796,
+        "source_rows": 828,
+        "matched_rows": 828,
         "unmatched_rows": 0,
         "score_or_key_mismatches": 0,
-        "advanced_rows_added": 0,
-        "advanced_fields_filled": 0
+        "advanced_rows_added": 10,
+        "advanced_fields_filled": 50
       }
     },
     "unmatched_samples": [],
@@ -58,28 +58,28 @@
   },
   "player_totals": {
     "source_rows": 2761,
-    "matched_rows": 1885,
-    "unmatched_rows": 876,
+    "matched_rows": 1881,
+    "unmatched_rows": 880,
     "by_season": {
       "2022-23": {
         "source_rows": 539,
-        "matched_rows": 261,
-        "unmatched_rows": 278
+        "matched_rows": 260,
+        "unmatched_rows": 279
       },
       "2023-24": {
         "source_rows": 572,
-        "matched_rows": 314,
-        "unmatched_rows": 258
+        "matched_rows": 313,
+        "unmatched_rows": 259
       },
       "2024-25": {
         "source_rows": 569,
-        "matched_rows": 375,
-        "unmatched_rows": 194
+        "matched_rows": 374,
+        "unmatched_rows": 195
       },
       "2025-26": {
         "source_rows": 582,
-        "matched_rows": 443,
-        "unmatched_rows": 139
+        "matched_rows": 442,
+        "unmatched_rows": 140
       },
       "2026-27": {
         "source_rows": 499,
