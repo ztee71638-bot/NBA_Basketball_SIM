@@ -236,7 +236,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7788165\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.49\\\", \\\"0.51\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Kings\\\"]\",\"question\":\"Jazz vs. Kings\"}]"
+    },
+    {
+      "captured_at": "2026-12-20T22:52:46.818155+00:00",
+      "markets": [
+        {
+          "market_id": "7788165",
+          "market_type": "moneyline",
+          "question": "Jazz vs. Kings",
+          "slug": "nba-uta-sac-2026-12-27",
+          "outcomes": "[\"Jazz\", \"Kings\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 1.967212,
+          "liquidity": "545.2755",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-sac-2026-12-27"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7788165\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Kings\\\"]\",\"question\":\"Jazz vs. Kings\"}]"
     }
   ],
-  "last_updated": "2026-12-20T15:42:19.760072+00:00"
+  "last_updated": "2026-12-20T22:52:46.818155+00:00"
 }

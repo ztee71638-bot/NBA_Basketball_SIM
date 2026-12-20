@@ -1,35 +1,77 @@
 {
-  "last_updated": "2026-12-20T19:38:08.605036+00:00",
+  "last_updated": "2026-12-20T22:52:46.817992+00:00",
   "source": "ESPN game summaries",
   "games": [
-    {
-      "game_id": "401910149",
-      "date": "2026-12-20T20:00Z",
-      "home_team": "BKN",
-      "away_team": "WAS",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
-      "source": "ESPN game summary; starters explicitly flagged"
-    },
-    {
-      "game_id": "401910150",
-      "date": "2026-12-20T20:30Z",
-      "home_team": "TOR",
-      "away_team": "HOU",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
-      "source": "ESPN game summary; starters explicitly flagged"
-    },
     {
       "game_id": "401910151",
       "date": "2026-12-20T21:00Z",
       "home_team": "MEM",
       "away_team": "PHX",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "4594326",
+          "name": "Kris Murray",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4903027",
+          "name": "Cedric Coward",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "5112087",
+          "name": "Jaylen Wells",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4600663",
+          "name": "Zach Edey",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "4433083",
+          "name": "Cam Spencer",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "4066383",
+          "name": "Miles Bridges",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4888725",
+          "name": "Ryan Dunn",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "5203685",
+          "name": "Khaman Maluach",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "3136193",
+          "name": "Devin Booker",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "3907497",
+          "name": "Dejounte Murray",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {
