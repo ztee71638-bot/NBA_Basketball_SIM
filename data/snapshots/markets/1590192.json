@@ -1,0 +1,26 @@
+{
+  "event_id": "1590192",
+  "event_title": "Pistons vs. Nuggets",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-20T10:01:41.198471+00:00",
+      "markets": [
+        {
+          "market_id": "7936220",
+          "market_type": "moneyline",
+          "question": "Pistons vs. Nuggets",
+          "slug": "nba-det-den-2027-01-03",
+          "outcomes": "[\"Pistons\", \"Nuggets\"]",
+          "outcome_prices": "[\"0.41\", \"0.59\"]",
+          "volume_24h": null,
+          "liquidity": "180.6",
+          "end_date": "2027-01-03T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-den-2027-01-03"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7936220\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Nuggets\\\"]\",\"question\":\"Pistons vs. Nuggets\"}]"
+    }
+  ],
+  "last_updated": "2026-12-20T10:01:41.198471+00:00"
+}

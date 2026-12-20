@@ -56,7 +56,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7908706\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Hawks\\\"]\",\"question\":\"Bucks vs. Hawks\"}]"
+    },
+    {
+      "captured_at": "2026-12-20T10:01:41.198471+00:00",
+      "markets": [
+        {
+          "market_id": "7908706",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Hawks",
+          "slug": "nba-mil-atl-2026-12-31",
+          "outcomes": "[\"Bucks\", \"Hawks\"]",
+          "outcome_prices": "[\"0.255\", \"0.745\"]",
+          "volume_24h": 1.379307,
+          "liquidity": "280.6765",
+          "end_date": "2026-12-31T20:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-atl-2026-12-31"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908706\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Hawks\\\"]\",\"question\":\"Bucks vs. Hawks\"}]"
     }
   ],
-  "last_updated": "2026-12-20T03:59:55.199510+00:00"
+  "last_updated": "2026-12-20T10:01:41.198471+00:00"
 }

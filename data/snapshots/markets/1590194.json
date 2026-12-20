@@ -1,0 +1,26 @@
+{
+  "event_id": "1590194",
+  "event_title": "Hornets vs. Bucks",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-20T10:01:41.198471+00:00",
+      "markets": [
+        {
+          "market_id": "7936227",
+          "market_type": "moneyline",
+          "question": "Hornets vs. Bucks",
+          "slug": "nba-cha-mil-2027-01-03",
+          "outcomes": "[\"Hornets\", \"Bucks\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": null,
+          "liquidity": "180.59",
+          "end_date": "2027-01-03T22:30:00Z",
+          "url": "https://polymarket.com/event/nba-cha-mil-2027-01-03"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7936227\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Bucks\\\"]\",\"question\":\"Hornets vs. Bucks\"}]"
+    }
+  ],
+  "last_updated": "2026-12-20T10:01:41.198471+00:00"
+}

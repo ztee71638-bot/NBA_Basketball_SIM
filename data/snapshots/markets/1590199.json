@@ -1,0 +1,26 @@
+{
+  "event_id": "1590199",
+  "event_title": "Cavaliers vs. Rockets",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-20T10:01:41.198471+00:00",
+      "markets": [
+        {
+          "market_id": "7936242",
+          "market_type": "moneyline",
+          "question": "Cavaliers vs. Rockets",
+          "slug": "nba-cle-hou-2027-01-03",
+          "outcomes": "[\"Cavaliers\", \"Rockets\"]",
+          "outcome_prices": "[\"0.245\", \"0.755\"]",
+          "volume_24h": null,
+          "liquidity": "173.27",
+          "end_date": "2027-01-04T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-hou-2027-01-03"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7936242\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Rockets\\\"]\",\"question\":\"Cavaliers vs. Rockets\"}]"
+    }
+  ],
+  "last_updated": "2026-12-20T10:01:41.198471+00:00"
+}

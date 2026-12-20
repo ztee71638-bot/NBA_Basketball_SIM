@@ -1,0 +1,26 @@
+{
+  "event_id": "1590196",
+  "event_title": "Lakers vs. Raptors",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-20T10:01:41.198471+00:00",
+      "markets": [
+        {
+          "market_id": "7936231",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Raptors",
+          "slug": "nba-lal-tor-2027-01-03",
+          "outcomes": "[\"Lakers\", \"Raptors\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": null,
+          "liquidity": "199.93",
+          "end_date": "2027-01-04T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-tor-2027-01-03"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7936231\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Raptors\\\"]\",\"question\":\"Lakers vs. Raptors\"}]"
+    }
+  ],
+  "last_updated": "2026-12-20T10:01:41.198471+00:00"
+}
