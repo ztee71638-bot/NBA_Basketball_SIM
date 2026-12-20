@@ -1,0 +1,160 @@
+{
+  "game_id": "401910153",
+  "game_date": "2026-12-20T23:00Z",
+  "home_team": "MIA",
+  "away_team": "SAC",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-20T15:42:19.760072+00:00",
+      "minutes_to_tipoff": 437.7,
+      "injuries": [
+        {
+          "athlete_id": "3059319",
+          "name": "Andrew Wiggins",
+          "team": "MIA",
+          "team_name": "Miami Heat",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-19T21:46Z",
+          "return_date": "2026-12-20",
+          "short_comment": "Wiggins (personal) is listed as questionable for Sunday's game versus Sacramento.",
+          "long_comment": "Wiggins missed Friday's game to tend to a personal matter, and it remains unclear whether he'll be ready for the first half of Miami's upcoming back-to-back set. Nikola Jovic may see increased burn again if Wiggins sits.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4278053",
+          "name": "Davion Mitchell",
+          "team": "MIA",
+          "team_name": "Miami Heat",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-19T21:42Z",
+          "return_date": "2026-12-20",
+          "short_comment": "Mitchell (hamstring) is probable for Sunday's game against the Kings.",
+          "long_comment": "Hamstring soreness caused Mitchell to miss his first game of the season Friday, though his absence doesn't seem likely to reach multiple games. The 28-year-old has enjoyed a career year up to this point, averaging a career-high 15.7 points and 8.9 assists in 35.4 minutes per game.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3907387",
+          "name": "Ben Simmons",
+          "team": "SAC",
+          "team_name": "Sacramento Kings",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-10-21T04:22Z",
+          "return_date": "2027-10-01",
+          "short_comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
+          "long_comment": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4594327",
+          "name": "Keegan Murray",
+          "team": "SAC",
+          "team_name": "Sacramento Kings",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-19T22:22Z",
+          "return_date": "2026-12-21",
+          "short_comment": "Murray (ankle) has been ruled out for Sunday's game against the Heat.",
+          "long_comment": "Murray will sit out for the third time in four games as he continues to deal with a left ankle injury. Precious Achiuwa will likely have another opportunity to work with the starting unit as a result.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910153",
+        "date": "2026-12-20T23:00Z",
+        "home_team": "MIA",
+        "away_team": "SAC",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3059319",
+            "name": "Andrew Wiggins",
+            "team": "MIA",
+            "team_name": "Miami Heat",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-19T21:46Z",
+            "return_date": "2026-12-20",
+            "short_comment": "Wiggins (personal) is listed as questionable for Sunday's game versus Sacramento.",
+            "long_comment": "Wiggins missed Friday's game to tend to a personal matter, and it remains unclear whether he'll be ready for the first half of Miami's upcoming back-to-back set. Nikola Jovic may see increased burn again if Wiggins sits.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4278053",
+            "name": "Davion Mitchell",
+            "team": "MIA",
+            "team_name": "Miami Heat",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-19T21:42Z",
+            "return_date": "2026-12-20",
+            "short_comment": "Mitchell (hamstring) is probable for Sunday's game against the Kings.",
+            "long_comment": "Hamstring soreness caused Mitchell to miss his first game of the season Friday, though his absence doesn't seem likely to reach multiple games. The 28-year-old has enjoyed a career year up to this point, averaging a career-high 15.7 points and 8.9 assists in 35.4 minutes per game.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3907387",
+            "name": "Ben Simmons",
+            "team": "SAC",
+            "team_name": "Sacramento Kings",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-10-21T04:22Z",
+            "return_date": "2027-10-01",
+            "short_comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
+            "long_comment": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4594327",
+            "name": "Keegan Murray",
+            "team": "SAC",
+            "team_name": "Sacramento Kings",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-19T22:22Z",
+            "return_date": "2026-12-21",
+            "short_comment": "Murray (ankle) has been ruled out for Sunday's game against the Heat.",
+            "long_comment": "Murray will sit out for the third time in four games as he continues to deal with a left ankle injury. Precious Achiuwa will likely have another opportunity to work with the starting unit as a result.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910153",
+          "date": "2026-12-20T23:00Z",
+          "home_team": "MIA",
+          "away_team": "SAC",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-20T15:42:19.760072+00:00"
+}

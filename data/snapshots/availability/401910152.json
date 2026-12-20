@@ -1,0 +1,130 @@
+{
+  "game_id": "401910152",
+  "game_date": "2026-12-20T23:00Z",
+  "home_team": "CLE",
+  "away_team": "UTAH",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-20T15:42:19.760072+00:00",
+      "minutes_to_tipoff": 437.7,
+      "injuries": [
+        {
+          "athlete_id": "5106268",
+          "name": "Nae'Qwan Tomlin",
+          "team": "CLE",
+          "team_name": "Cleveland Cavaliers",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-14T22:05Z",
+          "return_date": "2027-01-06",
+          "short_comment": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
+          "long_comment": "Tomlin has yet to make his season debut while recovering from a lower-back stress reaction. He should be considered week-to-week until the Cavaliers provide an official update on his progress.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4432811",
+          "name": "Josh Green",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-05T21:34Z",
+          "return_date": "2026-12-23",
+          "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+          "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5041955",
+          "name": "Darryn Peterson",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-15T17:32Z",
+          "return_date": "2026-12-23",
+          "short_comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+          "long_comment": "Peterson suffered the groin injury after logging 10 minutes in Monday's loss to Minnesota, and he's set to miss at least the next three games. This is a significant blow to a Utah team that just got Jaren Jackson and Lauri Markkanen back from their respective injuries. With Peterson sidelined, Brice Sensabaugh, Svi Mykhailiuk and Cam Thomas could see increased playing time.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910152",
+        "date": "2026-12-20T23:00Z",
+        "home_team": "CLE",
+        "away_team": "UTA",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "5106268",
+            "name": "Nae'Qwan Tomlin",
+            "team": "CLE",
+            "team_name": "Cleveland Cavaliers",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-14T22:05Z",
+            "return_date": "2027-01-06",
+            "short_comment": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
+            "long_comment": "Tomlin has yet to make his season debut while recovering from a lower-back stress reaction. He should be considered week-to-week until the Cavaliers provide an official update on his progress.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4432811",
+            "name": "Josh Green",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-05T21:34Z",
+            "return_date": "2026-12-23",
+            "short_comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+            "long_comment": "Green sprained his ankle during Tuesday's game against Golden State, and he won't be returning to the court anytime in the immediate future. Brice Sensabaugh, Josh Okogie and Cam Thomas will all be candidates for increased minutes while Green is sidelined.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5041955",
+            "name": "Darryn Peterson",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-15T17:32Z",
+            "return_date": "2026-12-23",
+            "short_comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+            "long_comment": "Peterson suffered the groin injury after logging 10 minutes in Monday's loss to Minnesota, and he's set to miss at least the next three games. This is a significant blow to a Utah team that just got Jaren Jackson and Lauri Markkanen back from their respective injuries. With Peterson sidelined, Brice Sensabaugh, Svi Mykhailiuk and Cam Thomas could see increased playing time.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910152",
+          "date": "2026-12-20T23:00Z",
+          "home_team": "CLE",
+          "away_team": "UTA",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-20T15:42:19.760072+00:00"
+}
