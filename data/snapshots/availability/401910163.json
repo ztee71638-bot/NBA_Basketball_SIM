@@ -1,0 +1,190 @@
+{
+  "game_id": "401910163",
+  "game_date": "2026-12-22T00:30Z",
+  "home_team": "MIA",
+  "away_team": "CHI",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-21T18:14:57.555273+00:00",
+      "minutes_to_tipoff": 375.0,
+      "injuries": [
+        {
+          "athlete_id": "4278067",
+          "name": "Nic Claxton",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "C",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Right",
+          "date": "2026-12-20T22:13Z",
+          "return_date": "2026-12-21",
+          "short_comment": "Claxton is probable for Monday's game against the Heat due to right groin soreness.",
+          "long_comment": "Claxton is likely to suit up Monday despite soreness in his right adductor. He is expected to maintain a sizable role due to Jalen Smith (calf) being ruled out.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4397189",
+          "name": "Jalen Smith",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-20T22:12Z",
+          "return_date": "2026-12-23",
+          "short_comment": "Smith (calf) has been ruled out for Monday's game at Miami.",
+          "long_comment": "Smith has been diagnosed with a left calf strain after missing Saturday's loss to Dallas with calf soreness. For now, he can be considered highly questionable for Wednesday's rematch at Miami. With Smith sidelined, Nic Claxton (groin), who is listed as probable, and Zach Collins are candidates for increased burn.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5095151",
+          "name": "Caleb Wilson",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-16T22:07Z",
+          "return_date": "2027-01-02",
+          "short_comment": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",
+          "long_comment": "Wilson joined the G League Bulls for practice Wednesday and is ramping up his on-court work ahead of a return to game action. Until he's cleared to return for the parent club, Noa Essengue and Patrick Williams will likely continue seeing increased minutes.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5242496",
+          "name": "Noa Essengue",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Left",
+          "date": "2026-12-20T22:23Z",
+          "return_date": "2026-12-21",
+          "short_comment": "Essengue (pelvis) is listed as questionable for Monday's game against Miami.",
+          "long_comment": "Essengue has been dealing with a neck issue. However, a pelvic contusion could keep him off the floor for a third consecutive contest. If the 20-year-old can't suit up versus the Heat, Patrick Williams is expected to remain more involved.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3059319",
+          "name": "Andrew Wiggins",
+          "team": "MIA",
+          "team_name": "Miami Heat",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-21T15:22Z",
+          "return_date": "2026-12-21",
+          "short_comment": "Wiggins (back) has been ruled out for Sunday's game against the Kings.",
+          "long_comment": "Wiggins was a late addition to the injury report due to back spasms and will miss the front end of this back-to-back set. With the veteran forward out, Myron Gardner and Tim Hardaway are candidates for increased minutes.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910163",
+        "date": "2026-12-22T00:30Z",
+        "home_team": "MIA",
+        "away_team": "CHI",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4278067",
+            "name": "Nic Claxton",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "C",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Right",
+            "date": "2026-12-20T22:13Z",
+            "return_date": "2026-12-21",
+            "short_comment": "Claxton is probable for Monday's game against the Heat due to right groin soreness.",
+            "long_comment": "Claxton is likely to suit up Monday despite soreness in his right adductor. He is expected to maintain a sizable role due to Jalen Smith (calf) being ruled out.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4397189",
+            "name": "Jalen Smith",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-20T22:12Z",
+            "return_date": "2026-12-23",
+            "short_comment": "Smith (calf) has been ruled out for Monday's game at Miami.",
+            "long_comment": "Smith has been diagnosed with a left calf strain after missing Saturday's loss to Dallas with calf soreness. For now, he can be considered highly questionable for Wednesday's rematch at Miami. With Smith sidelined, Nic Claxton (groin), who is listed as probable, and Zach Collins are candidates for increased burn.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5095151",
+            "name": "Caleb Wilson",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-16T22:07Z",
+            "return_date": "2027-01-02",
+            "short_comment": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",
+            "long_comment": "Wilson joined the G League Bulls for practice Wednesday and is ramping up his on-court work ahead of a return to game action. Until he's cleared to return for the parent club, Noa Essengue and Patrick Williams will likely continue seeing increased minutes.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5242496",
+            "name": "Noa Essengue",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Left",
+            "date": "2026-12-20T22:23Z",
+            "return_date": "2026-12-21",
+            "short_comment": "Essengue (pelvis) is listed as questionable for Monday's game against Miami.",
+            "long_comment": "Essengue has been dealing with a neck issue. However, a pelvic contusion could keep him off the floor for a third consecutive contest. If the 20-year-old can't suit up versus the Heat, Patrick Williams is expected to remain more involved.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3059319",
+            "name": "Andrew Wiggins",
+            "team": "MIA",
+            "team_name": "Miami Heat",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-21T15:22Z",
+            "return_date": "2026-12-21",
+            "short_comment": "Wiggins (back) has been ruled out for Sunday's game against the Kings.",
+            "long_comment": "Wiggins was a late addition to the injury report due to back spasms and will miss the front end of this back-to-back set. With the veteran forward out, Myron Gardner and Tim Hardaway are candidates for increased minutes.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910163",
+          "date": "2026-12-22T00:30Z",
+          "home_team": "MIA",
+          "away_team": "CHI",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-21T18:14:57.555273+00:00"
+}
