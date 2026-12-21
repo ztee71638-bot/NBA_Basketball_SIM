@@ -1334,7 +1334,265 @@
         }
       ],
       "signature": "[{\"market_id\":\"7651698\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.38\\\", \\\"0.62\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Cavaliers\\\"]\",\"question\":\"Knicks vs. Cavaliers\"}]"
+    },
+    {
+      "captured_at": "2026-12-21T01:53:19.115984+00:00",
+      "markets": [
+        {
+          "market_id": "7651698",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Cavaliers",
+          "slug": "nba-nyk-cle-2026-12-21",
+          "outcomes": "[\"Knicks\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 36665.612789,
+          "liquidity": "20001.46558661",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955437",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-2.5)",
+          "slug": "nba-nyk-cle-2026-12-21-spread-home-2pt5",
+          "outcomes": "[\"Cavaliers\", \"Knicks\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955445",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-1.5)",
+          "slug": "nba-nyk-cle-2026-12-21-spread-home-1pt5",
+          "outcomes": "[\"Cavaliers\", \"Knicks\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955447",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-3.5)",
+          "slug": "nba-nyk-cle-2026-12-21-spread-home-3pt5",
+          "outcomes": "[\"Cavaliers\", \"Knicks\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955449",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-4.5)",
+          "slug": "nba-nyk-cle-2026-12-21-spread-home-4pt5",
+          "outcomes": "[\"Cavaliers\", \"Knicks\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955451",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-5.5)",
+          "slug": "nba-nyk-cle-2026-12-21-spread-home-5pt5",
+          "outcomes": "[\"Cavaliers\", \"Knicks\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955453",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-1.5)",
+          "slug": "nba-nyk-cle-2026-12-21-spread-away-1pt5",
+          "outcomes": "[\"Knicks\", \"Cavaliers\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955455",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-6.5)",
+          "slug": "nba-nyk-cle-2026-12-21-spread-home-6pt5",
+          "outcomes": "[\"Cavaliers\", \"Knicks\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955457",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-2.5)",
+          "slug": "nba-nyk-cle-2026-12-21-spread-away-2pt5",
+          "outcomes": "[\"Knicks\", \"Cavaliers\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955459",
+          "market_type": "spread",
+          "question": "Spread: Cavaliers (-7.5)",
+          "slug": "nba-nyk-cle-2026-12-21-spread-home-7pt5",
+          "outcomes": "[\"Cavaliers\", \"Knicks\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955461",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-3.5)",
+          "slug": "nba-nyk-cle-2026-12-21-spread-away-3pt5",
+          "outcomes": "[\"Knicks\", \"Cavaliers\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955439",
+          "market_type": "total",
+          "question": "Knicks vs. Cavaliers: O/U 219.5",
+          "slug": "nba-nyk-cle-2026-12-21-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955446",
+          "market_type": "total",
+          "question": "Knicks vs. Cavaliers: O/U 217.5",
+          "slug": "nba-nyk-cle-2026-12-21-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955448",
+          "market_type": "total",
+          "question": "Knicks vs. Cavaliers: O/U 221.5",
+          "slug": "nba-nyk-cle-2026-12-21-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955450",
+          "market_type": "total",
+          "question": "Knicks vs. Cavaliers: O/U 215.5",
+          "slug": "nba-nyk-cle-2026-12-21-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955452",
+          "market_type": "total",
+          "question": "Knicks vs. Cavaliers: O/U 223.5",
+          "slug": "nba-nyk-cle-2026-12-21-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955454",
+          "market_type": "total",
+          "question": "Knicks vs. Cavaliers: O/U 213.5",
+          "slug": "nba-nyk-cle-2026-12-21-total-213pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955456",
+          "market_type": "total",
+          "question": "Knicks vs. Cavaliers: O/U 225.5",
+          "slug": "nba-nyk-cle-2026-12-21-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955458",
+          "market_type": "total",
+          "question": "Knicks vs. Cavaliers: O/U 211.5",
+          "slug": "nba-nyk-cle-2026-12-21-total-211pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955460",
+          "market_type": "total",
+          "question": "Knicks vs. Cavaliers: O/U 227.5",
+          "slug": "nba-nyk-cle-2026-12-21-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        },
+        {
+          "market_id": "7955462",
+          "market_type": "total",
+          "question": "Knicks vs. Cavaliers: O/U 209.5",
+          "slug": "nba-nyk-cle-2026-12-21-total-209pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": null,
+          "volume_24h": null,
+          "liquidity": "0",
+          "end_date": "2026-12-22T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-cle-2026-12-21"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7651698\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Cavaliers\\\"]\",\"question\":\"Knicks vs. Cavaliers\"},{\"market_id\":\"7955437\",\"market_type\":\"spread\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Cavaliers (-2.5)\"},{\"market_id\":\"7955445\",\"market_type\":\"spread\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Cavaliers (-1.5)\"},{\"market_id\":\"7955447\",\"market_type\":\"spread\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Cavaliers (-3.5)\"},{\"market_id\":\"7955449\",\"market_type\":\"spread\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Cavaliers (-4.5)\"},{\"market_id\":\"7955451\",\"market_type\":\"spread\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Cavaliers (-5.5)\"},{\"market_id\":\"7955453\",\"market_type\":\"spread\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Knicks\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Knicks (-1.5)\"},{\"market_id\":\"7955455\",\"market_type\":\"spread\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Cavaliers (-6.5)\"},{\"market_id\":\"7955457\",\"market_type\":\"spread\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Knicks\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Knicks (-2.5)\"},{\"market_id\":\"7955459\",\"market_type\":\"spread\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Cavaliers (-7.5)\"},{\"market_id\":\"7955461\",\"market_type\":\"spread\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Knicks\\\", \\\"Cavaliers\\\"]\",\"question\":\"Spread: Knicks (-3.5)\"},{\"market_id\":\"7955439\",\"market_type\":\"total\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Cavaliers: O/U 219.5\"},{\"market_id\":\"7955446\",\"market_type\":\"total\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Cavaliers: O/U 217.5\"},{\"market_id\":\"7955448\",\"market_type\":\"total\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Cavaliers: O/U 221.5\"},{\"market_id\":\"7955450\",\"market_type\":\"total\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Cavaliers: O/U 215.5\"},{\"market_id\":\"7955452\",\"market_type\":\"total\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Cavaliers: O/U 223.5\"},{\"market_id\":\"7955454\",\"market_type\":\"total\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Cavaliers: O/U 213.5\"},{\"market_id\":\"7955456\",\"market_type\":\"total\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Cavaliers: O/U 225.5\"},{\"market_id\":\"7955458\",\"market_type\":\"total\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Cavaliers: O/U 211.5\"},{\"market_id\":\"7955460\",\"market_type\":\"total\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Cavaliers: O/U 227.5\"},{\"market_id\":\"7955462\",\"market_type\":\"total\",\"outcome_prices\":null,\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Cavaliers: O/U 209.5\"}]"
     }
   ],
-  "last_updated": "2026-12-20T22:52:46.818155+00:00"
+  "last_updated": "2026-12-21T01:53:19.115984+00:00"
 }

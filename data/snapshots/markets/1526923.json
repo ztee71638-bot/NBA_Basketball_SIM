@@ -866,7 +866,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7674170\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Thunder\\\"]\",\"question\":\"Pistons vs. Thunder\"}]"
+    },
+    {
+      "captured_at": "2026-12-21T01:53:19.115984+00:00",
+      "markets": [
+        {
+          "market_id": "7674170",
+          "market_type": "moneyline",
+          "question": "Pistons vs. Thunder",
+          "slug": "nba-det-okc-2026-12-22",
+          "outcomes": "[\"Pistons\", \"Thunder\"]",
+          "outcome_prices": "[\"0.43\", \"0.57\"]",
+          "volume_24h": 516.959136,
+          "liquidity": "22857.939",
+          "end_date": "2026-12-23T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-okc-2026-12-22"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7674170\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Thunder\\\"]\",\"question\":\"Pistons vs. Thunder\"}]"
     }
   ],
-  "last_updated": "2026-12-20T22:52:46.818155+00:00"
+  "last_updated": "2026-12-21T01:53:19.115984+00:00"
 }
