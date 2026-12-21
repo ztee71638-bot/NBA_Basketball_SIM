@@ -1586,7 +1586,241 @@
         }
       ],
       "signature": "[{\"market_id\":\"7651732\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.725\\\", \\\"0.275\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Clippers\\\"]\",\"question\":\"Nuggets vs. Clippers\"}]"
+    },
+    {
+      "captured_at": "2026-12-21T08:32:26.181128+00:00",
+      "markets": [
+        {
+          "market_id": "7651732",
+          "market_type": "moneyline",
+          "question": "Nuggets vs. Clippers",
+          "slug": "nba-den-lac-2026-12-21",
+          "outcomes": "[\"Nuggets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.765\", \"0.235\"]",
+          "volume_24h": 2307.902888,
+          "liquidity": "28203.029599",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956870",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-9.5)",
+          "slug": "nba-den-lac-2026-12-21-spread-away-9pt5",
+          "outcomes": "[\"Nuggets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 31.525186,
+          "liquidity": "22154.5035",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956883",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-8.5)",
+          "slug": "nba-den-lac-2026-12-21-spread-away-8pt5",
+          "outcomes": "[\"Nuggets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": 302.12309,
+          "liquidity": "21802.0294",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956889",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-11.5)",
+          "slug": "nba-den-lac-2026-12-21-spread-away-11pt5",
+          "outcomes": "[\"Nuggets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 13.918033,
+          "liquidity": "21235.5735",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956901",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-12.5)",
+          "slug": "nba-den-lac-2026-12-21-spread-away-12pt5",
+          "outcomes": "[\"Nuggets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.38\", \"0.62\"]",
+          "volume_24h": 5,
+          "liquidity": "21065.6068",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956907",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-6.5)",
+          "slug": "nba-den-lac-2026-12-21-spread-away-6pt5",
+          "outcomes": "[\"Nuggets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.58\", \"0.42\"]",
+          "volume_24h": 45.326361,
+          "liquidity": "21790.1584",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956913",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-13.5)",
+          "slug": "nba-den-lac-2026-12-21-spread-away-13pt5",
+          "outcomes": "[\"Nuggets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.35\", \"0.65\"]",
+          "volume_24h": 5,
+          "liquidity": "20937.4939",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956919",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-5.5)",
+          "slug": "nba-den-lac-2026-12-21-spread-away-5pt5",
+          "outcomes": "[\"Nuggets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.605\", \"0.395\"]",
+          "volume_24h": 25.2,
+          "liquidity": "21160.9134",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956925",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-14.5)",
+          "slug": "nba-den-lac-2026-12-21-spread-away-14pt5",
+          "outcomes": "[\"Nuggets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.32\", \"0.68\"]",
+          "volume_24h": 5,
+          "liquidity": "20941.765",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956949",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-17.5)",
+          "slug": "nba-den-lac-2026-12-21-spread-away-17pt5",
+          "outcomes": "[\"Nuggets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.255\", \"0.745\"]",
+          "volume_24h": 5,
+          "liquidity": "20263.923",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7957042",
+          "market_type": "spread",
+          "question": "Spread: Nuggets (-35.5)",
+          "slug": "nba-den-lac-2026-12-21-spread-away-35pt5",
+          "outcomes": "[\"Nuggets\", \"Clippers\"]",
+          "outcome_prices": "[\"0.04\", \"0.96\"]",
+          "volume_24h": 1.01109,
+          "liquidity": "14300.30023",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956871",
+          "market_type": "total",
+          "question": "Nuggets vs. Clippers: O/U 229.5",
+          "slug": "nba-den-lac-2026-12-21-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 1825.334704,
+          "liquidity": "22909.7601",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956879",
+          "market_type": "total",
+          "question": "Nuggets vs. Clippers: O/U 227.5",
+          "slug": "nba-den-lac-2026-12-21-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 40.353914,
+          "liquidity": "22335.5583",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956886",
+          "market_type": "total",
+          "question": "Nuggets vs. Clippers: O/U 231.5",
+          "slug": "nba-den-lac-2026-12-21-total-231pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 561.570128,
+          "liquidity": "25402.0616",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956892",
+          "market_type": "total",
+          "question": "Nuggets vs. Clippers: O/U 225.5",
+          "slug": "nba-den-lac-2026-12-21-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.62\", \"0.38\"]",
+          "volume_24h": 137,
+          "liquidity": "21686.2504",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956898",
+          "market_type": "total",
+          "question": "Nuggets vs. Clippers: O/U 233.5",
+          "slug": "nba-den-lac-2026-12-21-total-233pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.43\", \"0.57\"]",
+          "volume_24h": 70.581396,
+          "liquidity": "22263.6397",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956916",
+          "market_type": "total",
+          "question": "Nuggets vs. Clippers: O/U 221.5",
+          "slug": "nba-den-lac-2026-12-21-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.705\", \"0.295\"]",
+          "volume_24h": 7.214286,
+          "liquidity": "20946.4029",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7956940",
+          "market_type": "total",
+          "question": "Nuggets vs. Clippers: O/U 217.5",
+          "slug": "nba-den-lac-2026-12-21-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.78\", \"0.22\"]",
+          "volume_24h": 46,
+          "liquidity": "20051.9424",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        },
+        {
+          "market_id": "7957038",
+          "market_type": "total",
+          "question": "Nuggets vs. Clippers: O/U 257.5",
+          "slug": "nba-den-lac-2026-12-21-total-257pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.065\", \"0.935\"]",
+          "volume_24h": 10.319133,
+          "liquidity": "13804.4737",
+          "end_date": "2026-12-22T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-lac-2026-12-21"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7651732\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.765\\\", \\\"0.235\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Clippers\\\"]\",\"question\":\"Nuggets vs. Clippers\"},{\"market_id\":\"7956870\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Nuggets (-9.5)\"},{\"market_id\":\"7956883\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Nuggets (-8.5)\"},{\"market_id\":\"7956889\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Nuggets (-11.5)\"},{\"market_id\":\"7956901\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.38\\\", \\\"0.62\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Nuggets (-12.5)\"},{\"market_id\":\"7956907\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Nuggets (-6.5)\"},{\"market_id\":\"7956913\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Nuggets (-13.5)\"},{\"market_id\":\"7956919\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.605\\\", \\\"0.395\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Nuggets (-5.5)\"},{\"market_id\":\"7956925\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Nuggets (-14.5)\"},{\"market_id\":\"7956949\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Nuggets (-17.5)\"},{\"market_id\":\"7957042\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.04\\\", \\\"0.96\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Nuggets (-35.5)\"},{\"market_id\":\"7956871\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Clippers: O/U 229.5\"},{\"market_id\":\"7956879\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Clippers: O/U 227.5\"},{\"market_id\":\"7956886\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Clippers: O/U 231.5\"},{\"market_id\":\"7956892\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.62\\\", \\\"0.38\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Clippers: O/U 225.5\"},{\"market_id\":\"7956898\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Clippers: O/U 233.5\"},{\"market_id\":\"7956916\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.705\\\", \\\"0.295\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Clippers: O/U 221.5\"},{\"market_id\":\"7956940\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.78\\\", \\\"0.22\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Clippers: O/U 217.5\"},{\"market_id\":\"7957038\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Clippers: O/U 257.5\"}]"
     }
   ],
-  "last_updated": "2026-12-21T01:53:19.115984+00:00"
+  "last_updated": "2026-12-21T08:32:26.181128+00:00"
 }
