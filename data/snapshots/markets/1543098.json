@@ -1688,7 +1688,49 @@
         }
       ],
       "signature": "[{\"market_id\":\"7739331\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Knicks\\\"]\",\"question\":\"Spurs vs. Knicks\"},{\"market_id\":\"7978288\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.49\\\", \\\"0.51\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Spurs (-3.5)\"}]"
+    },
+    {
+      "captured_at": "2026-12-22T20:54:14.399038+00:00",
+      "markets": [
+        {
+          "market_id": "7739331",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Knicks",
+          "slug": "nba-sas-nyk-2026-12-25",
+          "outcomes": "[\"Spurs\", \"Knicks\"]",
+          "outcome_prices": "[\"0.615\", \"0.385\"]",
+          "volume_24h": 3737.563433,
+          "liquidity": "22554.28957144",
+          "end_date": "2026-12-25T17:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-nyk-2026-12-25"
+        },
+        {
+          "market_id": "7978288",
+          "market_type": "spread",
+          "question": "Spread: Spurs (-3.5)",
+          "slug": "nba-sas-nyk-2026-12-25-spread-away-3pt5",
+          "outcomes": "[\"Spurs\", \"Knicks\"]",
+          "outcome_prices": "[\"0.47\", \"0.53\"]",
+          "volume_24h": 5,
+          "liquidity": "17141.9325",
+          "end_date": "2026-12-25T17:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-nyk-2026-12-25"
+        },
+        {
+          "market_id": "7978276",
+          "market_type": "total",
+          "question": "Spurs vs. Knicks: O/U 216.5",
+          "slug": "nba-sas-nyk-2026-12-25-total-216pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.43\", \"0.57\"]",
+          "volume_24h": 5,
+          "liquidity": "17154.7181",
+          "end_date": "2026-12-25T17:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-nyk-2026-12-25"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7739331\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Knicks\\\"]\",\"question\":\"Spurs vs. Knicks\"},{\"market_id\":\"7978288\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.47\\\", \\\"0.53\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Spurs (-3.5)\"},{\"market_id\":\"7978276\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Spurs vs. Knicks: O/U 216.5\"}]"
     }
   ],
-  "last_updated": "2026-12-22T15:15:09.542475+00:00"
+  "last_updated": "2026-12-22T20:54:14.399038+00:00"
 }

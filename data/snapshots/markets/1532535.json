@@ -722,7 +722,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7697932\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Pelicans\\\"]\",\"question\":\"Thunder vs. Pelicans\"}]"
+    },
+    {
+      "captured_at": "2026-12-22T20:54:14.399038+00:00",
+      "markets": [
+        {
+          "market_id": "7697932",
+          "market_type": "moneyline",
+          "question": "Thunder vs. Pelicans",
+          "slug": "nba-okc-nop-2026-12-23",
+          "outcomes": "[\"Thunder\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 8690.347994,
+          "liquidity": "32028.6702563",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697932\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Pelicans\\\"]\",\"question\":\"Thunder vs. Pelicans\"}]"
     }
   ],
-  "last_updated": "2026-12-22T15:15:09.542475+00:00"
+  "last_updated": "2026-12-22T20:54:14.399038+00:00"
 }
