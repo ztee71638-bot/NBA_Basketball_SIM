@@ -1,0 +1,26 @@
+{
+  "event_id": "1595313",
+  "event_title": "Celtics vs. Suns",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-22T07:22:54.654166+00:00",
+      "markets": [
+        {
+          "market_id": "7958261",
+          "market_type": "moneyline",
+          "question": "Celtics vs. Suns",
+          "slug": "nba-bos-phx-2027-01-04",
+          "outcomes": "[\"Celtics\", \"Suns\"]",
+          "outcome_prices": "[\"0.63\", \"0.37\"]",
+          "volume_24h": null,
+          "liquidity": "2492.5295",
+          "end_date": "2027-01-05T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-bos-phx-2027-01-04"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7958261\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.63\\\", \\\"0.37\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Suns\\\"]\",\"question\":\"Celtics vs. Suns\"}]"
+    }
+  ],
+  "last_updated": "2026-12-22T07:22:54.654166+00:00"
+}

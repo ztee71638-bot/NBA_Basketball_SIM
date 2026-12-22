@@ -1,0 +1,26 @@
+{
+  "event_id": "1600423",
+  "event_title": "Hawks vs. Hornets",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-22T07:22:54.654166+00:00",
+      "markets": [
+        {
+          "market_id": "7979049",
+          "market_type": "moneyline",
+          "question": "Hawks vs. Hornets",
+          "slug": "nba-atl-cha-2027-01-05",
+          "outcomes": "[\"Hawks\", \"Hornets\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": null,
+          "liquidity": "149.28",
+          "end_date": "2027-01-06T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-cha-2027-01-05"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7979049\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Hornets\\\"]\",\"question\":\"Hawks vs. Hornets\"}]"
+    }
+  ],
+  "last_updated": "2026-12-22T07:22:54.654166+00:00"
+}

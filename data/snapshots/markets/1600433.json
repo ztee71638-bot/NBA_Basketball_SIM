@@ -1,0 +1,26 @@
+{
+  "event_id": "1600433",
+  "event_title": "Pistons vs. Kings",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-22T07:22:54.654166+00:00",
+      "markets": [
+        {
+          "market_id": "7979088",
+          "market_type": "moneyline",
+          "question": "Pistons vs. Kings",
+          "slug": "nba-det-sac-2027-01-05",
+          "outcomes": "[\"Pistons\", \"Kings\"]",
+          "outcome_prices": "[\"0.685\", \"0.315\"]",
+          "volume_24h": null,
+          "liquidity": "154.46",
+          "end_date": "2027-01-06T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-sac-2027-01-05"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7979088\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.685\\\", \\\"0.315\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Kings\\\"]\",\"question\":\"Pistons vs. Kings\"}]"
+    }
+  ],
+  "last_updated": "2026-12-22T07:22:54.654166+00:00"
+}

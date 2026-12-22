@@ -1,0 +1,26 @@
+{
+  "event_id": "1595316",
+  "event_title": "Knicks vs. Trail Blazers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-22T07:22:54.654166+00:00",
+      "markets": [
+        {
+          "market_id": "7958274",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Trail Blazers",
+          "slug": "nba-nyk-por-2027-01-04",
+          "outcomes": "[\"Knicks\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.53\", \"0.47\"]",
+          "volume_24h": null,
+          "liquidity": "276.2066",
+          "end_date": "2027-01-05T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-por-2027-01-04"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7958274\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.53\\\", \\\"0.47\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Knicks vs. Trail Blazers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-22T07:22:54.654166+00:00"
+}

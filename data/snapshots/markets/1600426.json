@@ -1,0 +1,26 @@
+{
+  "event_id": "1600426",
+  "event_title": "Lakers vs. Wizards",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-22T07:22:54.654166+00:00",
+      "markets": [
+        {
+          "market_id": "7979062",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Wizards",
+          "slug": "nba-lal-was-2027-01-05",
+          "outcomes": "[\"Lakers\", \"Wizards\"]",
+          "outcome_prices": "[\"0.675\", \"0.325\"]",
+          "volume_24h": null,
+          "liquidity": "149.6",
+          "end_date": "2027-01-06T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-was-2027-01-05"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7979062\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.675\\\", \\\"0.325\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Wizards\\\"]\",\"question\":\"Lakers vs. Wizards\"}]"
+    }
+  ],
+  "last_updated": "2026-12-22T07:22:54.654166+00:00"
+}
