@@ -1172,7 +1172,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7674162\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Wizards\\\"]\",\"question\":\"Raptors vs. Wizards\"}]"
+    },
+    {
+      "captured_at": "2026-12-22T00:47:46.787317+00:00",
+      "markets": [
+        {
+          "market_id": "7674162",
+          "market_type": "moneyline",
+          "question": "Raptors vs. Wizards",
+          "slug": "nba-tor-was-2026-12-22",
+          "outcomes": "[\"Raptors\", \"Wizards\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 2900.73985,
+          "liquidity": "32381.8748",
+          "end_date": "2026-12-23T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-was-2026-12-22"
+        },
+        {
+          "market_id": "7971313",
+          "market_type": "total",
+          "question": "Raptors vs. Wizards: O/U 218.5",
+          "slug": "nba-tor-was-2026-12-22-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 442.56,
+          "liquidity": "9608.3807",
+          "end_date": "2026-12-23T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-was-2026-12-22"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7674162\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Wizards\\\"]\",\"question\":\"Raptors vs. Wizards\"},{\"market_id\":\"7971313\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Wizards: O/U 218.5\"}]"
     }
   ],
-  "last_updated": "2026-12-21T08:32:26.181128+00:00"
+  "last_updated": "2026-12-22T00:47:46.787317+00:00"
 }
