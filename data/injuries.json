@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T07:17:03.760208+00:00",
+  "last_updated": "2026-12-23T15:05:36.243622+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -393,6 +393,36 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "3213",
+      "name": "Al Horford",
+      "team": "GS",
+      "team_name": "Golden State Warriors",
+      "position": "C",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-23T15:01Z",
+      "return_date": "2026-12-23",
+      "short_comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
+      "long_comment": "The veteran big man is sitting out the first half of this back-to-back set. Charles Bassey is likely to play through an illness and play a significant role at center.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "3975",
+      "name": "Stephen Curry",
+      "team": "GS",
+      "team_name": "Golden State Warriors",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Right",
+      "date": "2026-12-23T15:01Z",
+      "return_date": "2026-12-23",
+      "short_comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+      "long_comment": "With Curry unavailable after entering the day as questionable with an elbow issue, the Warriors will be without their lead guard Tuesday. His absence should open up extra backcourt minutes and usage for De'Anthony Melton (knee), if available, and Brandon Williams.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4066436",
       "name": "De'Anthony Melton",
       "team": "GS",
@@ -408,21 +438,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "3213",
-      "name": "Al Horford",
-      "team": "GS",
-      "team_name": "Golden State Warriors",
-      "position": "C",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": null,
-      "date": "2026-12-22T20:24Z",
-      "return_date": "2026-12-23",
-      "short_comment": "Horford (back) is out for Tuesday's game against the Mavericks.",
-      "long_comment": "The veteran big man is sitting out the first half of this back-to-back set. Charles Bassey is likely to play through an illness and play a significant role at center.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "6589",
       "name": "Draymond Green",
       "team": "GS",
@@ -435,21 +450,6 @@
       "return_date": "2026-12-23",
       "short_comment": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
       "long_comment": "The veteran big man is sitting out the front end of this back-to-back set. Charles Bassey is expected to play through an illness and handle a significant role at center.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3975",
-      "name": "Stephen Curry",
-      "team": "GS",
-      "team_name": "Golden State Warriors",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Right",
-      "date": "2026-12-22T20:21Z",
-      "return_date": "2026-12-23",
-      "short_comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
-      "long_comment": "With Curry unavailable after entering the day as questionable with an elbow issue, the Warriors will be without their lead guard Tuesday. His absence should open up extra backcourt minutes and usage for De'Anthony Melton (knee), if available, and Brandon Williams.",
       "source": "ESPN"
     },
     {
@@ -1103,10 +1103,10 @@
       "team": "OKC",
       "team_name": "Oklahoma City Thunder",
       "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
       "side": null,
-      "date": "2026-12-22T23:17Z",
+      "date": "2026-12-23T15:01Z",
       "return_date": "2026-12-23",
       "short_comment": "Williams (back) is out for Tuesday's game against the Pistons.",
       "long_comment": "This will be Williams' second straight game on the sidelines, which should result in more minutes for Kenrich Williams and Aday Mara. For now, Williams should be considered questionable for Wednesday's game in New Orleans.",

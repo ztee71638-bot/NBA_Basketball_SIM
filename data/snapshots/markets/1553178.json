@@ -506,7 +506,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7788185\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.64\\\", \\\"0.36\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Clippers\\\"]\",\"question\":\"76ers vs. Clippers\"}]"
+    },
+    {
+      "captured_at": "2026-12-23T15:05:36.245101+00:00",
+      "markets": [
+        {
+          "market_id": "7788185",
+          "market_type": "moneyline",
+          "question": "76ers vs. Clippers",
+          "slug": "nba-phi-lac-2026-12-27",
+          "outcomes": "[\"76ers\", \"Clippers\"]",
+          "outcome_prices": "[\"0.705\", \"0.295\"]",
+          "volume_24h": 90,
+          "liquidity": "10424.6749",
+          "end_date": "2026-12-28T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-lac-2026-12-27"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7788185\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.705\\\", \\\"0.295\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Clippers\\\"]\",\"question\":\"76ers vs. Clippers\"}]"
     }
   ],
-  "last_updated": "2026-12-23T01:06:57.225020+00:00"
+  "last_updated": "2026-12-23T15:05:36.245101+00:00"
 }
