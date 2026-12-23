@@ -740,7 +740,253 @@
         }
       ],
       "signature": "[{\"market_id\":\"7697927\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Grizzlies\\\"]\",\"question\":\"Raptors vs. Grizzlies\"}]"
+    },
+    {
+      "captured_at": "2026-12-23T07:17:03.761934+00:00",
+      "markets": [
+        {
+          "market_id": "7697927",
+          "market_type": "moneyline",
+          "question": "Raptors vs. Grizzlies",
+          "slug": "nba-tor-mem-2026-12-23",
+          "outcomes": "[\"Raptors\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.305\", \"0.695\"]",
+          "volume_24h": 11060.189586,
+          "liquidity": "49968.71891652",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998617",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-8.5)",
+          "slug": "nba-tor-mem-2026-12-23-spread-home-8pt5",
+          "outcomes": "[\"Grizzlies\", \"Raptors\"]",
+          "outcome_prices": "[\"0.43\", \"0.57\"]",
+          "volume_24h": 151.948972,
+          "liquidity": "22708.5116",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998619",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-7.5)",
+          "slug": "nba-tor-mem-2026-12-23-spread-home-7pt5",
+          "outcomes": "[\"Grizzlies\", \"Raptors\"]",
+          "outcome_prices": "[\"0.48\", \"0.52\"]",
+          "volume_24h": 335.454546,
+          "liquidity": "22680.2916",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998621",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-9.5)",
+          "slug": "nba-tor-mem-2026-12-23-spread-home-9pt5",
+          "outcomes": "[\"Grizzlies\", \"Raptors\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 183.042293,
+          "liquidity": "21104.6755",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998623",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-6.5)",
+          "slug": "nba-tor-mem-2026-12-23-spread-home-6pt5",
+          "outcomes": "[\"Grizzlies\", \"Raptors\"]",
+          "outcome_prices": "[\"0.51\", \"0.49\"]",
+          "volume_24h": 385.702646,
+          "liquidity": "22606.2183",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998625",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-10.5)",
+          "slug": "nba-tor-mem-2026-12-23-spread-home-10pt5",
+          "outcomes": "[\"Grizzlies\", \"Raptors\"]",
+          "outcome_prices": "[\"0.365\", \"0.635\"]",
+          "volume_24h": 69.373797,
+          "liquidity": "20926.2634",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998629",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-11.5)",
+          "slug": "nba-tor-mem-2026-12-23-spread-home-11pt5",
+          "outcomes": "[\"Grizzlies\", \"Raptors\"]",
+          "outcome_prices": "[\"0.34\", \"0.66\"]",
+          "volume_24h": 153.264852,
+          "liquidity": "19409.6413",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998637",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-13.5)",
+          "slug": "nba-tor-mem-2026-12-23-spread-home-13pt5",
+          "outcomes": "[\"Grizzlies\", \"Raptors\"]",
+          "outcome_prices": "[\"0.29\", \"0.71\"]",
+          "volume_24h": 5,
+          "liquidity": "17019.479",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998643",
+          "market_type": "spread",
+          "question": "Spread: Grizzlies (-16.5)",
+          "slug": "nba-tor-mem-2026-12-23-spread-home-16pt5",
+          "outcomes": "[\"Grizzlies\", \"Raptors\"]",
+          "outcome_prices": "[\"0.215\", \"0.785\"]",
+          "volume_24h": 5,
+          "liquidity": "19055.2339",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998618",
+          "market_type": "total",
+          "question": "Raptors vs. Grizzlies: O/U 223.5",
+          "slug": "nba-tor-mem-2026-12-23-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.335\", \"0.665\"]",
+          "volume_24h": 39,
+          "liquidity": "21682.9094",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998624",
+          "market_type": "total",
+          "question": "Raptors vs. Grizzlies: O/U 219.5",
+          "slug": "nba-tor-mem-2026-12-23-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.42\", \"0.58\"]",
+          "volume_24h": 165,
+          "liquidity": "23200.6186",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998626",
+          "market_type": "total",
+          "question": "Raptors vs. Grizzlies: O/U 227.5",
+          "slug": "nba-tor-mem-2026-12-23-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.265\", \"0.735\"]",
+          "volume_24h": 11,
+          "liquidity": "21888.6747",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998628",
+          "market_type": "total",
+          "question": "Raptors vs. Grizzlies: O/U 217.5",
+          "slug": "nba-tor-mem-2026-12-23-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.48\", \"0.52\"]",
+          "volume_24h": 1320.681799,
+          "liquidity": "24903.7425",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998630",
+          "market_type": "total",
+          "question": "Raptors vs. Grizzlies: O/U 229.5",
+          "slug": "nba-tor-mem-2026-12-23-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.225\", \"0.775\"]",
+          "volume_24h": 88,
+          "liquidity": "21409.3417",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998632",
+          "market_type": "total",
+          "question": "Raptors vs. Grizzlies: O/U 215.5",
+          "slug": "nba-tor-mem-2026-12-23-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 271.210993,
+          "liquidity": "24410.2392",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998636",
+          "market_type": "total",
+          "question": "Raptors vs. Grizzlies: O/U 213.5",
+          "slug": "nba-tor-mem-2026-12-23-total-213pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 188.236207,
+          "liquidity": "21921.1751",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998640",
+          "market_type": "total",
+          "question": "Raptors vs. Grizzlies: O/U 211.5",
+          "slug": "nba-tor-mem-2026-12-23-total-211pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.61\", \"0.39\"]",
+          "volume_24h": 5,
+          "liquidity": "21999.0397",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998644",
+          "market_type": "total",
+          "question": "Raptors vs. Grizzlies: O/U 209.5",
+          "slug": "nba-tor-mem-2026-12-23-total-209pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.655\", \"0.345\"]",
+          "volume_24h": 5,
+          "liquidity": "20584.3365",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "7998652",
+          "market_type": "total",
+          "question": "Raptors vs. Grizzlies: O/U 205.5",
+          "slug": "nba-tor-mem-2026-12-23-total-205pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.73\", \"0.27\"]",
+          "volume_24h": 62.17,
+          "liquidity": "20718.8037",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        },
+        {
+          "market_id": "8002785",
+          "market_type": "total",
+          "question": "Raptors vs. Grizzlies: O/U 216.5",
+          "slug": "nba-tor-mem-2026-12-23-total-216pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 130.166666,
+          "liquidity": "17675.9672",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-tor-mem-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697927\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Grizzlies\\\"]\",\"question\":\"Raptors vs. Grizzlies\"},{\"market_id\":\"7998617\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Grizzlies (-8.5)\"},{\"market_id\":\"7998619\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Grizzlies (-7.5)\"},{\"market_id\":\"7998621\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Grizzlies (-9.5)\"},{\"market_id\":\"7998623\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.51\\\", \\\"0.49\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Grizzlies (-6.5)\"},{\"market_id\":\"7998625\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Grizzlies (-10.5)\"},{\"market_id\":\"7998629\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.34\\\", \\\"0.66\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Grizzlies (-11.5)\"},{\"market_id\":\"7998637\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Grizzlies (-13.5)\"},{\"market_id\":\"7998643\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.215\\\", \\\"0.785\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Raptors\\\"]\",\"question\":\"Spread: Grizzlies (-16.5)\"},{\"market_id\":\"7998618\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Grizzlies: O/U 223.5\"},{\"market_id\":\"7998624\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.42\\\", \\\"0.58\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Grizzlies: O/U 219.5\"},{\"market_id\":\"7998626\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Grizzlies: O/U 227.5\"},{\"market_id\":\"7998628\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Grizzlies: O/U 217.5\"},{\"market_id\":\"7998630\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Grizzlies: O/U 229.5\"},{\"market_id\":\"7998632\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Grizzlies: O/U 215.5\"},{\"market_id\":\"7998636\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Grizzlies: O/U 213.5\"},{\"market_id\":\"7998640\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Grizzlies: O/U 211.5\"},{\"market_id\":\"7998644\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.655\\\", \\\"0.345\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Grizzlies: O/U 209.5\"},{\"market_id\":\"7998652\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.73\\\", \\\"0.27\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Grizzlies: O/U 205.5\"},{\"market_id\":\"8002785\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Raptors vs. Grizzlies: O/U 216.5\"}]"
     }
   ],
-  "last_updated": "2026-12-23T01:06:57.225020+00:00"
+  "last_updated": "2026-12-23T07:17:03.761934+00:00"
 }

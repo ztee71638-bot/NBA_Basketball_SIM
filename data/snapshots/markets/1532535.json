@@ -740,7 +740,145 @@
         }
       ],
       "signature": "[{\"market_id\":\"7697932\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Pelicans\\\"]\",\"question\":\"Thunder vs. Pelicans\"}]"
+    },
+    {
+      "captured_at": "2026-12-23T07:17:03.761934+00:00",
+      "markets": [
+        {
+          "market_id": "7697932",
+          "market_type": "moneyline",
+          "question": "Thunder vs. Pelicans",
+          "slug": "nba-okc-nop-2026-12-23",
+          "outcomes": "[\"Thunder\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 12043.371755,
+          "liquidity": "52157.85964735",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+        },
+        {
+          "market_id": "7999105",
+          "market_type": "spread",
+          "question": "Spread: Pelicans (-1.5)",
+          "slug": "nba-okc-nop-2026-12-23-spread-home-1pt5",
+          "outcomes": "[\"Pelicans\", \"Thunder\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 1514.402449,
+          "liquidity": "18207.3287",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+        },
+        {
+          "market_id": "7999244",
+          "market_type": "spread",
+          "question": "Spread: Thunder (-12.5)",
+          "slug": "nba-okc-nop-2026-12-23-spread-away-12pt5",
+          "outcomes": "[\"Thunder\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.185\", \"0.815\"]",
+          "volume_24h": 5,
+          "liquidity": "11163.3405",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+        },
+        {
+          "market_id": "7999108",
+          "market_type": "total",
+          "question": "Thunder vs. Pelicans: O/U 225.5",
+          "slug": "nba-okc-nop-2026-12-23-total-225pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 3187.980893,
+          "liquidity": "21687.81524464",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+        },
+        {
+          "market_id": "7999120",
+          "market_type": "total",
+          "question": "Thunder vs. Pelicans: O/U 223.5",
+          "slug": "nba-okc-nop-2026-12-23-total-223pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.59\", \"0.41\"]",
+          "volume_24h": 372.860351,
+          "liquidity": "20395.0078",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+        },
+        {
+          "market_id": "7999128",
+          "market_type": "total",
+          "question": "Thunder vs. Pelicans: O/U 227.5",
+          "slug": "nba-okc-nop-2026-12-23-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 489.72851,
+          "liquidity": "22341.5955",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+        },
+        {
+          "market_id": "7999144",
+          "market_type": "total",
+          "question": "Thunder vs. Pelicans: O/U 229.5",
+          "slug": "nba-okc-nop-2026-12-23-total-229pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 110.561703,
+          "liquidity": "20960.7784",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+        },
+        {
+          "market_id": "7999168",
+          "market_type": "total",
+          "question": "Thunder vs. Pelicans: O/U 217.5",
+          "slug": "nba-okc-nop-2026-12-23-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.725\", \"0.275\"]",
+          "volume_24h": 203.698629,
+          "liquidity": "17567.4676",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+        },
+        {
+          "market_id": "7999224",
+          "market_type": "total",
+          "question": "Thunder vs. Pelicans: O/U 239.5",
+          "slug": "nba-okc-nop-2026-12-23-total-239pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.27\", \"0.73\"]",
+          "volume_24h": 22,
+          "liquidity": "16993.4209",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+        },
+        {
+          "market_id": "7999240",
+          "market_type": "total",
+          "question": "Thunder vs. Pelicans: O/U 241.5",
+          "slug": "nba-okc-nop-2026-12-23-total-241pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.235\", \"0.765\"]",
+          "volume_24h": 269.4,
+          "liquidity": "17795.9726",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+        },
+        {
+          "market_id": "8002786",
+          "market_type": "total",
+          "question": "Thunder vs. Pelicans: O/U 226.5",
+          "slug": "nba-okc-nop-2026-12-23-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 231.877659,
+          "liquidity": "19174.7637402",
+          "end_date": "2026-12-24T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697932\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Pelicans\\\"]\",\"question\":\"Thunder vs. Pelicans\"},{\"market_id\":\"7999105\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Thunder\\\"]\",\"question\":\"Spread: Pelicans (-1.5)\"},{\"market_id\":\"7999244\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Thunder (-12.5)\"},{\"market_id\":\"7999108\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Pelicans: O/U 225.5\"},{\"market_id\":\"7999120\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Pelicans: O/U 223.5\"},{\"market_id\":\"7999128\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Pelicans: O/U 227.5\"},{\"market_id\":\"7999144\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Pelicans: O/U 229.5\"},{\"market_id\":\"7999168\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.725\\\", \\\"0.275\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Pelicans: O/U 217.5\"},{\"market_id\":\"7999224\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.27\\\", \\\"0.73\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Pelicans: O/U 239.5\"},{\"market_id\":\"7999240\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Pelicans: O/U 241.5\"},{\"market_id\":\"8002786\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Thunder vs. Pelicans: O/U 226.5\"}]"
     }
   ],
-  "last_updated": "2026-12-22T20:54:14.399038+00:00"
+  "last_updated": "2026-12-23T07:17:03.761934+00:00"
 }

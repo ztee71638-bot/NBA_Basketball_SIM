@@ -1694,7 +1694,49 @@
         }
       ],
       "signature": "[{\"market_id\":\"7739343\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.285\\\", \\\"0.715\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Lakers\\\"]\",\"question\":\"76ers vs. Lakers\"},{\"market_id\":\"7979414\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"76ers\\\"]\",\"question\":\"Spread: Lakers (-7.5)\"},{\"market_id\":\"7979428\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Lakers: O/U 224.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-23T07:17:03.761934+00:00",
+      "markets": [
+        {
+          "market_id": "7739343",
+          "market_type": "moneyline",
+          "question": "76ers vs. Lakers",
+          "slug": "nba-phi-lal-2026-12-25",
+          "outcomes": "[\"76ers\", \"Lakers\"]",
+          "outcome_prices": "[\"0.285\", \"0.715\"]",
+          "volume_24h": 2071.333864,
+          "liquidity": "19060.15244427",
+          "end_date": "2026-12-25T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-lal-2026-12-25"
+        },
+        {
+          "market_id": "7979414",
+          "market_type": "spread",
+          "question": "Spread: Lakers (-7.5)",
+          "slug": "nba-phi-lal-2026-12-25-spread-home-7pt5",
+          "outcomes": "[\"Lakers\", \"76ers\"]",
+          "outcome_prices": "[\"0.49\", \"0.51\"]",
+          "volume_24h": 138.829493,
+          "liquidity": "17324.4055",
+          "end_date": "2026-12-25T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-lal-2026-12-25"
+        },
+        {
+          "market_id": "7979428",
+          "market_type": "total",
+          "question": "76ers vs. Lakers: O/U 224.5",
+          "slug": "nba-phi-lal-2026-12-25-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 7.7,
+          "liquidity": "13511.066",
+          "end_date": "2026-12-25T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-lal-2026-12-25"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7739343\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.285\\\", \\\"0.715\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Lakers\\\"]\",\"question\":\"76ers vs. Lakers\"},{\"market_id\":\"7979414\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.49\\\", \\\"0.51\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"76ers\\\"]\",\"question\":\"Spread: Lakers (-7.5)\"},{\"market_id\":\"7979428\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Lakers: O/U 224.5\"}]"
     }
   ],
-  "last_updated": "2026-12-23T01:06:57.225020+00:00"
+  "last_updated": "2026-12-23T07:17:03.761934+00:00"
 }

@@ -776,7 +776,121 @@
         }
       ],
       "signature": "[{\"market_id\":\"7697940\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Suns\\\"]\",\"question\":\"Pacers vs. Suns\"}]"
+    },
+    {
+      "captured_at": "2026-12-23T07:17:03.761934+00:00",
+      "markets": [
+        {
+          "market_id": "7697940",
+          "market_type": "moneyline",
+          "question": "Pacers vs. Suns",
+          "slug": "nba-ind-phx-2026-12-23",
+          "outcomes": "[\"Pacers\", \"Suns\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 13406.097945,
+          "liquidity": "67484.03834886",
+          "end_date": "2026-12-24T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-phx-2026-12-23"
+        },
+        {
+          "market_id": "7994796",
+          "market_type": "spread",
+          "question": "Spread: Suns (-3.5)",
+          "slug": "nba-ind-phx-2026-12-23-spread-home-3pt5",
+          "outcomes": "[\"Suns\", \"Pacers\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 1070,
+          "liquidity": "42264.8294",
+          "end_date": "2026-12-24T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-phx-2026-12-23"
+        },
+        {
+          "market_id": "7994804",
+          "market_type": "spread",
+          "question": "Spread: Suns (-5.5)",
+          "slug": "nba-ind-phx-2026-12-23-spread-home-5pt5",
+          "outcomes": "[\"Suns\", \"Pacers\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 1332.254635,
+          "liquidity": "35062.6059",
+          "end_date": "2026-12-24T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-phx-2026-12-23"
+        },
+        {
+          "market_id": "7994872",
+          "market_type": "spread",
+          "question": "Spread: Suns (-18.5)",
+          "slug": "nba-ind-phx-2026-12-23-spread-home-18pt5",
+          "outcomes": "[\"Suns\", \"Pacers\"]",
+          "outcome_prices": "[\"0.13\", \"0.87\"]",
+          "volume_24h": 20.443304,
+          "liquidity": "19268.7517",
+          "end_date": "2026-12-24T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-phx-2026-12-23"
+        },
+        {
+          "market_id": "7994785",
+          "market_type": "total",
+          "question": "Pacers vs. Suns: O/U 224.5",
+          "slug": "nba-ind-phx-2026-12-23-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": 273.803922,
+          "liquidity": "42794.51067822",
+          "end_date": "2026-12-24T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-phx-2026-12-23"
+        },
+        {
+          "market_id": "7994793",
+          "market_type": "total",
+          "question": "Pacers vs. Suns: O/U 222.5",
+          "slug": "nba-ind-phx-2026-12-23-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.55\", \"0.45\"]",
+          "volume_24h": 560.150795,
+          "liquidity": "37207.21052832",
+          "end_date": "2026-12-24T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-phx-2026-12-23"
+        },
+        {
+          "market_id": "7994806",
+          "market_type": "total",
+          "question": "Pacers vs. Suns: O/U 228.5",
+          "slug": "nba-ind-phx-2026-12-23-total-228pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.42\", \"0.58\"]",
+          "volume_24h": 1.694914,
+          "liquidity": "31223.1577",
+          "end_date": "2026-12-24T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-phx-2026-12-23"
+        },
+        {
+          "market_id": "7994811",
+          "market_type": "total",
+          "question": "Pacers vs. Suns: O/U 218.5",
+          "slug": "nba-ind-phx-2026-12-23-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.64\", \"0.36\"]",
+          "volume_24h": 10,
+          "liquidity": "28502.5805",
+          "end_date": "2026-12-24T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-phx-2026-12-23"
+        },
+        {
+          "market_id": "7994902",
+          "market_type": "total",
+          "question": "Pacers vs. Suns: O/U 196.5",
+          "slug": "nba-ind-phx-2026-12-23-total-196pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.95\", \"0.05\"]",
+          "volume_24h": 1.04165,
+          "liquidity": "21650.883334",
+          "end_date": "2026-12-24T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-phx-2026-12-23"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7697940\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Suns\\\"]\",\"question\":\"Pacers vs. Suns\"},{\"market_id\":\"7994796\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Suns (-3.5)\"},{\"market_id\":\"7994804\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Suns (-5.5)\"},{\"market_id\":\"7994872\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.13\\\", \\\"0.87\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Suns (-18.5)\"},{\"market_id\":\"7994785\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Suns: O/U 224.5\"},{\"market_id\":\"7994793\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.55\\\", \\\"0.45\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Suns: O/U 222.5\"},{\"market_id\":\"7994806\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.42\\\", \\\"0.58\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Suns: O/U 228.5\"},{\"market_id\":\"7994811\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.64\\\", \\\"0.36\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Suns: O/U 218.5\"},{\"market_id\":\"7994902\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.95\\\", \\\"0.05\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Suns: O/U 196.5\"}]"
     }
   ],
-  "last_updated": "2026-12-23T01:06:57.225020+00:00"
+  "last_updated": "2026-12-23T07:17:03.761934+00:00"
 }
