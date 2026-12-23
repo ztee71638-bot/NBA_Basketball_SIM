@@ -1,0 +1,100 @@
+{
+  "game_id": "401910184",
+  "game_date": "2026-12-24T03:00Z",
+  "home_team": "LAL",
+  "away_team": "DEN",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-23T20:43:37.895697+00:00",
+      "minutes_to_tipoff": 376.4,
+      "injuries": [
+        {
+          "athlete_id": "4698719",
+          "name": "Trevon Brazile",
+          "team": "DEN",
+          "team_name": "Denver Nuggets",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-23T01:03Z",
+          "return_date": "2026-12-25",
+          "short_comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
+          "long_comment": "This will be Brazile's third straight game on the sidelines. His next chance to play will come Friday against the Warriors.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5060631",
+          "name": "Adou Thiero",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Left",
+          "date": "2026-12-23T01:06Z",
+          "return_date": "2026-12-23",
+          "short_comment": "Thiero (face) is questionable for Wednesday's game versus the Nuggets.",
+          "long_comment": "Thiero is in danger of missing his third consecutive game Wednesday. If he's out again, Jarred Vanderbilt will have another chance to get into the rotation.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910184",
+        "date": "2026-12-24T03:00Z",
+        "home_team": "LAL",
+        "away_team": "DEN",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4698719",
+            "name": "Trevon Brazile",
+            "team": "DEN",
+            "team_name": "Denver Nuggets",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-23T01:03Z",
+            "return_date": "2026-12-25",
+            "short_comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
+            "long_comment": "This will be Brazile's third straight game on the sidelines. His next chance to play will come Friday against the Warriors.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5060631",
+            "name": "Adou Thiero",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Left",
+            "date": "2026-12-23T01:06Z",
+            "return_date": "2026-12-23",
+            "short_comment": "Thiero (face) is questionable for Wednesday's game versus the Nuggets.",
+            "long_comment": "Thiero is in danger of missing his third consecutive game Wednesday. If he's out again, Jarred Vanderbilt will have another chance to get into the rotation.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910184",
+          "date": "2026-12-24T03:00Z",
+          "home_team": "LAL",
+          "away_team": "DEN",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-23T20:43:37.895697+00:00"
+}

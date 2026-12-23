@@ -1,0 +1,190 @@
+{
+  "game_id": "401910176",
+  "game_date": "2026-12-24T00:30Z",
+  "home_team": "BKN",
+  "away_team": "SA",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-23T20:43:37.895697+00:00",
+      "minutes_to_tipoff": 226.4,
+      "injuries": [
+        {
+          "athlete_id": "5279130",
+          "name": "Nolan Traore",
+          "team": "BKN",
+          "team_name": "Brooklyn Nets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-11-23T15:22Z",
+          "return_date": "2027-01-27",
+          "short_comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+          "long_comment": "Traore had a productive start to his second year in the NBA, though he's now set to miss an extended period after sustaining a hamstring injury in Friday's loss to Orlando. With the 20-year-old point guard sidelined, Egor Demin, Mikel Brown and Keon Ellis are candidates for increased playing time.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4066259",
+          "name": "De'Aaron Fox",
+          "team": "SA",
+          "team_name": "San Antonio Spurs",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-14T17:28Z",
+          "return_date": "2027-01-06",
+          "short_comment": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+          "long_comment": "Fox suffered the hamstring injury in Friday's NBA Cup Championship loss to the Celtics and is now set for an extended stint on the inactive list. With the veteran point guard sidelined, Dylan Harper (ankle) and Stephon Castle will likely see increased on-ball duties, while Jordan McLaughlin and Ja'Kobi Gillespie could both see increased playing time.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4395723",
+          "name": "Keldon Johnson",
+          "team": "SA",
+          "team_name": "San Antonio Spurs",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-10T16:22Z",
+          "return_date": "2027-01-01",
+          "short_comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+          "long_comment": "Johnson sustained the hamstring injury in the final quarter of Tuesday's win over Memphis and is set to miss an extended period. The 2025-26 Sixth Man of the Year has averaged 8.3 points, 5.2 rebounds and 2.2 assists in 23.3 minutes per game this season, and his absence will leave more minutes for guys like Julian Champagnie, Jordan McLaughlin and Carter Bryant, especially if Dylan Harper (ankle) misses additional time.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5101845",
+          "name": "Jayden Quaintance",
+          "team": "SA",
+          "team_name": "San Antonio Spurs",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-14T22:27Z",
+          "return_date": "2027-01-01",
+          "short_comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+          "long_comment": "Quaintance remains without a timetable to return after undergoing right knee surgery in mid-July. The rookie big man can be considered week-to-week until the Spurs offer an update on his progress.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5105337",
+          "name": "Maliq Brown",
+          "team": "SA",
+          "team_name": "San Antonio Spurs",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Left",
+          "date": "2026-12-22T16:11Z",
+          "return_date": "2026-12-27",
+          "short_comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
+          "long_comment": "Brown missed the preseason opener against the Hawks on Thursday due to a back injury, but he was one of seven bench players to log double-digit minutes in this matchup. A second-round pick out of Duke in the 2026 NBA Draft, Brown isn't expected to have a big role with the Spurs in 2026-27, and it wouldn't be surprising if he spent most of his rookie year in the G League.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910176",
+        "date": "2026-12-24T00:30Z",
+        "home_team": "BKN",
+        "away_team": "SAS",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "5279130",
+            "name": "Nolan Traore",
+            "team": "BKN",
+            "team_name": "Brooklyn Nets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-11-23T15:22Z",
+            "return_date": "2027-01-27",
+            "short_comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+            "long_comment": "Traore had a productive start to his second year in the NBA, though he's now set to miss an extended period after sustaining a hamstring injury in Friday's loss to Orlando. With the 20-year-old point guard sidelined, Egor Demin, Mikel Brown and Keon Ellis are candidates for increased playing time.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4066259",
+            "name": "De'Aaron Fox",
+            "team": "SA",
+            "team_name": "San Antonio Spurs",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-14T17:28Z",
+            "return_date": "2027-01-06",
+            "short_comment": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+            "long_comment": "Fox suffered the hamstring injury in Friday's NBA Cup Championship loss to the Celtics and is now set for an extended stint on the inactive list. With the veteran point guard sidelined, Dylan Harper (ankle) and Stephon Castle will likely see increased on-ball duties, while Jordan McLaughlin and Ja'Kobi Gillespie could both see increased playing time.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4395723",
+            "name": "Keldon Johnson",
+            "team": "SA",
+            "team_name": "San Antonio Spurs",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-10T16:22Z",
+            "return_date": "2027-01-01",
+            "short_comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+            "long_comment": "Johnson sustained the hamstring injury in the final quarter of Tuesday's win over Memphis and is set to miss an extended period. The 2025-26 Sixth Man of the Year has averaged 8.3 points, 5.2 rebounds and 2.2 assists in 23.3 minutes per game this season, and his absence will leave more minutes for guys like Julian Champagnie, Jordan McLaughlin and Carter Bryant, especially if Dylan Harper (ankle) misses additional time.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5101845",
+            "name": "Jayden Quaintance",
+            "team": "SA",
+            "team_name": "San Antonio Spurs",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-14T22:27Z",
+            "return_date": "2027-01-01",
+            "short_comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+            "long_comment": "Quaintance remains without a timetable to return after undergoing right knee surgery in mid-July. The rookie big man can be considered week-to-week until the Spurs offer an update on his progress.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5105337",
+            "name": "Maliq Brown",
+            "team": "SA",
+            "team_name": "San Antonio Spurs",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Left",
+            "date": "2026-12-22T16:11Z",
+            "return_date": "2026-12-27",
+            "short_comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
+            "long_comment": "Brown missed the preseason opener against the Hawks on Thursday due to a back injury, but he was one of seven bench players to log double-digit minutes in this matchup. A second-round pick out of Duke in the 2026 NBA Draft, Brown isn't expected to have a big role with the Spurs in 2026-27, and it wouldn't be surprising if he spent most of his rookie year in the G League.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910176",
+          "date": "2026-12-24T00:30Z",
+          "home_team": "BKN",
+          "away_team": "SAS",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-23T20:43:37.895697+00:00"
+}

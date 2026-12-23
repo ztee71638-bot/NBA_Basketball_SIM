@@ -452,7 +452,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7761748\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Pacers vs. Jazz\"}]"
+    },
+    {
+      "captured_at": "2026-12-23T20:43:37.895697+00:00",
+      "markets": [
+        {
+          "market_id": "7761748",
+          "market_type": "moneyline",
+          "question": "Pacers vs. Jazz",
+          "slug": "nba-ind-uta-2026-12-26",
+          "outcomes": "[\"Pacers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.56\", \"0.44\"]",
+          "volume_24h": 22.511859,
+          "liquidity": "20410.8496",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7761748\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.56\\\", \\\"0.44\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Pacers vs. Jazz\"}]"
     }
   ],
-  "last_updated": "2026-12-23T15:05:36.245101+00:00"
+  "last_updated": "2026-12-23T20:43:37.895697+00:00"
 }

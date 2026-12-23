@@ -38,7 +38,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7979062\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.685\\\", \\\"0.315\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Wizards\\\"]\",\"question\":\"Lakers vs. Wizards\"}]"
+    },
+    {
+      "captured_at": "2026-12-23T20:43:37.895697+00:00",
+      "markets": [
+        {
+          "market_id": "7979062",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Wizards",
+          "slug": "nba-lal-was-2027-01-05",
+          "outcomes": "[\"Lakers\", \"Wizards\"]",
+          "outcome_prices": "[\"0.71\", \"0.29\"]",
+          "volume_24h": 15.745097,
+          "liquidity": "355.0746",
+          "end_date": "2027-01-06T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-was-2027-01-05"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7979062\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.71\\\", \\\"0.29\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Wizards\\\"]\",\"question\":\"Lakers vs. Wizards\"}]"
     }
   ],
-  "last_updated": "2026-12-23T15:05:36.245101+00:00"
+  "last_updated": "2026-12-23T20:43:37.895697+00:00"
 }

@@ -1760,7 +1760,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7739350\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Warriors\\\"]\",\"question\":\"Nuggets vs. Warriors\"},{\"market_id\":\"7979725\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.56\\\", \\\"0.44\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Warriors: O/U 232.5\"},{\"market_id\":\"7979745\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.325\\\", \\\"0.675\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Warriors: O/U 244.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-23T20:43:37.895697+00:00",
+      "markets": [
+        {
+          "market_id": "7739350",
+          "market_type": "moneyline",
+          "question": "Nuggets vs. Warriors",
+          "slug": "nba-den-gsw-2026-12-25",
+          "outcomes": "[\"Nuggets\", \"Warriors\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 1307.102862,
+          "liquidity": "27846.834101",
+          "end_date": "2026-12-26T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-gsw-2026-12-25"
+        },
+        {
+          "market_id": "7979745",
+          "market_type": "total",
+          "question": "Nuggets vs. Warriors: O/U 244.5",
+          "slug": "nba-den-gsw-2026-12-25-total-244pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.345\", \"0.655\"]",
+          "volume_24h": 1.2987,
+          "liquidity": "14018.7594",
+          "end_date": "2026-12-26T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-gsw-2026-12-25"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7739350\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Warriors\\\"]\",\"question\":\"Nuggets vs. Warriors\"},{\"market_id\":\"7979745\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Warriors: O/U 244.5\"}]"
     }
   ],
-  "last_updated": "2026-12-23T15:05:36.245101+00:00"
+  "last_updated": "2026-12-23T20:43:37.895697+00:00"
 }
