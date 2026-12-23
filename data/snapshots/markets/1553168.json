@@ -596,7 +596,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7788155\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Heat\\\"]\",\"question\":\"Hornets vs. Heat\"}]"
+    },
+    {
+      "captured_at": "2026-12-23T01:06:57.225020+00:00",
+      "markets": [
+        {
+          "market_id": "7788155",
+          "market_type": "moneyline",
+          "question": "Hornets vs. Heat",
+          "slug": "nba-cha-mia-2026-12-27",
+          "outcomes": "[\"Hornets\", \"Heat\"]",
+          "outcome_prices": "[\"0.26\", \"0.74\"]",
+          "volume_24h": 5.52,
+          "liquidity": "21184.7029",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-mia-2026-12-27"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7788155\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Heat\\\"]\",\"question\":\"Hornets vs. Heat\"}]"
     }
   ],
-  "last_updated": "2026-12-22T20:54:14.399038+00:00"
+  "last_updated": "2026-12-23T01:06:57.225020+00:00"
 }
