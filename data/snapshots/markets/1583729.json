@@ -146,7 +146,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7908840\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Raptors\\\"]\",\"question\":\"Clippers vs. Raptors\"}]"
+    },
+    {
+      "captured_at": "2026-12-24T20:30:24.127160+00:00",
+      "markets": [
+        {
+          "market_id": "7908840",
+          "market_type": "moneyline",
+          "question": "Clippers vs. Raptors",
+          "slug": "nba-lac-tor-2027-01-01",
+          "outcomes": "[\"Clippers\", \"Raptors\"]",
+          "outcome_prices": "[\"0.33\", \"0.67\"]",
+          "volume_24h": null,
+          "liquidity": "289.5524",
+          "end_date": "2027-01-02T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-lac-tor-2027-01-01"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908840\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Raptors\\\"]\",\"question\":\"Clippers vs. Raptors\"}]"
     }
   ],
-  "last_updated": "2026-12-24T14:52:02.473910+00:00"
+  "last_updated": "2026-12-24T20:30:24.127160+00:00"
 }

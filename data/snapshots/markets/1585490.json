@@ -182,7 +182,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7917914\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.24\\\", \\\"0.76\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Suns\\\"]\",\"question\":\"Kings vs. Suns\"}]"
+    },
+    {
+      "captured_at": "2026-12-24T20:30:24.127160+00:00",
+      "markets": [
+        {
+          "market_id": "7917914",
+          "market_type": "moneyline",
+          "question": "Kings vs. Suns",
+          "slug": "nba-sac-phx-2027-01-02",
+          "outcomes": "[\"Kings\", \"Suns\"]",
+          "outcome_prices": "[\"0.23\", \"0.77\"]",
+          "volume_24h": null,
+          "liquidity": "389.7299",
+          "end_date": "2027-01-03T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-sac-phx-2027-01-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7917914\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Suns\\\"]\",\"question\":\"Kings vs. Suns\"}]"
     }
   ],
-  "last_updated": "2026-12-24T14:52:02.473910+00:00"
+  "last_updated": "2026-12-24T20:30:24.127160+00:00"
 }

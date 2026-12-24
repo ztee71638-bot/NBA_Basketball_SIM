@@ -56,7 +56,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7979060\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Magic\\\"]\",\"question\":\"Clippers vs. Magic\"}]"
+    },
+    {
+      "captured_at": "2026-12-24T20:30:24.127160+00:00",
+      "markets": [
+        {
+          "market_id": "7979060",
+          "market_type": "moneyline",
+          "question": "Clippers vs. Magic",
+          "slug": "nba-lac-orl-2027-01-05",
+          "outcomes": "[\"Clippers\", \"Magic\"]",
+          "outcome_prices": "[\"0.33\", \"0.67\"]",
+          "volume_24h": null,
+          "liquidity": "199.2429",
+          "end_date": "2027-01-06T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-orl-2027-01-05"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7979060\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Magic\\\"]\",\"question\":\"Clippers vs. Magic\"}]"
     }
   ],
-  "last_updated": "2026-12-24T14:52:02.473910+00:00"
+  "last_updated": "2026-12-24T20:30:24.127160+00:00"
 }

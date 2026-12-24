@@ -38,7 +38,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"8020592\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Wizards\\\"]\",\"question\":\"Thunder vs. Wizards\"}]"
+    },
+    {
+      "captured_at": "2026-12-24T20:30:24.127160+00:00",
+      "markets": [
+        {
+          "market_id": "8020592",
+          "market_type": "moneyline",
+          "question": "Thunder vs. Wizards",
+          "slug": "nba-okc-was-2027-01-07",
+          "outcomes": "[\"Thunder\", \"Wizards\"]",
+          "outcome_prices": "[\"0.62\", \"0.38\"]",
+          "volume_24h": null,
+          "liquidity": "205.8429",
+          "end_date": "2027-01-08T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-was-2027-01-07"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8020592\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.62\\\", \\\"0.38\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Wizards\\\"]\",\"question\":\"Thunder vs. Wizards\"}]"
     }
   ],
-  "last_updated": "2026-12-24T14:52:02.473910+00:00"
+  "last_updated": "2026-12-24T20:30:24.127160+00:00"
 }
