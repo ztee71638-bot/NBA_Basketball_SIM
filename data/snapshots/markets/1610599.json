@@ -1,0 +1,26 @@
+{
+  "event_id": "1610599",
+  "event_title": "Grizzlies vs. Rockets",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-24T07:09:52.921706+00:00",
+      "markets": [
+        {
+          "market_id": "8020615",
+          "market_type": "moneyline",
+          "question": "Grizzlies vs. Rockets",
+          "slug": "nba-mem-hou-2027-01-07",
+          "outcomes": "[\"Grizzlies\", \"Rockets\"]",
+          "outcome_prices": "[\"0.26\", \"0.74\"]",
+          "volume_24h": null,
+          "liquidity": "178.068",
+          "end_date": "2027-01-08T01:30:00Z",
+          "url": "https://polymarket.com/event/nba-mem-hou-2027-01-07"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8020615\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Rockets\\\"]\",\"question\":\"Grizzlies vs. Rockets\"}]"
+    }
+  ],
+  "last_updated": "2026-12-24T07:09:52.921706+00:00"
+}

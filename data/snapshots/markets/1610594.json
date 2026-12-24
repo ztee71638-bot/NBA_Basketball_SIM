@@ -1,0 +1,26 @@
+{
+  "event_id": "1610594",
+  "event_title": "Heat vs. Nets",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-24T07:09:52.921706+00:00",
+      "markets": [
+        {
+          "market_id": "8020596",
+          "market_type": "moneyline",
+          "question": "Heat vs. Nets",
+          "slug": "nba-mia-bkn-2027-01-07",
+          "outcomes": "[\"Heat\", \"Nets\"]",
+          "outcome_prices": "[\"0.735\", \"0.265\"]",
+          "volume_24h": null,
+          "liquidity": "176.7168",
+          "end_date": "2027-01-08T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-mia-bkn-2027-01-07"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8020596\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.735\\\", \\\"0.265\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Nets\\\"]\",\"question\":\"Heat vs. Nets\"}]"
+    }
+  ],
+  "last_updated": "2026-12-24T07:09:52.921706+00:00"
+}

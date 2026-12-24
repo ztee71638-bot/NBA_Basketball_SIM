@@ -1,0 +1,26 @@
+{
+  "event_id": "1605762",
+  "event_title": "Thunder vs. 76ers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-24T07:09:52.921706+00:00",
+      "markets": [
+        {
+          "market_id": "8001706",
+          "market_type": "moneyline",
+          "question": "Thunder vs. 76ers",
+          "slug": "nba-okc-phi-2027-01-06",
+          "outcomes": "[\"Thunder\", \"76ers\"]",
+          "outcome_prices": "[\"0.45\", \"0.55\"]",
+          "volume_24h": null,
+          "liquidity": "164.2766",
+          "end_date": "2027-01-07T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-okc-phi-2027-01-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8001706\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"76ers\\\"]\",\"question\":\"Thunder vs. 76ers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-24T07:09:52.921706+00:00"
+}

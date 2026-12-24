@@ -596,7 +596,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7788171\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Spurs\\\"]\",\"question\":\"Hawks vs. Spurs\"}]"
+    },
+    {
+      "captured_at": "2026-12-24T07:09:52.921706+00:00",
+      "markets": [
+        {
+          "market_id": "7788171",
+          "market_type": "moneyline",
+          "question": "Hawks vs. Spurs",
+          "slug": "nba-atl-sas-2026-12-27",
+          "outcomes": "[\"Hawks\", \"Spurs\"]",
+          "outcome_prices": "[\"0.265\", \"0.735\"]",
+          "volume_24h": 136.54496,
+          "liquidity": "22034.5883",
+          "end_date": "2026-12-28T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-atl-sas-2026-12-27"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7788171\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Hawks\\\", \\\"Spurs\\\"]\",\"question\":\"Hawks vs. Spurs\"}]"
     }
   ],
-  "last_updated": "2026-12-23T20:43:37.895697+00:00"
+  "last_updated": "2026-12-24T07:09:52.921706+00:00"
 }

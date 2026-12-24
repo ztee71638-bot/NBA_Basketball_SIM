@@ -1,0 +1,26 @@
+{
+  "event_id": "1605760",
+  "event_title": "Jazz vs. Nets",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-24T07:09:52.921706+00:00",
+      "markets": [
+        {
+          "market_id": "8001703",
+          "market_type": "moneyline",
+          "question": "Jazz vs. Nets",
+          "slug": "nba-uta-bkn-2027-01-06",
+          "outcomes": "[\"Jazz\", \"Nets\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": null,
+          "liquidity": "166.8374",
+          "end_date": "2027-01-07T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-uta-bkn-2027-01-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8001703\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Nets\\\"]\",\"question\":\"Jazz vs. Nets\"}]"
+    }
+  ],
+  "last_updated": "2026-12-24T07:09:52.921706+00:00"
+}
