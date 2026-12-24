@@ -20,7 +20,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"8001719\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Warriors\\\"]\",\"question\":\"Knicks vs. Warriors\"}]"
+    },
+    {
+      "captured_at": "2026-12-24T14:52:02.473910+00:00",
+      "markets": [
+        {
+          "market_id": "8001719",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Warriors",
+          "slug": "nba-nyk-gsw-2027-01-06",
+          "outcomes": "[\"Knicks\", \"Warriors\"]",
+          "outcome_prices": "[\"0.53\", \"0.47\"]",
+          "volume_24h": null,
+          "liquidity": "168.9133",
+          "end_date": "2027-01-07T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-gsw-2027-01-06"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8001719\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.53\\\", \\\"0.47\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Warriors\\\"]\",\"question\":\"Knicks vs. Warriors\"}]"
     }
   ],
-  "last_updated": "2026-12-24T07:09:52.921706+00:00"
+  "last_updated": "2026-12-24T14:52:02.473910+00:00"
 }

@@ -128,7 +128,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7908847\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.705\\\", \\\"0.295\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Bucks\\\"]\",\"question\":\"76ers vs. Bucks\"}]"
+    },
+    {
+      "captured_at": "2026-12-24T14:52:02.473910+00:00",
+      "markets": [
+        {
+          "market_id": "7908847",
+          "market_type": "moneyline",
+          "question": "76ers vs. Bucks",
+          "slug": "nba-phi-mil-2027-01-01",
+          "outcomes": "[\"76ers\", \"Bucks\"]",
+          "outcome_prices": "[\"0.735\", \"0.265\"]",
+          "volume_24h": null,
+          "liquidity": "351.2516",
+          "end_date": "2027-01-02T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-mil-2027-01-01"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908847\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.735\\\", \\\"0.265\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Bucks\\\"]\",\"question\":\"76ers vs. Bucks\"}]"
     }
   ],
-  "last_updated": "2026-12-24T07:09:52.921706+00:00"
+  "last_updated": "2026-12-24T14:52:02.473910+00:00"
 }
