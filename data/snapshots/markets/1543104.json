@@ -1790,7 +1790,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7739350\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Warriors\\\"]\",\"question\":\"Nuggets vs. Warriors\"},{\"market_id\":\"7979745\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Warriors: O/U 244.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-24T00:56:17.439897+00:00",
+      "markets": [
+        {
+          "market_id": "7739350",
+          "market_type": "moneyline",
+          "question": "Nuggets vs. Warriors",
+          "slug": "nba-den-gsw-2026-12-25",
+          "outcomes": "[\"Nuggets\", \"Warriors\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 1452.761532,
+          "liquidity": "30322.00939616",
+          "end_date": "2026-12-26T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-gsw-2026-12-25"
+        },
+        {
+          "market_id": "7979745",
+          "market_type": "total",
+          "question": "Nuggets vs. Warriors: O/U 244.5",
+          "slug": "nba-den-gsw-2026-12-25-total-244pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.34\", \"0.66\"]",
+          "volume_24h": 1.2987,
+          "liquidity": "23008.977",
+          "end_date": "2026-12-26T03:30:00Z",
+          "url": "https://polymarket.com/event/nba-den-gsw-2026-12-25"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7739350\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Warriors\\\"]\",\"question\":\"Nuggets vs. Warriors\"},{\"market_id\":\"7979745\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.34\\\", \\\"0.66\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nuggets vs. Warriors: O/U 244.5\"}]"
     }
   ],
-  "last_updated": "2026-12-23T20:43:37.895697+00:00"
+  "last_updated": "2026-12-24T00:56:17.439897+00:00"
 }
