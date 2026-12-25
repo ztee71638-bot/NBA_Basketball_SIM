@@ -1,0 +1,70 @@
+{
+  "game_id": "401909098",
+  "game_date": "2026-12-25T19:30Z",
+  "home_team": "BOS",
+  "away_team": "MIA",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-25T14:48:23.743722+00:00",
+      "minutes_to_tipoff": 281.6,
+      "injuries": [
+        {
+          "athlete_id": "4702745",
+          "name": "Amari Williams",
+          "team": "BOS",
+          "team_name": "Boston Celtics",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-24T20:15Z",
+          "return_date": "2026-12-28",
+          "short_comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
+          "long_comment": "Williams is set to miss another contest following a dental procedure, but his absence should have little effect on Boston's rotation. The center has appeared in just one game for the Celtics this season while spending most of his time in the G League.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401909098",
+        "date": "2026-12-25T19:30Z",
+        "home_team": "BOS",
+        "away_team": "MIA",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4702745",
+            "name": "Amari Williams",
+            "team": "BOS",
+            "team_name": "Boston Celtics",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-24T20:15Z",
+            "return_date": "2026-12-28",
+            "short_comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
+            "long_comment": "Williams is set to miss another contest following a dental procedure, but his absence should have little effect on Boston's rotation. The center has appeared in just one game for the Celtics this season while spending most of his time in the G League.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401909098",
+          "date": "2026-12-25T19:30Z",
+          "home_team": "BOS",
+          "away_team": "MIA",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-25T14:48:23.743722+00:00"
+}
