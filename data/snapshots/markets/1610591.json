@@ -56,7 +56,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"8020591\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Magic\\\"]\",\"question\":\"Cavaliers vs. Magic\"}]"
+    },
+    {
+      "captured_at": "2026-12-25T00:38:58.206720+00:00",
+      "markets": [
+        {
+          "market_id": "8020591",
+          "market_type": "moneyline",
+          "question": "Cavaliers vs. Magic",
+          "slug": "nba-cle-orl-2027-01-07",
+          "outcomes": "[\"Cavaliers\", \"Magic\"]",
+          "outcome_prices": "[\"0.57\", \"0.43\"]",
+          "volume_24h": null,
+          "liquidity": "207.3521",
+          "end_date": "2027-01-08T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-orl-2027-01-07"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8020591\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.57\\\", \\\"0.43\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Magic\\\"]\",\"question\":\"Cavaliers vs. Magic\"}]"
     }
   ],
-  "last_updated": "2026-12-24T20:30:24.127160+00:00"
+  "last_updated": "2026-12-25T00:38:58.206720+00:00"
 }

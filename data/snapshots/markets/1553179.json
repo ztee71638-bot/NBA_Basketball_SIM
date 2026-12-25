@@ -596,7 +596,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7788186\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.345\\\", \\\"0.655\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Lakers\\\"]\",\"question\":\"Grizzlies vs. Lakers\"}]"
+    },
+    {
+      "captured_at": "2026-12-25T00:38:58.206720+00:00",
+      "markets": [
+        {
+          "market_id": "7788186",
+          "market_type": "moneyline",
+          "question": "Grizzlies vs. Lakers",
+          "slug": "nba-mem-lal-2026-12-27",
+          "outcomes": "[\"Grizzlies\", \"Lakers\"]",
+          "outcome_prices": "[\"0.355\", \"0.645\"]",
+          "volume_24h": 1219.256368,
+          "liquidity": "20254.3018",
+          "end_date": "2026-12-28T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-mem-lal-2026-12-27"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7788186\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Lakers\\\"]\",\"question\":\"Grizzlies vs. Lakers\"}]"
     }
   ],
-  "last_updated": "2026-12-24T20:30:24.127160+00:00"
+  "last_updated": "2026-12-25T00:38:58.206720+00:00"
 }

@@ -56,7 +56,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"8020621\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Lakers\\\"]\",\"question\":\"Celtics vs. Lakers\"}]"
+    },
+    {
+      "captured_at": "2026-12-25T00:38:58.206720+00:00",
+      "markets": [
+        {
+          "market_id": "8020621",
+          "market_type": "moneyline",
+          "question": "Celtics vs. Lakers",
+          "slug": "nba-bos-lal-2027-01-07",
+          "outcomes": "[\"Celtics\", \"Lakers\"]",
+          "outcome_prices": "[\"0.54\", \"0.46\"]",
+          "volume_24h": 3387.321429,
+          "liquidity": "229.1412",
+          "end_date": "2027-01-08T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-bos-lal-2027-01-07"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8020621\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.54\\\", \\\"0.46\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Lakers\\\"]\",\"question\":\"Celtics vs. Lakers\"}]"
     }
   ],
-  "last_updated": "2026-12-24T20:30:24.127160+00:00"
+  "last_updated": "2026-12-25T00:38:58.206720+00:00"
 }
