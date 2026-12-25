@@ -578,7 +578,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7808982\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Celtics\\\"]\",\"question\":\"Cavaliers vs. Celtics\"}]"
+    },
+    {
+      "captured_at": "2026-12-25T20:26:57.615086+00:00",
+      "markets": [
+        {
+          "market_id": "7808982",
+          "market_type": "moneyline",
+          "question": "Cavaliers vs. Celtics",
+          "slug": "nba-cle-bos-2026-12-28",
+          "outcomes": "[\"Cavaliers\", \"Celtics\"]",
+          "outcome_prices": "[\"0.225\", \"0.775\"]",
+          "volume_24h": 1016.230955,
+          "liquidity": "21824.8313",
+          "end_date": "2026-12-29T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-bos-2026-12-28"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7808982\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Celtics\\\"]\",\"question\":\"Cavaliers vs. Celtics\"}]"
     }
   ],
-  "last_updated": "2026-12-25T14:48:23.743722+00:00"
+  "last_updated": "2026-12-25T20:26:57.615086+00:00"
 }

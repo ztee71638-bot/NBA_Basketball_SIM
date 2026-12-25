@@ -184,7 +184,157 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-25T20:26:57.615086+00:00",
+      "minutes_to_tipoff": 93.0,
+      "injuries": [
+        {
+          "athlete_id": "3945274",
+          "name": "Luka Doncic",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-25T01:17Z",
+          "return_date": "2026-12-27",
+          "short_comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+          "long_comment": "Doncic suffered a right quadriceps contusion in Wednesday's loss to the Nuggets and will be held out of action Christmas Day. In the star guard's absence, Quentin Grimes is likely to step into the starting five. Doncic's next chance to suit up will come Sunday against the Grizzlies.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "1966",
+          "name": "LeBron James",
+          "team": "PHI",
+          "team_name": "Philadelphia 76ers",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-25T01:07Z",
+          "return_date": "2026-12-25",
+          "short_comment": "James (back) is probable for Friday's game against the Lakers.",
+          "long_comment": "James sat out Wednesday's loss to the Rockets to manage his ongoing lower-back and sciatica issues, but the 41-year-old is likely to return to action Christmas Day. Through 23 games in his first season with the 76ers, the superstar forward is averaging 17.8 points, 6.5 assists, 6.4 rebounds and 1.0 steals in 32.9 minutes per tilt. Dean Wade figures to revert to a reserve role should James be cleared to play.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3059318",
+          "name": "Joel Embiid",
+          "team": "PHI",
+          "team_name": "Philadelphia 76ers",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-25T16:11Z",
+          "return_date": "2026-12-29",
+          "short_comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
+          "long_comment": "Embiid will miss his third consecutive contest due to a left ankle sprain and bone bruise and is expected to be re-evaluated around Dec. 27. Adem Bona (hamstring) should continue filling in as Philadelphia's starting center if available.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4871141",
+          "name": "Ariel Hukporti",
+          "team": "PHI",
+          "team_name": "Philadelphia 76ers",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-10-06T19:17Z",
+          "return_date": "2027-10-01",
+          "short_comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
+          "long_comment": "Hukporti went down with an Achilles injury in Monday's preseason opener against the Knicks, and an MRI has since revealed a rupture. He signed a one-year deal with the 76ers over the summer, so Hukporti will be an unrestricted free agent come season's end. With Hukporti's year already finished, Adem Bona (foot) should assume the backup center role behind Joel Embiid once healthy.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401909099",
+        "date": "2026-12-25T22:00Z",
+        "home_team": "LAL",
+        "away_team": "PHI",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3945274",
+            "name": "Luka Doncic",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-25T01:17Z",
+            "return_date": "2026-12-27",
+            "short_comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+            "long_comment": "Doncic suffered a right quadriceps contusion in Wednesday's loss to the Nuggets and will be held out of action Christmas Day. In the star guard's absence, Quentin Grimes is likely to step into the starting five. Doncic's next chance to suit up will come Sunday against the Grizzlies.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "1966",
+            "name": "LeBron James",
+            "team": "PHI",
+            "team_name": "Philadelphia 76ers",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-25T01:07Z",
+            "return_date": "2026-12-25",
+            "short_comment": "James (back) is probable for Friday's game against the Lakers.",
+            "long_comment": "James sat out Wednesday's loss to the Rockets to manage his ongoing lower-back and sciatica issues, but the 41-year-old is likely to return to action Christmas Day. Through 23 games in his first season with the 76ers, the superstar forward is averaging 17.8 points, 6.5 assists, 6.4 rebounds and 1.0 steals in 32.9 minutes per tilt. Dean Wade figures to revert to a reserve role should James be cleared to play.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3059318",
+            "name": "Joel Embiid",
+            "team": "PHI",
+            "team_name": "Philadelphia 76ers",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-25T16:11Z",
+            "return_date": "2026-12-29",
+            "short_comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
+            "long_comment": "Embiid will miss his third consecutive contest due to a left ankle sprain and bone bruise and is expected to be re-evaluated around Dec. 27. Adem Bona (hamstring) should continue filling in as Philadelphia's starting center if available.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4871141",
+            "name": "Ariel Hukporti",
+            "team": "PHI",
+            "team_name": "Philadelphia 76ers",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-10-06T19:17Z",
+            "return_date": "2027-10-01",
+            "short_comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
+            "long_comment": "Hukporti went down with an Achilles injury in Monday's preseason opener against the Knicks, and an MRI has since revealed a rupture. He signed a one-year deal with the 76ers over the summer, so Hukporti will be an unrestricted free agent come season's end. With Hukporti's year already finished, Adem Bona (foot) should assume the backup center role behind Joel Embiid once healthy.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401909099",
+          "date": "2026-12-25T22:00Z",
+          "home_team": "LAL",
+          "away_team": "PHI",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-25T14:48:23.743722+00:00"
+  "last_updated": "2026-12-25T20:26:57.615086+00:00"
 }

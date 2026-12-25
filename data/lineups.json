@@ -1,25 +1,77 @@
 {
-  "last_updated": "2026-12-25T14:48:23.743512+00:00",
+  "last_updated": "2026-12-25T20:26:57.614931+00:00",
   "source": "ESPN game summaries",
   "games": [
-    {
-      "game_id": "401909097",
-      "date": "2026-12-25T17:00Z",
-      "home_team": "NYK",
-      "away_team": "SAS",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
-      "source": "ESPN game summary; starters explicitly flagged"
-    },
     {
       "game_id": "401909098",
       "date": "2026-12-25T19:30Z",
       "home_team": "BOS",
       "away_team": "MIA",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "4251",
+          "name": "Paul George",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4065648",
+          "name": "Jayson Tatum",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4397424",
+          "name": "Neemias Queta",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "3078576",
+          "name": "Derrick White",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4683689",
+          "name": "Jordan Walsh",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "3032977",
+          "name": "Giannis Antetokounmpo",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4066261",
+          "name": "Bam Adebayo",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "6475",
+          "name": "Klay Thompson",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4278053",
+          "name": "Davion Mitchell",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4601025",
+          "name": "Pelle Larsson",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {
@@ -27,6 +79,26 @@
       "date": "2026-12-25T22:00Z",
       "home_team": "LAL",
       "away_team": "PHI",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401909100",
+      "date": "2026-12-26T01:00Z",
+      "home_team": "MIN",
+      "away_team": "OKC",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401909101",
+      "date": "2026-12-26T03:30Z",
+      "home_team": "GSW",
+      "away_team": "DEN",
       "home_starters": [],
       "away_starters": [],
       "status": "not_available",

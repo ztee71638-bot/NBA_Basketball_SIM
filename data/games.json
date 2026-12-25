@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T14:48:23.721560+00:00",
+  "last_updated": "2026-12-25T20:26:55.705341+00:00",
   "source": "ESPN public scoreboard",
   "games": [
     {
@@ -7,22 +7,22 @@
       "date": "2026-12-25T17:00Z",
       "name": "San Antonio Spurs at New York Knicks",
       "short_name": "SA @ NY",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/25 - 12:00 PM EST",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "status_detail": "Final",
+      "completed": true,
       "home": {
         "id": "18",
         "name": "New York Knicks",
         "abbreviation": "NY",
-        "score": "0",
-        "winner": null
+        "score": "91",
+        "winner": false
       },
       "away": {
         "id": "24",
         "name": "San Antonio Spurs",
         "abbreviation": "SA",
-        "score": "0",
-        "winner": null
+        "score": "93",
+        "winner": true
       },
       "venue": "Madison Square Garden",
       "source": "ESPN"
@@ -32,21 +32,21 @@
       "date": "2026-12-25T19:30Z",
       "name": "Miami Heat at Boston Celtics",
       "short_name": "MIA @ BOS",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/25 - 2:30 PM EST",
+      "status": "STATUS_IN_PROGRESS",
+      "status_detail": "7:17 - 2nd",
       "completed": false,
       "home": {
         "id": "2",
         "name": "Boston Celtics",
         "abbreviation": "BOS",
-        "score": "0",
+        "score": "44",
         "winner": null
       },
       "away": {
         "id": "14",
         "name": "Miami Heat",
         "abbreviation": "MIA",
-        "score": "0",
+        "score": "30",
         "winner": null
       },
       "venue": "TD Garden",
