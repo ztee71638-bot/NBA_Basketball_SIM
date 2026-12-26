@@ -668,7 +668,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7830984\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Thunder\\\"]\",\"question\":\"Bucks vs. Thunder\"}]"
+    },
+    {
+      "captured_at": "2026-12-26T13:45:54.638868+00:00",
+      "markets": [
+        {
+          "market_id": "7830984",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Thunder",
+          "slug": "nba-mil-okc-2026-12-29",
+          "outcomes": "[\"Bucks\", \"Thunder\"]",
+          "outcome_prices": "[\"0.235\", \"0.765\"]",
+          "volume_24h": 61.571429,
+          "liquidity": "11848.035",
+          "end_date": "2026-12-30T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-okc-2026-12-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7830984\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Thunder\\\"]\",\"question\":\"Bucks vs. Thunder\"}]"
     }
   ],
-  "last_updated": "2026-12-26T06:31:23.123912+00:00"
+  "last_updated": "2026-12-26T13:45:54.638868+00:00"
 }

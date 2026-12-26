@@ -2486,7 +2486,277 @@
         }
       ],
       "signature": "[{\"market_id\":\"7761748\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Pacers vs. Jazz\"},{\"market_id\":\"8040903\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.56\\\", \\\"0.44\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-1.5)\"},{\"market_id\":\"8040919\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-2.5)\"},{\"market_id\":\"8040933\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-3.5)\"},{\"market_id\":\"8040947\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-4.5)\"},{\"market_id\":\"8040961\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-1.5)\"},{\"market_id\":\"8040975\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-5.5)\"},{\"market_id\":\"8040989\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-2.5)\"},{\"market_id\":\"8041003\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.4\\\", \\\"0.6\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-6.5)\"},{\"market_id\":\"8041017\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-3.5)\"},{\"market_id\":\"8041031\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-7.5)\"},{\"market_id\":\"8041045\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-4.5)\"},{\"market_id\":\"8041059\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-9.5)\"},{\"market_id\":\"8041073\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-6.5)\"},{\"market_id\":\"8041087\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-11.5)\"},{\"market_id\":\"8041101\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.21\\\", \\\"0.79\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-8.5)\"},{\"market_id\":\"8041115\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.205\\\", \\\"0.795\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-13.5)\"},{\"market_id\":\"8041129\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.17\\\", \\\"0.83\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-10.5)\"},{\"market_id\":\"8041143\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.175\\\", \\\"0.825\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-15.5)\"},{\"market_id\":\"8041157\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-12.5)\"},{\"market_id\":\"8041171\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-17.5)\"},{\"market_id\":\"8041185\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.085\\\", \\\"0.915\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-14.5)\"},{\"market_id\":\"8041199\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-19.5)\"},{\"market_id\":\"8041213\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-16.5)\"},{\"market_id\":\"8041227\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.065\\\", \\\"0.935\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-21.5)\"},{\"market_id\":\"8041241\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.05\\\", \\\"0.95\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-18.5)\"},{\"market_id\":\"8041255\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0555\\\", \\\"0.9445\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-23.5)\"},{\"market_id\":\"8041269\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.031\\\", \\\"0.969\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-20.5)\"},{\"market_id\":\"8041283\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.044\\\", \\\"0.956\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-25.5)\"},{\"market_id\":\"8041297\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.027\\\", \\\"0.973\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-22.5)\"},{\"market_id\":\"8041460\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0245\\\", \\\"0.9755\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-27.5)\"},{\"market_id\":\"8041468\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0185\\\", \\\"0.9815\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-24.5)\"},{\"market_id\":\"8041476\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.18\\\", \\\"0.82\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-29.5)\"},{\"market_id\":\"8041484\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0225\\\", \\\"0.9775\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-26.5)\"},{\"market_id\":\"8040911\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.51\\\", \\\"0.49\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 232.5\"},{\"market_id\":\"8040926\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 230.5\"},{\"market_id\":\"8040940\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 234.5\"},{\"market_id\":\"8040954\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 228.5\"},{\"market_id\":\"8040968\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 236.5\"},{\"market_id\":\"8040982\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.635\\\", \\\"0.365\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 226.5\"},{\"market_id\":\"8040996\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 238.5\"},{\"market_id\":\"8041010\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.67\\\", \\\"0.33\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 224.5\"},{\"market_id\":\"8041024\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.34\\\", \\\"0.66\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 240.5\"},{\"market_id\":\"8041038\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.715\\\", \\\"0.285\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 222.5\"},{\"market_id\":\"8041052\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 242.5\"},{\"market_id\":\"8041066\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.755\\\", \\\"0.245\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 220.5\"},{\"market_id\":\"8041080\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 244.5\"},{\"market_id\":\"8041094\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.785\\\", \\\"0.215\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 218.5\"},{\"market_id\":\"8041108\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.22\\\", \\\"0.78\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 246.5\"},{\"market_id\":\"8041122\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.825\\\", \\\"0.175\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 216.5\"},{\"market_id\":\"8041136\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.19\\\", \\\"0.81\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 248.5\"},{\"market_id\":\"8041150\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.85\\\", \\\"0.15\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 214.5\"},{\"market_id\":\"8041164\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.165\\\", \\\"0.835\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 250.5\"},{\"market_id\":\"8041178\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.875\\\", \\\"0.125\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 212.5\"},{\"market_id\":\"8041192\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.145\\\", \\\"0.855\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 252.5\"},{\"market_id\":\"8041206\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.895\\\", \\\"0.105\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 210.5\"},{\"market_id\":\"8041220\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.12\\\", \\\"0.88\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 254.5\"},{\"market_id\":\"8041234\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.925\\\", \\\"0.075\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 208.5\"},{\"market_id\":\"8041248\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 256.5\"},{\"market_id\":\"8041262\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.935\\\", \\\"0.065\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 206.5\"},{\"market_id\":\"8041276\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.075\\\", \\\"0.925\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 258.5\"},{\"market_id\":\"8041290\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.955\\\", \\\"0.045\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 204.5\"},{\"market_id\":\"8041452\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.055\\\", \\\"0.945\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 260.5\"},{\"market_id\":\"8043642\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 233.5\"},{\"market_id\":\"8047733\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Aaron Nesmith: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"8047739\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Aaron Nesmith: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"8047745\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Aaron Nesmith: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"8047751\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.47\\\", \\\"0.53\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Aaron Nesmith: 3-Pointers Made O/U 3.5\"},{\"market_id\":\"8047757\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Aaron Nesmith: 3-Pointers Made O/U 4.5\"},{\"market_id\":\"8047763\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Ace Bailey: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"8047769\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.325\\\", \\\"0.675\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Ace Bailey: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"8047775\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Ace Bailey: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"8047781\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Andrew Nembhard: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"8047787\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Andrew Nembhard: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"8047793\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Andrew Nembhard: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"8047799\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brice Sensabaugh: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"8047805\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.33\\\", \\\"0.67\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brice Sensabaugh: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"8047811\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Brice Sensabaugh: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"8047817\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Jaren Jackson Jr.: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"8047823\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Jaren Jackson Jr.: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"8047829\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Kelly Oubre Jr.: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"8047835\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.285\\\", \\\"0.715\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Kelly Oubre Jr.: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"8047841\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Kelly Oubre Jr.: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"8047847\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Keyonte George: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"8047853\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Keyonte George: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"8047859\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Keyonte George: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"8047865\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.44\\\", \\\"0.56\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Keyonte George: 3-Pointers Made O/U 3.5\"},{\"market_id\":\"8047871\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Keyonte George: 3-Pointers Made O/U 4.5\"},{\"market_id\":\"8047877\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Obi Toppin: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"8047883\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Obi Toppin: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"8047889\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Obi Toppin: 3-Pointers Made O/U 2.5\"},{\"market_id\":\"8047895\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Pascal Siakam: 3-Pointers Made O/U 0.5\"},{\"market_id\":\"8047901\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.32\\\", \\\"0.68\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Pascal Siakam: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"8047907\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.46\\\", \\\"0.54\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Pascal Siakam: 3-Pointers Made O/U 2.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-26T13:45:54.638868+00:00",
+      "markets": [
+        {
+          "market_id": "7761748",
+          "market_type": "moneyline",
+          "question": "Pacers vs. Jazz",
+          "slug": "nba-ind-uta-2026-12-26",
+          "outcomes": "[\"Pacers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.575\", \"0.425\"]",
+          "volume_24h": 24454.128589,
+          "liquidity": "101721.63645146",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8040903",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-1.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-away-1pt5",
+          "outcomes": "[\"Pacers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 579.977274,
+          "liquidity": "46413.2224",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8040919",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-2.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-away-2pt5",
+          "outcomes": "[\"Pacers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 2612.774764,
+          "liquidity": "58232.4761",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8040933",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-3.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-away-3pt5",
+          "outcomes": "[\"Pacers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 1691.18944,
+          "liquidity": "68781.7728",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8040947",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-4.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-away-4pt5",
+          "outcomes": "[\"Pacers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 2400.666669,
+          "liquidity": "45539.3033",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8040961",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-1.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-home-1pt5",
+          "outcomes": "[\"Jazz\", \"Pacers\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 42.04,
+          "liquidity": "45191.1674",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8041003",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-6.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-away-6pt5",
+          "outcomes": "[\"Pacers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.385\", \"0.615\"]",
+          "volume_24h": 2.967212,
+          "liquidity": "30080.683",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8041017",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-3.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-home-3pt5",
+          "outcomes": "[\"Jazz\", \"Pacers\"]",
+          "outcome_prices": "[\"0.35\", \"0.65\"]",
+          "volume_24h": 248.212122,
+          "liquidity": "29021.9187",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8041031",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-7.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-away-7pt5",
+          "outcomes": "[\"Pacers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.355\", \"0.645\"]",
+          "volume_24h": 619.496922,
+          "liquidity": "29703.1541",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8041059",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-9.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-away-9pt5",
+          "outcomes": "[\"Pacers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.295\", \"0.705\"]",
+          "volume_24h": 5,
+          "liquidity": "27878.4136",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8041073",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-6.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-home-6pt5",
+          "outcomes": "[\"Jazz\", \"Pacers\"]",
+          "outcome_prices": "[\"0.255\", \"0.745\"]",
+          "volume_24h": 5,
+          "liquidity": "27516.418",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8041087",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-11.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-away-11pt5",
+          "outcomes": "[\"Pacers\", \"Jazz\"]",
+          "outcome_prices": "[\"0.245\", \"0.755\"]",
+          "volume_24h": 5,
+          "liquidity": "27067.3029",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8041101",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-8.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-home-8pt5",
+          "outcomes": "[\"Jazz\", \"Pacers\"]",
+          "outcome_prices": "[\"0.21\", \"0.79\"]",
+          "volume_24h": 26.476191,
+          "liquidity": "27230.4652",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8041484",
+          "market_type": "spread",
+          "question": "Spread: Jazz (-26.5)",
+          "slug": "nba-ind-uta-2026-12-26-spread-home-26pt5",
+          "outcomes": "[\"Jazz\", \"Pacers\"]",
+          "outcome_prices": "[\"0.021\", \"0.979\"]",
+          "volume_24h": 10,
+          "liquidity": "17404.35359",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8040911",
+          "market_type": "total",
+          "question": "Pacers vs. Jazz: O/U 232.5",
+          "slug": "nba-ind-uta-2026-12-26-total-232pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 138.749987,
+          "liquidity": "41091.5469304",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8040926",
+          "market_type": "total",
+          "question": "Pacers vs. Jazz: O/U 230.5",
+          "slug": "nba-ind-uta-2026-12-26-total-230pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 26.866668,
+          "liquidity": "35283.3302663",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8040940",
+          "market_type": "total",
+          "question": "Pacers vs. Jazz: O/U 234.5",
+          "slug": "nba-ind-uta-2026-12-26-total-234pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.46\", \"0.54\"]",
+          "volume_24h": 380.997143,
+          "liquidity": "33329.98792921",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8040982",
+          "market_type": "total",
+          "question": "Pacers vs. Jazz: O/U 226.5",
+          "slug": "nba-ind-uta-2026-12-26-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.635\", \"0.365\"]",
+          "volume_24h": 7.210527,
+          "liquidity": "29280.83027326",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8040996",
+          "market_type": "total",
+          "question": "Pacers vs. Jazz: O/U 238.5",
+          "slug": "nba-ind-uta-2026-12-26-total-238pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.38\", \"0.62\"]",
+          "volume_24h": 15,
+          "liquidity": "28734.6315",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8041108",
+          "market_type": "total",
+          "question": "Pacers vs. Jazz: O/U 246.5",
+          "slug": "nba-ind-uta-2026-12-26-total-246pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.225\", \"0.775\"]",
+          "volume_24h": 1.265823,
+          "liquidity": "28387.26817717",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8041122",
+          "market_type": "total",
+          "question": "Pacers vs. Jazz: O/U 216.5",
+          "slug": "nba-ind-uta-2026-12-26-total-216pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.825\", \"0.175\"]",
+          "volume_24h": 5.789474,
+          "liquidity": "22603.9262",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        },
+        {
+          "market_id": "8043642",
+          "market_type": "total",
+          "question": "Pacers vs. Jazz: O/U 233.5",
+          "slug": "nba-ind-uta-2026-12-26-total-233pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 1326.664366,
+          "liquidity": "40787.25151969",
+          "end_date": "2026-12-26T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-ind-uta-2026-12-26"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7761748\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.575\\\", \\\"0.425\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Pacers vs. Jazz\"},{\"market_id\":\"8040903\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-1.5)\"},{\"market_id\":\"8040919\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-2.5)\"},{\"market_id\":\"8040933\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-3.5)\"},{\"market_id\":\"8040947\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-4.5)\"},{\"market_id\":\"8040961\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-1.5)\"},{\"market_id\":\"8041003\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-6.5)\"},{\"market_id\":\"8041017\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-3.5)\"},{\"market_id\":\"8041031\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-7.5)\"},{\"market_id\":\"8041059\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-9.5)\"},{\"market_id\":\"8041073\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-6.5)\"},{\"market_id\":\"8041087\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Jazz\\\"]\",\"question\":\"Spread: Pacers (-11.5)\"},{\"market_id\":\"8041101\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.21\\\", \\\"0.79\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-8.5)\"},{\"market_id\":\"8041484\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.021\\\", \\\"0.979\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Jazz (-26.5)\"},{\"market_id\":\"8040911\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 232.5\"},{\"market_id\":\"8040926\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 230.5\"},{\"market_id\":\"8040940\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.46\\\", \\\"0.54\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 234.5\"},{\"market_id\":\"8040982\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.635\\\", \\\"0.365\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 226.5\"},{\"market_id\":\"8040996\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.38\\\", \\\"0.62\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 238.5\"},{\"market_id\":\"8041108\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 246.5\"},{\"market_id\":\"8041122\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.825\\\", \\\"0.175\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 216.5\"},{\"market_id\":\"8043642\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pacers vs. Jazz: O/U 233.5\"}]"
     }
   ],
-  "last_updated": "2026-12-26T06:31:23.123912+00:00"
+  "last_updated": "2026-12-26T13:45:54.638868+00:00"
 }
