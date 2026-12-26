@@ -1,72 +1,72 @@
 {
-  "last_updated": "2026-12-26T18:40:42.128462+00:00",
+  "last_updated": "2026-12-26T22:28:25.540440+00:00",
   "source": "ESPN game summaries",
   "games": [
     {
-      "game_id": "401910187",
-      "date": "2026-12-26T18:00Z",
-      "home_team": "WAS",
-      "away_team": "POR",
+      "game_id": "401910188",
+      "date": "2026-12-26T20:30Z",
+      "home_team": "ATL",
+      "away_team": "CHA",
       "home_starters": [
         {
-          "id": "5142718",
-          "name": "AJ Dybantsa",
+          "id": "4431680",
+          "name": "Onyeka Okongwu",
           "position": "F",
           "starter": true
         },
         {
-          "id": "5160992",
-          "name": "Alex Sarr",
-          "position": "C",
-          "starter": true
-        },
-        {
-          "id": "4277905",
-          "name": "Trae Young",
+          "id": "4278039",
+          "name": "Nickeil Alexander-Walker",
           "position": "G",
           "starter": true
         },
         {
-          "id": "5104155",
-          "name": "Bilal Coulibaly",
+          "id": "4397020",
+          "name": "Luguentz Dort",
           "position": "G",
           "starter": true
         },
         {
-          "id": "5144126",
-          "name": "Will Riley",
+          "id": "4869342",
+          "name": "Dyson Daniels",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "5149077",
+          "name": "Kingston Flemings",
           "position": "G",
           "starter": true
         }
       ],
       "away_starters": [
         {
-          "id": "4431736",
-          "name": "Toumani Camara",
+          "id": "4433287",
+          "name": "Brandon Miller",
           "position": "F",
           "starter": true
         },
         {
-          "id": "4683021",
-          "name": "Deni Avdija",
-          "position": "F",
-          "starter": true
-        },
-        {
-          "id": "5105565",
-          "name": "Donovan Clingan",
+          "id": "4396971",
+          "name": "Naz Reid",
           "position": "C",
           "starter": true
         },
         {
-          "id": "4279888",
-          "name": "Ja Morant",
+          "id": "4576060",
+          "name": "Ryan Kalkbrenner",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "3032979",
+          "name": "Dennis Schroder",
           "position": "G",
           "starter": true
         },
         {
-          "id": "4703889",
-          "name": "Jayson Kent",
+          "id": "5060701",
+          "name": "Christian Anderson",
           "position": "G",
           "starter": true
         }
@@ -75,23 +75,75 @@
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {
-      "game_id": "401910188",
-      "date": "2026-12-26T20:30Z",
-      "home_team": "ATL",
-      "away_team": "CHA",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
-      "source": "ESPN game summary; starters explicitly flagged"
-    },
-    {
       "game_id": "401910189",
       "date": "2026-12-26T22:00Z",
       "home_team": "UTA",
       "away_team": "IND",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "4066336",
+          "name": "Lauri Markkanen",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4277961",
+          "name": "Jaren Jackson Jr.",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "5105839",
+          "name": "Brice Sensabaugh",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4433627",
+          "name": "Keyonte George",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4873138",
+          "name": "Ace Bailey",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "3149673",
+          "name": "Pascal Siakam",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4017837",
+          "name": "Ivica Zubac",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "3133603",
+          "name": "Kelly Oubre Jr.",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4395712",
+          "name": "Andrew Nembhard",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4396909",
+          "name": "Aaron Nesmith",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {
@@ -129,6 +181,16 @@
       "date": "2026-12-27T01:00Z",
       "home_team": "DAL",
       "away_team": "PHX",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910194",
+      "date": "2026-12-27T03:30Z",
+      "home_team": "LAC",
+      "away_team": "MEM",
       "home_starters": [],
       "away_starters": [],
       "status": "not_available",
