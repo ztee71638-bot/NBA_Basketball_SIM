@@ -560,7 +560,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7830983\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.6\\\", \\\"0.4\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spurs vs. Grizzlies\"}]"
+    },
+    {
+      "captured_at": "2026-12-26T00:27:30.997761+00:00",
+      "markets": [
+        {
+          "market_id": "7830983",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Grizzlies",
+          "slug": "nba-sas-mem-2026-12-29",
+          "outcomes": "[\"Spurs\", \"Grizzlies\"]",
+          "outcome_prices": "[\"0.635\", \"0.365\"]",
+          "volume_24h": 54,
+          "liquidity": "19626.5149",
+          "end_date": "2026-12-30T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-mem-2026-12-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7830983\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.635\\\", \\\"0.365\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Grizzlies\\\"]\",\"question\":\"Spurs vs. Grizzlies\"}]"
     }
   ],
-  "last_updated": "2026-12-25T20:26:57.615086+00:00"
+  "last_updated": "2026-12-26T00:27:30.997761+00:00"
 }

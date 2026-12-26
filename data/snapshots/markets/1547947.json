@@ -524,7 +524,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7761763\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.37\\\", \\\"0.63\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Mavericks\\\"]\",\"question\":\"Suns vs. Mavericks\"}]"
+    },
+    {
+      "captured_at": "2026-12-26T00:27:30.997761+00:00",
+      "markets": [
+        {
+          "market_id": "7761763",
+          "market_type": "moneyline",
+          "question": "Suns vs. Mavericks",
+          "slug": "nba-phx-dal-2026-12-26",
+          "outcomes": "[\"Suns\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.365\", \"0.635\"]",
+          "volume_24h": 1515.552161,
+          "liquidity": "37067.9088",
+          "end_date": "2026-12-27T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-dal-2026-12-26"
+        },
+        {
+          "market_id": "8040943",
+          "market_type": "total",
+          "question": "Suns vs. Mavericks: O/U 224.5",
+          "slug": "nba-phx-dal-2026-12-26-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.335\", \"0.665\"]",
+          "volume_24h": 202.304348,
+          "liquidity": "7801.334",
+          "end_date": "2026-12-27T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-phx-dal-2026-12-26"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7761763\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Mavericks\\\"]\",\"question\":\"Suns vs. Mavericks\"},{\"market_id\":\"8040943\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Suns vs. Mavericks: O/U 224.5\"}]"
     }
   ],
-  "last_updated": "2026-12-25T20:26:57.615086+00:00"
+  "last_updated": "2026-12-26T00:27:30.997761+00:00"
 }
