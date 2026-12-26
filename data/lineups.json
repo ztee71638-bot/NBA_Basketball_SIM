@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T13:45:54.638647+00:00",
+  "last_updated": "2026-12-26T18:40:42.128462+00:00",
   "source": "ESPN game summaries",
   "games": [
     {
@@ -7,9 +7,71 @@
       "date": "2026-12-26T18:00Z",
       "home_team": "WAS",
       "away_team": "POR",
-      "home_starters": [],
-      "away_starters": [],
-      "status": "not_available",
+      "home_starters": [
+        {
+          "id": "5142718",
+          "name": "AJ Dybantsa",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "5160992",
+          "name": "Alex Sarr",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "4277905",
+          "name": "Trae Young",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "5104155",
+          "name": "Bilal Coulibaly",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "5144126",
+          "name": "Will Riley",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "4431736",
+          "name": "Toumani Camara",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4683021",
+          "name": "Deni Avdija",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "5105565",
+          "name": "Donovan Clingan",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "4279888",
+          "name": "Ja Morant",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4703889",
+          "name": "Jayson Kent",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
       "source": "ESPN game summary; starters explicitly flagged"
     },
     {
@@ -17,6 +79,56 @@
       "date": "2026-12-26T20:30Z",
       "home_team": "ATL",
       "away_team": "CHA",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910189",
+      "date": "2026-12-26T22:00Z",
+      "home_team": "UTA",
+      "away_team": "IND",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910190",
+      "date": "2026-12-26T23:00Z",
+      "home_team": "BKN",
+      "away_team": "NOP",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910191",
+      "date": "2026-12-27T00:00Z",
+      "home_team": "ORL",
+      "away_team": "TOR",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910192",
+      "date": "2026-12-27T01:00Z",
+      "home_team": "CHI",
+      "away_team": "DET",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910193",
+      "date": "2026-12-27T01:00Z",
+      "home_team": "DAL",
+      "away_team": "PHX",
       "home_starters": [],
       "away_starters": [],
       "status": "not_available",

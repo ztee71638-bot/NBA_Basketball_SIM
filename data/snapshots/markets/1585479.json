@@ -218,7 +218,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7917887\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.675\\\", \\\"0.325\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Pelicans\\\"]\",\"question\":\"Heat vs. Pelicans\"}]"
+    },
+    {
+      "captured_at": "2026-12-26T18:40:42.238388+00:00",
+      "markets": [
+        {
+          "market_id": "7917887",
+          "market_type": "moneyline",
+          "question": "Heat vs. Pelicans",
+          "slug": "nba-mia-nop-2027-01-02",
+          "outcomes": "[\"Heat\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.68\", \"0.32\"]",
+          "volume_24h": 3.759136,
+          "liquidity": "1039.9069",
+          "end_date": "2027-01-03T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-nop-2027-01-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7917887\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.68\\\", \\\"0.32\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Pelicans\\\"]\",\"question\":\"Heat vs. Pelicans\"}]"
     }
   ],
-  "last_updated": "2026-12-26T13:45:54.638868+00:00"
+  "last_updated": "2026-12-26T18:40:42.238388+00:00"
 }
