@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:59:32.651101+00:00",
+  "generated_at": "2026-12-26T16:02:12.871901+00:00",
   "source": "BoxScore Lab (upstream attribution: NBA Stats)",
   "license": "CC BY 4.0",
   "team_games": {
@@ -8,8 +8,8 @@
     "unmatched_rows": 0,
     "score_or_key_mismatches": 0,
     "duplicate_source_rows": 0,
-    "advanced_rows_added": 10,
-    "advanced_fields_filled": 50,
+    "advanced_rows_added": 0,
+    "advanced_fields_filled": 0,
     "by_season": {
       "2022-23": {
         "source_rows": 2460,
@@ -48,8 +48,8 @@
         "matched_rows": 904,
         "unmatched_rows": 0,
         "score_or_key_mismatches": 0,
-        "advanced_rows_added": 10,
-        "advanced_fields_filled": 50
+        "advanced_rows_added": 0,
+        "advanced_fields_filled": 0
       }
     },
     "unmatched_samples": [],
@@ -58,33 +58,33 @@
   },
   "player_totals": {
     "source_rows": 2766,
-    "matched_rows": 1886,
-    "unmatched_rows": 880,
+    "matched_rows": 1881,
+    "unmatched_rows": 885,
     "by_season": {
       "2022-23": {
         "source_rows": 539,
-        "matched_rows": 260,
-        "unmatched_rows": 279
+        "matched_rows": 259,
+        "unmatched_rows": 280
       },
       "2023-24": {
         "source_rows": 572,
-        "matched_rows": 313,
-        "unmatched_rows": 259
+        "matched_rows": 312,
+        "unmatched_rows": 260
       },
       "2024-25": {
         "source_rows": 569,
-        "matched_rows": 374,
-        "unmatched_rows": 195
+        "matched_rows": 373,
+        "unmatched_rows": 196
       },
       "2025-26": {
         "source_rows": 582,
-        "matched_rows": 442,
-        "unmatched_rows": 140
+        "matched_rows": 441,
+        "unmatched_rows": 141
       },
       "2026-27": {
         "source_rows": 504,
-        "matched_rows": 497,
-        "unmatched_rows": 7
+        "matched_rows": 496,
+        "unmatched_rows": 8
       }
     },
     "unmatched_samples": [
@@ -156,6 +156,14 @@
         "season": "2022-23",
         "player_name": "Russell Westbrook",
         "team": "LAC",
+        "same_name_candidates": 0,
+        "same_season_candidates": 0,
+        "same_team_candidates": 0
+      },
+      {
+        "season": "2022-23",
+        "player_name": "Gary Trent Jr.",
+        "team": "TOR",
         "same_name_candidates": 0,
         "same_season_candidates": 0,
         "same_team_candidates": 0
@@ -476,14 +484,6 @@
         "season": "2022-23",
         "player_name": "Devonte' Graham",
         "team": "SAS",
-        "same_name_candidates": 0,
-        "same_season_candidates": 0,
-        "same_team_candidates": 0
-      },
-      {
-        "season": "2022-23",
-        "player_name": "Terrence Ross",
-        "team": "PHX",
         "same_name_candidates": 0,
         "same_season_candidates": 0,
         "same_team_candidates": 0
