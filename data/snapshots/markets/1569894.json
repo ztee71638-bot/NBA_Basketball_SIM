@@ -434,7 +434,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7855055\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Warriors\\\"]\",\"question\":\"Rockets vs. Warriors\"}]"
+    },
+    {
+      "captured_at": "2026-12-27T15:33:41.977215+00:00",
+      "markets": [
+        {
+          "market_id": "7855055",
+          "market_type": "moneyline",
+          "question": "Rockets vs. Warriors",
+          "slug": "nba-hou-gsw-2026-12-30",
+          "outcomes": "[\"Rockets\", \"Warriors\"]",
+          "outcome_prices": "[\"0.625\", \"0.375\"]",
+          "volume_24h": 725.532853,
+          "liquidity": "18238.1266",
+          "end_date": "2026-12-31T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-hou-gsw-2026-12-30"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7855055\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.625\\\", \\\"0.375\\\"]\",\"outcomes\":\"[\\\"Rockets\\\", \\\"Warriors\\\"]\",\"question\":\"Rockets vs. Warriors\"}]"
     }
   ],
-  "last_updated": "2026-12-27T08:23:18.193620+00:00"
+  "last_updated": "2026-12-27T15:33:41.977215+00:00"
 }
