@@ -722,7 +722,37 @@
         }
       ],
       "signature": "[{\"market_id\":\"7808986\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.285\\\", \\\"0.715\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Suns\\\"]\",\"question\":\"Warriors vs. Suns\"}]"
+    },
+    {
+      "captured_at": "2026-12-27T23:56:58.362651+00:00",
+      "markets": [
+        {
+          "market_id": "7808986",
+          "market_type": "moneyline",
+          "question": "Warriors vs. Suns",
+          "slug": "nba-gsw-phx-2026-12-28",
+          "outcomes": "[\"Warriors\", \"Suns\"]",
+          "outcome_prices": "[\"0.275\", \"0.725\"]",
+          "volume_24h": 3171.001659,
+          "liquidity": "32353.4542",
+          "end_date": "2026-12-29T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-gsw-phx-2026-12-28"
+        },
+        {
+          "market_id": "8080264",
+          "market_type": "total",
+          "question": "Warriors vs. Suns: O/U 221.5",
+          "slug": "nba-gsw-phx-2026-12-28-total-221pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.45\", \"0.55\"]",
+          "volume_24h": 1151.266667,
+          "liquidity": "6.35",
+          "end_date": "2026-12-29T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-gsw-phx-2026-12-28"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7808986\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Warriors\\\", \\\"Suns\\\"]\",\"question\":\"Warriors vs. Suns\"},{\"market_id\":\"8080264\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Warriors vs. Suns: O/U 221.5\"}]"
     }
   ],
-  "last_updated": "2026-12-27T20:05:32.020282+00:00"
+  "last_updated": "2026-12-27T23:56:58.362651+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T20:05:32.018694+00:00",
+  "last_updated": "2026-12-27T23:56:58.360986+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -105,21 +105,6 @@
       "return_date": "2027-07-01",
       "short_comment": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
       "long_comment": "Veesaar suffered the injury during a workout on Sept. 15, and an MRI confirmed the diagnosis. The No. 52 overall pick in the 2026 NBA Draft, Veesaar was expected to spend a lot of time with Atlanta's G League affiliate this season.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4702745",
-      "name": "Amari Williams",
-      "team": "BOS",
-      "team_name": "Boston Celtics",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-26T16:29Z",
-      "return_date": "2026-12-28",
-      "short_comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
-      "long_comment": "Williams is set to miss another contest following a dental procedure, but his absence should have little effect on Boston's rotation. The center has appeared in just one game for the Celtics this season while spending most of his time in the G League.",
       "source": "ESPN"
     },
     {
@@ -333,6 +318,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4066648",
+      "name": "Rui Hachimura",
+      "team": "DEN",
+      "team_name": "Denver Nuggets",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-27T23:24Z",
+      "return_date": "2026-12-28",
+      "short_comment": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
+      "long_comment": "Hachimura will miss a second straight game due to an illness. Derrick Jones is expected to retain an expanded role in his absence.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4592427",
       "name": "Spencer Jones",
       "team": "DEN",
@@ -363,21 +363,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4066648",
-      "name": "Rui Hachimura",
-      "team": "DEN",
-      "team_name": "Denver Nuggets",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-27T00:10Z",
-      "return_date": "2026-12-27",
-      "short_comment": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers.",
-      "long_comment": "Hachimura is in line for his second consecutive absence due to an illness after missing the 116-108 win over Golden State. If he is officially ruled out, Derrick Jones would likely remain with the first unit.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "3978",
       "name": "DeMar DeRozan",
       "team": "DEN",
@@ -393,6 +378,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4397882",
+      "name": "Tolu Smith",
+      "team": "DET",
+      "team_name": "Detroit Pistons",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-27T22:20Z",
+      "return_date": "2026-12-30",
+      "short_comment": "Smith (knee) has been ruled out for Sunday's game against Portland.",
+      "long_comment": "Smith will join Jalen Duren (hamstring) and John Collins (ankle) on the sidelines for Detroit, leaving Paul Reed and Ronald Holland to handle additional minutes in a decimated frontcourt. Smith's next chance to play will come Wednesday against the Pelicans.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "2990962",
       "name": "Taurean Prince",
       "team": "DET",
@@ -405,21 +405,6 @@
       "return_date": "2027-01-05",
       "short_comment": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
       "long_comment": "Prince hasn't played since undergoing arthroscopic right knee surgery Nov. 18. The Pistons have yet to provide an update on his progress, so the veteran forward can be considered week-to-week until more information comes to light.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4397882",
-      "name": "Tolu Smith",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-27T18:39Z",
-      "return_date": "2026-12-27",
-      "short_comment": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain.",
-      "long_comment": "Smith has taken on an expanded role in the absence of Jalen Duren (hamstring), and John Collins (ankle) is set to miss his first game of the season Sunday. The Pistons will be shorthanded in the frontcourt yet again, meaning Smith should see significant burn if he's cleared to play. Paul Reed and Ronald Holland would likely see increased playing time if Smith joins Collins and Duren on the inactive list.",
       "source": "ESPN"
     },
     {
@@ -543,6 +528,66 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "5157066",
+      "name": "Johnny Furphy",
+      "team": "IND",
+      "team_name": "Indiana Pacers",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-27T23:47Z",
+      "return_date": "2026-12-29",
+      "short_comment": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets.",
+      "long_comment": "Furphy has appeared in all four games since his season debut on Dec. 20, which included a back-to-back set on Dec. 21. Sunday's road tilt in Denver is also the second leg of a current back-to-back for Indiana, so there's a decent chance Furphy could be available again due to the absences of Pascal Siakam (personal), Aaron Nesmith (ankle) and Tyrese Haliburton (hamstring).",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "2530530",
+      "name": "T.J. McConnell",
+      "team": "IND",
+      "team_name": "Indiana Pacers",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-27T20:24Z",
+      "return_date": "2026-12-27",
+      "short_comment": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets.",
+      "long_comment": "McConnell played 17 minutes during Saturday's 118-114 win over Utah, and with Sunday's road tilt representing the second leg of a back-to-back set for Indiana, the 34-year-old veteran could get the night off due to left hamstring injury management.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4396909",
+      "name": "Aaron Nesmith",
+      "team": "IND",
+      "team_name": "Indiana Pacers",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-27T20:17Z",
+      "return_date": "2026-12-29",
+      "short_comment": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets.",
+      "long_comment": "Nesmith is dealing with soreness in his right ankle and won't play in the second leg of this back-to-back set. With Pascal Siakam (personal) also sidelined, Jarace Walker, Jalen Slawson and Johnny Furphy (knee injury management), who is listed as questionable, could all see increased playing time. Nesmith's next opportunity to return will come Tuesday against the Clippers.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "3149673",
+      "name": "Pascal Siakam",
+      "team": "IND",
+      "team_name": "Indiana Pacers",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-27T20:09Z",
+      "return_date": "2026-12-29",
+      "short_comment": "Siakam (personal) has been ruled out for Sunday's game at Denver.",
+      "long_comment": "Siakam will miss the second leg of this back-to-back set due to personal reasons, marking just his second absence of the season. The veteran forward's next opportunity to play will come against the Clippers on Tuesday. In the meantime, Jalen Slawson, Obi Toppin and Jarace Walker are all candidates for increased minutes.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4396993",
       "name": "Tyrese Haliburton",
       "team": "IND",
@@ -588,18 +633,18 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4396907",
-      "name": "Darius Garland",
+      "athlete_id": "5075626",
+      "name": "Baba Miller",
       "team": "LAC",
       "team_name": "LA Clippers",
-      "position": "G",
+      "position": "F",
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Left",
-      "date": "2026-12-27T06:01Z",
+      "side": "Right",
+      "date": "2026-12-27T21:26Z",
       "return_date": "2026-12-27",
-      "short_comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
-      "long_comment": "Garland tweaked his ankle in Wednesday's 114-109 victory over Golden State. He will miss his first game because of the issue, and it's possible he will be sidelined beyond Saturday's meeting with the Grizzlies. Keaton Wagler (groin), who is not listed on the injury report, is expected to replace Garland in the starting lineup. Jalen Pickett should also remain more involved.",
+      "short_comment": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",
+      "long_comment": "Miller has started three of the last four games, and he's coming off his first career double-double in Saturday's loss to Memphis. If he's unable to play, his next chance to do so will arrive Tuesday against the Pacers, while Brook Lopez, Kobe Sanders and Zeke Nnaji would all be candidates for extra minutes.",
       "source": "ESPN"
     },
     {
@@ -611,10 +656,40 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-26T01:37Z",
-      "return_date": "2026-12-27",
-      "short_comment": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.",
-      "long_comment": "Jackson will miss a third straight game due to an illness, meaning the Clippers will continue to use Brook Lopez and Yanic Konan Niederhauser at the five. Jackson's next chance to play will come Sunday against the 76ers.",
+      "date": "2026-12-27T21:23Z",
+      "return_date": "2026-12-29",
+      "short_comment": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia.",
+      "long_comment": "Jackson will miss a fourth consecutive contest due to an illness. The big man's next opportunity to suit up will come at Indiana on Tuesday.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "3913176",
+      "name": "Brandon Ingram",
+      "team": "LAC",
+      "team_name": "LA Clippers",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-27T21:20Z",
+      "return_date": "2026-12-29",
+      "short_comment": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.",
+      "long_comment": "Ingram will sit out the second leg of this back-to-back set after posting 19 points and a rebound across 29 minutes in Saturday's loss to Memphis. Kobe Sanders and Max Strus will likely see increased burn in Ingram's stead. His next chance to play will come at Indiana on Tuesday.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4396907",
+      "name": "Darius Garland",
+      "team": "LAC",
+      "team_name": "LA Clippers",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-27T21:18Z",
+      "return_date": "2026-12-29",
+      "short_comment": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia.",
+      "long_comment": "Garland will miss both halves of this back-to-back set due to a sprained left ankle, and his next opportunity to play will come Tuesday at Indiana. The Clippers will be shorthanded Sunday, so Keaton Wagler, Kobe Sanders and Jalen Pickett could all see increased playing time.",
       "source": "ESPN"
     },
     {
@@ -678,6 +753,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4431785",
+      "name": "Scotty Pippen Jr.",
+      "team": "MEM",
+      "team_name": "Memphis Grizzlies",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-27T21:10Z",
+      "return_date": "2026-12-27",
+      "short_comment": "Pippen (back) is listed as questionable for Sunday's game against the Lakers.",
+      "long_comment": "Pippen is questionable due to lower-back soreness, though it's important to note that Sunday is the second leg of a back-to-back set for Memphis. He played a season-high 23 minutes during Saturday's win over the Clippers, but if Pippen is ultimately ruled out, Javon Small would likely earn extra minutes off the bench.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4593016",
       "name": "Quinten Post",
       "team": "MEM",
@@ -686,10 +776,25 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-26T01:09Z",
+      "date": "2026-12-27T21:08Z",
+      "return_date": "2026-12-29",
+      "short_comment": "Post (ankle) has been ruled out for Sunday's game against the Lakers.",
+      "long_comment": "Post will remain on the inactive list for a seventh straight game due to a left ankle sprain. The big man's next chance to return to game action will come Tuesday against the Spurs.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4594326",
+      "name": "Kris Murray",
+      "team": "MEM",
+      "team_name": "Memphis Grizzlies",
+      "position": "F",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-27T21:06Z",
       "return_date": "2026-12-27",
-      "short_comment": "Post (ankle) is listed as out for Saturday's game versus the Clippers.",
-      "long_comment": "Post will miss a sixth consecutive game Saturday. His next opportunity to play will come Sunday against the Lakers, the second of a back-to-back for the Grizzlies. Post logged a combined seven minutes in his previous three appearances, so his absence won't have much of an effect on the rotation.",
+      "short_comment": "Murray (back) is listed as questionable for Sunday's game against the Lakers.",
+      "long_comment": "Murray is dealing with lower-back soreness, leaving his status for Sunday's road tilt in LA up in the air. If he's unable to suit up, Jerami Grant and Taylor Hendricks would likely see additional minutes.",
       "source": "ESPN"
     },
     {
@@ -948,21 +1053,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "3914044",
-      "name": "Landry Shamet",
-      "team": "NY",
-      "team_name": "New York Knicks",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Right",
-      "date": "2026-12-26T21:36Z",
-      "return_date": "2026-12-27",
-      "short_comment": "Shamet (calf) is listed as questionable for Sunday's game against the Nets.",
-      "long_comment": "Shamet has a chance to return from a four-game absence due to a right calf strain, which would leave fewer minutes available for the likes of Jordan Clarkson and Tyler Kolek. Shamet has averaged 12.4 points, 3.9 rebounds, 2.1 assists and 1.0 steals in 30.6 minutes per game over seven appearances this month.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "4431823",
       "name": "Miles McBride",
       "team": "NY",
@@ -983,13 +1073,43 @@
       "team": "OKC",
       "team_name": "Oklahoma City Thunder",
       "position": "C",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
       "side": null,
-      "date": "2026-12-26T23:31Z",
+      "date": "2026-12-27T23:21Z",
       "return_date": "2026-12-29",
       "short_comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets.",
       "long_comment": "Hartenstein will miss just his third outing of the season due to lower-back soreness, and his next chance to suit up will come against the Bucks on Tuesday. Oklahoma City has nine players ruled out for the road matchup in Houston, meaning Aday Mara, Kenrich Williams and Micah Peavy should all handle heavy workloads on Sunday.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4278073",
+      "name": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "team_name": "Oklahoma City Thunder",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Right",
+      "date": "2026-12-27T23:21Z",
+      "return_date": "2026-12-29",
+      "short_comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
+      "long_comment": "Gilgeous-Alexander will miss just his second game of the season due to a sprained right ankle, and his next chance to suit up will arrive Tuesday against the Bucks. Jared McCain, Nique Clifford and Nikola Topic should all earn extra minutes with Gilgeous-Alexander sidelined.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "2991350",
+      "name": "Alex Caruso",
+      "team": "OKC",
+      "team_name": "Oklahoma City Thunder",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-27T23:21Z",
+      "return_date": "2026-12-29",
+      "short_comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
+      "long_comment": "The Thunder will be significantly depleted for this contest, and not having Caruso will restrict the Thunder from having a lockdown defender and three-point specialist on the hardwood. Caruso's next chance to play will come against the Bucks on Tuesday. With Caruso out, Aday Mara and Nique Clifford could be in line for more playing time in the frontcourt. Caruso is shooting 39.7 percent from three-point range this season.",
       "source": "ESPN"
     },
     {
@@ -1005,36 +1125,6 @@
       "return_date": "2026-12-29",
       "short_comment": "Williams (illness) won't play in Sunday's game against the Rockets.",
       "long_comment": "Williams will miss his fifth consecutive outing due to an illness, and his next chance to return to the court will come Tuesday against Milwaukee. The Thunder have nine players ruled out for Sunday's road tilt in Houston, so Aday Mara, Kenrich Williams and Micah Peavy should all see a major bump in playing time in the frontcourt.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "2991350",
-      "name": "Alex Caruso",
-      "team": "OKC",
-      "team_name": "Oklahoma City Thunder",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-26T23:27Z",
-      "return_date": "2026-12-29",
-      "short_comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
-      "long_comment": "The Thunder will be significantly depleted for this contest, and not having Caruso will restrict the Thunder from having a lockdown defender and three-point specialist on the hardwood. Caruso's next chance to play will come against the Bucks on Tuesday. With Caruso out, Aday Mara and Nique Clifford could be in line for more playing time in the frontcourt. Caruso is shooting 39.7 percent from three-point range this season.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4278073",
-      "name": "Shai Gilgeous-Alexander",
-      "team": "OKC",
-      "team_name": "Oklahoma City Thunder",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Right",
-      "date": "2026-12-26T23:23Z",
-      "return_date": "2026-12-29",
-      "short_comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
-      "long_comment": "Gilgeous-Alexander will miss just his second game of the season due to a sprained right ankle, and his next chance to suit up will arrive Tuesday against the Bucks. Jared McCain, Nique Clifford and Nikola Topic should all earn extra minutes with Gilgeous-Alexander sidelined.",
       "source": "ESPN"
     },
     {
@@ -1128,21 +1218,6 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4397140",
-      "name": "Kevin Porter Jr.",
-      "team": "ORL",
-      "team_name": "Orlando Magic",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-27T16:53Z",
-      "return_date": "2026-12-27",
-      "short_comment": "Porter (hip) is listed as questionable for Sunday's game against the Bucks.",
-      "long_comment": "Porter exited Saturday's win over Toronto due to right hip soreness but is now in danger of missing the second leg of this back-to-back set with left hip soreness. If the 26-year-old guard is unable to suit up against his former team, Jevon Carter would likely see increased playing time.",
-      "source": "ESPN"
-    },
-    {
       "athlete_id": "4566434",
       "name": "Franz Wagner",
       "team": "ORL",
@@ -1230,6 +1305,21 @@
       "return_date": "2027-01-01",
       "short_comment": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
       "long_comment": "Nelson went under the knife during the offseason due to a fractured left ankle, and this second procedure will only push his timeline for a return further into the future. The team has yet to reveal additional information on when the big man is expected to make his NBA debut.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "1966",
+      "name": "LeBron James",
+      "team": "PHI",
+      "team_name": "Philadelphia 76ers",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-27T21:05Z",
+      "return_date": "2026-12-29",
+      "short_comment": "James (back) has been ruled out for Sunday's game against the Clippers.",
+      "long_comment": "James will be held out of Sunday's contest due to a lingering back issue, and his next opportunity to play will come at Sacramento on Tuesday. With the veteran forward sidelined, Dean Wade and Jabari Walker are candidates for increased playing time.",
       "source": "ESPN"
     },
     {
@@ -1418,13 +1508,13 @@
       "team": "SA",
       "team_name": "San Antonio Spurs",
       "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-27T18:23Z",
-      "return_date": "2026-12-27",
-      "short_comment": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
-      "long_comment": "McLaughlin presumably woke up under the weather after not being listed on San Antonio's initial injury report. If the veteran guard joins De'Aaron Fox (hamstring) on the inactive list, Ja'Kobi Gillespie could see a slight bump in minutes.",
+      "date": "2026-12-27T20:52Z",
+      "return_date": "2026-12-29",
+      "short_comment": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.",
+      "long_comment": "McLaughlin will miss his second consecutive game due to an illness, and his next opportunity to suit up will arrive Tuesday in Memphis. Stephon Castle (biceps) is listed as questionable, so if he's ultimately ruled out, Dylan Harper and rookie Ja'Kobi Gillespie would be the primary options in the Spurs' backcourt.",
       "source": "ESPN"
     },
     {
@@ -1511,10 +1601,10 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": "Left",
-      "date": "2026-12-27T05:39Z",
+      "date": "2026-12-27T21:21Z",
       "return_date": "2026-12-28",
-      "short_comment": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports.",
-      "long_comment": "Battle will miss a second consecutive contest due to a left ankle injury, and his next opportunity to play will come Monday against the Pelicans. With the 25-year-old forward sidelined, Collin Murray-Boyles and Allen Graves are candidates for an uptick in minutes.",
+      "short_comment": "Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
+      "long_comment": "Battle is in jeopardy of missing his third straight outing due to a left ankle injury. If he remains sidelined, Collin Murray-Boyles and Allen Graves should continue earning extra minutes in the Raptors' frontcourt.",
       "source": "ESPN"
     },
     {
@@ -1526,10 +1616,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
-      "date": "2026-12-21T21:33Z",
-      "return_date": "2026-12-28",
-      "short_comment": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
-      "long_comment": "Jackson-Davis hasn't played since Dec. 2 due to a sprained left ankle and is without a clear timetable to return. He can be considered week-to-week until more information comes to light.",
+      "date": "2026-12-27T21:19Z",
+      "return_date": "2026-12-30",
+      "short_comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",
+      "long_comment": "Jackson-Davis is set to miss his 11th consecutive game due to a sprained left ankle. His next opportunity to suit up will come Wednesday against the Wizards.",
       "source": "ESPN"
     },
     {
@@ -1541,10 +1631,10 @@
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
       "side": "Right",
-      "date": "2026-12-20T19:05Z",
-      "return_date": "2026-12-28",
-      "short_comment": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
-      "long_comment": "Barnes sustained the knee injury in Wednesday's loss to the Spurs and will remain sidelined until Dec. 28 against the Pelicans at the very earliest. With the star forward sidelined, Allen Graves, Jamal Shead and Collin Murray-Boyles are candidates for increased playing time.",
+      "date": "2026-12-27T21:16Z",
+      "return_date": "2026-12-30",
+      "short_comment": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
+      "long_comment": "Head coach Darko Rajakovic said last Sunday, Dec. 20, that Barnes would miss at least one more week due to his hyperextended right knee. He hasn't played since Dec. 16 because of the injury, and his next chance to return to the court will come against the Wizards on Wednesday. Allen Graves and Collin Murray-Boyles are the top candidates to continue earning additional minutes with Barnes sidelined.",
       "source": "ESPN"
     },
     {
@@ -1620,21 +1710,6 @@
       "return_date": "2027-01-05",
       "short_comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
       "long_comment": "Vukcevic has yet to make his season debut due to a left hip impingement. He can be considered week-to-week until the Wizards offer an update on his progress.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "5144126",
-      "name": "Will Riley",
-      "team": "WSH",
-      "team_name": "Washington Wizards",
-      "position": "G",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": null,
-      "date": "2026-12-27T17:41Z",
-      "return_date": "2026-12-27",
-      "short_comment": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland.",
-      "long_comment": "Riley is in danger of missing the second half of this back-to-back set due to a migraine. The second-year forward's absence would leave additional minutes available for the likes of Bilal Coulibaly and Khris Middleton.",
       "source": "ESPN"
     },
     {

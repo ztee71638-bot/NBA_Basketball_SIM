@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T20:05:31.998744+00:00",
+  "last_updated": "2026-12-27T23:56:58.344744+00:00",
   "source": "ESPN public scoreboard",
   "games": [
     {
@@ -7,22 +7,22 @@
       "date": "2026-12-27T20:30Z",
       "name": "Oklahoma City Thunder at Houston Rockets",
       "short_name": "OKC @ HOU",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/27 - 3:30 PM EST",
-      "completed": false,
+      "status": "STATUS_FINAL",
+      "status_detail": "Final",
+      "completed": true,
       "home": {
         "id": "10",
         "name": "Houston Rockets",
         "abbreviation": "HOU",
-        "score": "0",
-        "winner": null
+        "score": "102",
+        "winner": false
       },
       "away": {
         "id": "25",
         "name": "Oklahoma City Thunder",
         "abbreviation": "OKC",
-        "score": "0",
-        "winner": null
+        "score": "119",
+        "winner": true
       },
       "venue": "Toyota Center (Houston)",
       "source": "ESPN"
@@ -32,21 +32,21 @@
       "date": "2026-12-27T23:00Z",
       "name": "Washington Wizards at Cleveland Cavaliers",
       "short_name": "WSH @ CLE",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/27 - 6:00 PM EST",
+      "status": "STATUS_IN_PROGRESS",
+      "status_detail": "6:04 - 2nd",
       "completed": false,
       "home": {
         "id": "5",
         "name": "Cleveland Cavaliers",
         "abbreviation": "CLE",
-        "score": "0",
+        "score": "37",
         "winner": null
       },
       "away": {
         "id": "27",
         "name": "Washington Wizards",
         "abbreviation": "WSH",
-        "score": "0",
+        "score": "44",
         "winner": null
       },
       "venue": "Rocket Arena",
@@ -57,21 +57,21 @@
       "date": "2026-12-27T23:00Z",
       "name": "Charlotte Hornets at Miami Heat",
       "short_name": "CHA @ MIA",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/27 - 6:00 PM EST",
+      "status": "STATUS_IN_PROGRESS",
+      "status_detail": "5:16 - 2nd",
       "completed": false,
       "home": {
         "id": "14",
         "name": "Miami Heat",
         "abbreviation": "MIA",
-        "score": "0",
+        "score": "62",
         "winner": null
       },
       "away": {
         "id": "30",
         "name": "Charlotte Hornets",
         "abbreviation": "CHA",
-        "score": "0",
+        "score": "45",
         "winner": null
       },
       "venue": "Kaseya Center",
@@ -82,21 +82,21 @@
       "date": "2026-12-27T23:00Z",
       "name": "Brooklyn Nets at New York Knicks",
       "short_name": "BKN @ NY",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/27 - 6:00 PM EST",
+      "status": "STATUS_IN_PROGRESS",
+      "status_detail": "7:05 - 2nd",
       "completed": false,
       "home": {
         "id": "18",
         "name": "New York Knicks",
         "abbreviation": "NY",
-        "score": "0",
+        "score": "44",
         "winner": null
       },
       "away": {
         "id": "17",
         "name": "Brooklyn Nets",
         "abbreviation": "BKN",
-        "score": "0",
+        "score": "46",
         "winner": null
       },
       "venue": "Madison Square Garden",
@@ -107,21 +107,21 @@
       "date": "2026-12-27T23:00Z",
       "name": "Milwaukee Bucks at Orlando Magic",
       "short_name": "MIL @ ORL",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/27 - 6:00 PM EST",
+      "status": "STATUS_IN_PROGRESS",
+      "status_detail": "5:56 - 2nd",
       "completed": false,
       "home": {
         "id": "19",
         "name": "Orlando Magic",
         "abbreviation": "ORL",
-        "score": "0",
+        "score": "46",
         "winner": null
       },
       "away": {
         "id": "15",
         "name": "Milwaukee Bucks",
         "abbreviation": "MIL",
-        "score": "0",
+        "score": "36",
         "winner": null
       },
       "venue": "Kia Center",
@@ -132,21 +132,21 @@
       "date": "2026-12-27T23:00Z",
       "name": "Utah Jazz at Sacramento Kings",
       "short_name": "UTAH @ SAC",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "12/27 - 6:00 PM EST",
+      "status": "STATUS_IN_PROGRESS",
+      "status_detail": "5:10 - 2nd",
       "completed": false,
       "home": {
         "id": "23",
         "name": "Sacramento Kings",
         "abbreviation": "SAC",
-        "score": "0",
+        "score": "44",
         "winner": null
       },
       "away": {
         "id": "26",
         "name": "Utah Jazz",
         "abbreviation": "UTAH",
-        "score": "0",
+        "score": "58",
         "winner": null
       },
       "venue": "Golden 1 Center",
