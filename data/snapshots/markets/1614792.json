@@ -1,0 +1,26 @@
+{
+  "event_id": "1614792",
+  "event_title": "Pistons vs. Lakers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-27T01:50:27.243460+00:00",
+      "markets": [
+        {
+          "market_id": "8032068",
+          "market_type": "moneyline",
+          "question": "Pistons vs. Lakers",
+          "slug": "nba-det-lal-2027-01-08",
+          "outcomes": "[\"Pistons\", \"Lakers\"]",
+          "outcome_prices": "[\"0.43\", \"0.57\"]",
+          "volume_24h": null,
+          "liquidity": "163.0784",
+          "end_date": "2027-01-09T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-lal-2027-01-08"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8032068\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Lakers\\\"]\",\"question\":\"Pistons vs. Lakers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-27T01:50:27.243460+00:00"
+}

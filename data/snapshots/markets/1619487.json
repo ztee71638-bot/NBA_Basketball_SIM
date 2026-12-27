@@ -1,0 +1,26 @@
+{
+  "event_id": "1619487",
+  "event_title": "Nuggets vs. Cavaliers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-27T01:50:27.243460+00:00",
+      "markets": [
+        {
+          "market_id": "8047444",
+          "market_type": "moneyline",
+          "question": "Nuggets vs. Cavaliers",
+          "slug": "nba-den-cle-2027-01-09",
+          "outcomes": "[\"Nuggets\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": null,
+          "liquidity": "164.5376",
+          "end_date": "2027-01-09T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-cle-2027-01-09"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8047444\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Cavaliers\\\"]\",\"question\":\"Nuggets vs. Cavaliers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-27T01:50:27.243460+00:00"
+}

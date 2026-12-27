@@ -1,0 +1,26 @@
+{
+  "event_id": "1619499",
+  "event_title": "Hornets vs. Trail Blazers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-27T01:50:27.243460+00:00",
+      "markets": [
+        {
+          "market_id": "8047467",
+          "market_type": "moneyline",
+          "question": "Hornets vs. Trail Blazers",
+          "slug": "nba-cha-por-2027-01-09",
+          "outcomes": "[\"Hornets\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.355\", \"0.645\"]",
+          "volume_24h": null,
+          "liquidity": "159.4468",
+          "end_date": "2027-01-10T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-cha-por-2027-01-09"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8047467\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Hornets vs. Trail Blazers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-27T01:50:27.243460+00:00"
+}

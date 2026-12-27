@@ -1,0 +1,26 @@
+{
+  "event_id": "1614786",
+  "event_title": "Jazz vs. Raptors",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-27T01:50:27.243460+00:00",
+      "markets": [
+        {
+          "market_id": "8032047",
+          "market_type": "moneyline",
+          "question": "Jazz vs. Raptors",
+          "slug": "nba-uta-tor-2027-01-08",
+          "outcomes": "[\"Jazz\", \"Raptors\"]",
+          "outcome_prices": "[\"0.45\", \"0.55\"]",
+          "volume_24h": null,
+          "liquidity": "162.6784",
+          "end_date": "2027-01-09T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-uta-tor-2027-01-08"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8032047\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Raptors\\\"]\",\"question\":\"Jazz vs. Raptors\"}]"
+    }
+  ],
+  "last_updated": "2026-12-27T01:50:27.243460+00:00"
+}

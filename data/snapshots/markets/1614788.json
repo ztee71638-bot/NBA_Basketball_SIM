@@ -1,0 +1,26 @@
+{
+  "event_id": "1614788",
+  "event_title": "Magic vs. Pelicans",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-27T01:50:27.243460+00:00",
+      "markets": [
+        {
+          "market_id": "8032055",
+          "market_type": "moneyline",
+          "question": "Magic vs. Pelicans",
+          "slug": "nba-orl-nop-2027-01-08",
+          "outcomes": "[\"Magic\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": null,
+          "liquidity": "165.3887",
+          "end_date": "2027-01-09T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-orl-nop-2027-01-08"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8032055\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Pelicans\\\"]\",\"question\":\"Magic vs. Pelicans\"}]"
+    }
+  ],
+  "last_updated": "2026-12-27T01:50:27.243460+00:00"
+}
