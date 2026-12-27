@@ -154,7 +154,157 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-27T20:05:32.020282+00:00",
+      "minutes_to_tipoff": 174.5,
+      "injuries": [
+        {
+          "athlete_id": "4395651",
+          "name": "Coby White",
+          "team": "CHA",
+          "team_name": "Charlotte Hornets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-27T15:15Z",
+          "return_date": "2026-12-29",
+          "short_comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+          "long_comment": "White will miss both halves of this back-to-back set due to a left groin strain he sustained in Wednesday's win over Orlando. With the 26-year-old guard sidelined, Christian Anderson and Dennis Schroder are candidates for increased playing time.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4396971",
+          "name": "Naz Reid",
+          "team": "CHA",
+          "team_name": "Charlotte Hornets",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-27T18:11Z",
+          "return_date": "2026-12-29",
+          "short_comment": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
+          "long_comment": "Reid will be held out of the second leg of this back-to-back set due to right patellar tendinopathy, marking his first absence of the season. With the big man sidelined, Grant Williams and Hannes Steinbach are candidates for increased playing time. Reid's next chance to play will come Tuesday against the Magic.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4433249",
+          "name": "Moussa Diabate",
+          "team": "CHA",
+          "team_name": "Charlotte Hornets",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": null,
+          "date": "2026-12-27T18:08Z",
+          "return_date": "2026-12-29",
+          "short_comment": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
+          "long_comment": "Diabate will miss a third consecutive contest due to concussion-like symptoms. With Naz Reid (knee) also sidelined, Ryan Kalkbrenner and Hannes Steinbach could both see a significant bump in minutes in the second leg of this back-to-back set.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5061575",
+          "name": "Kon Knueppel",
+          "team": "CHA",
+          "team_name": "Charlotte Hornets",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-20T22:08Z",
+          "return_date": "2026-12-29",
+          "short_comment": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
+          "long_comment": "Knueppel has appeared in only one game this season, logging six minutes in the 114-104 loss to Brooklyn on Nov. 4. The 21-year-old hasn't been on the floor since then, so until there is another update regarding his condition, he should be considered week-to-week.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910197",
+        "date": "2026-12-27T23:00Z",
+        "home_team": "MIA",
+        "away_team": "CHA",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4395651",
+            "name": "Coby White",
+            "team": "CHA",
+            "team_name": "Charlotte Hornets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-27T15:15Z",
+            "return_date": "2026-12-29",
+            "short_comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+            "long_comment": "White will miss both halves of this back-to-back set due to a left groin strain he sustained in Wednesday's win over Orlando. With the 26-year-old guard sidelined, Christian Anderson and Dennis Schroder are candidates for increased playing time.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4396971",
+            "name": "Naz Reid",
+            "team": "CHA",
+            "team_name": "Charlotte Hornets",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-27T18:11Z",
+            "return_date": "2026-12-29",
+            "short_comment": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
+            "long_comment": "Reid will be held out of the second leg of this back-to-back set due to right patellar tendinopathy, marking his first absence of the season. With the big man sidelined, Grant Williams and Hannes Steinbach are candidates for increased playing time. Reid's next chance to play will come Tuesday against the Magic.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4433249",
+            "name": "Moussa Diabate",
+            "team": "CHA",
+            "team_name": "Charlotte Hornets",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": null,
+            "date": "2026-12-27T18:08Z",
+            "return_date": "2026-12-29",
+            "short_comment": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
+            "long_comment": "Diabate will miss a third consecutive contest due to concussion-like symptoms. With Naz Reid (knee) also sidelined, Ryan Kalkbrenner and Hannes Steinbach could both see a significant bump in minutes in the second leg of this back-to-back set.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5061575",
+            "name": "Kon Knueppel",
+            "team": "CHA",
+            "team_name": "Charlotte Hornets",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-20T22:08Z",
+            "return_date": "2026-12-29",
+            "short_comment": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
+            "long_comment": "Knueppel has appeared in only one game this season, logging six minutes in the 114-104 loss to Brooklyn on Nov. 4. The 21-year-old hasn't been on the floor since then, so until there is another update regarding his condition, he should be considered week-to-week.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910197",
+          "date": "2026-12-27T23:00Z",
+          "home_team": "MIA",
+          "away_team": "CHA",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-27T15:33:41.977215+00:00"
+  "last_updated": "2026-12-27T20:05:32.020282+00:00"
 }

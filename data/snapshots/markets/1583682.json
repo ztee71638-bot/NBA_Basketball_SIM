@@ -236,7 +236,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7908705\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.7\\\", \\\"0.3\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Hornets\\\"]\",\"question\":\"Spurs vs. Hornets\"}]"
+    },
+    {
+      "captured_at": "2026-12-27T20:05:32.020282+00:00",
+      "markets": [
+        {
+          "market_id": "7908705",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Hornets",
+          "slug": "nba-sas-cha-2026-12-31",
+          "outcomes": "[\"Spurs\", \"Hornets\"]",
+          "outcome_prices": "[\"0.695\", \"0.305\"]",
+          "volume_24h": 27.93,
+          "liquidity": "10988.3271",
+          "end_date": "2026-12-31T18:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-cha-2026-12-31"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908705\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.695\\\", \\\"0.305\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Hornets\\\"]\",\"question\":\"Spurs vs. Hornets\"}]"
     }
   ],
-  "last_updated": "2026-12-27T15:33:41.977215+00:00"
+  "last_updated": "2026-12-27T20:05:32.020282+00:00"
 }

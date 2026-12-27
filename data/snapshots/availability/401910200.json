@@ -214,7 +214,217 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-27T20:05:32.020282+00:00",
+      "minutes_to_tipoff": 174.5,
+      "injuries": [
+        {
+          "athlete_id": "3907387",
+          "name": "Ben Simmons",
+          "team": "SAC",
+          "team_name": "Sacramento Kings",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-10-21T04:22Z",
+          "return_date": "2027-10-01",
+          "short_comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
+          "long_comment": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4395650",
+          "name": "Leaky Black",
+          "team": "SAC",
+          "team_name": "Sacramento Kings",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-26T22:02Z",
+          "return_date": "2026-12-29",
+          "short_comment": "Black (ankle) won't play in Sunday's game against the Jazz.",
+          "long_comment": "Black will miss his second consecutive game due to left ankle soreness. His next chance to suit up will come Tuesday against the 76ers.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4594327",
+          "name": "Keegan Murray",
+          "team": "SAC",
+          "team_name": "Sacramento Kings",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-24T01:01Z",
+          "return_date": "2026-12-31",
+          "short_comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
+          "long_comment": "An MRI revealed no structural damage to Murray's left ankle, but he continues to deal with capsulitis, so the Kings will shut him down for at least one more week. That means Murray's earliest possible return date will come Dec. 31 against the Nets. Leaky Black and Precious Achiuwa will continue to help pick up the slack in Murray's absence.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3102530",
+          "name": "Jusuf Nurkic",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "C",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-27T18:06Z",
+          "return_date": "2026-12-30",
+          "short_comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
+          "long_comment": "Nurkic will miss a second straight outing due to a right foot injury, and the veteran center's next opportunity to play will come Wednesday against New York. With Nurkic on the inactive list, Jaxson Hayes figures to see a bump in minutes behind Jaren Jackson.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4432811",
+          "name": "Josh Green",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-26T20:08Z",
+          "return_date": "2026-12-30",
+          "short_comment": "Green (ankle) was cleared to return to practice Saturday.",
+          "long_comment": "Green had already been seen participating in shooting drills, and his return to practice Saturday marks another step forward in his recovery from a right ankle sprain. It remains unclear how far the 26-year-old is from playing in games, but the Jazz will continue to provide updates as he checks off boxes.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5041955",
+          "name": "Darryn Peterson",
+          "team": "UTAH",
+          "team_name": "Utah Jazz",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-26T20:06Z",
+          "return_date": "2027-01-04",
+          "short_comment": "Peterson (adductor) will be re-evaluated in one week.",
+          "long_comment": "Peterson is making progress in his recovery but will need to miss at least one more week due to a right adductor strain. In the meantime, Brice Sensabaugh, Svi Mykhailiuk and Cam Thomas are all candidates for increased minutes.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910200",
+        "date": "2026-12-27T23:00Z",
+        "home_team": "SAC",
+        "away_team": "UTA",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "3907387",
+            "name": "Ben Simmons",
+            "team": "SAC",
+            "team_name": "Sacramento Kings",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-10-21T04:22Z",
+            "return_date": "2027-10-01",
+            "short_comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
+            "long_comment": "Simmons had a quality preseason, averaging 10.5 points, 4.0 rebounds and 4.0 assists over 17.4 minutes per contest (two games). The 30-year-old was on track to suit up for the Kings on opening night, though those plans were halted after he suffered a torn Achilles tendon during practice. Now, Simmons will focus on rehab. However, it's unknown what the future holds regarding his career in the NBA.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4395650",
+            "name": "Leaky Black",
+            "team": "SAC",
+            "team_name": "Sacramento Kings",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-26T22:02Z",
+            "return_date": "2026-12-29",
+            "short_comment": "Black (ankle) won't play in Sunday's game against the Jazz.",
+            "long_comment": "Black will miss his second consecutive game due to left ankle soreness. His next chance to suit up will come Tuesday against the 76ers.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4594327",
+            "name": "Keegan Murray",
+            "team": "SAC",
+            "team_name": "Sacramento Kings",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-24T01:01Z",
+            "return_date": "2026-12-31",
+            "short_comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
+            "long_comment": "An MRI revealed no structural damage to Murray's left ankle, but he continues to deal with capsulitis, so the Kings will shut him down for at least one more week. That means Murray's earliest possible return date will come Dec. 31 against the Nets. Leaky Black and Precious Achiuwa will continue to help pick up the slack in Murray's absence.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3102530",
+            "name": "Jusuf Nurkic",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "C",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-27T18:06Z",
+            "return_date": "2026-12-30",
+            "short_comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
+            "long_comment": "Nurkic will miss a second straight outing due to a right foot injury, and the veteran center's next opportunity to play will come Wednesday against New York. With Nurkic on the inactive list, Jaxson Hayes figures to see a bump in minutes behind Jaren Jackson.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4432811",
+            "name": "Josh Green",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-26T20:08Z",
+            "return_date": "2026-12-30",
+            "short_comment": "Green (ankle) was cleared to return to practice Saturday.",
+            "long_comment": "Green had already been seen participating in shooting drills, and his return to practice Saturday marks another step forward in his recovery from a right ankle sprain. It remains unclear how far the 26-year-old is from playing in games, but the Jazz will continue to provide updates as he checks off boxes.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5041955",
+            "name": "Darryn Peterson",
+            "team": "UTAH",
+            "team_name": "Utah Jazz",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-26T20:06Z",
+            "return_date": "2027-01-04",
+            "short_comment": "Peterson (adductor) will be re-evaluated in one week.",
+            "long_comment": "Peterson is making progress in his recovery but will need to miss at least one more week due to a right adductor strain. In the meantime, Brice Sensabaugh, Svi Mykhailiuk and Cam Thomas are all candidates for increased minutes.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910200",
+          "date": "2026-12-27T23:00Z",
+          "home_team": "SAC",
+          "away_team": "UTA",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-27T15:33:41.977215+00:00"
+  "last_updated": "2026-12-27T20:05:32.020282+00:00"
 }
