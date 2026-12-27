@@ -200,7 +200,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7908708\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Cavaliers\\\"]\",\"question\":\"Clippers vs. Cavaliers\"}]"
+    },
+    {
+      "captured_at": "2026-12-27T08:23:18.193620+00:00",
+      "markets": [
+        {
+          "market_id": "7908708",
+          "market_type": "moneyline",
+          "question": "Clippers vs. Cavaliers",
+          "slug": "nba-lac-cle-2026-12-31",
+          "outcomes": "[\"Clippers\", \"Cavaliers\"]",
+          "outcome_prices": "[\"0.245\", \"0.755\"]",
+          "volume_24h": 222.399999,
+          "liquidity": "12716.6595",
+          "end_date": "2026-12-31T20:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-cle-2026-12-31"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908708\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Cavaliers\\\"]\",\"question\":\"Clippers vs. Cavaliers\"}]"
     }
   ],
-  "last_updated": "2026-12-27T01:50:27.243460+00:00"
+  "last_updated": "2026-12-27T08:23:18.193620+00:00"
 }

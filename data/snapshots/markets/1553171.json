@@ -1514,7 +1514,277 @@
         }
       ],
       "signature": "[{\"market_id\":\"7788159\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.255\\\", \\\"0.745\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Bucks vs. Magic\"},{\"market_id\":\"8060709\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-11.5)\"},{\"market_id\":\"8060718\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.42\\\", \\\"0.58\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-10.5)\"},{\"market_id\":\"8060726\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-12.5)\"},{\"market_id\":\"8060734\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.415\\\", \\\"0.585\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-9.5)\"},{\"market_id\":\"8060742\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.31\\\", \\\"0.69\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-13.5)\"},{\"market_id\":\"8060749\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-8.5)\"},{\"market_id\":\"8060755\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.315\\\", \\\"0.685\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-14.5)\"},{\"market_id\":\"8060761\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.51\\\", \\\"0.49\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-7.5)\"},{\"market_id\":\"8060767\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-15.5)\"},{\"market_id\":\"8060773\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-6.5)\"},{\"market_id\":\"8060779\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.25\\\", \\\"0.75\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-16.5)\"},{\"market_id\":\"8060785\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.57\\\", \\\"0.43\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-5.5)\"},{\"market_id\":\"8060791\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-17.5)\"},{\"market_id\":\"8060797\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.63\\\", \\\"0.37\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-3.5)\"},{\"market_id\":\"8060803\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.165\\\", \\\"0.835\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-19.5)\"},{\"market_id\":\"8060809\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.685\\\", \\\"0.315\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-1.5)\"},{\"market_id\":\"8060815\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.17\\\", \\\"0.83\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-21.5)\"},{\"market_id\":\"8060821\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.145\\\", \\\"0.855\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-23.5)\"},{\"market_id\":\"8060827\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Spread: Bucks (-2.5)\"},{\"market_id\":\"8060833\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.12\\\", \\\"0.88\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-25.5)\"},{\"market_id\":\"8060839\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.165\\\", \\\"0.835\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Spread: Bucks (-4.5)\"},{\"market_id\":\"8060845\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.11\\\", \\\"0.89\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-27.5)\"},{\"market_id\":\"8060851\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.14\\\", \\\"0.86\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Spread: Bucks (-6.5)\"},{\"market_id\":\"8060857\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.105\\\", \\\"0.895\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-29.5)\"},{\"market_id\":\"8060863\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.135\\\", \\\"0.865\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Spread: Bucks (-8.5)\"},{\"market_id\":\"8060869\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-31.5)\"},{\"market_id\":\"8060875\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Spread: Bucks (-10.5)\"},{\"market_id\":\"8060881\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-33.5)\"},{\"market_id\":\"8060887\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.105\\\", \\\"0.895\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Spread: Bucks (-12.5)\"},{\"market_id\":\"8060893\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.11\\\", \\\"0.89\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-35.5)\"},{\"market_id\":\"8060896\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.09\\\", \\\"0.91\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Spread: Bucks (-14.5)\"},{\"market_id\":\"8061084\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.125\\\", \\\"0.875\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-37.5)\"},{\"market_id\":\"8061097\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Spread: Bucks (-16.5)\"},{\"market_id\":\"8061110\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-39.5)\"},{\"market_id\":\"8060713\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 224.5\"},{\"market_id\":\"8060722\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 222.5\"},{\"market_id\":\"8060730\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 226.5\"},{\"market_id\":\"8060738\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.54\\\", \\\"0.46\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 220.5\"},{\"market_id\":\"8060746\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 228.5\"},{\"market_id\":\"8060752\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.59\\\", \\\"0.41\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 218.5\"},{\"market_id\":\"8060758\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.335\\\", \\\"0.665\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 230.5\"},{\"market_id\":\"8060764\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.625\\\", \\\"0.375\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 216.5\"},{\"market_id\":\"8060770\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 232.5\"},{\"market_id\":\"8060776\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.67\\\", \\\"0.33\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 214.5\"},{\"market_id\":\"8060782\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 234.5\"},{\"market_id\":\"8060788\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.675\\\", \\\"0.325\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 212.5\"},{\"market_id\":\"8060794\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 236.5\"},{\"market_id\":\"8060800\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.74\\\", \\\"0.26\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 210.5\"},{\"market_id\":\"8060806\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.205\\\", \\\"0.795\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 238.5\"},{\"market_id\":\"8060812\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.77\\\", \\\"0.23\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 208.5\"},{\"market_id\":\"8060818\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 240.5\"},{\"market_id\":\"8060824\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.805\\\", \\\"0.195\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 206.5\"},{\"market_id\":\"8060830\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.17\\\", \\\"0.83\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 242.5\"},{\"market_id\":\"8060836\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.81\\\", \\\"0.19\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 204.5\"},{\"market_id\":\"8060842\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 244.5\"},{\"market_id\":\"8060848\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.815\\\", \\\"0.185\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 202.5\"},{\"market_id\":\"8060854\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.12\\\", \\\"0.88\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 246.5\"},{\"market_id\":\"8060860\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.855\\\", \\\"0.145\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 200.5\"},{\"market_id\":\"8060866\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.12\\\", \\\"0.88\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 248.5\"},{\"market_id\":\"8060872\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.86\\\", \\\"0.14\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 198.5\"},{\"market_id\":\"8060878\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.105\\\", \\\"0.895\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 250.5\"},{\"market_id\":\"8060884\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.87\\\", \\\"0.13\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 196.5\"},{\"market_id\":\"8060890\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 252.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-27T08:23:18.193620+00:00",
+      "markets": [
+        {
+          "market_id": "7788159",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Magic",
+          "slug": "nba-mil-orl-2026-12-27",
+          "outcomes": "[\"Bucks\", \"Magic\"]",
+          "outcome_prices": "[\"0.265\", \"0.735\"]",
+          "volume_24h": 4995.878061,
+          "liquidity": "59025.14050382",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060749",
+          "market_type": "spread",
+          "question": "Spread: Magic (-8.5)",
+          "slug": "nba-mil-orl-2026-12-27-spread-home-8pt5",
+          "outcomes": "[\"Magic\", \"Bucks\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 641,
+          "liquidity": "33926.4512",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060761",
+          "market_type": "spread",
+          "question": "Spread: Magic (-7.5)",
+          "slug": "nba-mil-orl-2026-12-27-spread-home-7pt5",
+          "outcomes": "[\"Magic\", \"Bucks\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 9.615385,
+          "liquidity": "33850.5021152",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060767",
+          "market_type": "spread",
+          "question": "Spread: Magic (-15.5)",
+          "slug": "nba-mil-orl-2026-12-27-spread-home-15pt5",
+          "outcomes": "[\"Magic\", \"Bucks\"]",
+          "outcome_prices": "[\"0.275\", \"0.725\"]",
+          "volume_24h": 209.433364,
+          "liquidity": "24096.44214622",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060773",
+          "market_type": "spread",
+          "question": "Spread: Magic (-6.5)",
+          "slug": "nba-mil-orl-2026-12-27-spread-home-6pt5",
+          "outcomes": "[\"Magic\", \"Bucks\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 117.589286,
+          "liquidity": "32074.0715",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060791",
+          "market_type": "spread",
+          "question": "Spread: Magic (-17.5)",
+          "slug": "nba-mil-orl-2026-12-27-spread-home-17pt5",
+          "outcomes": "[\"Magic\", \"Bucks\"]",
+          "outcome_prices": "[\"0.23\", \"0.77\"]",
+          "volume_24h": 5,
+          "liquidity": "23565.8897",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060809",
+          "market_type": "spread",
+          "question": "Spread: Magic (-1.5)",
+          "slug": "nba-mil-orl-2026-12-27-spread-home-1pt5",
+          "outcomes": "[\"Magic\", \"Bucks\"]",
+          "outcome_prices": "[\"0.705\", \"0.295\"]",
+          "volume_24h": 52.59,
+          "liquidity": "24797.5019",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060827",
+          "market_type": "spread",
+          "question": "Spread: Bucks (-2.5)",
+          "slug": "nba-mil-orl-2026-12-27-spread-away-2pt5",
+          "outcomes": "[\"Bucks\", \"Magic\"]",
+          "outcome_prices": "[\"0.215\", \"0.785\"]",
+          "volume_24h": 5,
+          "liquidity": "28143.0752",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060839",
+          "market_type": "spread",
+          "question": "Spread: Bucks (-4.5)",
+          "slug": "nba-mil-orl-2026-12-27-spread-away-4pt5",
+          "outcomes": "[\"Bucks\", \"Magic\"]",
+          "outcome_prices": "[\"0.185\", \"0.815\"]",
+          "volume_24h": 1.219511,
+          "liquidity": "29415.09708802",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060881",
+          "market_type": "spread",
+          "question": "Spread: Magic (-33.5)",
+          "slug": "nba-mil-orl-2026-12-27-spread-home-33pt5",
+          "outcomes": "[\"Magic\", \"Bucks\"]",
+          "outcome_prices": "[\"0.028\", \"0.972\"]",
+          "volume_24h": 291.629999,
+          "liquidity": "16544.08155",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8061110",
+          "market_type": "spread",
+          "question": "Spread: Magic (-39.5)",
+          "slug": "nba-mil-orl-2026-12-27-spread-home-39pt5",
+          "outcomes": "[\"Magic\", \"Bucks\"]",
+          "outcome_prices": "[\"0.029\", \"0.971\"]",
+          "volume_24h": 160,
+          "liquidity": "4223.49682",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060722",
+          "market_type": "total",
+          "question": "Bucks vs. Magic: O/U 222.5",
+          "slug": "nba-mil-orl-2026-12-27-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 1952.220994,
+          "liquidity": "33464.1513056",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060730",
+          "market_type": "total",
+          "question": "Bucks vs. Magic: O/U 226.5",
+          "slug": "nba-mil-orl-2026-12-27-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 163.195122,
+          "liquidity": "28804.109",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060738",
+          "market_type": "total",
+          "question": "Bucks vs. Magic: O/U 220.5",
+          "slug": "nba-mil-orl-2026-12-27-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 18.475295,
+          "liquidity": "39864.54210545",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060752",
+          "market_type": "total",
+          "question": "Bucks vs. Magic: O/U 218.5",
+          "slug": "nba-mil-orl-2026-12-27-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 2393.879765,
+          "liquidity": "35900.5379",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060758",
+          "market_type": "total",
+          "question": "Bucks vs. Magic: O/U 230.5",
+          "slug": "nba-mil-orl-2026-12-27-total-230pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.29\", \"0.71\"]",
+          "volume_24h": 166.02,
+          "liquidity": "27700.6087",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060764",
+          "market_type": "total",
+          "question": "Bucks vs. Magic: O/U 216.5",
+          "slug": "nba-mil-orl-2026-12-27-total-216pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 1212.165,
+          "liquidity": "28362.2439",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060776",
+          "market_type": "total",
+          "question": "Bucks vs. Magic: O/U 214.5",
+          "slug": "nba-mil-orl-2026-12-27-total-214pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.64\", \"0.36\"]",
+          "volume_24h": 17.651514,
+          "liquidity": "27220.64",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060788",
+          "market_type": "total",
+          "question": "Bucks vs. Magic: O/U 212.5",
+          "slug": "nba-mil-orl-2026-12-27-total-212pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.68\", \"0.32\"]",
+          "volume_24h": 1272.810777,
+          "liquidity": "28015.0561",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060800",
+          "market_type": "total",
+          "question": "Bucks vs. Magic: O/U 210.5",
+          "slug": "nba-mil-orl-2026-12-27-total-210pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.715\", \"0.285\"]",
+          "volume_24h": 254.972415,
+          "liquidity": "26323.1836",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060812",
+          "market_type": "total",
+          "question": "Bucks vs. Magic: O/U 208.5",
+          "slug": "nba-mil-orl-2026-12-27-total-208pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.755\", \"0.245\"]",
+          "volume_24h": 79.935064,
+          "liquidity": "27429.90483528",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        },
+        {
+          "market_id": "8060836",
+          "market_type": "total",
+          "question": "Bucks vs. Magic: O/U 204.5",
+          "slug": "nba-mil-orl-2026-12-27-total-204pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.825\", \"0.175\"]",
+          "volume_24h": 5,
+          "liquidity": "23705.8906",
+          "end_date": "2026-12-27T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-orl-2026-12-27"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7788159\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Bucks vs. Magic\"},{\"market_id\":\"8060749\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-8.5)\"},{\"market_id\":\"8060761\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-7.5)\"},{\"market_id\":\"8060767\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-15.5)\"},{\"market_id\":\"8060773\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-6.5)\"},{\"market_id\":\"8060791\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.23\\\", \\\"0.77\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-17.5)\"},{\"market_id\":\"8060809\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.705\\\", \\\"0.295\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-1.5)\"},{\"market_id\":\"8060827\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.215\\\", \\\"0.785\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Spread: Bucks (-2.5)\"},{\"market_id\":\"8060839\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Magic\\\"]\",\"question\":\"Spread: Bucks (-4.5)\"},{\"market_id\":\"8060881\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.028\\\", \\\"0.972\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-33.5)\"},{\"market_id\":\"8061110\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.029\\\", \\\"0.971\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Bucks\\\"]\",\"question\":\"Spread: Magic (-39.5)\"},{\"market_id\":\"8060722\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 222.5\"},{\"market_id\":\"8060730\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 226.5\"},{\"market_id\":\"8060738\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 220.5\"},{\"market_id\":\"8060752\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 218.5\"},{\"market_id\":\"8060758\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 230.5\"},{\"market_id\":\"8060764\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 216.5\"},{\"market_id\":\"8060776\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.64\\\", \\\"0.36\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 214.5\"},{\"market_id\":\"8060788\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.68\\\", \\\"0.32\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 212.5\"},{\"market_id\":\"8060800\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.715\\\", \\\"0.285\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 210.5\"},{\"market_id\":\"8060812\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.755\\\", \\\"0.245\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 208.5\"},{\"market_id\":\"8060836\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.825\\\", \\\"0.175\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bucks vs. Magic: O/U 204.5\"}]"
     }
   ],
-  "last_updated": "2026-12-27T01:50:27.243460+00:00"
+  "last_updated": "2026-12-27T08:23:18.193620+00:00"
 }

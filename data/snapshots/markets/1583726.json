@@ -344,7 +344,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7908830\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Thunder\\\"]\",\"question\":\"Heat vs. Thunder\"}]"
+    },
+    {
+      "captured_at": "2026-12-27T08:23:18.193620+00:00",
+      "markets": [
+        {
+          "market_id": "7908830",
+          "market_type": "moneyline",
+          "question": "Heat vs. Thunder",
+          "slug": "nba-mia-okc-2026-12-31",
+          "outcomes": "[\"Heat\", \"Thunder\"]",
+          "outcome_prices": "[\"0.47\", \"0.53\"]",
+          "volume_24h": 20,
+          "liquidity": "10254.3623",
+          "end_date": "2027-01-01T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-okc-2026-12-31"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908830\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.47\\\", \\\"0.53\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Thunder\\\"]\",\"question\":\"Heat vs. Thunder\"}]"
     }
   ],
-  "last_updated": "2026-12-27T01:50:27.243460+00:00"
+  "last_updated": "2026-12-27T08:23:18.193620+00:00"
 }
