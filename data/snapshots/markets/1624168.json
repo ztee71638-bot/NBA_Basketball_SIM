@@ -1,0 +1,26 @@
+{
+  "event_id": "1624168",
+  "event_title": "Spurs vs. Hawks",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T05:36:36.830437+00:00",
+      "markets": [
+        {
+          "market_id": "8066693",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Hawks",
+          "slug": "nba-sas-atl-2027-01-10",
+          "outcomes": "[\"Spurs\", \"Hawks\"]",
+          "outcome_prices": "[\"0.58\", \"0.42\"]",
+          "volume_24h": null,
+          "liquidity": "174.6191",
+          "end_date": "2027-01-10T20:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-atl-2027-01-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8066693\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Hawks\\\"]\",\"question\":\"Spurs vs. Hawks\"}]"
+    }
+  ],
+  "last_updated": "2026-12-28T05:36:36.830437+00:00"
+}

@@ -74,7 +74,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7958252\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Pacers\\\"]\",\"question\":\"Bulls vs. Pacers\"}]"
+    },
+    {
+      "captured_at": "2026-12-28T05:36:36.830437+00:00",
+      "markets": [
+        {
+          "market_id": "7958252",
+          "market_type": "moneyline",
+          "question": "Bulls vs. Pacers",
+          "slug": "nba-chi-ind-2027-01-04",
+          "outcomes": "[\"Bulls\", \"Pacers\"]",
+          "outcome_prices": "[\"0.355\", \"0.645\"]",
+          "volume_24h": null,
+          "liquidity": "1072.1662",
+          "end_date": "2027-01-05T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-chi-ind-2027-01-04"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7958252\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Pacers\\\"]\",\"question\":\"Bulls vs. Pacers\"}]"
     }
   ],
-  "last_updated": "2026-12-25T00:38:58.206720+00:00"
+  "last_updated": "2026-12-28T05:36:36.830437+00:00"
 }

@@ -1,0 +1,26 @@
+{
+  "event_id": "1624176",
+  "event_title": "Bulls vs. Suns",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T05:36:36.830437+00:00",
+      "markets": [
+        {
+          "market_id": "8066713",
+          "market_type": "moneyline",
+          "question": "Bulls vs. Suns",
+          "slug": "nba-chi-phx-2027-01-10",
+          "outcomes": "[\"Bulls\", \"Suns\"]",
+          "outcome_prices": "[\"0.305\", \"0.695\"]",
+          "volume_24h": null,
+          "liquidity": "184.5182",
+          "end_date": "2027-01-11T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-chi-phx-2027-01-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8066713\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.305\\\", \\\"0.695\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Suns\\\"]\",\"question\":\"Bulls vs. Suns\"}]"
+    }
+  ],
+  "last_updated": "2026-12-28T05:36:36.830437+00:00"
+}

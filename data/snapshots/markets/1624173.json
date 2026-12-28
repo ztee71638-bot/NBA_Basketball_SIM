@@ -1,0 +1,26 @@
+{
+  "event_id": "1624173",
+  "event_title": "76ers vs. Raptors",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T05:36:36.830437+00:00",
+      "markets": [
+        {
+          "market_id": "8066709",
+          "market_type": "moneyline",
+          "question": "76ers vs. Raptors",
+          "slug": "nba-phi-tor-2027-01-10",
+          "outcomes": "[\"76ers\", \"Raptors\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": null,
+          "liquidity": "184.365",
+          "end_date": "2027-01-10T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-tor-2027-01-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8066709\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Raptors\\\"]\",\"question\":\"76ers vs. Raptors\"}]"
+    }
+  ],
+  "last_updated": "2026-12-28T05:36:36.830437+00:00"
+}

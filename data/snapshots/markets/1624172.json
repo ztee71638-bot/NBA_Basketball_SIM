@@ -1,0 +1,26 @@
+{
+  "event_id": "1624172",
+  "event_title": "Thunder vs. Magic",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T05:36:36.830437+00:00",
+      "markets": [
+        {
+          "market_id": "8066702",
+          "market_type": "moneyline",
+          "question": "Thunder vs. Magic",
+          "slug": "nba-okc-orl-2027-01-10",
+          "outcomes": "[\"Thunder\", \"Magic\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": null,
+          "liquidity": "183.5198",
+          "end_date": "2027-01-10T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-okc-orl-2027-01-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8066702\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Thunder\\\", \\\"Magic\\\"]\",\"question\":\"Thunder vs. Magic\"}]"
+    }
+  ],
+  "last_updated": "2026-12-28T05:36:36.830437+00:00"
+}

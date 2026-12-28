@@ -1,0 +1,26 @@
+{
+  "event_id": "1629445",
+  "event_title": "Cavaliers vs. Timberwolves",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T05:36:36.830437+00:00",
+      "markets": [
+        {
+          "market_id": "8085944",
+          "market_type": "moneyline",
+          "question": "Cavaliers vs. Timberwolves",
+          "slug": "nba-cle-min-2027-01-11",
+          "outcomes": "[\"Cavaliers\", \"Timberwolves\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": null,
+          "liquidity": "99.2793",
+          "end_date": "2027-01-12T02:30:00Z",
+          "url": "https://polymarket.com/event/nba-cle-min-2027-01-11"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8085944\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Timberwolves\\\"]\",\"question\":\"Cavaliers vs. Timberwolves\"}]"
+    }
+  ],
+  "last_updated": "2026-12-28T05:36:36.830437+00:00"
+}

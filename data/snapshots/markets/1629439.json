@@ -1,0 +1,26 @@
+{
+  "event_id": "1629439",
+  "event_title": "Nets vs. Pacers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T05:36:36.830437+00:00",
+      "markets": [
+        {
+          "market_id": "8085926",
+          "market_type": "moneyline",
+          "question": "Nets vs. Pacers",
+          "slug": "nba-bkn-ind-2027-01-11",
+          "outcomes": "[\"Nets\", \"Pacers\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": null,
+          "liquidity": "99.3598",
+          "end_date": "2027-01-12T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-ind-2027-01-11"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8085926\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Pacers\\\"]\",\"question\":\"Nets vs. Pacers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-28T05:36:36.830437+00:00"
+}

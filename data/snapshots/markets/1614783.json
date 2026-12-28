@@ -1,0 +1,26 @@
+{
+  "event_id": "1614783",
+  "event_title": "Heat vs. 76ers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T05:36:36.830437+00:00",
+      "markets": [
+        {
+          "market_id": "8032036",
+          "market_type": "moneyline",
+          "question": "Heat vs. 76ers",
+          "slug": "nba-mia-phi-2027-01-08",
+          "outcomes": "[\"Heat\", \"76ers\"]",
+          "outcome_prices": "[\"0.42\", \"0.58\"]",
+          "volume_24h": null,
+          "liquidity": "159.1786",
+          "end_date": "2027-01-09T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-phi-2027-01-08"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8032036\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.42\\\", \\\"0.58\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"76ers\\\"]\",\"question\":\"Heat vs. 76ers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-28T05:36:36.830437+00:00"
+}

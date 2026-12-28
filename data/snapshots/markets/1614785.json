@@ -1,0 +1,26 @@
+{
+  "event_id": "1614785",
+  "event_title": "Timberwolves vs. Wizards",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T05:36:36.830437+00:00",
+      "markets": [
+        {
+          "market_id": "8032044",
+          "market_type": "moneyline",
+          "question": "Timberwolves vs. Wizards",
+          "slug": "nba-min-was-2027-01-08",
+          "outcomes": "[\"Timberwolves\", \"Wizards\"]",
+          "outcome_prices": "[\"0.675\", \"0.325\"]",
+          "volume_24h": null,
+          "liquidity": "201.9767",
+          "end_date": "2027-01-09T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-min-was-2027-01-08"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8032044\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.675\\\", \\\"0.325\\\"]\",\"outcomes\":\"[\\\"Timberwolves\\\", \\\"Wizards\\\"]\",\"question\":\"Timberwolves vs. Wizards\"}]"
+    }
+  ],
+  "last_updated": "2026-12-28T05:36:36.830437+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "event_id": "1629443",
+  "event_title": "Nuggets vs. Knicks",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T05:36:36.830437+00:00",
+      "markets": [
+        {
+          "market_id": "8085940",
+          "market_type": "moneyline",
+          "question": "Nuggets vs. Knicks",
+          "slug": "nba-den-nyk-2027-01-11",
+          "outcomes": "[\"Nuggets\", \"Knicks\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": null,
+          "liquidity": "99.3391",
+          "end_date": "2027-01-12T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-den-nyk-2027-01-11"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8085940\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Nuggets\\\", \\\"Knicks\\\"]\",\"question\":\"Nuggets vs. Knicks\"}]"
+    }
+  ],
+  "last_updated": "2026-12-28T05:36:36.830437+00:00"
+}

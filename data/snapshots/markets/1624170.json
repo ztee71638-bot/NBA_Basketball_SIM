@@ -1,0 +1,26 @@
+{
+  "event_id": "1624170",
+  "event_title": "Pelicans vs. Heat",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T05:36:36.830437+00:00",
+      "markets": [
+        {
+          "market_id": "8066695",
+          "market_type": "moneyline",
+          "question": "Pelicans vs. Heat",
+          "slug": "nba-nop-mia-2027-01-10",
+          "outcomes": "[\"Pelicans\", \"Heat\"]",
+          "outcome_prices": "[\"0.28\", \"0.72\"]",
+          "volume_24h": null,
+          "liquidity": "200.399",
+          "end_date": "2027-01-10T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-mia-2027-01-10"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8066695\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.28\\\", \\\"0.72\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Heat\\\"]\",\"question\":\"Pelicans vs. Heat\"}]"
+    }
+  ],
+  "last_updated": "2026-12-28T05:36:36.830437+00:00"
+}
