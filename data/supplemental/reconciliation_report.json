@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T16:47:10.200873+00:00",
+  "generated_at": "2026-12-28T20:29:13.316863+00:00",
   "source": "BoxScore Lab (upstream attribution: NBA Stats)",
   "license": "CC BY 4.0",
   "team_games": {
-    "source_rows": 10770,
-    "matched_rows": 10770,
+    "source_rows": 10794,
+    "matched_rows": 10794,
     "unmatched_rows": 0,
     "score_or_key_mismatches": 0,
     "duplicate_source_rows": 0,
@@ -44,8 +44,8 @@
         "advanced_fields_filled": 0
       },
       "2026-27": {
-        "source_rows": 930,
-        "matched_rows": 930,
+        "source_rows": 954,
+        "matched_rows": 954,
         "unmatched_rows": 0,
         "score_or_key_mismatches": 0,
         "advanced_rows_added": 10,
@@ -57,34 +57,34 @@
     "duplicate_canonical_rows": 0
   },
   "player_totals": {
-    "source_rows": 2767,
-    "matched_rows": 1887,
-    "unmatched_rows": 880,
+    "source_rows": 2768,
+    "matched_rows": 1883,
+    "unmatched_rows": 885,
     "by_season": {
       "2022-23": {
         "source_rows": 539,
-        "matched_rows": 260,
-        "unmatched_rows": 279
+        "matched_rows": 259,
+        "unmatched_rows": 280
       },
       "2023-24": {
         "source_rows": 572,
-        "matched_rows": 313,
-        "unmatched_rows": 259
+        "matched_rows": 312,
+        "unmatched_rows": 260
       },
       "2024-25": {
         "source_rows": 569,
-        "matched_rows": 374,
-        "unmatched_rows": 195
+        "matched_rows": 373,
+        "unmatched_rows": 196
       },
       "2025-26": {
         "source_rows": 582,
-        "matched_rows": 442,
-        "unmatched_rows": 140
+        "matched_rows": 441,
+        "unmatched_rows": 141
       },
       "2026-27": {
-        "source_rows": 505,
+        "source_rows": 506,
         "matched_rows": 498,
-        "unmatched_rows": 7
+        "unmatched_rows": 8
       }
     },
     "unmatched_samples": [
@@ -92,6 +92,14 @@
         "season": "2022-23",
         "player_name": "Spencer Dinwiddie",
         "team": "BKN",
+        "same_name_candidates": 0,
+        "same_season_candidates": 0,
+        "same_team_candidates": 0
+      },
+      {
+        "season": "2022-23",
+        "player_name": "DeMar DeRozan",
+        "team": "CHI",
         "same_name_candidates": 0,
         "same_season_candidates": 0,
         "same_team_candidates": 0
@@ -476,14 +484,6 @@
         "season": "2022-23",
         "player_name": "Devonte' Graham",
         "team": "SAS",
-        "same_name_candidates": 0,
-        "same_season_candidates": 0,
-        "same_team_candidates": 0
-      },
-      {
-        "season": "2022-23",
-        "player_name": "Terrence Ross",
-        "team": "PHX",
         "same_name_candidates": 0,
         "same_season_candidates": 0,
         "same_team_candidates": 0
