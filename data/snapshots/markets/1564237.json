@@ -560,7 +560,49 @@
         }
       ],
       "signature": "[{\"market_id\":\"7830979\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Mavericks\\\"]\",\"question\":\"Heat vs. Mavericks\"}]"
+    },
+    {
+      "captured_at": "2026-12-29T00:06:27.689912+00:00",
+      "markets": [
+        {
+          "market_id": "7830979",
+          "market_type": "moneyline",
+          "question": "Heat vs. Mavericks",
+          "slug": "nba-mia-dal-2026-12-29",
+          "outcomes": "[\"Heat\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 9077.201916,
+          "liquidity": "22364.6296",
+          "end_date": "2026-12-30T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-dal-2026-12-29"
+        },
+        {
+          "market_id": "8098062",
+          "market_type": "spread",
+          "question": "Spread: Heat (-6.5)",
+          "slug": "nba-mia-dal-2026-12-29-spread-away-6pt5",
+          "outcomes": "[\"Heat\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 10.012818,
+          "liquidity": "12042.1226",
+          "end_date": "2026-12-30T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-dal-2026-12-29"
+        },
+        {
+          "market_id": "8098085",
+          "market_type": "spread",
+          "question": "Spread: Heat (-8.5)",
+          "slug": "nba-mia-dal-2026-12-29-spread-away-8pt5",
+          "outcomes": "[\"Heat\", \"Mavericks\"]",
+          "outcome_prices": "[\"0.29\", \"0.71\"]",
+          "volume_24h": 5.059518,
+          "liquidity": "11084.9588",
+          "end_date": "2026-12-30T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mia-dal-2026-12-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7830979\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Mavericks\\\"]\",\"question\":\"Heat vs. Mavericks\"},{\"market_id\":\"8098062\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Heat (-6.5)\"},{\"market_id\":\"8098085\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Heat\\\", \\\"Mavericks\\\"]\",\"question\":\"Spread: Heat (-8.5)\"}]"
     }
   ],
-  "last_updated": "2026-12-28T14:52:54.672768+00:00"
+  "last_updated": "2026-12-29T00:06:27.689912+00:00"
 }

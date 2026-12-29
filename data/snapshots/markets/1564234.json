@@ -704,7 +704,73 @@
         }
       ],
       "signature": "[{\"market_id\":\"7830969\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Hornets\\\"]\",\"question\":\"Magic vs. Hornets\"}]"
+    },
+    {
+      "captured_at": "2026-12-29T00:06:27.689912+00:00",
+      "markets": [
+        {
+          "market_id": "7830969",
+          "market_type": "moneyline",
+          "question": "Magic vs. Hornets",
+          "slug": "nba-orl-cha-2026-12-29",
+          "outcomes": "[\"Magic\", \"Hornets\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 6453.766682,
+          "liquidity": "19330.9013",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-orl-cha-2026-12-29"
+        },
+        {
+          "market_id": "8101824",
+          "market_type": "spread",
+          "question": "Spread: Hornets (-12.5)",
+          "slug": "nba-orl-cha-2026-12-29-spread-home-12pt5",
+          "outcomes": "[\"Hornets\", \"Magic\"]",
+          "outcome_prices": "[\"0.22\", \"0.78\"]",
+          "volume_24h": 5,
+          "liquidity": "776.2872",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-orl-cha-2026-12-29"
+        },
+        {
+          "market_id": "8097941",
+          "market_type": "total",
+          "question": "Magic vs. Hornets: O/U 207.5",
+          "slug": "nba-orl-cha-2026-12-29-total-207pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.45\", \"0.55\"]",
+          "volume_24h": 39.72,
+          "liquidity": "4122.2311",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-orl-cha-2026-12-29"
+        },
+        {
+          "market_id": "8097953",
+          "market_type": "total",
+          "question": "Magic vs. Hornets: O/U 205.5",
+          "slug": "nba-orl-cha-2026-12-29-total-205pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": 110.86,
+          "liquidity": "4126.742",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-orl-cha-2026-12-29"
+        },
+        {
+          "market_id": "8097965",
+          "market_type": "total",
+          "question": "Magic vs. Hornets: O/U 203.5",
+          "slug": "nba-orl-cha-2026-12-29-total-203pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.55\", \"0.45\"]",
+          "volume_24h": 23.382979,
+          "liquidity": "6842.2283",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-orl-cha-2026-12-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7830969\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Hornets\\\"]\",\"question\":\"Magic vs. Hornets\"},{\"market_id\":\"8101824\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.22\\\", \\\"0.78\\\"]\",\"outcomes\":\"[\\\"Hornets\\\", \\\"Magic\\\"]\",\"question\":\"Spread: Hornets (-12.5)\"},{\"market_id\":\"8097941\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.45\\\", \\\"0.55\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Magic vs. Hornets: O/U 207.5\"},{\"market_id\":\"8097953\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Magic vs. Hornets: O/U 205.5\"},{\"market_id\":\"8097965\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.55\\\", \\\"0.45\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Magic vs. Hornets: O/U 203.5\"}]"
     }
   ],
-  "last_updated": "2026-12-28T14:52:54.672768+00:00"
+  "last_updated": "2026-12-29T00:06:27.689912+00:00"
 }

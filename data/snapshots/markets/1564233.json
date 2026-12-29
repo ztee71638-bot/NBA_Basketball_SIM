@@ -650,7 +650,49 @@
         }
       ],
       "signature": "[{\"market_id\":\"7830968\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.355\\\", \\\"0.645\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Hawks\\\"]\",\"question\":\"Bulls vs. Hawks\"}]"
+    },
+    {
+      "captured_at": "2026-12-29T00:06:27.689912+00:00",
+      "markets": [
+        {
+          "market_id": "7830968",
+          "market_type": "moneyline",
+          "question": "Bulls vs. Hawks",
+          "slug": "nba-chi-atl-2026-12-29",
+          "outcomes": "[\"Bulls\", \"Hawks\"]",
+          "outcome_prices": "[\"0.365\", \"0.635\"]",
+          "volume_24h": 4876.344773,
+          "liquidity": "26444.49568386",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-chi-atl-2026-12-29"
+        },
+        {
+          "market_id": "8097958",
+          "market_type": "total",
+          "question": "Bulls vs. Hawks: O/U 234.5",
+          "slug": "nba-chi-atl-2026-12-29-total-234pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.43\", \"0.57\"]",
+          "volume_24h": 34.857143,
+          "liquidity": "8881.9435",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-chi-atl-2026-12-29"
+        },
+        {
+          "market_id": "8098115",
+          "market_type": "total",
+          "question": "Bulls vs. Hawks: O/U 248.5",
+          "slug": "nba-chi-atl-2026-12-29-total-248pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.175\", \"0.825\"]",
+          "volume_24h": 29.675526,
+          "liquidity": "5178.2088",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-chi-atl-2026-12-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7830968\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.365\\\", \\\"0.635\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Hawks\\\"]\",\"question\":\"Bulls vs. Hawks\"},{\"market_id\":\"8097958\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.43\\\", \\\"0.57\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bulls vs. Hawks: O/U 234.5\"},{\"market_id\":\"8098115\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.175\\\", \\\"0.825\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Bulls vs. Hawks: O/U 248.5\"}]"
     }
   ],
-  "last_updated": "2026-12-28T14:52:54.672768+00:00"
+  "last_updated": "2026-12-29T00:06:27.689912+00:00"
 }
