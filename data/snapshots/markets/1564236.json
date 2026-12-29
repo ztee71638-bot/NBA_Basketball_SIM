@@ -776,7 +776,181 @@
         }
       ],
       "signature": "[{\"market_id\":\"7830973\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.295\\\", \\\"0.705\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Pacers\\\"]\",\"question\":\"Clippers vs. Pacers\"}]"
+    },
+    {
+      "captured_at": "2026-12-29T07:10:11.916299+00:00",
+      "markets": [
+        {
+          "market_id": "7830973",
+          "market_type": "moneyline",
+          "question": "Clippers vs. Pacers",
+          "slug": "nba-lac-ind-2026-12-29",
+          "outcomes": "[\"Clippers\", \"Pacers\"]",
+          "outcome_prices": "[\"0.285\", \"0.715\"]",
+          "volume_24h": 2695.389857,
+          "liquidity": "64350.46171843",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103488",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-6.5)",
+          "slug": "nba-lac-ind-2026-12-29-spread-home-6pt5",
+          "outcomes": "[\"Pacers\", \"Clippers\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 188.679246,
+          "liquidity": "32817.25235438",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103500",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-7.5)",
+          "slug": "nba-lac-ind-2026-12-29-spread-home-7pt5",
+          "outcomes": "[\"Pacers\", \"Clippers\"]",
+          "outcome_prices": "[\"0.475\", \"0.525\"]",
+          "volume_24h": 509,
+          "liquidity": "33604.1573",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103532",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-9.5)",
+          "slug": "nba-lac-ind-2026-12-29-spread-home-9pt5",
+          "outcomes": "[\"Pacers\", \"Clippers\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 4694.894631,
+          "liquidity": "34617.9936",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103580",
+          "market_type": "spread",
+          "question": "Spread: Clippers (-1.5)",
+          "slug": "nba-lac-ind-2026-12-29-spread-away-1pt5",
+          "outcomes": "[\"Clippers\", \"Pacers\"]",
+          "outcome_prices": "[\"0.275\", \"0.725\"]",
+          "volume_24h": 5,
+          "liquidity": "23213.2173",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103588",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-14.5)",
+          "slug": "nba-lac-ind-2026-12-29-spread-home-14pt5",
+          "outcomes": "[\"Pacers\", \"Clippers\"]",
+          "outcome_prices": "[\"0.27\", \"0.73\"]",
+          "volume_24h": 40,
+          "liquidity": "23073.4608",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103628",
+          "market_type": "spread",
+          "question": "Spread: Clippers (-7.5)",
+          "slug": "nba-lac-ind-2026-12-29-spread-away-7pt5",
+          "outcomes": "[\"Clippers\", \"Pacers\"]",
+          "outcome_prices": "[\"0.14\", \"0.86\"]",
+          "volume_24h": 5,
+          "liquidity": "18103.36",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103646",
+          "market_type": "spread",
+          "question": "Spread: Pacers (-22.5)",
+          "slug": "nba-lac-ind-2026-12-29-spread-home-22pt5",
+          "outcomes": "[\"Pacers\", \"Clippers\"]",
+          "outcome_prices": "[\"0.115\", \"0.885\"]",
+          "volume_24h": 5,
+          "liquidity": "16853.6798",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103692",
+          "market_type": "spread",
+          "question": "Spread: Clippers (-19.5)",
+          "slug": "nba-lac-ind-2026-12-29-spread-away-19pt5",
+          "outcomes": "[\"Clippers\", \"Pacers\"]",
+          "outcome_prices": "[\"0.0255\", \"0.9745\"]",
+          "volume_24h": 276.644475,
+          "liquidity": "15807.38642",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103490",
+          "market_type": "total",
+          "question": "Clippers vs. Pacers: O/U 224.5",
+          "slug": "nba-lac-ind-2026-12-29-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 7833.663942,
+          "liquidity": "40218.3455",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103496",
+          "market_type": "total",
+          "question": "Clippers vs. Pacers: O/U 222.5",
+          "slug": "nba-lac-ind-2026-12-29-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 233.92857,
+          "liquidity": "31154.47282832",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103504",
+          "market_type": "total",
+          "question": "Clippers vs. Pacers: O/U 226.5",
+          "slug": "nba-lac-ind-2026-12-29-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.465\", \"0.535\"]",
+          "volume_24h": 1478.098219,
+          "liquidity": "33832.8954",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103512",
+          "market_type": "total",
+          "question": "Clippers vs. Pacers: O/U 220.5",
+          "slug": "nba-lac-ind-2026-12-29-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.595\", \"0.405\"]",
+          "volume_24h": 175.121952,
+          "liquidity": "26763.2474",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        },
+        {
+          "market_id": "8103528",
+          "market_type": "total",
+          "question": "Clippers vs. Pacers: O/U 218.5",
+          "slug": "nba-lac-ind-2026-12-29-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.635\", \"0.365\"]",
+          "volume_24h": 383.982163,
+          "liquidity": "24639.21453731",
+          "end_date": "2026-12-30T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lac-ind-2026-12-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7830973\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.285\\\", \\\"0.715\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Pacers\\\"]\",\"question\":\"Clippers vs. Pacers\"},{\"market_id\":\"8103488\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Pacers (-6.5)\"},{\"market_id\":\"8103500\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.475\\\", \\\"0.525\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Pacers (-7.5)\"},{\"market_id\":\"8103532\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Pacers (-9.5)\"},{\"market_id\":\"8103580\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.275\\\", \\\"0.725\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Clippers (-1.5)\"},{\"market_id\":\"8103588\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.27\\\", \\\"0.73\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Pacers (-14.5)\"},{\"market_id\":\"8103628\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.14\\\", \\\"0.86\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Clippers (-7.5)\"},{\"market_id\":\"8103646\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.115\\\", \\\"0.885\\\"]\",\"outcomes\":\"[\\\"Pacers\\\", \\\"Clippers\\\"]\",\"question\":\"Spread: Pacers (-22.5)\"},{\"market_id\":\"8103692\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0255\\\", \\\"0.9745\\\"]\",\"outcomes\":\"[\\\"Clippers\\\", \\\"Pacers\\\"]\",\"question\":\"Spread: Clippers (-19.5)\"},{\"market_id\":\"8103490\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Pacers: O/U 224.5\"},{\"market_id\":\"8103496\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Pacers: O/U 222.5\"},{\"market_id\":\"8103504\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.465\\\", \\\"0.535\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Pacers: O/U 226.5\"},{\"market_id\":\"8103512\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.595\\\", \\\"0.405\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Pacers: O/U 220.5\"},{\"market_id\":\"8103528\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.635\\\", \\\"0.365\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Clippers vs. Pacers: O/U 218.5\"}]"
     }
   ],
-  "last_updated": "2026-12-29T00:06:27.689912+00:00"
+  "last_updated": "2026-12-29T07:10:11.916299+00:00"
 }

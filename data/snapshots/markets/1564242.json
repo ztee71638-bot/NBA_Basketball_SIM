@@ -902,7 +902,265 @@
         }
       ],
       "signature": "[{\"market_id\":\"7830996\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.765\\\", \\\"0.235\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"76ers vs. Kings\"}]"
+    },
+    {
+      "captured_at": "2026-12-29T07:10:11.916299+00:00",
+      "markets": [
+        {
+          "market_id": "7830996",
+          "market_type": "moneyline",
+          "question": "76ers vs. Kings",
+          "slug": "nba-phi-sac-2026-12-29",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.755\", \"0.245\"]",
+          "volume_24h": 3838.195874,
+          "liquidity": "65580.6752",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8097934",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-9.5)",
+          "slug": "nba-phi-sac-2026-12-29-spread-away-9pt5",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.47\", \"0.53\"]",
+          "volume_24h": 700.90074,
+          "liquidity": "31689.5363596",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8097944",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-10.5)",
+          "slug": "nba-phi-sac-2026-12-29-spread-away-10pt5",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 5,
+          "liquidity": "31602.9891",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8097956",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-8.5)",
+          "slug": "nba-phi-sac-2026-12-29-spread-away-8pt5",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 587.49814,
+          "liquidity": "32993.9307",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8097968",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-11.5)",
+          "slug": "nba-phi-sac-2026-12-29-spread-away-11pt5",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.405\", \"0.595\"]",
+          "volume_24h": 239.639343,
+          "liquidity": "29038.8155",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8097980",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-7.5)",
+          "slug": "nba-phi-sac-2026-12-29-spread-away-7pt5",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 2856.597416,
+          "liquidity": "32009.14707704",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098004",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-6.5)",
+          "slug": "nba-phi-sac-2026-12-29-spread-away-6pt5",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.58\", \"0.42\"]",
+          "volume_24h": 40,
+          "liquidity": "29425.5064",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098052",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-4.5)",
+          "slug": "nba-phi-sac-2026-12-29-spread-away-4pt5",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.645\", \"0.355\"]",
+          "volume_24h": 66.199375,
+          "liquidity": "24443.1281",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098064",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-15.5)",
+          "slug": "nba-phi-sac-2026-12-29-spread-away-15pt5",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.285\", \"0.715\"]",
+          "volume_24h": 5,
+          "liquidity": "19429.0567",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098077",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-3.5)",
+          "slug": "nba-phi-sac-2026-12-29-spread-away-3pt5",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.675\", \"0.325\"]",
+          "volume_24h": 5,
+          "liquidity": "22676.847",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098087",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-17.5)",
+          "slug": "nba-phi-sac-2026-12-29-spread-away-17pt5",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.24\", \"0.76\"]",
+          "volume_24h": 15,
+          "liquidity": "18723.1882",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098106",
+          "market_type": "spread",
+          "question": "Spread: 76ers (-19.5)",
+          "slug": "nba-phi-sac-2026-12-29-spread-away-19pt5",
+          "outcomes": "[\"76ers\", \"Kings\"]",
+          "outcome_prices": "[\"0.2\", \"0.8\"]",
+          "volume_24h": 12.18,
+          "liquidity": "13652.3371",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8097938",
+          "market_type": "total",
+          "question": "76ers vs. Kings: O/U 226.5",
+          "slug": "nba-phi-sac-2026-12-29-total-226pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 1467.767297,
+          "liquidity": "31279.98653739",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098010",
+          "market_type": "total",
+          "question": "76ers vs. Kings: O/U 232.5",
+          "slug": "nba-phi-sac-2026-12-29-total-232pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.39\", \"0.61\"]",
+          "volume_24h": 10,
+          "liquidity": "25006.1549",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098058",
+          "market_type": "total",
+          "question": "76ers vs. Kings: O/U 236.5",
+          "slug": "nba-phi-sac-2026-12-29-total-236pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.3\", \"0.7\"]",
+          "volume_24h": 1.408451,
+          "liquidity": "19394.8638",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098082",
+          "market_type": "total",
+          "question": "76ers vs. Kings: O/U 238.5",
+          "slug": "nba-phi-sac-2026-12-29-total-238pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.265\", \"0.735\"]",
+          "volume_24h": 183.638889,
+          "liquidity": "20003.3656",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098118",
+          "market_type": "total",
+          "question": "76ers vs. Kings: O/U 242.5",
+          "slug": "nba-phi-sac-2026-12-29-total-242pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.205\", \"0.795\"]",
+          "volume_24h": 581.877273,
+          "liquidity": "14492.8134",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098134",
+          "market_type": "total",
+          "question": "76ers vs. Kings: O/U 244.5",
+          "slug": "nba-phi-sac-2026-12-29-total-244pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.175\", \"0.825\"]",
+          "volume_24h": 246.222223,
+          "liquidity": "14534.3709",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098150",
+          "market_type": "total",
+          "question": "76ers vs. Kings: O/U 246.5",
+          "slug": "nba-phi-sac-2026-12-29-total-246pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.145\", \"0.855\"]",
+          "volume_24h": 197.25,
+          "liquidity": "13979.3338",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8098182",
+          "market_type": "total",
+          "question": "76ers vs. Kings: O/U 250.5",
+          "slug": "nba-phi-sac-2026-12-29-total-250pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.095\", \"0.905\"]",
+          "volume_24h": 2.173912,
+          "liquidity": "13153.79548704",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        },
+        {
+          "market_id": "8101201",
+          "market_type": "total",
+          "question": "76ers vs. Kings: O/U 227.5",
+          "slug": "nba-phi-sac-2026-12-29-total-227pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 401.960785,
+          "liquidity": "36875.50381535",
+          "end_date": "2026-12-30T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-phi-sac-2026-12-29"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7830996\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.755\\\", \\\"0.245\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"76ers vs. Kings\"},{\"market_id\":\"8097934\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.47\\\", \\\"0.53\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"Spread: 76ers (-9.5)\"},{\"market_id\":\"8097944\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"Spread: 76ers (-10.5)\"},{\"market_id\":\"8097956\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"Spread: 76ers (-8.5)\"},{\"market_id\":\"8097968\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.405\\\", \\\"0.595\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"Spread: 76ers (-11.5)\"},{\"market_id\":\"8097980\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"Spread: 76ers (-7.5)\"},{\"market_id\":\"8098004\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"Spread: 76ers (-6.5)\"},{\"market_id\":\"8098052\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"Spread: 76ers (-4.5)\"},{\"market_id\":\"8098064\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.285\\\", \\\"0.715\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"Spread: 76ers (-15.5)\"},{\"market_id\":\"8098077\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.675\\\", \\\"0.325\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"Spread: 76ers (-3.5)\"},{\"market_id\":\"8098087\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.24\\\", \\\"0.76\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"Spread: 76ers (-17.5)\"},{\"market_id\":\"8098106\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.2\\\", \\\"0.8\\\"]\",\"outcomes\":\"[\\\"76ers\\\", \\\"Kings\\\"]\",\"question\":\"Spread: 76ers (-19.5)\"},{\"market_id\":\"8097938\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Kings: O/U 226.5\"},{\"market_id\":\"8098010\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.39\\\", \\\"0.61\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Kings: O/U 232.5\"},{\"market_id\":\"8098058\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.3\\\", \\\"0.7\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Kings: O/U 236.5\"},{\"market_id\":\"8098082\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Kings: O/U 238.5\"},{\"market_id\":\"8098118\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.205\\\", \\\"0.795\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Kings: O/U 242.5\"},{\"market_id\":\"8098134\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.175\\\", \\\"0.825\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Kings: O/U 244.5\"},{\"market_id\":\"8098150\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.145\\\", \\\"0.855\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Kings: O/U 246.5\"},{\"market_id\":\"8098182\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Kings: O/U 250.5\"},{\"market_id\":\"8101201\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"76ers vs. Kings: O/U 227.5\"}]"
     }
   ],
-  "last_updated": "2026-12-28T14:52:54.672768+00:00"
+  "last_updated": "2026-12-29T07:10:11.916299+00:00"
 }
