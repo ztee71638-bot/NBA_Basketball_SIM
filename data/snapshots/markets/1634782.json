@@ -1,0 +1,26 @@
+{
+  "event_id": "1634782",
+  "event_title": "Magic vs. Trail Blazers",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-29T22:03:16.520432+00:00",
+      "markets": [
+        {
+          "market_id": "8107924",
+          "market_type": "moneyline",
+          "question": "Magic vs. Trail Blazers",
+          "slug": "nba-orl-por-2027-01-12",
+          "outcomes": "[\"Magic\", \"Trail Blazers\"]",
+          "outcome_prices": "[\"0.41\", \"0.59\"]",
+          "volume_24h": 1222,
+          "liquidity": "170.4767",
+          "end_date": "2027-01-13T04:00:00Z",
+          "url": "https://polymarket.com/event/nba-orl-por-2027-01-12"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8107924\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Magic\\\", \\\"Trail Blazers\\\"]\",\"question\":\"Magic vs. Trail Blazers\"}]"
+    }
+  ],
+  "last_updated": "2026-12-29T22:03:16.520432+00:00"
+}

@@ -470,7 +470,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7855041\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.805\\\", \\\"0.195\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Bulls\\\"]\",\"question\":\"Celtics vs. Bulls\"}]"
+    },
+    {
+      "captured_at": "2026-12-29T22:03:16.520432+00:00",
+      "markets": [
+        {
+          "market_id": "7855041",
+          "market_type": "moneyline",
+          "question": "Celtics vs. Bulls",
+          "slug": "nba-bos-chi-2026-12-30",
+          "outcomes": "[\"Celtics\", \"Bulls\"]",
+          "outcome_prices": "[\"0.795\", \"0.205\"]",
+          "volume_24h": 5300.754085,
+          "liquidity": "29033.47076416",
+          "end_date": "2026-12-31T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-bos-chi-2026-12-30"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7855041\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.795\\\", \\\"0.205\\\"]\",\"outcomes\":\"[\\\"Celtics\\\", \\\"Bulls\\\"]\",\"question\":\"Celtics vs. Bulls\"}]"
     }
   ],
-  "last_updated": "2026-12-29T07:10:11.916299+00:00"
+  "last_updated": "2026-12-29T22:03:16.520432+00:00"
 }

@@ -1,0 +1,130 @@
+{
+  "game_id": "401910219",
+  "game_date": "2026-12-30T03:30Z",
+  "home_team": "LAL",
+  "away_team": "HOU",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-29T22:03:16.520432+00:00",
+      "minutes_to_tipoff": 326.7,
+      "injuries": [
+        {
+          "athlete_id": "4433192",
+          "name": "Tari Eason",
+          "team": "HOU",
+          "team_name": "Houston Rockets",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-29T20:34Z",
+          "return_date": "2026-12-29",
+          "short_comment": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
+          "long_comment": "Eason is a late addition to the injury report for the first part of this back-to-back set. If he misses his first contest of the season, Marcus Smart and Reed Sheppard would both be asked to step up for the Rockets on Tuesday.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "3945274",
+          "name": "Luka Doncic",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Right",
+          "date": "2026-12-29T01:19Z",
+          "return_date": "2026-12-29",
+          "short_comment": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
+          "long_comment": "Doncic has missed the last two games due to a right quad contusion, and he's in danger of missing a third straight outing on Tuesday because of the injury. If he's unable to suit up, his next chance to do so will arrive Thursday in New Orleans.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "5113969",
+          "name": "Cameron Carr",
+          "team": "LAL",
+          "team_name": "Los Angeles Lakers",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-29T01:14Z",
+          "return_date": "2026-12-31",
+          "short_comment": "Carr (hip) is out for Tuesday's game against the Rockets.",
+          "long_comment": "This will be Carr's second straight game on the sidelines. His next chance to play will come Thursday in New Orleans.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910219",
+        "date": "2026-12-30T03:30Z",
+        "home_team": "LAL",
+        "away_team": "HOU",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4433192",
+            "name": "Tari Eason",
+            "team": "HOU",
+            "team_name": "Houston Rockets",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-29T20:34Z",
+            "return_date": "2026-12-29",
+            "short_comment": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
+            "long_comment": "Eason is a late addition to the injury report for the first part of this back-to-back set. If he misses his first contest of the season, Marcus Smart and Reed Sheppard would both be asked to step up for the Rockets on Tuesday.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "3945274",
+            "name": "Luka Doncic",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Right",
+            "date": "2026-12-29T01:19Z",
+            "return_date": "2026-12-29",
+            "short_comment": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
+            "long_comment": "Doncic has missed the last two games due to a right quad contusion, and he's in danger of missing a third straight outing on Tuesday because of the injury. If he's unable to suit up, his next chance to do so will arrive Thursday in New Orleans.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "5113969",
+            "name": "Cameron Carr",
+            "team": "LAL",
+            "team_name": "Los Angeles Lakers",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-29T01:14Z",
+            "return_date": "2026-12-31",
+            "short_comment": "Carr (hip) is out for Tuesday's game against the Rockets.",
+            "long_comment": "This will be Carr's second straight game on the sidelines. His next chance to play will come Thursday in New Orleans.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910219",
+          "date": "2026-12-30T03:30Z",
+          "home_team": "LAL",
+          "away_team": "HOU",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-29T22:03:16.520432+00:00"
+}

@@ -380,7 +380,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7908817\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Kings\\\"]\",\"question\":\"Nets vs. Kings\"}]"
+    },
+    {
+      "captured_at": "2026-12-29T22:03:16.520432+00:00",
+      "markets": [
+        {
+          "market_id": "7908817",
+          "market_type": "moneyline",
+          "question": "Nets vs. Kings",
+          "slug": "nba-bkn-sac-2026-12-31",
+          "outcomes": "[\"Nets\", \"Kings\"]",
+          "outcome_prices": "[\"0.615\", \"0.385\"]",
+          "volume_24h": 83.554514,
+          "liquidity": "25735.3653",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908817\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.615\\\", \\\"0.385\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Kings\\\"]\",\"question\":\"Nets vs. Kings\"}]"
     }
   ],
-  "last_updated": "2026-12-29T15:47:59.539385+00:00"
+  "last_updated": "2026-12-29T22:03:16.520432+00:00"
 }
