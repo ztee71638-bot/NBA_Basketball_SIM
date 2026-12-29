@@ -164,7 +164,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7979088\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.745\\\", \\\"0.255\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Kings\\\"]\",\"question\":\"Pistons vs. Kings\"}]"
+    },
+    {
+      "captured_at": "2026-12-29T15:47:59.539385+00:00",
+      "markets": [
+        {
+          "market_id": "7979088",
+          "market_type": "moneyline",
+          "question": "Pistons vs. Kings",
+          "slug": "nba-det-sac-2027-01-05",
+          "outcomes": "[\"Pistons\", \"Kings\"]",
+          "outcome_prices": "[\"0.751\", \"0.249\"]",
+          "volume_24h": 2.306804,
+          "liquidity": "2572.85185",
+          "end_date": "2027-01-06T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-sac-2027-01-05"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7979088\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.751\\\", \\\"0.249\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Kings\\\"]\",\"question\":\"Pistons vs. Kings\"}]"
     }
   ],
-  "last_updated": "2026-12-28T05:36:36.830437+00:00"
+  "last_updated": "2026-12-29T15:47:59.539385+00:00"
 }

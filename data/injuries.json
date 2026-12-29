@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T07:10:11.915102+00:00",
+  "last_updated": "2026-12-29T15:47:59.537799+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -453,18 +453,33 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4897262",
-      "name": "Will Richard",
+      "athlete_id": "6589",
+      "name": "Draymond Green",
       "team": "GS",
       "team_name": "Golden State Warriors",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
+      "position": "F",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
       "side": null,
-      "date": "2026-12-29T03:54Z",
+      "date": "2026-12-29T15:24Z",
       "return_date": "2026-12-30",
-      "short_comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
-      "long_comment": "Richard got tangled up with another player diving for a loose ball and hurt his lower back. He'll end his evening with four points (1-3 FG, 0-1 3Pt, 2-2 FT), two rebounds, one assist, one steal, one block and two turnovers across 15 minutes, and for now, he should be considered questionable for Wednesday's game against the Rockets. Georges Niang, Brandon Williams and Gary Payton will help pick up the slack if Richard needs to miss additional time.",
+      "short_comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
+      "long_comment": "Green, unsurprisingly, will not play in the second half of the team's back-to-back set Monday. Charles Bassey figures to see a sizable role, especially with Al Horford (rest) also out.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "3213",
+      "name": "Al Horford",
+      "team": "GS",
+      "team_name": "Golden State Warriors",
+      "position": "C",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-29T15:23Z",
+      "return_date": "2026-12-30",
+      "short_comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
+      "long_comment": "Horford, unsurprisingly, will not play in the second half of the team's back-to-back set Monday. Charles Bassey figures to see an expanded role with Horford out.",
       "source": "ESPN"
     },
     {
@@ -473,28 +488,28 @@
       "team": "GS",
       "team_name": "Golden State Warriors",
       "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
       "side": "Right",
-      "date": "2026-12-29T00:40Z",
+      "date": "2026-12-29T15:23Z",
       "return_date": "2026-12-30",
       "short_comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
       "long_comment": "Curry sustained the injury during Sunday's win against Minnesota, and the positive news is that there's no structural damage. His next chance to suit up will come against the Rockets on Wednesday. Brandon Williams and Will Richard are the top candidates to earn additional opportunities with Curry on the shelf.",
       "source": "ESPN"
     },
     {
-      "athlete_id": "6589",
-      "name": "Draymond Green",
+      "athlete_id": "4897262",
+      "name": "Will Richard",
       "team": "GS",
       "team_name": "Golden State Warriors",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
       "side": null,
-      "date": "2026-12-28T04:58Z",
+      "date": "2026-12-29T15:08Z",
       "return_date": "2026-12-30",
-      "short_comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
-      "long_comment": "Green, unsurprisingly, will not play in the second half of the team's back-to-back set Monday. Charles Bassey figures to see a sizable role, especially with Al Horford (rest) also out.",
+      "short_comment": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
+      "long_comment": "Richard got tangled up with another player diving for a loose ball and hurt his lower back. He'll end his evening with four points (1-3 FG, 0-1 3Pt, 2-2 FT), two rebounds, one assist, one steal, one block and two turnovers across 15 minutes, and for now, he should be considered questionable for Wednesday's game against the Rockets. Georges Niang, Brandon Williams and Gary Payton will help pick up the slack if Richard needs to miss additional time.",
       "source": "ESPN"
     },
     {
@@ -510,21 +525,6 @@
       "return_date": "2026-12-30",
       "short_comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
       "long_comment": "Melton will miss a seventh straight game due to left knee soreness. Will Richard and Brandon Williams figure to see expanded roles, especially with Stephen Curry (knee) also out.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "3213",
-      "name": "Al Horford",
-      "team": "GS",
-      "team_name": "Golden State Warriors",
-      "position": "C",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": null,
-      "date": "2026-12-28T04:38Z",
-      "return_date": "2026-12-30",
-      "short_comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
-      "long_comment": "Horford, unsurprisingly, will not play in the second half of the team's back-to-back set Monday. Charles Bassey figures to see an expanded role with Horford out.",
       "source": "ESPN"
     },
     {
@@ -903,6 +903,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4432247",
+      "name": "Jaylen Clark",
+      "team": "MIN",
+      "team_name": "Minnesota Timberwolves",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Right",
+      "date": "2026-12-29T15:28Z",
+      "return_date": "2026-12-31",
+      "short_comment": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
+      "long_comment": "Clark will miss a second consecutive contest due to a right hamstring strain, and his next chance to play will come Thursday versus the Nuggets. The Timberwolves will be shorthanded on the wings Monday, so Cody Williams and Zyon Pullin could see increased burn.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4433247",
       "name": "Jonathan Kuminga",
       "team": "MIN",
@@ -930,21 +945,6 @@
       "return_date": "2027-01-05",
       "short_comment": "Beringer (knee) has been ruled out for Monday's game at Denver.",
       "long_comment": "Beringer hasn't played since Dec. 14 due to a left knee sprain and remains without a clear timetable to return. The big man can be considered week-to-week until more information comes to light.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4432247",
-      "name": "Jaylen Clark",
-      "team": "MIN",
-      "team_name": "Minnesota Timberwolves",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Right",
-      "date": "2026-12-28T20:11Z",
-      "return_date": "2026-12-31",
-      "short_comment": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
-      "long_comment": "Clark will miss a second consecutive contest due to a right hamstring strain, and his next chance to play will come Thursday versus the Nuggets. The Timberwolves will be shorthanded on the wings Monday, so Cody Williams and Zyon Pullin could see increased burn.",
       "source": "ESPN"
     },
     {
@@ -1542,7 +1542,7 @@
       "type": "INJURY_STATUS_OUT",
       "side": "Left",
       "date": "2026-12-27T21:19Z",
-      "return_date": "2026-12-30",
+      "return_date": "2027-01-05",
       "short_comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",
       "long_comment": "Jackson-Davis is set to miss his 11th consecutive game due to a sprained left ankle. His next opportunity to suit up will come Wednesday against the Wizards.",
       "source": "ESPN"

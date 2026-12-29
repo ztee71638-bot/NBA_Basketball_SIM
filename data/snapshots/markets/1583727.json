@@ -236,7 +236,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7908836\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.745\\\", \\\"0.255\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Wizards\\\"]\",\"question\":\"Spurs vs. Wizards\"}]"
+    },
+    {
+      "captured_at": "2026-12-29T15:47:59.539385+00:00",
+      "markets": [
+        {
+          "market_id": "7908836",
+          "market_type": "moneyline",
+          "question": "Spurs vs. Wizards",
+          "slug": "nba-sas-was-2027-01-01",
+          "outcomes": "[\"Spurs\", \"Wizards\"]",
+          "outcome_prices": "[\"0.755\", \"0.245\"]",
+          "volume_24h": 187.92,
+          "liquidity": "22400.5938",
+          "end_date": "2027-01-01T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-sas-was-2027-01-01"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908836\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.755\\\", \\\"0.245\\\"]\",\"outcomes\":\"[\\\"Spurs\\\", \\\"Wizards\\\"]\",\"question\":\"Spurs vs. Wizards\"}]"
     }
   ],
-  "last_updated": "2026-12-29T07:10:11.916299+00:00"
+  "last_updated": "2026-12-29T15:47:59.539385+00:00"
 }
