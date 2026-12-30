@@ -94,7 +94,157 @@
           "source": "ESPN game summary; starters explicitly flagged"
         }
       }
+    },
+    {
+      "captured_at": "2026-12-30T22:58:22.379421+00:00",
+      "minutes_to_tipoff": 121.6,
+      "injuries": [
+        {
+          "athlete_id": "4433188",
+          "name": "Devin Carter",
+          "team": "BOS",
+          "team_name": "Boston Celtics",
+          "position": "G",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Right",
+          "date": "2026-12-30T18:08Z",
+          "return_date": "2027-01-01",
+          "short_comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",
+          "long_comment": "Carter is being downgraded from questionable to out, so Boston loses some backcourt depth for Wednesday. The guard has spent much of the season between the Celtics and Maine in the G League, so the absence is more notable for reserve depth than for most fantasy formats.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4066650",
+          "name": "Zach Collins",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-30T18:47Z",
+          "return_date": "2026-12-30",
+          "short_comment": "Collins (illness) is probable for Wednesday's game against the Celtics.",
+          "long_comment": "Collins is expected to be available for the back end of this back-to-back set. He's set to operate as the backup center behind Nic Claxton (foot) and doesn't carry much fantasy value at this time.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4278067",
+          "name": "Nic Claxton",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "C",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": null,
+          "date": "2026-12-30T18:36Z",
+          "return_date": "2026-12-30",
+          "short_comment": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics.",
+          "long_comment": "Claxton is expected to be available for the second half of this back-to-back set. The big man is finally finding a groove after missing the start of the year with a hamstring injury, averaging 10.8 points, 7.4 rebounds and 2.0 assists in 24.7 minutes per game over his last nine appearances (five starts).",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4397189",
+          "name": "Jalen Smith",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-27T00:30Z",
+          "return_date": "2027-01-04",
+          "short_comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
+          "long_comment": "Smith was ruled out ahead of Saturday's meeting with Detroit, marking his fourth consecutive absence. The latest update means the 26-year-old will miss at least the next three games. In the meantime, Nic Claxton is in line to remain with the first unit.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910222",
+        "date": "2026-12-31T01:00Z",
+        "home_team": "CHI",
+        "away_team": "BOS",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4433188",
+            "name": "Devin Carter",
+            "team": "BOS",
+            "team_name": "Boston Celtics",
+            "position": "G",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Right",
+            "date": "2026-12-30T18:08Z",
+            "return_date": "2027-01-01",
+            "short_comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",
+            "long_comment": "Carter is being downgraded from questionable to out, so Boston loses some backcourt depth for Wednesday. The guard has spent much of the season between the Celtics and Maine in the G League, so the absence is more notable for reserve depth than for most fantasy formats.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4066650",
+            "name": "Zach Collins",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-30T18:47Z",
+            "return_date": "2026-12-30",
+            "short_comment": "Collins (illness) is probable for Wednesday's game against the Celtics.",
+            "long_comment": "Collins is expected to be available for the back end of this back-to-back set. He's set to operate as the backup center behind Nic Claxton (foot) and doesn't carry much fantasy value at this time.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4278067",
+            "name": "Nic Claxton",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "C",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": null,
+            "date": "2026-12-30T18:36Z",
+            "return_date": "2026-12-30",
+            "short_comment": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics.",
+            "long_comment": "Claxton is expected to be available for the second half of this back-to-back set. The big man is finally finding a groove after missing the start of the year with a hamstring injury, averaging 10.8 points, 7.4 rebounds and 2.0 assists in 24.7 minutes per game over his last nine appearances (five starts).",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4397189",
+            "name": "Jalen Smith",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-27T00:30Z",
+            "return_date": "2027-01-04",
+            "short_comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
+            "long_comment": "Smith was ruled out ahead of Saturday's meeting with Detroit, marking his fourth consecutive absence. The latest update means the 26-year-old will miss at least the next three games. In the meantime, Nic Claxton is in line to remain with the first unit.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910222",
+          "date": "2026-12-31T01:00Z",
+          "home_team": "CHI",
+          "away_team": "BOS",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
     }
   ],
-  "last_updated": "2026-12-30T17:31:13.057262+00:00"
+  "last_updated": "2026-12-30T22:58:22.379421+00:00"
 }
