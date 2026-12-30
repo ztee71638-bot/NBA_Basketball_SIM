@@ -164,7 +164,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7936231\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Raptors\\\"]\",\"question\":\"Lakers vs. Raptors\"}]"
+    },
+    {
+      "captured_at": "2026-12-30T17:31:13.057262+00:00",
+      "markets": [
+        {
+          "market_id": "7936231",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Raptors",
+          "slug": "nba-lal-tor-2027-01-03",
+          "outcomes": "[\"Lakers\", \"Raptors\"]",
+          "outcome_prices": "[\"0.565\", \"0.435\"]",
+          "volume_24h": 62,
+          "liquidity": "18618.4832",
+          "end_date": "2027-01-04T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-tor-2027-01-03"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7936231\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Raptors\\\"]\",\"question\":\"Lakers vs. Raptors\"}]"
     }
   ],
-  "last_updated": "2026-12-30T02:42:41.351927+00:00"
+  "last_updated": "2026-12-30T17:31:13.057262+00:00"
 }

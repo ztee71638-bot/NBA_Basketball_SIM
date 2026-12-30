@@ -200,7 +200,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7917901\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Thunder\\\"]\",\"question\":\"Jazz vs. Thunder\"}]"
+    },
+    {
+      "captured_at": "2026-12-30T17:31:13.057262+00:00",
+      "markets": [
+        {
+          "market_id": "7917901",
+          "market_type": "moneyline",
+          "question": "Jazz vs. Thunder",
+          "slug": "nba-uta-okc-2027-01-02",
+          "outcomes": "[\"Jazz\", \"Thunder\"]",
+          "outcome_prices": "[\"0.265\", \"0.735\"]",
+          "volume_24h": 15.15,
+          "liquidity": "19174.1612",
+          "end_date": "2027-01-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-uta-okc-2027-01-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7917901\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Jazz\\\", \\\"Thunder\\\"]\",\"question\":\"Jazz vs. Thunder\"}]"
     }
   ],
-  "last_updated": "2026-12-30T09:56:25.541055+00:00"
+  "last_updated": "2026-12-30T17:31:13.057262+00:00"
 }

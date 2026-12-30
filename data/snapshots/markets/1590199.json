@@ -182,7 +182,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7936242\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.325\\\", \\\"0.675\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Rockets\\\"]\",\"question\":\"Cavaliers vs. Rockets\"}]"
+    },
+    {
+      "captured_at": "2026-12-30T17:31:13.057262+00:00",
+      "markets": [
+        {
+          "market_id": "7936242",
+          "market_type": "moneyline",
+          "question": "Cavaliers vs. Rockets",
+          "slug": "nba-cle-hou-2027-01-03",
+          "outcomes": "[\"Cavaliers\", \"Rockets\"]",
+          "outcome_prices": "[\"0.41\", \"0.59\"]",
+          "volume_24h": 25,
+          "liquidity": "16589.8595",
+          "end_date": "2027-01-04T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-cle-hou-2027-01-03"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7936242\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.41\\\", \\\"0.59\\\"]\",\"outcomes\":\"[\\\"Cavaliers\\\", \\\"Rockets\\\"]\",\"question\":\"Cavaliers vs. Rockets\"}]"
     }
   ],
-  "last_updated": "2026-12-30T09:56:25.541055+00:00"
+  "last_updated": "2026-12-30T17:31:13.057262+00:00"
 }

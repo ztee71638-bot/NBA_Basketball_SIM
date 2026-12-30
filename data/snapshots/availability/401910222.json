@@ -1,0 +1,100 @@
+{
+  "game_id": "401910222",
+  "game_date": "2026-12-31T01:00Z",
+  "home_team": "CHI",
+  "away_team": "BOS",
+  "source": "ESPN public injury report and game summaries",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-30T17:31:13.057262+00:00",
+      "minutes_to_tipoff": 448.8,
+      "injuries": [
+        {
+          "athlete_id": "4433188",
+          "name": "Devin Carter",
+          "team": "BOS",
+          "team_name": "Boston Celtics",
+          "position": "G",
+          "status": "Day-To-Day",
+          "type": "INJURY_STATUS_DAYTODAY",
+          "side": "Right",
+          "date": "2026-12-29T21:46Z",
+          "return_date": "2026-12-30",
+          "short_comment": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site.",
+          "long_comment": "Boston's backcourt depth could be affected if Carter isn't available. The two-way guard has spent much of the season between the NBA club and Maine, so this mainly matters for the Celtics' reserve depth rather than most fantasy formats.",
+          "source": "ESPN"
+        },
+        {
+          "athlete_id": "4397189",
+          "name": "Jalen Smith",
+          "team": "CHI",
+          "team_name": "Chicago Bulls",
+          "position": "F",
+          "status": "Out",
+          "type": "INJURY_STATUS_OUT",
+          "side": "Left",
+          "date": "2026-12-27T00:30Z",
+          "return_date": "2027-01-04",
+          "short_comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
+          "long_comment": "Smith was ruled out ahead of Saturday's meeting with Detroit, marking his fourth consecutive absence. The latest update means the 26-year-old will miss at least the next three games. In the meantime, Nic Claxton is in line to remain with the first unit.",
+          "source": "ESPN"
+        }
+      ],
+      "lineup": {
+        "game_id": "401910222",
+        "date": "2026-12-31T01:00Z",
+        "home_team": "CHI",
+        "away_team": "BOS",
+        "home_starters": [],
+        "away_starters": [],
+        "status": "not_available",
+        "source": "ESPN game summary; starters explicitly flagged"
+      },
+      "signature": {
+        "injuries": [
+          {
+            "athlete_id": "4433188",
+            "name": "Devin Carter",
+            "team": "BOS",
+            "team_name": "Boston Celtics",
+            "position": "G",
+            "status": "Day-To-Day",
+            "type": "INJURY_STATUS_DAYTODAY",
+            "side": "Right",
+            "date": "2026-12-29T21:46Z",
+            "return_date": "2026-12-30",
+            "short_comment": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site.",
+            "long_comment": "Boston's backcourt depth could be affected if Carter isn't available. The two-way guard has spent much of the season between the NBA club and Maine, so this mainly matters for the Celtics' reserve depth rather than most fantasy formats.",
+            "source": "ESPN"
+          },
+          {
+            "athlete_id": "4397189",
+            "name": "Jalen Smith",
+            "team": "CHI",
+            "team_name": "Chicago Bulls",
+            "position": "F",
+            "status": "Out",
+            "type": "INJURY_STATUS_OUT",
+            "side": "Left",
+            "date": "2026-12-27T00:30Z",
+            "return_date": "2027-01-04",
+            "short_comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
+            "long_comment": "Smith was ruled out ahead of Saturday's meeting with Detroit, marking his fourth consecutive absence. The latest update means the 26-year-old will miss at least the next three games. In the meantime, Nic Claxton is in line to remain with the first unit.",
+            "source": "ESPN"
+          }
+        ],
+        "lineup": {
+          "game_id": "401910222",
+          "date": "2026-12-31T01:00Z",
+          "home_team": "CHI",
+          "away_team": "BOS",
+          "home_starters": [],
+          "away_starters": [],
+          "status": "not_available",
+          "source": "ESPN game summary; starters explicitly flagged"
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-12-30T17:31:13.057262+00:00"
+}
