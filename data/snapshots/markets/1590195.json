@@ -182,7 +182,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7936230\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Magic\\\"]\",\"question\":\"Grizzlies vs. Magic\"}]"
+    },
+    {
+      "captured_at": "2026-12-30T09:56:25.541055+00:00",
+      "markets": [
+        {
+          "market_id": "7936230",
+          "market_type": "moneyline",
+          "question": "Grizzlies vs. Magic",
+          "slug": "nba-mem-orl-2027-01-03",
+          "outcomes": "[\"Grizzlies\", \"Magic\"]",
+          "outcome_prices": "[\"0.52\", \"0.48\"]",
+          "volume_24h": 1,
+          "liquidity": "19928.2148",
+          "end_date": "2027-01-03T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-mem-orl-2027-01-03"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7936230\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.52\\\", \\\"0.48\\\"]\",\"outcomes\":\"[\\\"Grizzlies\\\", \\\"Magic\\\"]\",\"question\":\"Grizzlies vs. Magic\"}]"
     }
   ],
-  "last_updated": "2026-12-30T02:42:41.351927+00:00"
+  "last_updated": "2026-12-30T09:56:25.541055+00:00"
 }
