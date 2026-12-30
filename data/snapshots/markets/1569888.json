@@ -578,7 +578,61 @@
         }
       ],
       "signature": "[{\"market_id\":\"7855038\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.245\\\", \\\"0.755\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Pistons\\\"]\",\"question\":\"Pelicans vs. Pistons\"}]"
+    },
+    {
+      "captured_at": "2026-12-30T02:42:41.351927+00:00",
+      "markets": [
+        {
+          "market_id": "7855038",
+          "market_type": "moneyline",
+          "question": "Pelicans vs. Pistons",
+          "slug": "nba-nop-det-2026-12-30",
+          "outcomes": "[\"Pelicans\", \"Pistons\"]",
+          "outcome_prices": "[\"0.235\", \"0.765\"]",
+          "volume_24h": 598.959321,
+          "liquidity": "44528.25104919",
+          "end_date": "2026-12-31T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-det-2026-12-30"
+        },
+        {
+          "market_id": "8131085",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-9.5)",
+          "slug": "nba-nop-det-2026-12-30-spread-home-9pt5",
+          "outcomes": "[\"Pistons\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 26.981133,
+          "liquidity": "17577.137",
+          "end_date": "2026-12-31T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-det-2026-12-30"
+        },
+        {
+          "market_id": "8131160",
+          "market_type": "spread",
+          "question": "Spread: Pistons (-17.5)",
+          "slug": "nba-nop-det-2026-12-30-spread-home-17pt5",
+          "outcomes": "[\"Pistons\", \"Pelicans\"]",
+          "outcome_prices": "[\"0.27\", \"0.73\"]",
+          "volume_24h": 5,
+          "liquidity": "15757.1391",
+          "end_date": "2026-12-31T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-det-2026-12-30"
+        },
+        {
+          "market_id": "8131086",
+          "market_type": "total",
+          "question": "Pelicans vs. Pistons: O/U 220.5",
+          "slug": "nba-nop-det-2026-12-30-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.48\", \"0.52\"]",
+          "volume_24h": 44.705848,
+          "liquidity": "19924.8881",
+          "end_date": "2026-12-31T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nop-det-2026-12-30"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7855038\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.235\\\", \\\"0.765\\\"]\",\"outcomes\":\"[\\\"Pelicans\\\", \\\"Pistons\\\"]\",\"question\":\"Pelicans vs. Pistons\"},{\"market_id\":\"8131085\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Pistons (-9.5)\"},{\"market_id\":\"8131160\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.27\\\", \\\"0.73\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Pelicans\\\"]\",\"question\":\"Spread: Pistons (-17.5)\"},{\"market_id\":\"8131086\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.48\\\", \\\"0.52\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Pelicans vs. Pistons: O/U 220.5\"}]"
     }
   ],
-  "last_updated": "2026-12-29T22:03:16.520432+00:00"
+  "last_updated": "2026-12-30T02:42:41.351927+00:00"
 }

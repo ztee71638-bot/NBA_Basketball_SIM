@@ -566,7 +566,85 @@
         }
       ],
       "signature": "[{\"market_id\":\"7855039\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.225\\\", \\\"0.775\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Raptors\\\"]\",\"question\":\"Wizards vs. Raptors\"},{\"market_id\":\"8124062\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.565\\\", \\\"0.435\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Raptors (-8.5)\"},{\"market_id\":\"8124135\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Raptors (-13.5)\"}]"
+    },
+    {
+      "captured_at": "2026-12-30T02:42:41.351927+00:00",
+      "markets": [
+        {
+          "market_id": "7855039",
+          "market_type": "moneyline",
+          "question": "Wizards vs. Raptors",
+          "slug": "nba-was-tor-2026-12-30",
+          "outcomes": "[\"Wizards\", \"Raptors\"]",
+          "outcome_prices": "[\"0.265\", \"0.735\"]",
+          "volume_24h": 50049.739343,
+          "liquidity": "28977.9317655",
+          "end_date": "2026-12-31T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-was-tor-2026-12-30"
+        },
+        {
+          "market_id": "8124062",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-8.5)",
+          "slug": "nba-was-tor-2026-12-30-spread-home-8pt5",
+          "outcomes": "[\"Raptors\", \"Wizards\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 12.820513,
+          "liquidity": "12597.74",
+          "end_date": "2026-12-31T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-was-tor-2026-12-30"
+        },
+        {
+          "market_id": "8124135",
+          "market_type": "spread",
+          "question": "Spread: Raptors (-13.5)",
+          "slug": "nba-was-tor-2026-12-30-spread-home-13pt5",
+          "outcomes": "[\"Raptors\", \"Wizards\"]",
+          "outcome_prices": "[\"0.375\", \"0.625\"]",
+          "volume_24h": 12.820513,
+          "liquidity": "11362.3377",
+          "end_date": "2026-12-31T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-was-tor-2026-12-30"
+        },
+        {
+          "market_id": "8124045",
+          "market_type": "total",
+          "question": "Wizards vs. Raptors: O/U 219.5",
+          "slug": "nba-was-tor-2026-12-30-total-219pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.505\", \"0.495\"]",
+          "volume_24h": 1287.210098,
+          "liquidity": "15569.649",
+          "end_date": "2026-12-31T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-was-tor-2026-12-30"
+        },
+        {
+          "market_id": "8124057",
+          "market_type": "total",
+          "question": "Wizards vs. Raptors: O/U 217.5",
+          "slug": "nba-was-tor-2026-12-30-total-217pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.5\", \"0.5\"]",
+          "volume_24h": 379.173959,
+          "liquidity": "15048.3505",
+          "end_date": "2026-12-31T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-was-tor-2026-12-30"
+        },
+        {
+          "market_id": "8124075",
+          "market_type": "total",
+          "question": "Wizards vs. Raptors: O/U 215.5",
+          "slug": "nba-was-tor-2026-12-30-total-215pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 20.25,
+          "liquidity": "16327.5414",
+          "end_date": "2026-12-31T00:30:00Z",
+          "url": "https://polymarket.com/event/nba-was-tor-2026-12-30"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7855039\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Wizards\\\", \\\"Raptors\\\"]\",\"question\":\"Wizards vs. Raptors\"},{\"market_id\":\"8124062\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Raptors (-8.5)\"},{\"market_id\":\"8124135\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.375\\\", \\\"0.625\\\"]\",\"outcomes\":\"[\\\"Raptors\\\", \\\"Wizards\\\"]\",\"question\":\"Spread: Raptors (-13.5)\"},{\"market_id\":\"8124045\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.505\\\", \\\"0.495\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Wizards vs. Raptors: O/U 219.5\"},{\"market_id\":\"8124057\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.5\\\", \\\"0.5\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Wizards vs. Raptors: O/U 217.5\"},{\"market_id\":\"8124075\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Wizards vs. Raptors: O/U 215.5\"}]"
     }
   ],
-  "last_updated": "2026-12-29T22:03:16.520432+00:00"
+  "last_updated": "2026-12-30T02:42:41.351927+00:00"
 }
