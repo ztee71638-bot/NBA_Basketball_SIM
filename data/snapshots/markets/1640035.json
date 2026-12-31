@@ -1,0 +1,26 @@
+{
+  "event_id": "1640035",
+  "event_title": "Knicks vs. Celtics",
+  "source": "Polymarket public Gamma API",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-31T03:35:35.112018+00:00",
+      "markets": [
+        {
+          "market_id": "8135283",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Celtics",
+          "slug": "nba-nyk-bos-2027-01-13",
+          "outcomes": "[\"Knicks\", \"Celtics\"]",
+          "outcome_prices": "[\"0.095\", \"0.905\"]",
+          "volume_24h": 130,
+          "liquidity": "382.1485",
+          "end_date": "2027-01-14T00:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-bos-2027-01-13"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8135283\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.095\\\", \\\"0.905\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Celtics\\\"]\",\"question\":\"Knicks vs. Celtics\"}]"
+    }
+  ],
+  "last_updated": "2026-12-31T03:35:35.112018+00:00"
+}

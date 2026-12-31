@@ -146,7 +146,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7936220\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.49\\\", \\\"0.51\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Nuggets\\\"]\",\"question\":\"Pistons vs. Nuggets\"}]"
+    },
+    {
+      "captured_at": "2026-12-31T03:35:35.112018+00:00",
+      "markets": [
+        {
+          "market_id": "7936220",
+          "market_type": "moneyline",
+          "question": "Pistons vs. Nuggets",
+          "slug": "nba-det-den-2027-01-03",
+          "outcomes": "[\"Pistons\", \"Nuggets\"]",
+          "outcome_prices": "[\"0.445\", \"0.555\"]",
+          "volume_24h": 43,
+          "liquidity": "8166.0497",
+          "end_date": "2027-01-03T22:00:00Z",
+          "url": "https://polymarket.com/event/nba-det-den-2027-01-03"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7936220\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.445\\\", \\\"0.555\\\"]\",\"outcomes\":\"[\\\"Pistons\\\", \\\"Nuggets\\\"]\",\"question\":\"Pistons vs. Nuggets\"}]"
     }
   ],
-  "last_updated": "2026-12-30T22:58:22.379421+00:00"
+  "last_updated": "2026-12-31T03:35:35.112018+00:00"
 }
