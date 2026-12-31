@@ -128,7 +128,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7917897\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.67\\\", \\\"0.33\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Bulls\\\"]\",\"question\":\"Lakers vs. Bulls\"}]"
+    },
+    {
+      "captured_at": "2026-12-31T11:37:40.134819+00:00",
+      "markets": [
+        {
+          "market_id": "7917897",
+          "market_type": "moneyline",
+          "question": "Lakers vs. Bulls",
+          "slug": "nba-lal-chi-2027-01-02",
+          "outcomes": "[\"Lakers\", \"Bulls\"]",
+          "outcome_prices": "[\"0.695\", \"0.305\"]",
+          "volume_24h": 19.875426,
+          "liquidity": "28158.2193",
+          "end_date": "2027-01-03T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-lal-chi-2027-01-02"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7917897\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.695\\\", \\\"0.305\\\"]\",\"outcomes\":\"[\\\"Lakers\\\", \\\"Bulls\\\"]\",\"question\":\"Lakers vs. Bulls\"}]"
     }
   ],
-  "last_updated": "2026-12-31T03:35:35.112018+00:00"
+  "last_updated": "2026-12-31T11:37:40.134819+00:00"
 }

@@ -236,7 +236,217 @@
         }
       ],
       "signature": "[{\"market_id\":\"7908709\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Suns\\\"]\",\"question\":\"Knicks vs. Suns\"}]"
+    },
+    {
+      "captured_at": "2026-12-31T11:37:40.134819+00:00",
+      "markets": [
+        {
+          "market_id": "7908709",
+          "market_type": "moneyline",
+          "question": "Knicks vs. Suns",
+          "slug": "nba-nyk-phx-2026-12-31",
+          "outcomes": "[\"Knicks\", \"Suns\"]",
+          "outcome_prices": "[\"0.545\", \"0.455\"]",
+          "volume_24h": 4708.449254,
+          "liquidity": "71377.8156316",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8153878",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-2.5)",
+          "slug": "nba-nyk-phx-2026-12-31-spread-away-2pt5",
+          "outcomes": "[\"Knicks\", \"Suns\"]",
+          "outcome_prices": "[\"0.485\", \"0.515\"]",
+          "volume_24h": 1027.166668,
+          "liquidity": "43495.0277",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8153883",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-3.5)",
+          "slug": "nba-nyk-phx-2026-12-31-spread-away-3pt5",
+          "outcomes": "[\"Knicks\", \"Suns\"]",
+          "outcome_prices": "[\"0.455\", \"0.545\"]",
+          "volume_24h": 2.586207,
+          "liquidity": "41118.0238",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8153946",
+          "market_type": "spread",
+          "question": "Spread: Suns (-1.5)",
+          "slug": "nba-nyk-phx-2026-12-31-spread-home-1pt5",
+          "outcomes": "[\"Suns\", \"Knicks\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 8,
+          "liquidity": "38967.2151",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8153958",
+          "market_type": "spread",
+          "question": "Spread: Knicks (-7.5)",
+          "slug": "nba-nyk-phx-2026-12-31-spread-away-7pt5",
+          "outcomes": "[\"Knicks\", \"Suns\"]",
+          "outcome_prices": "[\"0.35\", \"0.65\"]",
+          "volume_24h": 16,
+          "liquidity": "34876.0946",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8153970",
+          "market_type": "spread",
+          "question": "Spread: Suns (-2.5)",
+          "slug": "nba-nyk-phx-2026-12-31-spread-home-2pt5",
+          "outcomes": "[\"Suns\", \"Knicks\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 28.51,
+          "liquidity": "35858.589",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8154066",
+          "market_type": "spread",
+          "question": "Spread: Suns (-11.5)",
+          "slug": "nba-nyk-phx-2026-12-31-spread-home-11pt5",
+          "outcomes": "[\"Suns\", \"Knicks\"]",
+          "outcome_prices": "[\"0.175\", \"0.825\"]",
+          "volume_24h": 5,
+          "liquidity": "27680.2208",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8154099",
+          "market_type": "spread",
+          "question": "Spread: Suns (-19.5)",
+          "slug": "nba-nyk-phx-2026-12-31-spread-home-19pt5",
+          "outcomes": "[\"Suns\", \"Knicks\"]",
+          "outcome_prices": "[\"0.075\", \"0.925\"]",
+          "volume_24h": 5,
+          "liquidity": "30582.9987",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8153880",
+          "market_type": "total",
+          "question": "Knicks vs. Suns: O/U 212.5",
+          "slug": "nba-nyk-phx-2026-12-31-total-212pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.535\", \"0.465\"]",
+          "volume_24h": 959.639567,
+          "liquidity": "40945.97719954",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8153890",
+          "market_type": "total",
+          "question": "Knicks vs. Suns: O/U 210.5",
+          "slug": "nba-nyk-phx-2026-12-31-total-210pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.58\", \"0.42\"]",
+          "volume_24h": 546.337965,
+          "liquidity": "32408.7074",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8153904",
+          "market_type": "total",
+          "question": "Knicks vs. Suns: O/U 214.5",
+          "slug": "nba-nyk-phx-2026-12-31-total-214pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.495\", \"0.505\"]",
+          "volume_24h": 189.274511,
+          "liquidity": "42482.3962",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8153928",
+          "market_type": "total",
+          "question": "Knicks vs. Suns: O/U 216.5",
+          "slug": "nba-nyk-phx-2026-12-31-total-216pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.435\", \"0.565\"]",
+          "volume_24h": 312.578676,
+          "liquidity": "39122.1752663",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8153952",
+          "market_type": "total",
+          "question": "Knicks vs. Suns: O/U 218.5",
+          "slug": "nba-nyk-phx-2026-12-31-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.395\", \"0.605\"]",
+          "volume_24h": 34.84,
+          "liquidity": "32955.0894",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8154101",
+          "market_type": "total",
+          "question": "Knicks vs. Suns: O/U 238.5",
+          "slug": "nba-nyk-phx-2026-12-31-total-238pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.08\", \"0.92\"]",
+          "volume_24h": 404.4,
+          "liquidity": "29317.075",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8154109",
+          "market_type": "total",
+          "question": "Knicks vs. Suns: O/U 240.5",
+          "slug": "nba-nyk-phx-2026-12-31-total-240pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.075\", \"0.925\"]",
+          "volume_24h": 407,
+          "liquidity": "26791.3639",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8154753",
+          "market_type": "total",
+          "question": "Dejounte Murray: 3-Pointers Made O/U 1.5",
+          "slug": "nba-nyk-phx-2026-12-31-threes-dejounte-murray-1pt5",
+          "outcomes": "[\"Yes\", \"No\"]",
+          "outcome_prices": "[\"0.185\", \"0.815\"]",
+          "volume_24h": 4.09375,
+          "liquidity": "588.3691",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        },
+        {
+          "market_id": "8155453",
+          "market_type": "total",
+          "question": "Knicks vs. Suns: O/U 213.5",
+          "slug": "nba-nyk-phx-2026-12-31-total-213pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 19.352436,
+          "liquidity": "36013.83396183",
+          "end_date": "2027-01-01T02:00:00Z",
+          "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908709\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.545\\\", \\\"0.455\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Suns\\\"]\",\"question\":\"Knicks vs. Suns\"},{\"market_id\":\"8153878\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.485\\\", \\\"0.515\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Knicks (-2.5)\"},{\"market_id\":\"8153883\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.455\\\", \\\"0.545\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Knicks (-3.5)\"},{\"market_id\":\"8153946\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Suns (-1.5)\"},{\"market_id\":\"8153958\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.35\\\", \\\"0.65\\\"]\",\"outcomes\":\"[\\\"Knicks\\\", \\\"Suns\\\"]\",\"question\":\"Spread: Knicks (-7.5)\"},{\"market_id\":\"8153970\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Suns (-2.5)\"},{\"market_id\":\"8154066\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.175\\\", \\\"0.825\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Suns (-11.5)\"},{\"market_id\":\"8154099\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.075\\\", \\\"0.925\\\"]\",\"outcomes\":\"[\\\"Suns\\\", \\\"Knicks\\\"]\",\"question\":\"Spread: Suns (-19.5)\"},{\"market_id\":\"8153880\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Suns: O/U 212.5\"},{\"market_id\":\"8153890\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.58\\\", \\\"0.42\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Suns: O/U 210.5\"},{\"market_id\":\"8153904\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.495\\\", \\\"0.505\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Suns: O/U 214.5\"},{\"market_id\":\"8153928\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.435\\\", \\\"0.565\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Suns: O/U 216.5\"},{\"market_id\":\"8153952\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.395\\\", \\\"0.605\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Suns: O/U 218.5\"},{\"market_id\":\"8154101\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.08\\\", \\\"0.92\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Suns: O/U 238.5\"},{\"market_id\":\"8154109\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.075\\\", \\\"0.925\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Suns: O/U 240.5\"},{\"market_id\":\"8154753\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.185\\\", \\\"0.815\\\"]\",\"outcomes\":\"[\\\"Yes\\\", \\\"No\\\"]\",\"question\":\"Dejounte Murray: 3-Pointers Made O/U 1.5\"},{\"market_id\":\"8155453\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Knicks vs. Suns: O/U 213.5\"}]"
     }
   ],
-  "last_updated": "2026-12-30T17:31:13.057262+00:00"
+  "last_updated": "2026-12-31T11:37:40.134819+00:00"
 }

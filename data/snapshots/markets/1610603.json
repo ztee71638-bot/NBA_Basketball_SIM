@@ -56,7 +56,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"8020627\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.625\\\", \\\"0.375\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Kings\\\"]\",\"question\":\"Bulls vs. Kings\"}]"
+    },
+    {
+      "captured_at": "2026-12-31T11:37:40.134819+00:00",
+      "markets": [
+        {
+          "market_id": "8020627",
+          "market_type": "moneyline",
+          "question": "Bulls vs. Kings",
+          "slug": "nba-chi-sac-2027-01-07",
+          "outcomes": "[\"Bulls\", \"Kings\"]",
+          "outcome_prices": "[\"0.64\", \"0.36\"]",
+          "volume_24h": 72,
+          "liquidity": "481.6563",
+          "end_date": "2027-01-08T03:00:00Z",
+          "url": "https://polymarket.com/event/nba-chi-sac-2027-01-07"
+        }
+      ],
+      "signature": "[{\"market_id\":\"8020627\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.64\\\", \\\"0.36\\\"]\",\"outcomes\":\"[\\\"Bulls\\\", \\\"Kings\\\"]\",\"question\":\"Bulls vs. Kings\"}]"
     }
   ],
-  "last_updated": "2026-12-24T20:30:24.127160+00:00"
+  "last_updated": "2026-12-31T11:37:40.134819+00:00"
 }

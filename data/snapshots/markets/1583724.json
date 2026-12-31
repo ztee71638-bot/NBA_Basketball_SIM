@@ -536,7 +536,205 @@
         }
       ],
       "signature": "[{\"market_id\":\"7908817\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Kings\\\"]\",\"question\":\"Nets vs. Kings\"},{\"market_id\":\"8151244\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.49\\\", \\\"0.51\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Kings: O/U 224.5\"},{\"market_id\":\"8151253\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.535\\\", \\\"0.465\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Kings: O/U 222.5\"},{\"market_id\":\"8151269\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.57\\\", \\\"0.43\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Kings: O/U 220.5\"},{\"market_id\":\"8151285\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.625\\\", \\\"0.375\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Kings: O/U 218.5\"}]"
+    },
+    {
+      "captured_at": "2026-12-31T11:37:40.134819+00:00",
+      "markets": [
+        {
+          "market_id": "7908817",
+          "market_type": "moneyline",
+          "question": "Nets vs. Kings",
+          "slug": "nba-bkn-sac-2026-12-31",
+          "outcomes": "[\"Nets\", \"Kings\"]",
+          "outcome_prices": "[\"0.645\", \"0.355\"]",
+          "volume_24h": 13264.918214,
+          "liquidity": "70672.63889557",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151243",
+          "market_type": "spread",
+          "question": "Spread: Nets (-3.5)",
+          "slug": "nba-bkn-sac-2026-12-31-spread-away-3pt5",
+          "outcomes": "[\"Nets\", \"Kings\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 24.361579,
+          "liquidity": "30794.1246",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151249",
+          "market_type": "spread",
+          "question": "Spread: Nets (-4.5)",
+          "slug": "nba-bkn-sac-2026-12-31-spread-away-4pt5",
+          "outcomes": "[\"Nets\", \"Kings\"]",
+          "outcome_prices": "[\"0.525\", \"0.475\"]",
+          "volume_24h": 152.816327,
+          "liquidity": "36739.3084",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151273",
+          "market_type": "spread",
+          "question": "Spread: Nets (-1.5)",
+          "slug": "nba-bkn-sac-2026-12-31-spread-away-1pt5",
+          "outcomes": "[\"Nets\", \"Kings\"]",
+          "outcome_prices": "[\"0.61\", \"0.39\"]",
+          "volume_24h": 27.83,
+          "liquidity": "24857.3893",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151297",
+          "market_type": "spread",
+          "question": "Spread: Nets (-8.5)",
+          "slug": "nba-bkn-sac-2026-12-31-spread-away-8pt5",
+          "outcomes": "[\"Nets\", \"Kings\"]",
+          "outcome_prices": "[\"0.385\", \"0.615\"]",
+          "volume_24h": 5,
+          "liquidity": "26061.6956",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151329",
+          "market_type": "spread",
+          "question": "Spread: Nets (-11.5)",
+          "slug": "nba-bkn-sac-2026-12-31-spread-away-11pt5",
+          "outcomes": "[\"Nets\", \"Kings\"]",
+          "outcome_prices": "[\"0.29\", \"0.71\"]",
+          "volume_24h": 5,
+          "liquidity": "25916.0747",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151337",
+          "market_type": "spread",
+          "question": "Spread: Kings (-4.5)",
+          "slug": "nba-bkn-sac-2026-12-31-spread-home-4pt5",
+          "outcomes": "[\"Kings\", \"Nets\"]",
+          "outcome_prices": "[\"0.26\", \"0.74\"]",
+          "volume_24h": 5,
+          "liquidity": "27802.6012",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151353",
+          "market_type": "spread",
+          "question": "Spread: Kings (-6.5)",
+          "slug": "nba-bkn-sac-2026-12-31-spread-home-6pt5",
+          "outcomes": "[\"Kings\", \"Nets\"]",
+          "outcome_prices": "[\"0.215\", \"0.785\"]",
+          "volume_24h": 5,
+          "liquidity": "21901.2609",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151448",
+          "market_type": "spread",
+          "question": "Spread: Kings (-22.5)",
+          "slug": "nba-bkn-sac-2026-12-31-spread-home-22pt5",
+          "outcomes": "[\"Kings\", \"Nets\"]",
+          "outcome_prices": "[\"0.0245\", \"0.9755\"]",
+          "volume_24h": 487.999999,
+          "liquidity": "20505.80873",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151244",
+          "market_type": "total",
+          "question": "Nets vs. Kings: O/U 224.5",
+          "slug": "nba-bkn-sac-2026-12-31-total-224pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.515\", \"0.485\"]",
+          "volume_24h": 2938.726367,
+          "liquidity": "36013.7499",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151253",
+          "market_type": "total",
+          "question": "Nets vs. Kings: O/U 222.5",
+          "slug": "nba-bkn-sac-2026-12-31-total-222pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.555\", \"0.445\"]",
+          "volume_24h": 1537.221103,
+          "liquidity": "31162.1917",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151269",
+          "market_type": "total",
+          "question": "Nets vs. Kings: O/U 220.5",
+          "slug": "nba-bkn-sac-2026-12-31-total-220pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.61\", \"0.39\"]",
+          "volume_24h": 82.007884,
+          "liquidity": "27792.0734",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151277",
+          "market_type": "total",
+          "question": "Nets vs. Kings: O/U 228.5",
+          "slug": "nba-bkn-sac-2026-12-31-total-228pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.425\", \"0.575\"]",
+          "volume_24h": 8,
+          "liquidity": "25274.3904",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151285",
+          "market_type": "total",
+          "question": "Nets vs. Kings: O/U 218.5",
+          "slug": "nba-bkn-sac-2026-12-31-total-218pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.65\", \"0.35\"]",
+          "volume_24h": 202.407693,
+          "liquidity": "25814.2014",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151317",
+          "market_type": "total",
+          "question": "Nets vs. Kings: O/U 214.5",
+          "slug": "nba-bkn-sac-2026-12-31-total-214pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.735\", \"0.265\"]",
+          "volume_24h": 41.551725,
+          "liquidity": "25894.7938",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        },
+        {
+          "market_id": "8151349",
+          "market_type": "total",
+          "question": "Nets vs. Kings: O/U 210.5",
+          "slug": "nba-bkn-sac-2026-12-31-total-210pt5",
+          "outcomes": "[\"Over\", \"Under\"]",
+          "outcome_prices": "[\"0.81\", \"0.19\"]",
+          "volume_24h": 114,
+          "liquidity": "19150.3842",
+          "end_date": "2026-12-31T23:00:00Z",
+          "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7908817\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.645\\\", \\\"0.355\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Kings\\\"]\",\"question\":\"Nets vs. Kings\"},{\"market_id\":\"8151243\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Nets (-3.5)\"},{\"market_id\":\"8151249\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.525\\\", \\\"0.475\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Nets (-4.5)\"},{\"market_id\":\"8151273\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Nets (-1.5)\"},{\"market_id\":\"8151297\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.385\\\", \\\"0.615\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Nets (-8.5)\"},{\"market_id\":\"8151329\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Nets\\\", \\\"Kings\\\"]\",\"question\":\"Spread: Nets (-11.5)\"},{\"market_id\":\"8151337\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.26\\\", \\\"0.74\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Kings (-4.5)\"},{\"market_id\":\"8151353\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.215\\\", \\\"0.785\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Kings (-6.5)\"},{\"market_id\":\"8151448\",\"market_type\":\"spread\",\"outcome_prices\":\"[\\\"0.0245\\\", \\\"0.9755\\\"]\",\"outcomes\":\"[\\\"Kings\\\", \\\"Nets\\\"]\",\"question\":\"Spread: Kings (-22.5)\"},{\"market_id\":\"8151244\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.515\\\", \\\"0.485\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Kings: O/U 224.5\"},{\"market_id\":\"8151253\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.555\\\", \\\"0.445\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Kings: O/U 222.5\"},{\"market_id\":\"8151269\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.61\\\", \\\"0.39\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Kings: O/U 220.5\"},{\"market_id\":\"8151277\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.425\\\", \\\"0.575\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Kings: O/U 228.5\"},{\"market_id\":\"8151285\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.65\\\", \\\"0.35\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Kings: O/U 218.5\"},{\"market_id\":\"8151317\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.735\\\", \\\"0.265\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Kings: O/U 214.5\"},{\"market_id\":\"8151349\",\"market_type\":\"total\",\"outcome_prices\":\"[\\\"0.81\\\", \\\"0.19\\\"]\",\"outcomes\":\"[\\\"Over\\\", \\\"Under\\\"]\",\"question\":\"Nets vs. Kings: O/U 210.5\"}]"
     }
   ],
-  "last_updated": "2026-12-31T03:35:35.112018+00:00"
+  "last_updated": "2026-12-31T11:37:40.134819+00:00"
 }
