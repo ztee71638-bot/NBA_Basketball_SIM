@@ -3,7 +3,7 @@
   "upstream_source": "NBA Stats public data, as described by provider",
   "license": "CC BY 4.0",
   "attribution": "BoxScore Lab, boxscorelab.com, downloaded by NBA Basketball Simulator",
-  "retrieved_at": "2026-12-30T17:26:56.622512+00:00",
+  "retrieved_at": "2026-12-31T17:39:07.349883+00:00",
   "datasets": {
     "2022-23:team_games": {
       "file": "2022_23_team_games.json",
@@ -439,7 +439,7 @@
     },
     "2026-27:team_games": {
       "file": "2026_27_team_games.json",
-      "rows": 980,
+      "rows": 992,
       "columns": [
         "season",
         "team",

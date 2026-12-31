@@ -1,93 +1,93 @@
 {
   "model_version": "opponent-weighted-score-v1",
   "production_baseline_version": "last10-ui-v1",
-  "games_tested": 6019,
+  "games_tested": 6025,
   "excluded_non_nba_opponent_rows": 22,
-  "model_score_mae": 9.48,
-  "baseline_score_mae": 9.5,
+  "model_score_mae": 9.476,
+  "baseline_score_mae": 9.496,
   "model_winner_accuracy": 0.643,
   "baseline_winner_accuracy": 0.6199,
   "model_brier_score": 0.2259,
   "model_log_loss": 0.6435,
-  "model_calibration_error": 0.0637,
+  "model_calibration_error": 0.0638,
   "calibrated_brier_score": 0.2267,
   "calibrated_log_loss": 0.6445,
-  "calibrated_calibration_error": 0.0171,
-  "calibration_validation_games": 6019,
+  "calibrated_calibration_error": 0.017,
+  "calibration_validation_games": 6025,
   "calibration": {
-    "intercept": -0.14862073,
-    "slope": 1.24923268,
-    "training_games": 6019,
+    "intercept": -0.14823763,
+    "slope": 1.25004901,
+    "training_games": 6025,
     "enabled": true,
     "training_model": "last10_baseline_simulation_probability",
     "validation_method": "prequential_walk_forward",
-    "validation_games": 6019,
+    "validation_games": 6025,
     "minimum_training_games": 100,
     "refit_interval_games": 25,
     "validation_brier_score": 0.2267,
     "validation_log_loss": 0.6445,
-    "validation_calibration_error": 0.0171,
+    "validation_calibration_error": 0.017,
     "raw_brier_score": 0.2271,
-    "raw_log_loss": 0.6455,
-    "raw_calibration_error": 0.0235,
+    "raw_log_loss": 0.6454,
+    "raw_calibration_error": 0.0234,
     "opponent_adjusted_model_brier_score": 0.2259,
     "opponent_adjusted_model_log_loss": 0.6435,
-    "opponent_adjusted_model_calibration_error": 0.0637,
+    "opponent_adjusted_model_calibration_error": 0.0638,
     "live_enabled": false
   },
   "opponent_model_calibration": {
-    "intercept": -0.09832618,
-    "slope": 1.99144606,
-    "training_games": 6019,
+    "intercept": -0.09782345,
+    "slope": 1.99237057,
+    "training_games": 6025,
     "enabled": true,
     "training_model": "opponent_weighted_score_v1",
     "validation_method": "prequential_walk_forward",
-    "validation_games": 6019,
+    "validation_games": 6025,
     "minimum_training_games": 100,
     "refit_interval_games": 25,
     "validation_brier_score": 0.2205,
     "validation_log_loss": 0.6309,
-    "validation_calibration_error": 0.0143,
+    "validation_calibration_error": 0.0141,
     "raw_brier_score": 0.2259,
     "raw_log_loss": 0.6435,
-    "raw_calibration_error": 0.0637,
+    "raw_calibration_error": 0.0638,
     "baseline_brier_score": 0.2271,
-    "baseline_log_loss": 0.6455,
-    "baseline_calibration_error": 0.0235,
+    "baseline_log_loss": 0.6454,
+    "baseline_calibration_error": 0.0234,
     "live_enabled": true
   },
   "opponent_model_calibrated_confidence_selection": [
     {
       "minimum_confidence": 0.6,
-      "games": 3565,
-      "coverage": 0.5923,
-      "accuracy": 0.7063,
+      "games": 3569,
+      "coverage": 0.5924,
+      "accuracy": 0.7064,
       "average_confidence": 0.7045,
       "brier_score": 0.2023,
-      "log_loss": 0.5924
+      "log_loss": 0.5923
     },
     {
       "minimum_confidence": 0.65,
-      "games": 2462,
+      "games": 2464,
       "coverage": 0.409,
-      "accuracy": 0.7392,
+      "accuracy": 0.7394,
       "average_confidence": 0.7406,
-      "brier_score": 0.1891,
-      "log_loss": 0.5638
+      "brier_score": 0.189,
+      "log_loss": 0.5636
     },
     {
       "minimum_confidence": 0.7,
-      "games": 1621,
-      "coverage": 0.2693,
-      "accuracy": 0.7674,
+      "games": 1622,
+      "coverage": 0.2692,
+      "accuracy": 0.7676,
       "average_confidence": 0.7753,
-      "brier_score": 0.1751,
-      "log_loss": 0.5326
+      "brier_score": 0.175,
+      "log_loss": 0.5325
     },
     {
       "minimum_confidence": 0.75,
       "games": 961,
-      "coverage": 0.1597,
+      "coverage": 0.1595,
       "accuracy": 0.8054,
       "average_confidence": 0.8104,
       "brier_score": 0.1549,
@@ -96,7 +96,7 @@
     {
       "minimum_confidence": 0.8,
       "games": 485,
-      "coverage": 0.0806,
+      "coverage": 0.0805,
       "accuracy": 0.8515,
       "average_confidence": 0.8471,
       "brier_score": 0.127,
@@ -109,75 +109,75 @@
         "minimum_confidence": 0.6,
         "games": 60,
         "coverage": 0.6,
-        "accuracy": 0.65,
-        "average_confidence": 0.7027,
-        "brier_score": 0.2129,
-        "log_loss": 0.6092
+        "accuracy": 0.6667,
+        "average_confidence": 0.6962,
+        "brier_score": 0.2112,
+        "log_loss": 0.6086
       },
       {
         "minimum_confidence": 0.65,
         "games": 42,
         "coverage": 0.42,
         "accuracy": 0.7143,
-        "average_confidence": 0.736,
-        "brier_score": 0.1924,
-        "log_loss": 0.5639
+        "average_confidence": 0.7268,
+        "brier_score": 0.196,
+        "log_loss": 0.5755
       },
       {
         "minimum_confidence": 0.7,
-        "games": 21,
-        "coverage": 0.21,
-        "accuracy": 0.7619,
-        "average_confidence": 0.8001,
-        "brier_score": 0.1656,
-        "log_loss": 0.4983
+        "games": 20,
+        "coverage": 0.2,
+        "accuracy": 0.75,
+        "average_confidence": 0.7876,
+        "brier_score": 0.1759,
+        "log_loss": 0.5271
       },
       {
         "minimum_confidence": 0.75,
-        "games": 16,
-        "coverage": 0.16,
-        "accuracy": 0.8125,
-        "average_confidence": 0.8241,
-        "brier_score": 0.1417,
-        "log_loss": 0.4431
+        "games": 14,
+        "coverage": 0.14,
+        "accuracy": 0.7857,
+        "average_confidence": 0.8133,
+        "brier_score": 0.1605,
+        "log_loss": 0.4914
       },
       {
         "minimum_confidence": 0.8,
-        "games": 10,
-        "coverage": 0.1,
-        "accuracy": 0.9,
-        "average_confidence": 0.8518,
-        "brier_score": 0.0862,
-        "log_loss": 0.3084
+        "games": 8,
+        "coverage": 0.08,
+        "accuracy": 0.875,
+        "average_confidence": 0.8397,
+        "brier_score": 0.1052,
+        "log_loss": 0.3591
       }
     ],
     "250": [
       {
         "minimum_confidence": 0.6,
-        "games": 148,
-        "coverage": 0.592,
-        "accuracy": 0.6554,
-        "average_confidence": 0.7024,
-        "brier_score": 0.2165,
-        "log_loss": 0.6212
+        "games": 150,
+        "coverage": 0.6,
+        "accuracy": 0.6533,
+        "average_confidence": 0.7018,
+        "brier_score": 0.2166,
+        "log_loss": 0.6215
       },
       {
         "minimum_confidence": 0.65,
-        "games": 105,
-        "coverage": 0.42,
-        "accuracy": 0.6952,
-        "average_confidence": 0.7361,
-        "brier_score": 0.2037,
-        "log_loss": 0.5937
+        "games": 106,
+        "coverage": 0.424,
+        "accuracy": 0.6981,
+        "average_confidence": 0.7356,
+        "brier_score": 0.2027,
+        "log_loss": 0.5917
       },
       {
         "minimum_confidence": 0.7,
         "games": 62,
         "coverage": 0.248,
         "accuracy": 0.7742,
-        "average_confidence": 0.78,
-        "brier_score": 0.1714,
-        "log_loss": 0.5237
+        "average_confidence": 0.7803,
+        "brier_score": 0.1713,
+        "log_loss": 0.5233
       },
       {
         "minimum_confidence": 0.75,
@@ -201,75 +201,75 @@
     "500": [
       {
         "minimum_confidence": 0.6,
-        "games": 303,
-        "coverage": 0.606,
-        "accuracy": 0.6766,
-        "average_confidence": 0.7061,
-        "brier_score": 0.2092,
-        "log_loss": 0.6057
+        "games": 304,
+        "coverage": 0.608,
+        "accuracy": 0.6776,
+        "average_confidence": 0.7051,
+        "brier_score": 0.2088,
+        "log_loss": 0.6051
       },
       {
         "minimum_confidence": 0.65,
-        "games": 219,
-        "coverage": 0.438,
-        "accuracy": 0.7078,
-        "average_confidence": 0.7382,
-        "brier_score": 0.1982,
-        "log_loss": 0.5818
+        "games": 218,
+        "coverage": 0.436,
+        "accuracy": 0.711,
+        "average_confidence": 0.7378,
+        "brier_score": 0.1973,
+        "log_loss": 0.58
       },
       {
         "minimum_confidence": 0.7,
-        "games": 134,
-        "coverage": 0.268,
-        "accuracy": 0.7836,
-        "average_confidence": 0.7789,
-        "brier_score": 0.1658,
-        "log_loss": 0.5113
+        "games": 133,
+        "coverage": 0.266,
+        "accuracy": 0.782,
+        "average_confidence": 0.7787,
+        "brier_score": 0.1668,
+        "log_loss": 0.5135
       },
       {
         "minimum_confidence": 0.75,
-        "games": 80,
-        "coverage": 0.16,
-        "accuracy": 0.825,
-        "average_confidence": 0.8152,
-        "brier_score": 0.1432,
-        "log_loss": 0.4596
+        "games": 79,
+        "coverage": 0.158,
+        "accuracy": 0.8228,
+        "average_confidence": 0.8149,
+        "brier_score": 0.1446,
+        "log_loss": 0.4631
       },
       {
         "minimum_confidence": 0.8,
-        "games": 46,
-        "coverage": 0.092,
-        "accuracy": 0.8478,
-        "average_confidence": 0.8447,
-        "brier_score": 0.1287,
-        "log_loss": 0.425
+        "games": 45,
+        "coverage": 0.09,
+        "accuracy": 0.8444,
+        "average_confidence": 0.845,
+        "brier_score": 0.1309,
+        "log_loss": 0.4304
       }
     ]
   },
   "baseline_brier_score": 0.2271,
-  "baseline_log_loss": 0.6455,
-  "baseline_calibration_error": 0.0235,
+  "baseline_log_loss": 0.6454,
+  "baseline_calibration_error": 0.0234,
   "production_baseline_confidence_buckets": [
     {
       "confidence_range": "50%-55%",
-      "games": 1648,
+      "games": 1650,
       "average_confidence": 0.5252,
-      "observed_accuracy": 0.5,
-      "brier_score": 0.2504
+      "observed_accuracy": 0.4994,
+      "brier_score": 0.2505
     },
     {
       "confidence_range": "55%-60%",
-      "games": 1398,
-      "average_confidence": 0.5743,
-      "observed_accuracy": 0.5951,
-      "brier_score": 0.2412
+      "games": 1400,
+      "average_confidence": 0.5742,
+      "observed_accuracy": 0.5957,
+      "brier_score": 0.2411
     },
     {
       "confidence_range": "60%-65%",
-      "games": 1192,
+      "games": 1194,
       "average_confidence": 0.6239,
-      "observed_accuracy": 0.6216,
-      "brier_score": 0.2347
+      "observed_accuracy": 0.6223,
+      "brier_score": 0.2345
     },
     {
       "confidence_range": "65%-70%",
@@ -317,17 +317,17 @@
   "confidence_selection": [
     {
       "minimum_confidence": 0.6,
-      "games": 2973,
-      "coverage": 0.4939,
-      "accuracy": 0.6956,
-      "average_confidence": 0.6788,
+      "games": 2975,
+      "coverage": 0.4938,
+      "accuracy": 0.6958,
+      "average_confidence": 0.6787,
       "brier_score": 0.2076,
-      "log_loss": 0.6045
+      "log_loss": 0.6044
     },
     {
       "minimum_confidence": 0.65,
       "games": 1781,
-      "coverage": 0.2959,
+      "coverage": 0.2956,
       "accuracy": 0.7451,
       "average_confidence": 0.7155,
       "brier_score": 0.1895,
@@ -336,7 +336,7 @@
     {
       "minimum_confidence": 0.7,
       "games": 953,
-      "coverage": 0.1583,
+      "coverage": 0.1582,
       "accuracy": 0.7754,
       "average_confidence": 0.7526,
       "brier_score": 0.1735,
@@ -345,7 +345,7 @@
     {
       "minimum_confidence": 0.75,
       "games": 405,
-      "coverage": 0.0673,
+      "coverage": 0.0672,
       "accuracy": 0.8148,
       "average_confidence": 0.7925,
       "brier_score": 0.1512,
@@ -365,39 +365,39 @@
     "100": [
       {
         "minimum_confidence": 0.6,
-        "games": 48,
-        "coverage": 0.48,
-        "accuracy": 0.6667,
-        "average_confidence": 0.69,
-        "brier_score": 0.2075,
-        "log_loss": 0.6
+        "games": 47,
+        "coverage": 0.47,
+        "accuracy": 0.6809,
+        "average_confidence": 0.6841,
+        "brier_score": 0.2067,
+        "log_loss": 0.5995
       },
       {
         "minimum_confidence": 0.65,
-        "games": 30,
-        "coverage": 0.3,
-        "accuracy": 0.7333,
-        "average_confidence": 0.7288,
-        "brier_score": 0.1822,
-        "log_loss": 0.5445
+        "games": 27,
+        "coverage": 0.27,
+        "accuracy": 0.7407,
+        "average_confidence": 0.7276,
+        "brier_score": 0.183,
+        "log_loss": 0.5473
       },
       {
         "minimum_confidence": 0.7,
-        "games": 17,
-        "coverage": 0.17,
-        "accuracy": 0.8235,
-        "average_confidence": 0.7703,
-        "brier_score": 0.1391,
-        "log_loss": 0.4482
+        "games": 15,
+        "coverage": 0.15,
+        "accuracy": 0.8,
+        "average_confidence": 0.7688,
+        "brier_score": 0.1513,
+        "log_loss": 0.4751
       },
       {
         "minimum_confidence": 0.75,
-        "games": 12,
-        "coverage": 0.12,
-        "accuracy": 0.9167,
-        "average_confidence": 0.788,
-        "brier_score": 0.091,
-        "log_loss": 0.3406
+        "games": 10,
+        "coverage": 0.1,
+        "accuracy": 0.9,
+        "average_confidence": 0.7892,
+        "brier_score": 0.0998,
+        "log_loss": 0.3595
       },
       {
         "minimum_confidence": 0.8,
@@ -412,30 +412,30 @@
     "250": [
       {
         "minimum_confidence": 0.6,
-        "games": 123,
-        "coverage": 0.492,
-        "accuracy": 0.6667,
-        "average_confidence": 0.6795,
+        "games": 124,
+        "coverage": 0.496,
+        "accuracy": 0.6694,
+        "average_confidence": 0.6781,
         "brier_score": 0.2158,
-        "log_loss": 0.6208
+        "log_loss": 0.6209
       },
       {
         "minimum_confidence": 0.65,
-        "games": 77,
-        "coverage": 0.308,
-        "accuracy": 0.7143,
-        "average_confidence": 0.7134,
-        "brier_score": 0.1995,
-        "log_loss": 0.5859
+        "games": 76,
+        "coverage": 0.304,
+        "accuracy": 0.7105,
+        "average_confidence": 0.713,
+        "brier_score": 0.2013,
+        "log_loss": 0.5898
       },
       {
         "minimum_confidence": 0.7,
-        "games": 36,
-        "coverage": 0.144,
-        "accuracy": 0.7778,
-        "average_confidence": 0.7583,
-        "brier_score": 0.1695,
-        "log_loss": 0.5196
+        "games": 35,
+        "coverage": 0.14,
+        "accuracy": 0.7714,
+        "average_confidence": 0.7587,
+        "brier_score": 0.1725,
+        "log_loss": 0.5261
       },
       {
         "minimum_confidence": 0.75,
@@ -459,21 +459,21 @@
     "500": [
       {
         "minimum_confidence": 0.6,
-        "games": 257,
-        "coverage": 0.514,
-        "accuracy": 0.6537,
+        "games": 255,
+        "coverage": 0.51,
+        "accuracy": 0.6549,
         "average_confidence": 0.6772,
-        "brier_score": 0.2183,
-        "log_loss": 0.626
+        "brier_score": 0.2182,
+        "log_loss": 0.6258
       },
       {
         "minimum_confidence": 0.65,
-        "games": 148,
-        "coverage": 0.296,
-        "accuracy": 0.7297,
-        "average_confidence": 0.7165,
-        "brier_score": 0.1944,
-        "log_loss": 0.575
+        "games": 146,
+        "coverage": 0.292,
+        "accuracy": 0.726,
+        "average_confidence": 0.7171,
+        "brier_score": 0.1955,
+        "log_loss": 0.5774
       },
       {
         "minimum_confidence": 0.7,
@@ -507,17 +507,17 @@
   "opponent_adjusted_model_confidence_selection": [
     {
       "minimum_confidence": 0.6,
-      "games": 1930,
-      "coverage": 0.3207,
-      "accuracy": 0.7544,
+      "games": 1931,
+      "coverage": 0.3205,
+      "accuracy": 0.7545,
       "average_confidence": 0.6508,
-      "brier_score": 0.1928,
+      "brier_score": 0.1927,
       "log_loss": 0.5745
     },
     {
       "minimum_confidence": 0.65,
       "games": 792,
-      "coverage": 0.1316,
+      "coverage": 0.1315,
       "accuracy": 0.8169,
       "average_confidence": 0.6919,
       "brier_score": 0.1638,
@@ -526,7 +526,7 @@
     {
       "minimum_confidence": 0.7,
       "games": 264,
-      "coverage": 0.0439,
+      "coverage": 0.0438,
       "accuracy": 0.8598,
       "average_confidence": 0.7322,
       "brier_score": 0.1377,
@@ -555,39 +555,39 @@
     "100": [
       {
         "minimum_confidence": 0.6,
-        "games": 27,
-        "coverage": 0.27,
-        "accuracy": 0.7778,
-        "average_confidence": 0.664,
-        "brier_score": 0.1794,
-        "log_loss": 0.5445
+        "games": 26,
+        "coverage": 0.26,
+        "accuracy": 0.7692,
+        "average_confidence": 0.6559,
+        "brier_score": 0.1867,
+        "log_loss": 0.5612
       },
       {
         "minimum_confidence": 0.65,
-        "games": 15,
-        "coverage": 0.15,
-        "accuracy": 0.8,
-        "average_confidence": 0.7,
-        "brier_score": 0.16,
-        "log_loss": 0.501
+        "games": 13,
+        "coverage": 0.13,
+        "accuracy": 0.7692,
+        "average_confidence": 0.6905,
+        "brier_score": 0.1758,
+        "log_loss": 0.5361
       },
       {
         "minimum_confidence": 0.7,
-        "games": 5,
-        "coverage": 0.05,
+        "games": 3,
+        "coverage": 0.03,
         "accuracy": 1.0,
-        "average_confidence": 0.7524,
-        "brier_score": 0.0616,
-        "log_loss": 0.2848
+        "average_confidence": 0.7464,
+        "brier_score": 0.0644,
+        "log_loss": 0.2926
       },
       {
         "minimum_confidence": 0.75,
-        "games": 2,
-        "coverage": 0.02,
+        "games": 1,
+        "coverage": 0.01,
         "accuracy": 1.0,
-        "average_confidence": 0.7703,
-        "brier_score": 0.0529,
-        "log_loss": 0.2611
+        "average_confidence": 0.7573,
+        "brier_score": 0.0589,
+        "log_loss": 0.278
       },
       {
         "minimum_confidence": 0.8,
@@ -605,9 +605,9 @@
         "games": 76,
         "coverage": 0.304,
         "accuracy": 0.75,
-        "average_confidence": 0.6528,
-        "brier_score": 0.1928,
-        "log_loss": 0.5742
+        "average_confidence": 0.653,
+        "brier_score": 0.1927,
+        "log_loss": 0.5739
       },
       {
         "minimum_confidence": 0.65,
@@ -649,30 +649,30 @@
     "500": [
       {
         "minimum_confidence": 0.6,
-        "games": 160,
-        "coverage": 0.32,
-        "accuracy": 0.75,
-        "average_confidence": 0.6522,
-        "brier_score": 0.1927,
-        "log_loss": 0.5741
+        "games": 159,
+        "coverage": 0.318,
+        "accuracy": 0.7484,
+        "average_confidence": 0.652,
+        "brier_score": 0.1933,
+        "log_loss": 0.5754
       },
       {
         "minimum_confidence": 0.65,
-        "games": 71,
-        "coverage": 0.142,
-        "accuracy": 0.8169,
-        "average_confidence": 0.6918,
-        "brier_score": 0.1625,
-        "log_loss": 0.5094
+        "games": 70,
+        "coverage": 0.14,
+        "accuracy": 0.8143,
+        "average_confidence": 0.6916,
+        "brier_score": 0.1635,
+        "log_loss": 0.5116
       },
       {
         "minimum_confidence": 0.7,
-        "games": 24,
-        "coverage": 0.048,
-        "accuracy": 0.875,
-        "average_confidence": 0.7279,
-        "brier_score": 0.1303,
-        "log_loss": 0.4382
+        "games": 23,
+        "coverage": 0.046,
+        "accuracy": 0.8696,
+        "average_confidence": 0.7291,
+        "brier_score": 0.1321,
+        "log_loss": 0.4417
       },
       {
         "minimum_confidence": 0.75,
@@ -697,42 +697,42 @@
   "recent_windows": {
     "100": {
       "games": 100,
-      "model_score_mae": 9.152,
-      "baseline_score_mae": 9.049,
+      "model_score_mae": 9.136,
+      "baseline_score_mae": 9.073,
       "model_winner_accuracy": 0.62,
       "baseline_winner_accuracy": 0.6,
-      "model_brier_score": 0.2277,
-      "baseline_brier_score": 0.228,
-      "model_log_loss": 0.6466,
-      "baseline_log_loss": 0.6452,
-      "model_calibration_error": 0.0578,
-      "baseline_calibration_error": 0.0789
+      "model_brier_score": 0.2287,
+      "baseline_brier_score": 0.2278,
+      "model_log_loss": 0.6492,
+      "baseline_log_loss": 0.6454,
+      "model_calibration_error": 0.0607,
+      "baseline_calibration_error": 0.0757
     },
     "250": {
       "games": 250,
-      "model_score_mae": 9.091,
-      "baseline_score_mae": 9.19,
+      "model_score_mae": 8.996,
+      "baseline_score_mae": 9.083,
       "model_winner_accuracy": 0.596,
       "baseline_winner_accuracy": 0.568,
-      "model_brier_score": 0.2316,
-      "baseline_brier_score": 0.237,
-      "model_log_loss": 0.6549,
-      "baseline_log_loss": 0.6652,
-      "model_calibration_error": 0.0793,
-      "baseline_calibration_error": 0.0843
+      "model_brier_score": 0.2314,
+      "baseline_brier_score": 0.2364,
+      "model_log_loss": 0.6545,
+      "baseline_log_loss": 0.6642,
+      "model_calibration_error": 0.0792,
+      "baseline_calibration_error": 0.0825
     },
     "500": {
       "games": 500,
-      "model_score_mae": 9.504,
-      "baseline_score_mae": 9.566,
-      "model_winner_accuracy": 0.608,
-      "baseline_winner_accuracy": 0.584,
-      "model_brier_score": 0.2287,
-      "baseline_brier_score": 0.2344,
-      "model_log_loss": 0.6491,
-      "baseline_log_loss": 0.6599,
-      "model_calibration_error": 0.0572,
-      "baseline_calibration_error": 0.0653
+      "model_score_mae": 9.448,
+      "baseline_score_mae": 9.502,
+      "model_winner_accuracy": 0.61,
+      "baseline_winner_accuracy": 0.586,
+      "model_brier_score": 0.2286,
+      "baseline_brier_score": 0.2341,
+      "model_log_loss": 0.649,
+      "baseline_log_loss": 0.6594,
+      "model_calibration_error": 0.0578,
+      "baseline_calibration_error": 0.0669
     }
   },
   "by_season": {
@@ -773,55 +773,55 @@
       "baseline_brier_score": 0.2192
     },
     "2027": {
-      "games": 557,
-      "model_score_mae": 9.568,
-      "baseline_score_mae": 9.645,
-      "model_winner_accuracy": 0.6014,
-      "baseline_winner_accuracy": 0.5781,
-      "model_brier_score": 0.2328,
-      "baseline_brier_score": 0.2396
+      "games": 563,
+      "model_score_mae": 9.533,
+      "baseline_score_mae": 9.611,
+      "model_winner_accuracy": 0.6021,
+      "baseline_winner_accuracy": 0.579,
+      "model_brier_score": 0.2325,
+      "baseline_brier_score": 0.2392
     }
   },
   "diagnostics_note": "Season slices and confidence buckets are descriptive holdout diagnostics. Small slices are not sufficient to establish a predictive edge.",
-  "advanced_games_tested": 5802,
-  "advanced_score_mae": 9.436,
-  "advanced_baseline_score_mae": 9.471,
-  "advanced_winner_accuracy": 0.6494,
-  "advanced_baseline_winner_accuracy": 0.6201,
+  "advanced_games_tested": 5808,
+  "advanced_score_mae": 9.432,
+  "advanced_baseline_score_mae": 9.468,
+  "advanced_winner_accuracy": 0.6496,
+  "advanced_baseline_winner_accuracy": 0.6202,
   "advanced_brier_score": 0.2235,
   "advanced_baseline_brier_score": 0.2267,
   "advanced_log_loss": 0.6385,
-  "advanced_baseline_log_loss": 0.6445,
-  "advanced_calibration_error": 0.0604,
+  "advanced_baseline_log_loss": 0.6444,
+  "advanced_calibration_error": 0.0606,
   "advanced_calibrated_brier_score": 0.2189,
   "advanced_calibrated_log_loss": 0.628,
-  "advanced_calibrated_calibration_error": 0.0134,
+  "advanced_calibrated_calibration_error": 0.0135,
   "advanced_calibration": {
-    "intercept": -0.12251435,
-    "slope": 1.82922582,
-    "training_games": 5802,
+    "intercept": -0.12181124,
+    "slope": 1.82991681,
+    "training_games": 5808,
     "enabled": true,
     "training_model": "advanced_pace_efficiency_v1",
     "validation_method": "prequential_walk_forward",
-    "validation_games": 5802,
+    "validation_games": 5808,
     "minimum_training_games": 100,
     "refit_interval_games": 25,
     "validation_brier_score": 0.2189,
     "validation_log_loss": 0.628,
-    "validation_calibration_error": 0.0134,
+    "validation_calibration_error": 0.0135,
     "raw_brier_score": 0.2235,
     "raw_log_loss": 0.6385,
-    "raw_calibration_error": 0.0604,
+    "raw_calibration_error": 0.0606,
     "baseline_brier_score": 0.2267,
-    "baseline_log_loss": 0.6445,
-    "baseline_calibration_error": 0.0261,
+    "baseline_log_loss": 0.6444,
+    "baseline_calibration_error": 0.0259,
     "live_enabled": true
   },
   "advanced_calibrated_confidence_selection": [
     {
       "minimum_confidence": 0.6,
-      "games": 3516,
-      "coverage": 0.606,
+      "games": 3519,
+      "coverage": 0.6059,
       "accuracy": 0.7065,
       "average_confidence": 0.7064,
       "brier_score": 0.2014,
@@ -829,35 +829,35 @@
     },
     {
       "minimum_confidence": 0.65,
-      "games": 2420,
-      "coverage": 0.4171,
-      "accuracy": 0.7442,
+      "games": 2422,
+      "coverage": 0.417,
+      "accuracy": 0.7444,
       "average_confidence": 0.7434,
       "brier_score": 0.1864,
-      "log_loss": 0.5589
+      "log_loss": 0.5588
     },
     {
       "minimum_confidence": 0.7,
-      "games": 1611,
-      "coverage": 0.2777,
-      "accuracy": 0.7846,
+      "games": 1612,
+      "coverage": 0.2775,
+      "accuracy": 0.7847,
       "average_confidence": 0.7777,
-      "brier_score": 0.1682,
-      "log_loss": 0.5193
+      "brier_score": 0.1681,
+      "log_loss": 0.5192
     },
     {
       "minimum_confidence": 0.75,
-      "games": 970,
+      "games": 971,
       "coverage": 0.1672,
-      "accuracy": 0.8062,
+      "accuracy": 0.8064,
       "average_confidence": 0.8132,
-      "brier_score": 0.1558,
-      "log_loss": 0.4917
+      "brier_score": 0.1557,
+      "log_loss": 0.4915
     },
     {
       "minimum_confidence": 0.8,
       "games": 520,
-      "coverage": 0.0896,
+      "coverage": 0.0895,
       "accuracy": 0.8404,
       "average_confidence": 0.8476,
       "brier_score": 0.1361,
@@ -868,95 +868,95 @@
     "100": [
       {
         "minimum_confidence": 0.6,
-        "games": 60,
-        "coverage": 0.6,
-        "accuracy": 0.6833,
-        "average_confidence": 0.7102,
-        "brier_score": 0.2071,
-        "log_loss": 0.5963
+        "games": 58,
+        "coverage": 0.58,
+        "accuracy": 0.6897,
+        "average_confidence": 0.7069,
+        "brier_score": 0.2075,
+        "log_loss": 0.6
       },
       {
         "minimum_confidence": 0.65,
         "games": 43,
         "coverage": 0.43,
         "accuracy": 0.6977,
-        "average_confidence": 0.7444,
-        "brier_score": 0.1979,
-        "log_loss": 0.5738
+        "average_confidence": 0.7352,
+        "brier_score": 0.2015,
+        "log_loss": 0.5853
       },
       {
         "minimum_confidence": 0.7,
-        "games": 25,
-        "coverage": 0.25,
-        "accuracy": 0.8,
-        "average_confidence": 0.7931,
-        "brier_score": 0.1503,
-        "log_loss": 0.4654
+        "games": 24,
+        "coverage": 0.24,
+        "accuracy": 0.7917,
+        "average_confidence": 0.782,
+        "brier_score": 0.1583,
+        "log_loss": 0.4883
       },
       {
         "minimum_confidence": 0.75,
-        "games": 18,
-        "coverage": 0.18,
-        "accuracy": 0.8333,
-        "average_confidence": 0.8178,
-        "brier_score": 0.1286,
-        "log_loss": 0.4116
+        "games": 17,
+        "coverage": 0.17,
+        "accuracy": 0.8235,
+        "average_confidence": 0.8036,
+        "brier_score": 0.1386,
+        "log_loss": 0.4408
       },
       {
         "minimum_confidence": 0.8,
-        "games": 9,
-        "coverage": 0.09,
+        "games": 7,
+        "coverage": 0.07,
         "accuracy": 1.0,
-        "average_confidence": 0.8622,
-        "brier_score": 0.0209,
-        "log_loss": 0.1496
+        "average_confidence": 0.8496,
+        "brier_score": 0.0241,
+        "log_loss": 0.164
       }
     ],
     "250": [
       {
         "minimum_confidence": 0.6,
-        "games": 150,
-        "coverage": 0.6,
-        "accuracy": 0.6667,
-        "average_confidence": 0.7112,
-        "brier_score": 0.2193,
-        "log_loss": 0.6307
+        "games": 151,
+        "coverage": 0.604,
+        "accuracy": 0.6755,
+        "average_confidence": 0.71,
+        "brier_score": 0.2137,
+        "log_loss": 0.6165
       },
       {
         "minimum_confidence": 0.65,
-        "games": 112,
-        "coverage": 0.448,
-        "accuracy": 0.7054,
-        "average_confidence": 0.7401,
-        "brier_score": 0.2071,
-        "log_loss": 0.6055
+        "games": 113,
+        "coverage": 0.452,
+        "accuracy": 0.7168,
+        "average_confidence": 0.7382,
+        "brier_score": 0.1998,
+        "log_loss": 0.587
       },
       {
         "minimum_confidence": 0.7,
         "games": 69,
         "coverage": 0.276,
-        "accuracy": 0.7391,
-        "average_confidence": 0.7812,
-        "brier_score": 0.1927,
-        "log_loss": 0.5755
+        "accuracy": 0.7536,
+        "average_confidence": 0.7793,
+        "brier_score": 0.1821,
+        "log_loss": 0.5479
       },
       {
         "minimum_confidence": 0.75,
         "games": 46,
         "coverage": 0.184,
-        "accuracy": 0.7826,
-        "average_confidence": 0.8103,
-        "brier_score": 0.1727,
-        "log_loss": 0.5332
+        "accuracy": 0.8043,
+        "average_confidence": 0.8074,
+        "brier_score": 0.1569,
+        "log_loss": 0.4917
       },
       {
         "minimum_confidence": 0.8,
-        "games": 22,
-        "coverage": 0.088,
-        "accuracy": 0.8182,
-        "average_confidence": 0.8516,
-        "brier_score": 0.152,
-        "log_loss": 0.4887
+        "games": 21,
+        "coverage": 0.084,
+        "accuracy": 0.8571,
+        "average_confidence": 0.8499,
+        "brier_score": 0.1217,
+        "log_loss": 0.4077
       }
     ],
     "500": [
@@ -965,36 +965,36 @@
         "games": 320,
         "coverage": 0.64,
         "accuracy": 0.6906,
-        "average_confidence": 0.7143,
-        "brier_score": 0.207,
-        "log_loss": 0.6017
+        "average_confidence": 0.7145,
+        "brier_score": 0.2065,
+        "log_loss": 0.6003
       },
       {
         "minimum_confidence": 0.65,
-        "games": 238,
-        "coverage": 0.476,
-        "accuracy": 0.7185,
-        "average_confidence": 0.7444,
-        "brier_score": 0.1955,
-        "log_loss": 0.5766
+        "games": 239,
+        "coverage": 0.478,
+        "accuracy": 0.7238,
+        "average_confidence": 0.7442,
+        "brier_score": 0.1932,
+        "log_loss": 0.5718
       },
       {
         "minimum_confidence": 0.7,
         "games": 151,
         "coverage": 0.302,
-        "accuracy": 0.7682,
-        "average_confidence": 0.7843,
-        "brier_score": 0.1725,
-        "log_loss": 0.5261
+        "accuracy": 0.7748,
+        "average_confidence": 0.7845,
+        "brier_score": 0.1695,
+        "log_loss": 0.5196
       },
       {
         "minimum_confidence": 0.75,
-        "games": 101,
-        "coverage": 0.202,
-        "accuracy": 0.8317,
-        "average_confidence": 0.814,
-        "brier_score": 0.1405,
-        "log_loss": 0.4553
+        "games": 102,
+        "coverage": 0.204,
+        "accuracy": 0.8333,
+        "average_confidence": 0.8134,
+        "brier_score": 0.1397,
+        "log_loss": 0.4536
       },
       {
         "minimum_confidence": 0.8,
@@ -1007,46 +1007,46 @@
       }
     ]
   },
-  "advanced_baseline_calibration_error": 0.0261,
+  "advanced_baseline_calibration_error": 0.0259,
   "advanced_recent_windows": {
     "100": {
       "games": 100,
-      "model_score_mae": 9.151,
-      "baseline_score_mae": 9.049,
-      "model_winner_accuracy": 0.64,
+      "model_score_mae": 9.123,
+      "baseline_score_mae": 9.073,
+      "model_winner_accuracy": 0.65,
       "baseline_winner_accuracy": 0.6,
-      "model_brier_score": 0.226,
-      "baseline_brier_score": 0.228,
-      "model_log_loss": 0.6423,
-      "baseline_log_loss": 0.6452,
-      "model_calibration_error": 0.0965,
-      "baseline_calibration_error": 0.0789
+      "model_brier_score": 0.2269,
+      "baseline_brier_score": 0.2278,
+      "model_log_loss": 0.6451,
+      "baseline_log_loss": 0.6454,
+      "model_calibration_error": 0.1039,
+      "baseline_calibration_error": 0.0757
     },
     "250": {
       "games": 250,
-      "model_score_mae": 9.082,
-      "baseline_score_mae": 9.159,
-      "model_winner_accuracy": 0.596,
-      "baseline_winner_accuracy": 0.564,
-      "model_brier_score": 0.2324,
-      "baseline_brier_score": 0.238,
-      "model_log_loss": 0.6565,
-      "baseline_log_loss": 0.6675,
-      "model_calibration_error": 0.0722,
-      "baseline_calibration_error": 0.0892
+      "model_score_mae": 8.926,
+      "baseline_score_mae": 9.01,
+      "model_winner_accuracy": 0.604,
+      "baseline_winner_accuracy": 0.568,
+      "model_brier_score": 0.2301,
+      "baseline_brier_score": 0.2357,
+      "model_log_loss": 0.6516,
+      "baseline_log_loss": 0.6627,
+      "model_calibration_error": 0.0676,
+      "baseline_calibration_error": 0.0855
     },
     "500": {
       "games": 500,
-      "model_score_mae": 9.515,
-      "baseline_score_mae": 9.558,
-      "model_winner_accuracy": 0.634,
+      "model_score_mae": 9.454,
+      "baseline_score_mae": 9.497,
+      "model_winner_accuracy": 0.638,
       "baseline_winner_accuracy": 0.584,
-      "model_brier_score": 0.2252,
-      "baseline_brier_score": 0.2348,
-      "model_log_loss": 0.6416,
-      "baseline_log_loss": 0.6608,
+      "model_brier_score": 0.2247,
+      "baseline_brier_score": 0.2343,
+      "model_log_loss": 0.6405,
+      "baseline_log_loss": 0.6598,
       "model_calibration_error": 0.0586,
-      "baseline_calibration_error": 0.0668
+      "baseline_calibration_error": 0.0671
     }
   },
   "advanced_by_season": {
@@ -1103,19 +1103,19 @@
       "baseline_calibration_error": 0.0355
     },
     "2027": {
-      "games": 531,
-      "model_score_mae": 9.515,
-      "baseline_score_mae": 9.57,
-      "model_winner_accuracy": 0.6309,
-      "baseline_winner_accuracy": 0.5838,
-      "model_brier_score": 0.2271,
-      "baseline_brier_score": 0.2368,
-      "model_log_loss": 0.6462,
-      "baseline_log_loss": 0.6654,
-      "model_calibration_error": 0.0563,
-      "baseline_calibration_error": 0.0697
+      "games": 537,
+      "model_score_mae": 9.477,
+      "baseline_score_mae": 9.535,
+      "model_winner_accuracy": 0.6331,
+      "baseline_winner_accuracy": 0.5847,
+      "model_brier_score": 0.2269,
+      "baseline_brier_score": 0.2364,
+      "model_log_loss": 0.6458,
+      "baseline_log_loss": 0.6647,
+      "model_calibration_error": 0.0565,
+      "baseline_calibration_error": 0.0677
     }
   },
   "note": "Chronological multi-season walk-forward results; each prediction uses only games dated earlier than the test game. The experimental pace/efficiency model also includes small capped rest and straight-line travel adjustments; it is not promoted unless it beats the same-game baseline.",
-  "generated_at": "2026-12-30T17:27:42.635762+00:00"
+  "generated_at": "2026-12-31T17:39:59.577016+00:00"
 }
