@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T11:37:40.133086+00:00",
+  "last_updated": "2026-12-31T19:03:00.038604+00:00",
   "source": "ESPN public injury report",
   "injuries": [
     {
@@ -108,6 +108,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4066218",
+      "name": "Grant Williams",
+      "team": "CHA",
+      "team_name": "Charlotte Hornets",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": null,
+      "date": "2026-12-31T15:06Z",
+      "return_date": "2027-01-02",
+      "short_comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
+      "long_comment": "Williams will miss his first game since Nov. 23 while attending to a personal matter. The veteran forward's absence leaves additional minutes available for guys like Sion James and Tidjane Salaun, and Williams' next chance to play will come Saturday against Cleveland.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "5061575",
       "name": "Kon Knueppel",
       "team": "CHA",
@@ -135,6 +150,21 @@
       "return_date": "2027-01-07",
       "short_comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
       "long_comment": "With White already sidelined by the groin issue, this update provides a firmer recovery checkpoint and suggests his absence will continue into January. His continued time away would keep Charlotte short a backcourt scorer and leave additional minutes available particularly for Dennis Schroder and Christian Anderson.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "5105555",
+      "name": "Tobe Awaka",
+      "team": "CHI",
+      "team_name": "Chicago Bulls",
+      "position": "F",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Right",
+      "date": "2026-12-31T16:14Z",
+      "return_date": "2027-01-01",
+      "short_comment": "Awaka did not see the floor in Saturday's 115-106 loss to the Pistons.",
+      "long_comment": "Awaka has appeared in just one game at the NBA level since Nov. 4, posting a career-high six points in Wednesday's win over Miami. He'll likely continue spending most of his time in the G League.",
       "source": "ESPN"
     },
     {
@@ -183,18 +213,18 @@
       "source": "ESPN"
     },
     {
-      "athlete_id": "4683688",
-      "name": "Dereck Lively II",
+      "athlete_id": "6442",
+      "name": "Kyrie Irving",
       "team": "DAL",
       "team_name": "Dallas Mavericks",
-      "position": "C",
+      "position": "G",
       "status": "Out",
       "type": "INJURY_STATUS_OUT",
-      "side": "Right",
-      "date": "2026-12-30T17:41Z",
-      "return_date": "2027-01-01",
-      "short_comment": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday.",
-      "long_comment": "Lively is inching closer to a return after undergoing right foot surgery last December. The big man will participate in practice and scrimmage with the G League club for the second time in the last four days. He'll be recalled after practice and can be considered doubtful for Friday's game at Houston until the Mavericks provide an update on his status.",
+      "side": "Left",
+      "date": "2026-12-31T18:28Z",
+      "return_date": "2027-01-02",
+      "short_comment": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports.",
+      "long_comment": "Head coach Dusty May said  that Irving \"ramped up\" his work in Thursday's practice, though he'll remain sidelined in the front end of this back-to-back set. He can be considered doubtful for Saturday's matchup with Atlanta until the Mavericks provide an update on his status. If Cooper Flagg (arm) joins Irving on the inactive list, Naji Marshall, Walter Clayton and Max Christie could all see a significant bump in minutes.",
       "source": "ESPN"
     },
     {
@@ -206,10 +236,25 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": "Right",
-      "date": "2026-12-30T15:16Z",
+      "date": "2026-12-31T16:07Z",
       "return_date": "2027-01-01",
-      "short_comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
-      "long_comment": "Per NBA.com, Flagg became the youngest player in NBA history to record a 35-plus point triple-double without committing a turnover. The sensational sophomore continues to rewrite the history books, and he's now recorded both of his career triple-doubles over the last six contests. During that same span, Flagg is averaging 35.8 points, 8.8 rebounds, 11.3 assists, 1.7 steals, 1.8 blocks and 2.2 threes in 37.5 minutes per game.",
+      "short_comment": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein.",
+      "long_comment": "Flagg injured his arm in the final quarter of Tuesday's win over Miami, finishing with a 39-point triple-double along with six combined steals-plus-blocks. The star forward's X-rays were negative, though he's still expected to miss some time. Flagg can be considered doubtful for Friday's game at Houston until Dallas offers an update on his status. His absence would open up additional minutes for guys like Naji Marshall, Walter Clayton, Zaccharie Risacher and Max Christie.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4683688",
+      "name": "Dereck Lively II",
+      "team": "DAL",
+      "team_name": "Dallas Mavericks",
+      "position": "C",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-31T15:43Z",
+      "return_date": "2027-01-01",
+      "short_comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday.",
+      "long_comment": "Lively was inactive for all of 2026 following surgery on his right foot in December of 2025, and he could finally bounce back after progressing in the final stages of his recovery. His participation in the G League squad's practice is a positive sign as he builds competitive shape. Even so, Lively's return to action might be gradual following such a long absence, so he'll try to make an all-around impact off the bench if he plays in upcoming games.",
       "source": "ESPN"
     },
     {
@@ -240,21 +285,6 @@
       "return_date": "2027-01-04",
       "short_comment": "Washington (finger) will remain on the inactive list for Tuesday's game against the Heat.",
       "long_comment": "This will be Washington's seventh straight game on the sidelines, and it's not a great sign that he continues to get ruled out a full day ahead of tipoff. Until the Mavs provide an update on Washington, he should be viewed as week-to-week.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "6442",
-      "name": "Kyrie Irving",
-      "team": "DAL",
-      "team_name": "Dallas Mavericks",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-28T22:51Z",
-      "return_date": "2027-01-01",
-      "short_comment": "Irving (left knee injury management) is out for Tuesday's game against the Heat.",
-      "long_comment": "Head coach Dusty May said Monday that Irving (knee) is moving well and can be considered day-to-day, but the star guard needs another game to recuperate Tuesday. Cooper Flagg should continue to dominate the playmaking duties in Irving's stead, while rookie first-rounder Morez Johnson has been working his way near must-roster fantasy territory in most formats.",
       "source": "ESPN"
     },
     {
@@ -543,6 +573,36 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4592829",
+      "name": "Quenton Jackson",
+      "team": "IND",
+      "team_name": "Indiana Pacers",
+      "position": "G",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Left",
+      "date": "2026-12-31T18:35Z",
+      "return_date": "2027-03-22",
+      "short_comment": "Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports.",
+      "long_comment": "Jackson was already expected to miss several months due to the Jones fracture, and head coach Rick Carlisle stated the former is consulting with experts to determine the best course of action, per Dopirak. Jackson's recovery time will be extended, though the exact timeframe is unknown until Indiana provides more information.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "2530530",
+      "name": "T.J. McConnell",
+      "team": "IND",
+      "team_name": "Indiana Pacers",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-31T15:09Z",
+      "return_date": "2026-12-31",
+      "short_comment": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.",
+      "long_comment": "McConnell may be held out of Thursday's contest after suiting up in each of Indiana's last four games. If the veteran point guard is ruled out, Blake Wesley would likely see increased burn.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4396993",
       "name": "Tyrese Haliburton",
       "team": "IND",
@@ -555,21 +615,6 @@
       "return_date": "2027-01-09",
       "short_comment": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
       "long_comment": "Haliburton aggravated his left hamstring strain in Wednesday's win over the Warriors and is facing another extended absence after missing 19 of Indiana's past 23 games due to the injury. With the star floor general on the shelf, Andrew Nembhard should see increased playmaking duties, while Braden Smith and T.J. McConnell are candidates for increased playing time.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4592829",
-      "name": "Quenton Jackson",
-      "team": "IND",
-      "team_name": "Indiana Pacers",
-      "position": "G",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": null,
-      "date": "2026-12-04T18:42Z",
-      "return_date": "2027-03-02",
-      "short_comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
-      "long_comment": "After going down in Wednesday's win over the Hawks, Jackson has since been diagnosed with a Jones fracture in his left foot and will miss multiple months. The timeline for a return likely keeps Jackson out until sometime after the All-Star break in February. Until Johnny Furphy (knee) and Ben Sheppard (knee) are cleared to play, T.J. McConnell (hamstring) and Jalen Slawson should help pick up the slack for the Pacers.",
       "source": "ESPN"
     },
     {
@@ -593,13 +638,13 @@
       "team": "LAC",
       "team_name": "LA Clippers",
       "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
       "side": null,
-      "date": "2026-12-30T22:10Z",
-      "return_date": "2026-12-31",
-      "short_comment": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers.",
-      "long_comment": "Miller is in danger of missing the front end of this back-to-back set. Brook Lopez and Cam Christie would be choices for more action if Miller is unable to suit up Thursday.",
+      "date": "2026-12-31T18:36Z",
+      "return_date": "2027-01-01",
+      "short_comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+      "long_comment": "With Miller unavailable, the Clippers will be without a frontcourt depth option after he had recently seen an expanded role. His absence should increase the streaming appeal of Kobe Sanders and Max Strus in fantasy leagues.",
       "source": "ESPN"
     },
     {
@@ -660,6 +705,21 @@
       "return_date": "2027-03-02",
       "short_comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
       "long_comment": "It's a tough break for Miller, who had an opportunity to battle for a reserve role during training camp in the fall. The timeline for a return is likely to keep him on the shelf until after the All-Star break. Miller's extended stay on the sidelines gives Kobe Sanders a chance to crack the Clippers' rotation.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4702972",
+      "name": "Chris Manon",
+      "team": "LAL",
+      "team_name": "Los Angeles Lakers",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": "Left",
+      "date": "2026-12-31T17:08Z",
+      "return_date": "2027-01-03",
+      "short_comment": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",
+      "long_comment": "Manon did all of his damage in the fourth quarter after receiving praise from coach JJ Redick for his work during training camp. The two-way guard remains a long shot for consistent NBA minutes, but his strong camp and productive preseason debut are encouraging signs.",
       "source": "ESPN"
     },
     {
@@ -780,6 +840,21 @@
       "return_date": "2027-01-18",
       "short_comment": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
       "long_comment": "Saunders is still on the mend from a torn right ACL that he suffered during his final year at BYU. However, he has been cleared for on-court activities and will be allowed to practice with the Grizzlies now that he's officially signed with the team.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "2528210",
+      "name": "Tim Hardaway Jr.",
+      "team": "MIA",
+      "team_name": "Miami Heat",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-31T18:21Z",
+      "return_date": "2026-12-31",
+      "short_comment": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City.",
+      "long_comment": "Hardaway is under the weather and could be held out of Thursday's contest after logging eight points in 18 minutes during Tuesday's loss to Dallas. If the veteran wing is ruled out, Ryan Conwell and Myron Gardner would be candidates to see a slight bump in minutes.",
       "source": "ESPN"
     },
     {
@@ -1323,6 +1398,21 @@
       "source": "ESPN"
     },
     {
+      "athlete_id": "4065732",
+      "name": "De'Andre Hunter",
+      "team": "SAC",
+      "team_name": "Sacramento Kings",
+      "position": "F",
+      "status": "Out",
+      "type": "INJURY_STATUS_OUT",
+      "side": "Right",
+      "date": "2026-12-31T18:19Z",
+      "return_date": "2027-01-02",
+      "short_comment": "Hunter (right hip soreness) is out for Thursday's game against the Nets.",
+      "long_comment": "The Kings are getting Keegan Murray (ankle) back in the mix, softening the blow caused by Hunter's absence. Malik Monk and Emanuel Sharp are on hand to help fortify Sacramento's backcourt Thursday.",
+      "source": "ESPN"
+    },
+    {
       "athlete_id": "4395650",
       "name": "Leaky Black",
       "team": "SAC",
@@ -1350,36 +1440,6 @@
       "return_date": "2027-01-15",
       "short_comment": "Vincent (knee) is on the inactive list for Thursday's game against the Nets.",
       "long_comment": "Vincent suffered a sprained MCL in his right knee during Tuesday's loss to the 76ers, and he's expected to be sidelined at least 2-4 weeks. Emanuel Sharp and Malik Monk are candidates to earn additional opportunities off the bench.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4065732",
-      "name": "De'Andre Hunter",
-      "team": "SAC",
-      "team_name": "Sacramento Kings",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-31T01:04Z",
-      "return_date": "2026-12-31",
-      "short_comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness.",
-      "long_comment": "Hunter hasn't missed a game since Nov. 15, but there's a chance he'll need to hit the sidelines Thursday night. If he's out, there will be more minutes available for Malik Monk and Daeqwon Plowden.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "4594327",
-      "name": "Keegan Murray",
-      "team": "SAC",
-      "team_name": "Sacramento Kings",
-      "position": "F",
-      "status": "Out",
-      "type": "INJURY_STATUS_OUT",
-      "side": "Left",
-      "date": "2026-12-31T01:00Z",
-      "return_date": "2026-12-31",
-      "short_comment": "Murray (ankle) is listed as questionable for Thursday's game against the Nets.",
-      "long_comment": "Murray has been upgraded to questionable after missing the last six games due to left ankle injury management. If he's cleared to play, he could have a larger role due to the absence of Leaky Black (foot) and possibly De'Andre Hunter (hip), who's listed as questionable. However, if Murray is forced to miss a seventh straight outing, his next chance to play will come Saturday against the Suns.",
       "source": "ESPN"
     },
     {
@@ -1466,10 +1526,10 @@
       "status": "Day-To-Day",
       "type": "INJURY_STATUS_DAYTODAY",
       "side": null,
-      "date": "2026-12-31T04:00Z",
+      "date": "2026-12-31T17:52Z",
       "return_date": "2027-01-01",
-      "short_comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",
-      "long_comment": "With Quickley unavailable, Jamal Shead will likely get the start and Malachi Smith could see a larger role in the rotation. For now, Quickley should be considered questionable for Friday's meeting with the Clippers.",
+      "short_comment": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
+      "long_comment": "Quickley went through an individual workout Thursday but is in danger of missing a second consecutive contest due to a sprained finger. Jamal Shead and Ja'Kobe Walter would be candidates for increased minutes if Quickley remains sidelined.",
       "source": "ESPN"
     },
     {
@@ -1515,6 +1575,36 @@
       "return_date": "2027-02-26",
       "short_comment": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
       "long_comment": "The star forward, who has made just two appearances during his second stint with the Raptors in 2026-27, appeared to be nearing a return after several G League practices, but his timeline is now being pushed much further back following surgery. Leonard's continued absence should keep Allen Graves and Ja'Kobe Walter in the mix to draw starts for Toronto going forward, while Collin Murray-Boyles (shin) should continue to handle an expanded role when healthy.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4590360",
+      "name": "Chucky Hepburn",
+      "team": "UTAH",
+      "team_name": "Utah Jazz",
+      "position": "G",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-31T16:39Z",
+      "return_date": "2027-01-02",
+      "short_comment": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun.",
+      "long_comment": "Jamarion Sharp is taking Hepburn's spot on the roster. Hepburn, previously a two-way player for Toronto, is looking to recover from a hamstring injury and find a home elsewhere this season.",
+      "source": "ESPN"
+    },
+    {
+      "athlete_id": "4433618",
+      "name": "Harrison Ingram",
+      "team": "UTAH",
+      "team_name": "Utah Jazz",
+      "position": "F",
+      "status": "Day-To-Day",
+      "type": "INJURY_STATUS_DAYTODAY",
+      "side": null,
+      "date": "2026-12-31T16:25Z",
+      "return_date": "2027-01-02",
+      "short_comment": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports.",
+      "long_comment": "Ingram joined the Jazz for training camp and is being rewarded with a two-way deal ahead of the regular season. He'll likely spend most of his time with the club's G League affiliate, the Salt Lake City Stars.",
       "source": "ESPN"
     },
     {
@@ -1620,21 +1710,6 @@
       "return_date": "2027-01-01",
       "short_comment": "George (groin) has been ruled out for Wednesday's game against Toronto.",
       "long_comment": "George's injury is now being classified as a right groin strain rather than soreness. With Will Riley (migraine) also sidelined, Bilal Coulibaly and Khris Middleton should see expanded roles. George's next opportunity to return comes Friday against Brooklyn.",
-      "source": "ESPN"
-    },
-    {
-      "athlete_id": "5105841",
-      "name": "Felix Okpara",
-      "team": "WSH",
-      "team_name": "Washington Wizards",
-      "position": "F",
-      "status": "Day-To-Day",
-      "type": "INJURY_STATUS_DAYTODAY",
-      "side": "Right",
-      "date": "2026-12-30T16:00Z",
-      "return_date": "2026-12-30",
-      "short_comment": "Okpara (illness) is available for Friday's game against Toronto.",
-      "long_comment": "Okpara will shed his questionable tag due to an illness and suit up Friday. However, the two-way player isn't guaranteed to see the floor.",
       "source": "ESPN"
     },
     {

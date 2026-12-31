@@ -110,7 +110,25 @@
         }
       ],
       "signature": "[{\"market_id\":\"7979074\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.265\\\", \\\"0.735\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Bulls\\\"]\",\"question\":\"Bucks vs. Bulls\"}]"
+    },
+    {
+      "captured_at": "2026-12-31T19:03:00.040093+00:00",
+      "markets": [
+        {
+          "market_id": "7979074",
+          "market_type": "moneyline",
+          "question": "Bucks vs. Bulls",
+          "slug": "nba-mil-chi-2027-01-05",
+          "outcomes": "[\"Bucks\", \"Bulls\"]",
+          "outcome_prices": "[\"0.29\", \"0.71\"]",
+          "volume_24h": 15,
+          "liquidity": "22228.7218",
+          "end_date": "2027-01-06T01:00:00Z",
+          "url": "https://polymarket.com/event/nba-mil-chi-2027-01-05"
+        }
+      ],
+      "signature": "[{\"market_id\":\"7979074\",\"market_type\":\"moneyline\",\"outcome_prices\":\"[\\\"0.29\\\", \\\"0.71\\\"]\",\"outcomes\":\"[\\\"Bucks\\\", \\\"Bulls\\\"]\",\"question\":\"Bucks vs. Bulls\"}]"
     }
   ],
-  "last_updated": "2026-12-31T11:37:40.134819+00:00"
+  "last_updated": "2026-12-31T19:03:00.040093+00:00"
 }

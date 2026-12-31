@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T11:37:40.134587+00:00",
+  "last_updated": "2026-12-31T19:03:00.039950+00:00",
   "source": "ESPN game summaries",
   "games": [
     {
@@ -7,6 +7,148 @@
       "date": "2026-12-31T18:00Z",
       "home_team": "CHA",
       "away_team": "SAS",
+      "home_starters": [
+        {
+          "id": "4433249",
+          "name": "Moussa Diabate",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4433287",
+          "name": "Brandon Miller",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4396971",
+          "name": "Naz Reid",
+          "position": "C",
+          "starter": true
+        },
+        {
+          "id": "3032979",
+          "name": "Dennis Schroder",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "3135045",
+          "name": "Grayson Allen",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "away_starters": [
+        {
+          "id": "4592479",
+          "name": "Julian Champagnie",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "5104157",
+          "name": "Victor Wembanyama",
+          "position": "F",
+          "starter": true
+        },
+        {
+          "id": "4395630",
+          "name": "Devin Vassell",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "4845367",
+          "name": "Stephon Castle",
+          "position": "G",
+          "starter": true
+        },
+        {
+          "id": "5037871",
+          "name": "Dylan Harper",
+          "position": "G",
+          "starter": true
+        }
+      ],
+      "status": "confirmed",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910227",
+      "date": "2026-12-31T20:00Z",
+      "home_team": "ATL",
+      "away_team": "MIL",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910228",
+      "date": "2026-12-31T20:00Z",
+      "home_team": "CLE",
+      "away_team": "LAC",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910229",
+      "date": "2026-12-31T20:00Z",
+      "home_team": "IND",
+      "away_team": "ORL",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910230",
+      "date": "2026-12-31T21:00Z",
+      "home_team": "MIN",
+      "away_team": "DEN",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910231",
+      "date": "2026-12-31T23:00Z",
+      "home_team": "SAC",
+      "away_team": "BKN",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910232",
+      "date": "2027-01-01T01:00Z",
+      "home_team": "NOP",
+      "away_team": "LAL",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910233",
+      "date": "2027-01-01T01:00Z",
+      "home_team": "OKC",
+      "away_team": "MIA",
+      "home_starters": [],
+      "away_starters": [],
+      "status": "not_available",
+      "source": "ESPN game summary; starters explicitly flagged"
+    },
+    {
+      "game_id": "401910234",
+      "date": "2027-01-01T02:00Z",
+      "home_team": "PHX",
+      "away_team": "NYK",
       "home_starters": [],
       "away_starters": [],
       "status": "not_available",
